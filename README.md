@@ -32,7 +32,9 @@
 
 - **其他魔改**：需要拥有Java编程能力，如有意向请联系作者。
 
-> 🚫 注意：整合包版权归原作者所有，二次发布需授权  
+## 许可证
+
+© 2025-2026 PorkChop-ZLG。本整合包的原创内容采用 [CC BY-NC-SA 4.0](LICENSE.md) 授权：可非商业性分享与修改，需署名并以相同协议共享。`mods/` 内的第三方模组遵循各自许可证。
 
 <a id="english-version"></a>
 # 🐉『BeLoong』- A Dragon-Themed Modpack 🐉
@@ -63,4 +65,6 @@ Here are the detailed ways to contribute:
 
 - **Other Modifications**: Requires Java programming skills. If interested, please contact the author.
 
-> 🚫 Note: Modpack copyright belongs to the original author, redistribution requires permission  
+## License
+
+© 2025-2026 PorkChop-ZLG. Original content of this modpack is licensed under [CC BY-NC-SA 4.0](LICENSE.md): share and adapt it non-commercially with attribution, under the same license. Third-party mods in `mods/` keep their own licenses.
