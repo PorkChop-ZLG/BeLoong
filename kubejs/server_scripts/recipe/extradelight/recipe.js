@@ -12,4 +12,6 @@ ServerEvents.recipes(event => {
         event.remove({ id: spoon.id })
         event.shaped(Item.of(spoon.id, 1), ['w  ', ' s ', '  s'], { w: spoon.material, s: 'minecraft:stick' }).id(spoon.id)
     })
+    // 巧克力蛋糕的两条配方完全重复（同材料同产物），只保留切片版
+    event.remove({ id: 'extradelight:chocolate_cake_whole' })
 })

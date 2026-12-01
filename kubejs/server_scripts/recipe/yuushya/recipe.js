@@ -18,4 +18,13 @@ ServerEvents.recipes(event => {
             B: 'ultramarine:brush_and_inkstone'
         }
     )
+
+    // 平滑深色石砖瓦改用磨制黑石砖合成，避免与磨制黑石砖的同材料配方冲突
+    event.remove({ id: 'yuushya:stone/smooth_dark_stonetile' })
+    event.shaped(Item.of('yuushya:smooth_dark_stonetile', 4), [
+        'AA',
+        'AA'
+    ], {
+        A: 'minecraft:polished_blackstone_bricks'
+    }).id('yuushya:stone/smooth_dark_stonetile')
 })
