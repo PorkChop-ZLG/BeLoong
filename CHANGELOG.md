@@ -79,7 +79,7 @@
 - 【结构】ATi Structures Vanilla
 - [更高级联机设置] mcwifipnp
 - [物理音效] sound-physics-remastered
-- [ProbeJS] ProbeJS
+- [多态合成] polymorph
 
 #### 更新模组
 - [冰火传说社区版] IceAndFireCE
