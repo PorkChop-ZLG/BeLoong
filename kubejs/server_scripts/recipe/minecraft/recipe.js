@@ -63,4 +63,8 @@ ServerEvents.recipes(event => {
     ], {
         '#': 'minecraft:copper_ingot'
     }).id('minecraft:copper_trapdoor')
+    // 蘑菇煲、蛋糕、南瓜派统一使用原版移植的标签版配方，删除只认单一物品的旧配方
+    event.remove({ id: 'minecraft:mushroom_stew' })
+    event.remove({ id: 'minecraft:cake' })
+    event.remove({ id: 'minecraft:pumpkin_pie' })
 })

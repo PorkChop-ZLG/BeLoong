@@ -132,4 +132,12 @@ ServerEvents.recipes(event => {
     event.smelting('eternal_starlight:glacite_ingot', 'eternal_starlight:glacite_block', 1.0, 200)
     // 永冻石块 = 高炉 = 永冻石锭
     event.blasting('eternal_starlight:glacite_ingot', 'eternal_starlight:glacite_block', 1.0, 100)
+    // 巨石菇煲改用 4 个材料（加月辉浆果），材料数与原版移植的蘑菇煲不同，避开配方冲突
+    event.remove({ id: 'eternal_starlight:shapeless/bouldershroom_stew' })
+    event.shapeless(Item.of('eternal_starlight:bouldershroom_stew', 1), [
+        'eternal_starlight:bouldershroom',
+        'eternal_starlight:glowing_mushroom',
+        'minecraft:bowl',
+        'eternal_starlight:lunar_berries'
+    ]).id('eternal_starlight:shapeless/bouldershroom_stew')
 })
