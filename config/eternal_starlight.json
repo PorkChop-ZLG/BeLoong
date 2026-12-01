@@ -13,6 +13,10 @@
   "aethersentMeteorReplaceBlocks": false,
   "mobMaxTearyTicks": 200,
   "mobSpawnPreventionRange": 6,
+  "portalConfig": {
+    "returnDimension": "minecraft:overworld",
+    "activatableInAnyDimension": true
+  },
   "mobsConfig": {
     "boarwarf": {
       "maxHealth": 30.0,
@@ -52,6 +56,13 @@
       "armor": 0.0,
       "attackDamage": 3.0,
       "followRange": 16.0,
+      "canSpawn": true
+    },
+    "ectostone": {
+      "maxHealth": 10.0,
+      "armor": 3.0,
+      "attackDamage": 5.0,
+      "followRange": 24.0,
       "canSpawn": true
     },
     "thirstWalker": {
@@ -157,6 +168,13 @@
       "armor": 0.0,
       "attackDamage": 3.0,
       "followRange": 64.0,
+      "canSpawn": true
+    },
+    "coniceras": {
+      "maxHealth": 10.0,
+      "armor": 2.0,
+      "attackDamage": 1.0,
+      "followRange": 32.0,
       "canSpawn": true
     },
     "twilightGaze": {
