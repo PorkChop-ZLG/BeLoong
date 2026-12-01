@@ -34,4 +34,25 @@ ServerEvents.recipes(event => {
             'twilightforest:fiery_blood'
         ]
     )
+
+    // 删除与 VanillaBackport 铜装备冲突的铜装备配方（物品与战利品保留）
+    const copperGearRecipes = [
+        'iceandfire:copper_sword',
+        'iceandfire:copper_axe',
+        'iceandfire:copper_pickaxe',
+        'iceandfire:copper_shovel',
+        'iceandfire:copper_hoe',
+        'iceandfire:armor_copper_metal_helmet',
+        'iceandfire:armor_copper_metal_chestplate',
+        'iceandfire:armor_copper_metal_leggings',
+        'iceandfire:armor_copper_metal_boots'
+    ]
+    copperGearRecipes.forEach(id => event.remove({ id: id }))
+
+    // 铜粒统一为原版移植的铜粒：删除冰火的铜粒转换配方
+    event.remove({ id: 'iceandfire:copper_ingot_to_nuggets' })
+    event.remove({ id: 'iceandfire:copper_nuggets_to_ingot' })
+    // 冰火铜装备的熔炼产物也改为原版铜粒
+    event.replaceOutput({ id: 'iceandfire:furnace/copper_nugget' }, 'iceandfire:copper_nugget', 'minecraft:copper_nugget')
+    event.replaceOutput({ id: 'iceandfire:furnace/copper_nugget_blasting' }, 'iceandfire:copper_nugget', 'minecraft:copper_nugget')
 })

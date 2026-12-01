@@ -45,16 +45,6 @@ ServerEvents.recipes(event => {
             B: 'minecraft:green_dye'
         }
     )
-    // 鞍
-    event.shaped(Item.of('minecraft:saddle', 1), [
-        ' B ',
-        'BAB'
-    ],
-        {
-            A: '#c:ingots/iron',
-            B: '#c:leathers'
-        }
-    )
     // 命名牌
     event.shaped(Item.of('minecraft:name_tag', 1), [
         ' A ',
@@ -65,4 +55,12 @@ ServerEvents.recipes(event => {
             B: '#c:nuggets'
         }
     )
+    // 铜活板门改用 1.21.9 配方：2×2 四个铜锭合成 1 个
+    event.remove({ id: 'minecraft:copper_trapdoor' })
+    event.shaped(Item.of('minecraft:copper_trapdoor', 1), [
+        '##',
+        '##'
+    ], {
+        '#': 'minecraft:copper_ingot'
+    }).id('minecraft:copper_trapdoor')
 })
