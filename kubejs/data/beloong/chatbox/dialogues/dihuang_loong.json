@@ -46,7 +46,7 @@
             "next": "-1",
             "click": {
               "type": "command",
-              "value": "execute as @s run advancement grant @s only beloong:npc/3_1; beloong npc @n[type=beloong:mo] play stop"
+              "value": "execute as @s run advancement grant @s only beloong:npc/3_1; beloong mynpc beloong:mo play stop"
             }
           }
         ]
@@ -64,7 +64,7 @@
             "next": "-1",
             "click": {
               "type": "command",
-              "value": "execute as @s run advancement grant @s only beloong:npc/3_1; beloong npc @n[type=beloong:mo] play stop"
+              "value": "execute as @s run advancement grant @s only beloong:npc/3_1; beloong mynpc beloong:mo play stop"
             }
           }
         ]

@@ -145,3 +145,29 @@
 	#Enable the simple NPC dialogue screen
 	#启用简易 NPC 对话界面
 	enabled = true
+
+[npc_story]
+	#Master switch for NPC story doubles (spawn / reconcile / cleanup)
+	#NPC 剧情分身的对账与清理总开关；关掉后已存在的分身原样留着
+	enabled = true
+	#How often (in ticks) the reconciler sweeps online players; default 100 = 5s
+	#对账器巡检间隔（tick），默认 100 = 5 秒
+	# Default: 100
+	# Range: 1 ~ 72000
+	reconcileIntervalTicks = 100
+	#Warn the player this many ticks before a double expires; 0 disables the warning
+	#分身到期前多久提示玩家（tick），默认 600 = 30 秒；0 = 不提示
+	# Default: 600
+	# Range: 0 ~ 72000
+	expiryWarningTicks = 600
+	#Seconds to wait after a player joins before the prologue grants beloong:npc/root
+	#开场等待秒数：玩家进入游戏后等这么久，序章才授予 root（默认 3 秒）
+	# Default: 3
+	# Range: 0 ~ 3600
+	prologueDelaySeconds = 3
+	#Fallback grace (seconds) when the client never reports "ready"
+	#客户端始终没上报「已就绪」时的兜底宽限（秒）：老客户端/模组冲突/被改的客户端
+	#可能永远不报 —— 没有兜底玩家就永远没有剧情；到点照旧开场并留一条 WARN
+	# Default: 60
+	# Range: 1 ~ 3600
+	readyFallbackGraceSeconds = 60

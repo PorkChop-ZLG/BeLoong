@@ -12,15 +12,17 @@
       "text": "beloong.dialogue.mo.reply1",
       "chatbox": "beloong:mo",
       "group": "start",
-      "start_advancement": "beloong:npc/root",
-      "end_advancement": "beloong:npc/1_1"
+      "start_advancement": "beloong:npc/1_0",
+      "end_advancement": "beloong:npc/1_1",
+      "stop_emote": true
     },
     {
       "text": "beloong.dialogue.mo.reply2",
       "chatbox": "beloong:mo",
       "group": "waystone",
       "start_advancement": "beloong:npc/2_0",
-      "end_advancement": "beloong:npc/2_1"
+      "end_advancement": "beloong:npc/2_1",
+      "stop_emote": true
     },
     {
       "text": "beloong.dialogue.mo.lead.reply1",

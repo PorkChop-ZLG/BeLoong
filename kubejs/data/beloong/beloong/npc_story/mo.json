@@ -1,0 +1,19 @@
+{
+  "_comment": "整合包覆盖模组内置的末剧情声明。剧情从龙宫序章开始，到化龙池告别（5_1）结束。",
+  "start_advancement": "beloong:npc/root",
+  "end_advancement": "beloong:npc/5_1",
+  "spawn": "anchor",
+  "cg": "mo_entrance",
+  "lease": {
+    "_comment": "分身租约为一小时，完成剧情中间进度时续约。断线保留，通关后保留已返回龙宫入口的分身。",
+    "ticks": 72000,
+    "renewal": true,
+    "keep_after_finish": true,
+    "clear_on_logout": false,
+    "warn_before_ticks": 600,
+    "warn_key": "beloong.npc.story.mo.expiring"
+  },
+  "dimension": {
+    "host": "beloong:loong_palace"
+  }
+}
