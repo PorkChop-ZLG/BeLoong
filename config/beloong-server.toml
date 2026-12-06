@@ -171,3 +171,24 @@
 	# Default: 60
 	# Range: 1 ~ 3600
 	readyFallbackGraceSeconds = 60
+
+[shop]
+	#Enable periodic restocking of ViScriptShop merchants (server only)
+	#启用 ViScriptShop 商店的周期补货（仅服务端生效）
+	autoRefreshEnabled = true
+	#Restocking interval in hours; 0 disables periodic restocking
+	#补货周期（小时）；0 = 不补货
+	#The first sighting of a shop/player only records the starting point; shared stock settles on fixed windows, personal stock after each player's full period.
+	#首次见到某商店/玩家只记录起点；共享库存按固定窗口结算，个人库存按各自完整周期结算。
+	# Default: 24.0
+	# Range: 0.0 ~ 8760.0
+	refreshHours = 24.0
+	#Reload the listed shops from their .shop files once when a world starts
+	#进入存档时从 .shop 文件重读列出的商店一次
+	autoReloadOnWorldLoad = true
+	#Shop ids to reload on world start (empty disables; no .shop suffix)
+	#启动时重载的商店 ID 列表（留空则关闭；不带 .shop 后缀）
+	reloadShops = ["beloong"]
+	#When reloading on world start, also reset merchant stock (reloadOpenShop semantics)
+	#启动重载时同时重置库存（等价于 reloadOpenShop）
+	resetStocksOnReload = false
