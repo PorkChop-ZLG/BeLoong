@@ -1,25 +1,6 @@
 {
   "parent": "beloong:beloong/young_dragon",
   "criteria": {
-    "dragon_curse": {
-      "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type_specific": {
-                "type": "dragonsurvival:dragon_predicate",
-                "dragon_species": "dragonsurvival:beginner_aether_dragon"
-              }
-            }
-          }
-        ],
-        "ability": "dragonsurvival:qi_concentration",
-        "level": 8
-      },
-      "trigger": "dragonsurvival:upgrade_ability"
-    },
     "dragon_curse_2": {
       "conditions": {
         "player": [
@@ -54,7 +35,7 @@
   },
   "requirements": [
     [
-      "dragon_curse", "dragon_curse_2"
+      "dragon_curse_2"
     ]
   ],
   "rewards": {

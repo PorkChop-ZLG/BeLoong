@@ -28,7 +28,7 @@
   "dragonsurvival.configuration.enable_penalties": "启用诅咒",
   "dragonsurvival.configuration.enable_penalties.tooltip": "启用或禁用诅咒系统",
 
-  "dragonsurvival.gui.altar.help": "§6■欢迎来到龙之生存！§r\n■请选择你想要变成的§6龙的种类§r。每种龙都有各自的特点和玩法。将鼠标移动至左上角图标以了解更多。你可以随时改变龙的种类，但改变会§c丢失成长进度！§r\n\n刚开局，你只能选择新手教程专用龙种。\n等你完成§6新手教程§r后，即可解锁所有§e主龙§r。但是部分物种依旧有额外解锁条件。§r",
+  "dragonsurvival.gui.altar.help": "§6■欢迎来到龙之生存！§r\n■请选择你想要变成的§6龙的种类§r。每种龙都有各自的特点和玩法。将鼠标移动至左上角图标以了解更多。你可以随时改变龙的种类，但改变会§c丢失成长进度！§r\n\n刚开局，你只能选择以太龙。\n等你完成§6新手教程§r后，即可解锁所有§e主龙§r。但是部分物种依旧有额外解锁条件。§r",
   "dragonsurvival.gui.altar.info.human": "§7■§6人类§r§f 是这个世界的建造者、旅行者与梦想家。\n§2■特点：§f§r§7 标准玩法，多样饮食，可使用所有物品。\n§4■诅咒：§r§7 无。",
   "dragonsurvival.gui.datapack.no_penalties": "移除基础龙种的所有诅咒",
   "dragonsurvival.gui.dragon_species_screen.no_penalties": "此种族没有诅咒效果。",
