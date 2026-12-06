@@ -4062,6 +4062,230 @@
 			append = ""
 			format = ""
 
+	[type.uav_self_destruct]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[type.uav_self_destruct.icon]
+			tex = ""
+			item = ""
+
+		[type.uav_self_destruct.format]
+			prepend = ""
+			append = ""
+			format = ""
+
+	[type.tail_damage]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[type.tail_damage.icon]
+			tex = ""
+			item = ""
+
+		[type.tail_damage.format]
+			prepend = ""
+			append = ""
+			format = ""
+
+	[type.overload_detonation]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[type.overload_detonation.icon]
+			tex = ""
+			item = ""
+
+		[type.overload_detonation.format]
+			prepend = ""
+			append = ""
+			format = ""
+
+	[type.railgun]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[type.railgun.icon]
+			tex = ""
+			item = ""
+
+		[type.railgun.format]
+			prepend = ""
+			append = ""
+			format = ""
+
+	[type.the_skies_descend]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[type.the_skies_descend.icon]
+			tex = ""
+			item = ""
+
+		[type.the_skies_descend.format]
+			prepend = ""
+			append = ""
+			format = ""
+
+	[type.arc_flash]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[type.arc_flash.icon]
+			tex = ""
+			item = ""
+
+		[type.arc_flash.format]
+			prepend = ""
+			append = ""
+			format = ""
+
+	[type.entropy_detonation]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[type.entropy_detonation.icon]
+			tex = ""
+			item = ""
+
+		[type.entropy_detonation.format]
+			prepend = ""
+			append = ""
+			format = ""
+
+	[type.scorch_detonation]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[type.scorch_detonation.icon]
+			tex = ""
+			item = ""
+
+		[type.scorch_detonation.format]
+			prepend = ""
+			append = ""
+			format = ""
+
+	[type.phase_penetration]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[type.phase_penetration.icon]
+			tex = ""
+			item = ""
+
+		[type.phase_penetration.format]
+			prepend = ""
+			append = ""
+			format = ""
+
+	[type.overload_backlash]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[type.overload_backlash.icon]
+			tex = ""
+			item = ""
+
+		[type.overload_backlash.format]
+			prepend = ""
+			append = ""
+			format = ""
+
+	[type.mark_adjudicate]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[type.mark_adjudicate.icon]
+			tex = ""
+			item = ""
+
+		[type.mark_adjudicate.format]
+			prepend = ""
+			append = ""
+			format = ""
+
+	[type.lightning_resonance]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[type.lightning_resonance.icon]
+			tex = ""
+			item = ""
+
+		[type.lightning_resonance.format]
+			prepend = ""
+			append = ""
+			format = ""
+
+	[type.phase_lock_bomb]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[type.phase_lock_bomb.icon]
+			tex = ""
+			item = ""
+
+		[type.phase_lock_bomb.format]
+			prepend = ""
+			append = ""
+			format = ""
+
+	[type.claw_damage]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[type.claw_damage.icon]
+			tex = ""
+			item = ""
+
+		[type.claw_damage.format]
+			prepend = ""
+			append = ""
+			format = ""
+
+	[type.gae_bolg]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[type.gae_bolg.icon]
+			tex = ""
+			item = ""
+
+		[type.gae_bolg.format]
+			prepend = ""
+			append = ""
+			format = ""
+
+	[type.plasma_damage]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[type.plasma_damage.icon]
+			tex = ""
+			item = ""
+
+		[type.plasma_damage.format]
+			prepend = ""
+			append = ""
+			format = ""
+
 	[tag."iss_magicfromtheeast:bypass_reversal_healing"]
 		#Color of the damage number. [NO-VALUE] to use default color.
 		color = "[NO-VALUE]"
@@ -5472,6 +5696,76 @@
 			item = ""
 
 		[tag."beloong:underworld_knight_guard_break".format]
+			prepend = ""
+			append = ""
+			format = ""
+
+	[tag."ds_night_striker_addon:is_tail"]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[tag."ds_night_striker_addon:is_tail".icon]
+			tex = ""
+			item = ""
+
+		[tag."ds_night_striker_addon:is_tail".format]
+			prepend = ""
+			append = ""
+			format = ""
+
+	[tag."ds_night_striker_addon:is_plasma"]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[tag."ds_night_striker_addon:is_plasma".icon]
+			tex = ""
+			item = ""
+
+		[tag."ds_night_striker_addon:is_plasma".format]
+			prepend = ""
+			append = ""
+			format = ""
+
+	[tag."ds_night_striker_addon:is_claw"]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[tag."ds_night_striker_addon:is_claw".icon]
+			tex = ""
+			item = ""
+
+		[tag."ds_night_striker_addon:is_claw".format]
+			prepend = ""
+			append = ""
+			format = ""
+
+	[tag."annihilator_type_a:phase_lock_bomb"]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[tag."annihilator_type_a:phase_lock_bomb".icon]
+			tex = ""
+			item = ""
+
+		[tag."annihilator_type_a:phase_lock_bomb".format]
+			prepend = ""
+			append = ""
+			format = ""
+
+	[tag."wing_kirin:indestructible_body_immunity"]
+		#Color of the damage number. [NO-VALUE] to use default color.
+		color = "[NO-VALUE]"
+		priority = 0
+
+		[tag."wing_kirin:indestructible_body_immunity".icon]
+			tex = ""
+			item = ""
+
+		[tag."wing_kirin:indestructible_body_immunity".format]
 			prepend = ""
 			append = ""
 			format = ""

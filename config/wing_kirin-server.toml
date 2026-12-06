@@ -8,6 +8,18 @@
 	# Default: 1
 	# Range: 0 ~ 100
 	closeGuiChance = 1
+	#Whether the Ding Shen effect disables dragon passive abilities. Independent of the active abilities setting.
+	disablePassiveAbilities = false
+	#Whether the Ding Shen effect disables the player's ability to rotate their view (camera/look rotation).
+	disableLookRotation = false
+	#Whether the Ding Shen effect completely locks the entity's position, preventing ALL forms of movement, teleportation, and dimension changes. Off by default. Use with caution.
+	lockPosition = false
+	#Whether non-Wing Kirin dragon players also receive the 'Break to Build' shatter buff when they shatter a frozen entity. When disabled, only Wing Kirin dragon players receive it.
+	shatterBuffForNonWingKirin = false
+	#The ratio of max health a single damage hit must exceed for the Ding Shen effect to be shattered (0.0 - 1.0, e.g. 0.3 = 30%). 0.0 means any damage shatters it.
+	# Default: 0.3
+	# Range: 0.0 ~ 1.0
+	shatterThreshold = 0.3
 
 #Great Zhengqi Effect Settings
 [great_zhengqi]
@@ -25,3 +37,8 @@
 [thunderous_shout]
 	#Whether the Golden Bell will fast hurt durability with every entity hurt.
 	fastDurabilityHurt = false
+
+#Magic Disabled Effect Settings (from DragonSurvival)
+[magic_disabled]
+	#Whether the Magic Disabled effect is incurable (cannot be removed by milk, honey bottles, or other curative items).
+	incurable = true

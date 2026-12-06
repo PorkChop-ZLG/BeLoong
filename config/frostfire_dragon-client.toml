@@ -1,0 +1,3 @@
+#Frostfire Crystal Aegis HUD display mode.
+#Allowed Values: COMPACT, OVERLAY
+display_mode = "COMPACT"

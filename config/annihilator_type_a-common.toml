@@ -1,10 +1,15 @@
-#Whether to log the dirt block on common setup
-logDirtBlock = true
-#A magic number
-# Default: 42
-# Range: > 0
-magicNumber = 42
-#What you want the introduction message to be for the magic number
-magicNumberIntroduction = "The magic number is... "
-#A list of items to log on common setup.
-items = ["minecraft:iron_ingot"]
+[mark_adjudicate]
+	#Whether Mark Adjudication's orbital beam destroys blocks.
+	#Off by default: the ability damages creatures and plays every effect, but leaves
+	#the terrain alone. Turn it on for the full crater and the shaft through the ceiling.
+	destroy_blocks = false
+
+[railgun]
+	#Whether the railgun carves a tunnel through terrain.
+	#Off by default; blocks broken this way count as broken by the caster.
+	destroy_blocks = false
+
+[gae_bolg]
+	#Whether Gae Bolg blasts a shallow crater (radius 9, depth 3).
+	#Off by default; blocks broken this way count as broken by the caster.
+	destroy_blocks = false

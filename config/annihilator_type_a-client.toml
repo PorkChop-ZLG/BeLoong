@@ -1,0 +1,147 @@
+[ring]
+	#Draw the machined dial around every entity affected by the annihilation moment.
+	enabled = true
+	#Brightness multiplier of the dial, 0.0 - 2.0.
+	# Default: 0.85
+	# Range: 0.0 ~ 2.0
+	opacity = 0.85
+	#Affected entities farther away than this (in blocks) are not drawn.
+	# Default: 64.0
+	# Range: 8.0 ~ 256.0
+	visibleDistance = 64.0
+	#Scale the dial and its sparks with the entity's body height, measured against
+	#one block - the height the baseline radii are calibrated for. Taller entities
+	#get a proportionally larger ring, shorter ones a proportionally smaller one.
+	followEntitySize = true
+	#Overall size multiplier applied on top of the entity scaling, 0.25 - 4.0.
+	#Use it to fine-tune the whole effect up or down.
+	# Default: 1.0
+	# Range: 0.25 ~ 4.0
+	sizeMultiplier = 1.0
+	#How strongly the body height is followed, 0.0 - 1.0.
+	#1.0 = the ring scales in proportion to the height measured against one block;
+	#lower values damp the change in either direction.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	sizeFollowStrength = 1.0
+	#Hard cap on the final ring scale, 0.35 - 4.0.
+	#Cost grows with the square of this. Dropping it from 4.0 to 2.5 removes about
+	#60% of the blended pixels the dial covers, which matters because the dial is
+	#four large additive quads.
+	# Default: 2.5
+	# Range: 0.35 ~ 4.0
+	maxScale = 2.5
+	#Draw fewer dial layers for distant rings: past 24 blocks the encoder and index
+	#dials are only a few pixels across, and past 40 only the outer gear is drawn.
+	distanceLod = true
+	#Skip rings whose area lies entirely outside the view frustum.
+	cullOffscreen = true
+
+[hud]
+	#Draw the annihilation moment HUD panels.
+	enabled = true
+	#Draw the decorative corner brackets and the sweeping highlight.
+	decorations = true
+	#Only show the left self-status panel while the annihilation moment is active.
+	#Set to false to keep your own attributes on screen at all times.
+	#Either way the panel is exclusive to the mechanical dragon - it is identified by
+	#that species' permanent random fault marker - so no other species and no human
+	#ever sees it.
+	selfPanelOnlyWhileActive = true
+	#Show the right target panel for the creature under the crosshair.
+	targetPanel = true
+	#Only show the right target panel while the annihilation moment is active.
+	#Set to false to keep it up whenever something is targeted.
+	#Either way the panel is exclusive to the mechanical dragon, so no other species
+	#and no human ever sees it.
+	targetOnlyWhileActive = true
+	#Include the target's armour and attack damage in the right panel.
+	targetAttributes = true
+	#Include the target's active effects in the right panel.
+	targetBuffs = true
+	#How far (in blocks) the crosshair looks for a creature to inspect.
+	# Default: 24.0
+	# Range: 4.0 ~ 64.0
+	targetRange = 24.0
+	#Draw the full-screen visor frame while the annihilation moment is running.
+	frame = true
+	#How far the frame sits in from the left and right edges, as a fraction,
+	#0.0 - 0.45.
+	# Default: 0.14
+	# Range: 0.0 ~ 0.45
+	frameInsetX = 0.14
+	#How far it sits in from the top and bottom edges, 0.0 - 0.45.
+	# Default: 0.12
+	# Range: 0.0 ~ 0.45
+	frameInsetY = 0.12
+	#Length of the diagonal corner cuts, as a fraction of the screen height,
+	#0.0 - 0.60. Larger values read more like a hexagon than a box.
+	# Default: 0.26
+	# Range: 0.0 ~ 0.6
+	frameChamfer = 0.26
+	#Opacity of the frame's main contour, 0.0 - 1.0.
+	# Default: 0.59
+	# Range: 0.0 ~ 1.0
+	frameAlpha = 0.59
+	#Accent colour of the frame, as a hex RGB string such as "4FD8FF".
+	frameColor = "4FD8FF"
+
+	[hud.top]
+		#Horizontal offset of the top ability panel, in GUI pixels.
+		# Default: 0
+		# Range: -4000 ~ 4000
+		offsetX = 0
+		#Vertical offset of the top ability panel, in GUI pixels.
+		# Default: 6
+		# Range: -4000 ~ 4000
+		offsetY = 6
+
+	[hud.left]
+		#Horizontal offset of the left self-status panel, in GUI pixels.
+		# Default: 8
+		# Range: -4000 ~ 4000
+		offsetX = 8
+		#Vertical offset of the left self-status panel, in GUI pixels.
+		# Default: 0
+		# Range: -4000 ~ 4000
+		offsetY = 0
+
+	[hud.right]
+		#Horizontal offset of the right target panel, in GUI pixels.
+		# Default: 8
+		# Range: -4000 ~ 4000
+		offsetX = 8
+		#Vertical offset of the right target panel, in GUI pixels.
+		# Default: 0
+		# Range: -4000 ~ 4000
+		offsetY = 0
+
+[lightning]
+	#Show the WARNING: LIGHTNING STORM CREATED banner the moment the storm is
+	#released. An interrupted cast never reaches that point, so it shows nothing.
+	warning = true
+	#Show the on-screen panel with the cast progress and the release state, so the
+	#effect stays readable even in first person.
+	hud = true
+
+[the_skies_descend]
+	#Draw the The Skies Descend effect.
+	enabled = true
+	#Overall visual size of The Skies Descend, 0.25 - 2.0.
+	#This only changes what you SEE on your client; damage radii stay 50 / 200.
+	# Default: 1.0
+	# Range: 0.25 ~ 2.0
+	scale = 1.0
+	#Overall opacity of The Skies Descend, 0.1 - 1.5.
+	#Lower it when the effect washes out to white.
+	# Default: 1.5
+	# Range: 0.1 ~ 2.0
+	brightness = 1.5
+	#Draw the textured fire layer inside the fireball.
+	#Uses a procedurally generated fire texture, alpha blended.
+	#Off by default: the quad's mipmapped edge reads as a square rim up close.
+	fire = false
+	#Draw the extra detail layers: curl tongues, segmented gold ring,
+	#smoke triangles and the dense star trail.
+	#Turn this OFF on weak GPUs if the effect costs too many frames.
+	detailed = true
