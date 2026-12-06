@@ -13,6 +13,7 @@
 			"nutrition_icon": "\\uEA01",
 			"saturation_icon": "\\uEA02"
 		},
+		"food_sprites": "wing_kirin:textures/gui/custom/food_icons/wing_kirin_food_icons.png",
 		"growth_crystal": {
 			"empty": "wing_kirin:textures/gui/custom/growth_crystal/point_main.png",
 			"full": "wing_kirin:textures/gui/custom/growth_crystal/point_hover.png"
@@ -36,8 +37,8 @@
 		"claw_texture_slot": "sword"
 	},
 	"bodies": [
-		"dragonsurvival:center",
-		"dragonsurvival:east"
+		"wing_kirin:center",
+		"wing_kirin:east"
 	],
 	"custom_stage_progression": [
 		"wing_kirin:kirin_newborn",
@@ -49,17 +50,35 @@
 	],
 	"unlockable_behavior": {
 		"unlock_condition": {
-			"condition": "minecraft:entity_properties",
-			"entity": "this",
-			"predicate": {
-				"type_specific": {
-					"type": "minecraft:player",
-					"advancements": {
-						"beloong:beloong/finish_beginner_tutorial": true,
-						"minecraft:end/elytra": true
+			"condition": "minecraft:any_of",
+			"terms": [
+				{
+					"condition": "entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific": {
+							"type": "minecraft:player",
+							"advancements": {
+								"beloong:beloong/finish_beginner_tutorial": true,
+								"minecraft:end/elytra": true
+							}
+						}
+					}
+				},
+				{
+					"condition": "entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific": {
+							"type": "minecraft:player",
+							"advancements": {
+								"beloong:beloong/skip_beginner_tutorial": true,
+								"minecraft:end/elytra": true
+							}
+						}
 					}
 				}
-			}
+			]
 		},
 		"visibility": "visible_if_locked"
 	},

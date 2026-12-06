@@ -1,17 +1,35 @@
 {
   "unlockable_behavior": {
     "unlock_condition": {
-      "condition": "minecraft:entity_properties",
-      "entity": "this",
-      "predicate": {
-        "type_specific": {
-          "type": "minecraft:player",
-          "advancements": {
-						"beloong:beloong/finish_beginner_tutorial": true,
-            "minecraft:end/root": true
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "type_specific": {
+              "type": "minecraft:player",
+              "advancements": {
+                "beloong:beloong/finish_beginner_tutorial": true,
+                "minecraft:end/root": true
+              }
+            }
+          }
+        },
+        {
+          "condition": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "type_specific": {
+              "type": "minecraft:player",
+              "advancements": {
+                "beloong:beloong/skip_beginner_tutorial": true,
+                "minecraft:end/root": true
+              }
+            }
           }
         }
-      }
+      ]
     },
     "visibility": "visible_if_locked"
   },
