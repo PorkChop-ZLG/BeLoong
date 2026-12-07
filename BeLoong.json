@@ -107,7 +107,7 @@
         ]
       },
       "--fml.neoForgeVersion",
-      "21.1.267",
+      "21.1.268",
       "--fml.fmlVersion",
       "4.0.45",
       "--fml.mcVersion",
@@ -153,7 +153,7 @@
         ],
         "value": [
           "-Xss1M",
-          "-XX:+UnlockDiagnosticVMOptions",
+          "-XX:\u002BUnlockDiagnosticVMOptions",
           "-XX:-UseBASE64Intrinsics"
         ]
       },
@@ -184,10 +184,10 @@
   },
   "assetIndex": {
     "id": "17",
-    "sha1": "cad0b8152ca4f766217470e74695403d76592f92",
+    "sha1": "4fd1f3eecfa1a60f70a8825f3c5bf65ec54b55b2",
     "size": 449757,
-    "totalSize": 829031276,
-    "url": "https://piston-meta.mojang.com/v1/packages/cad0b8152ca4f766217470e74695403d76592f92/17.json"
+    "totalSize": 829117622,
+    "url": "https://piston-meta.mojang.com/v1/packages/4fd1f3eecfa1a60f70a8825f3c5bf65ec54b55b2/17.json"
   },
   "assets": "17",
   "complianceLevel": 1,
@@ -1860,13 +1860,13 @@
       }
     },
     {
-      "name": "net.fabricmc:sponge-mixin:0.16.4+mixin.0.8.7",
+      "name": "net.fabricmc:sponge-mixin:0.16.4\u002Bmixin.0.8.7",
       "downloads": {
         "artifact": {
           "sha1": "26d01f0567ab46e9ca0d2ed89d0ecc11aadbd433",
           "size": 1504204,
-          "url": "https://maven.neoforged.net/releases/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar",
-          "path": "net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar"
+          "url": "https://maven.neoforged.net/releases/net/fabricmc/sponge-mixin/0.16.4\u002Bmixin.0.8.7/sponge-mixin-0.16.4\u002Bmixin.0.8.7.jar",
+          "path": "net/fabricmc/sponge-mixin/0.16.4\u002Bmixin.0.8.7/sponge-mixin-0.16.4\u002Bmixin.0.8.7.jar"
         }
       }
     },
@@ -2226,8 +2226,8 @@
   },
   "mainClass": "cpw.mods.bootstraplauncher.BootstrapLauncher",
   "minimumLauncherVersion": 21,
-  "releaseTime": "2024-08-08T20:24:45+08:00",
-  "time": "2024-08-08T20:24:45+08:00",
+  "releaseTime": "2024-08-08T12:24:45\u002B00:00",
+  "time": "2024-08-08T12:24:45\u002B00:00",
   "type": "release",
   "clientVersion": "1.21.1"
 }

@@ -74,7 +74,7 @@
     },
     "fdbosses:electrified": {
       "enabled": {
-        "value": "AUTO"
+        "value": "OFF"
       },
       "pass": 1
     },
@@ -170,7 +170,7 @@
     },
     "fdlib:shattered_screen": {
       "enabled": {
-        "value": "AUTO"
+        "value": "OFF"
       },
       "pass": 3
     },
@@ -188,13 +188,13 @@
     },
     "fdbosses:geburah_sin_overlay": {
       "enabled": {
-        "value": "AUTO"
+        "value": "OFF"
       },
       "pass": 1
     },
     "fdbosses:malkuth_weakness": {
       "enabled": {
-        "value": "AUTO"
+        "value": "OFF"
       },
       "pass": 1
     },
@@ -212,13 +212,13 @@
     },
     "fdbosses:netzach_overlay": {
       "enabled": {
-        "value": "AUTO"
+        "value": "OFF"
       },
       "pass": 1
     },
     "fdlib:screen_effect": {
       "enabled": {
-        "value": "AUTO"
+        "value": "OFF"
       },
       "pass": 3
     },
@@ -290,7 +290,7 @@
     },
     "fdlib:boss_bars": {
       "enabled": {
-        "value": "AUTO"
+        "value": "OFF"
       },
       "pass": 3
     },
@@ -356,7 +356,7 @@
     },
     "fdbosses:chesed_item_overlay": {
       "enabled": {
-        "value": "AUTO"
+        "value": "OFF"
       },
       "pass": 1
     },
