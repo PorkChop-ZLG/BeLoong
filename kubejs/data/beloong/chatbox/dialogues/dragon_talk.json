@@ -1,5 +1,5 @@
 {
-  "_comment": "变龙之后在化龙池边与末的收尾对话。四页末的台词，最后的选项用 next=-1 关闭对话。以玩家身份把自己的末分身传回同一龙宫维度的入口 (0,64,-8)，随后授予通关进度 5_1。",
+  "_comment": "变龙之后在化龙池边与末的收尾对话。四页末的台词后，选项跳到收尾过渡页（index 4）以页面级 command 执行传送与授予 5_1，并由 ON_START JUMP -1 自动关闭对话框（避开 ChatBox 1.1.5.1+ next=-1 与 click.command 竞态）。",
   "theme": "beloong:minimal",
   "isPause": false,
   "isScreen": true,
@@ -31,11 +31,21 @@
         "options": [
           {
             "text": "beloong.chatbox.dragon_talk.opt_wait",
-            "next": "-1",
-            "click": {
-              "type": "command",
-              "value": "beloong mynpc beloong:mo tp 0 64 -8; execute as @s run advancement grant @s only beloong:npc/5_1"
-            }
+            "next": "4"
+          }
+        ]
+      },
+      {
+        "dialogBox": {
+          "name": "",
+          "text": ""
+        },
+        "command": "beloong mynpc beloong:mo tp 0 64 -8; execute as @s run advancement grant @s only beloong:npc/5_1",
+        "renderEvents": [
+          {
+            "trigger": "ON_START",
+            "type": "JUMP",
+            "value": "-1"
           }
         ]
       }

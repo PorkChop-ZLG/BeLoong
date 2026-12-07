@@ -1,5 +1,5 @@
 {
-  "_comment": "末带路去化龙池。三页台词后，选项给当前玩家的末分身 30 秒速度 II（隐藏粒子），然后指派 mo_route_3。停止坐姿由帝的两条对话分支处理。next=-1 关闭对话。",
+  "_comment": "末带路去化龙池。三页台词后，选项跳到收尾过渡页（index 3）以页面级 command 给当前玩家的末分身 30 秒速度 II（隐藏粒子）并指派 mo_route_3，再由 ON_START JUMP -1 自动关闭对话框（避开 ChatBox 1.1.5.1+ next=-1 与 click.command 竞态）。停止坐姿由帝的两条对话分支处理。",
   "theme": "beloong:minimal",
   "isPause": false,
   "isScreen": true,
@@ -25,11 +25,21 @@
         "options": [
           {
             "text": "beloong.chatbox.mo_pool.opt_hurry",
-            "next": "-1",
-            "click": {
-              "type": "command",
-              "value": "beloong mynpc beloong:mo effect minecraft:speed 30 1 true; beloong mynpc beloong:mo route beloong:mo_route_3"
-            }
+            "next": "3"
+          }
+        ]
+      },
+      {
+        "dialogBox": {
+          "name": "",
+          "text": ""
+        },
+        "command": "beloong mynpc beloong:mo effect minecraft:speed 30 1 true; beloong mynpc beloong:mo route beloong:mo_route_3",
+        "renderEvents": [
+          {
+            "trigger": "ON_START",
+            "type": "JUMP",
+            "value": "-1"
           }
         ]
       }
