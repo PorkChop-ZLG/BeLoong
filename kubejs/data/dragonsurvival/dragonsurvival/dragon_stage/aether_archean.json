@@ -60,23 +60,23 @@
       "operation": "add_value",
       "amount": {
         "precise_base": 0.8,
-        "precise_amount": -0.027
+        "precise_amount": 0.009
       }
     },
     {
       "attribute": "minecraft:generic.max_health",
       "operation": "add_value",
       "amount": {
-        "precise_base": 480.0,
-        "precise_amount": 10.0
+        "precise_base": 280.0,
+        "precise_amount": 6.0
       }
     },
     {
       "attribute": "minecraft:generic.attack_damage",
       "operation": "add_value",
       "amount": {
-        "precise_base": 49.0,
-        "precise_amount": 1.0
+        "precise_base": 29.0,
+        "precise_amount": 0.6
       }
     },
     {

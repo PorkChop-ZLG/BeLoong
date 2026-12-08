@@ -50,9 +50,7 @@
     "dragonsurvival:protostar",
     "dragonsurvival:main_sequence",
     "dragonsurvival:red_giant",
-    "dragonsurvival:neutron_star",
-    "dragonsurvival:black_hole",
-    "dragonsurvival:singularity"
+    "dragonsurvival:neutron_star"
   ],
   "misc_resources": {
     "ability_bar": "dragonsurvival:textures/gui/custom/casting_bars/astral/cast_bar.png",

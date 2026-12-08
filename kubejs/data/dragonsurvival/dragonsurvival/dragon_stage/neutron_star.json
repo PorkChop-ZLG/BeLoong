@@ -41,7 +41,7 @@
   ],
   "growth_range": {
     "min": 150.0,
-    "max": 200.0
+    "max": 300.0
   },
   "is_default": false,
   "is_natural_growth_stopped": {
@@ -56,14 +56,14 @@
       "operation": "add_value",
       "amount": {
         "precise_base": 1.7,
-        "precise_amount": 0.018
+        "precise_amount": 0.012
       }
     },
     {
       "attribute": "minecraft:generic.max_health",
       "operation": "add_value",
       "amount": {
-        "precise_base": 180.0,
+        "precise_base": 80.0,
         "precise_amount": 6.0
       }
     },
@@ -71,7 +71,7 @@
       "attribute": "minecraft:generic.attack_damage",
       "operation": "add_value",
       "amount": {
-        "precise_base": 19.0,
+        "precise_base": 9.0,
         "precise_amount": 0.6
       }
     },
@@ -132,5 +132,5 @@
       "amount": 0.006
     }
   ],
-  "ticks_until_grown": 51840000
+  "ticks_until_grown": 622080000
 }

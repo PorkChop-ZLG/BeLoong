@@ -52,23 +52,23 @@
       "operation": "add_value",
       "amount": {
         "precise_base": 1.7,
-        "precise_amount": 0.006
+        "precise_amount": 0.012
       }
     },
     {
       "attribute": "minecraft:generic.max_health",
       "operation": "add_value",
       "amount": {
-        "precise_base": 180.0,
-        "precise_amount": 2.0
+        "precise_base": 80.0,
+        "precise_amount": 6.0
       }
     },
     {
       "attribute": "minecraft:generic.attack_damage",
       "operation": "add_value",
       "amount": {
-        "precise_base": 19.0,
-        "precise_amount": 0.2
+        "precise_base": 9.0,
+        "precise_amount": 0.6
       }
     },
     {
@@ -128,5 +128,5 @@
       "amount": 0.006
     }
   ],
-  "ticks_until_grown": 51840000
+  "ticks_until_grown": 622080000
 }

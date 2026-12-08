@@ -376,7 +376,7 @@
 	#Enables the transformation of certain blocks into dragon altars when using an elder dragon bone item on them
 	transform_altar = true
 	#If enabled players that have not yet chosen a dragon species will be able to do so from the vanilla inventory
-	allow_dragon_choice_from_inventory = true
+	allow_dragon_choice_from_inventory = false
 	#If enabled, players will start as a dragon and will never be allowed to be a human.
 	no_humans_allowed = false
 
@@ -488,7 +488,7 @@
 		#Cooldown (in ticks) (20 ticks = 1 second) that occurs after using the dragon soul
 		# Default: 1200
 		# Range: > 0
-		dragon_soul_cooldown = 0
+		dragon_soul_cooldown = 20
 		#Default animation for the soul block
 		soul_block_default_animation = "idle"
 		#Enables the placement of dragon souls

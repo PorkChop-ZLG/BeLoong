@@ -375,26 +375,6 @@
       }
     },
     "dragonsurvival:astral_dragon": {
-      "dragonsurvival:singularity": {
-        "default_skin": {
-          "glow_skin": "dragonsurvival:textures/dragon/astral_dragon/neutron_star_glow.png",
-          "skin": "dragonsurvival:textures/dragon/astral_dragon/neutron_star.png"
-        },
-        "growth_icon": {
-          "hover_icon": "dragonsurvival:textures/gui/custom/stage/astral/neutron_star_stage_hover.png",
-          "icon": "dragonsurvival:textures/gui/custom/stage/astral/neutron_star_stage_main.png"
-        }
-      },
-      "dragonsurvival:black_hole": {
-        "default_skin": {
-          "glow_skin": "dragonsurvival:textures/dragon/astral_dragon/neutron_star_glow.png",
-          "skin": "dragonsurvival:textures/dragon/astral_dragon/neutron_star.png"
-        },
-        "growth_icon": {
-          "hover_icon": "dragonsurvival:textures/gui/custom/stage/astral/neutron_star_stage_hover.png",
-          "icon": "dragonsurvival:textures/gui/custom/stage/astral/neutron_star_stage_main.png"
-        }
-      },
       "dragonsurvival:neutron_star": {
         "default_skin": {
           "glow_skin": "dragonsurvival:textures/dragon/astral_dragon/neutron_star_glow.png",
