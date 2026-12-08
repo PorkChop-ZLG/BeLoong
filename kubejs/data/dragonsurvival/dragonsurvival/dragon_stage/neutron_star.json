@@ -134,14 +134,17 @@
       "attribute": "dragonsurvival:mana",
       "operation": "add_value",
       "amount": {
-        "precise_base": 9.0,
-        "precise_amount": 0.2
+        "precise_base": 5.0,
+        "precise_amount": 0.3
       }
     },
     {
       "attribute": "dragonsurvival:mana_regeneration",
       "operation": "add_value",
-      "amount": 0.006
+      "amount": {
+        "precise_base": 0.025,
+        "precise_amount": 0.0015
+      }
     }
   ],
   "ticks_until_grown": 622080000
