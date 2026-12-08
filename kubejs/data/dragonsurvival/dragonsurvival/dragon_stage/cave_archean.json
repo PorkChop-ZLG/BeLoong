@@ -87,12 +87,18 @@
     {
       "attribute": "minecraft:generic.movement_speed",
       "operation": "add_value",
-      "amount": 0.05
+      "amount": {
+        "precise_base": 0.07,
+        "precise_amount": 0.0004
+      }
     },
     {
       "attribute": "minecraft:generic.jump_strength",
       "operation": "add_value",
-      "amount": 0.5
+      "amount": {
+        "precise_base": 0.42,
+        "precise_amount": 0.0024
+      }
     },
     {
       "attribute": "minecraft:generic.step_height",
@@ -138,7 +144,7 @@
       "attribute": "dragonsurvival:mana",
       "operation": "add_value",
       "amount": {
-        "precise_base": 15.0,
+        "precise_base": 14.0,
         "precise_amount": 0.3
       }
     },
