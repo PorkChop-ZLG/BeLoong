@@ -83,7 +83,10 @@
       "operation": "add_value"
     },
     {
-      "amount": 47.0,
+      "amount": {
+        "precise_base": 9.0,
+        "precise_amount": 0.06
+      },
       "attribute": "minecraft:generic.safe_fall_distance",
       "operation": "add_value"
     },

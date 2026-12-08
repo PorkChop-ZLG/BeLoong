@@ -97,7 +97,10 @@
     {
       "attribute": "minecraft:generic.safe_fall_distance",
       "operation": "add_value",
-      "amount": 37.0
+      "amount": {
+        "precise_base": 6.0,
+        "precise_amount": 0.04
+      }
     },
     {
       "attribute": "minecraft:player.block_interaction_range",
