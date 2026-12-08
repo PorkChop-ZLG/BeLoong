@@ -93,7 +93,10 @@
     {
       "attribute": "minecraft:generic.step_height",
       "operation": "add_value",
-      "amount": 2.4
+      "amount": {
+        "precise_base": 1.2,
+        "precise_amount": 0.012
+      }
     },
     {
       "attribute": "minecraft:generic.safe_fall_distance",
@@ -103,19 +106,25 @@
     {
       "attribute": "minecraft:player.block_interaction_range",
       "operation": "add_value",
-      "amount": 6.0
+      "amount": {
+        "precise_base": 6.0,
+        "precise_amount": 0.06
+      }
     },
     {
       "attribute": "minecraft:player.entity_interaction_range",
       "operation": "add_value",
-      "amount": 6.0
+      "amount": {
+        "precise_base": 6.0,
+        "precise_amount": 0.06
+      }
     },
     {
       "attribute": "dragonsurvival:dragon_breath_range",
       "operation": "add_value",
       "amount": {
-        "precise_base": 7.0,
-        "precise_amount": 0.04
+        "precise_base": 6.0,
+        "precise_amount": 0.06
       }
     },
     {
