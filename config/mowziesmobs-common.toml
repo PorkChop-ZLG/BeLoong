@@ -402,7 +402,7 @@
 		# Range: 0 ~ 64
 		trade_how_many = 1
 		#Set to true for the Sculptor to disappear after a player beats the test and claims the reward.
-		disappear_after_reward = true
+		disappear_after_reward = false
 
 		[mobs.sculptor.biome_config]
 			#Mowzie's Mobs bosses cannot generate in modded or non-overworld biomes unless the biome is added to the 'has_structure/has_mowzie_structure' tag via a datapack!
