@@ -237,5 +237,8 @@
 	"astral_dragon.advancement.astral/dimensional_explorer": "Dimensional Explorer",
 	"astral_dragon.advancement.astral/dimensional_explorer.desc": "Visit the Overworld, The Nether, and The End as an Astral Dragon.",
 	"projectile.dragonsurvival.singularity": "Singularity",
-	"stat.astral_dragon.same_dimension_teleports": "Times Teleported (Same Dimension)"
+	"stat.astral_dragon.same_dimension_teleports": "Times Teleported (Same Dimension)",
+	"dragonsurvival.description.dragon_hunter_sword": "■§7 The sword of the dragon hunters. Slow, but strong. Can be found in the hunters treasury.§c \n■ Dragons are cursed while using this!",
+	"dragonsurvival.description.hunter_partisan_diamond": "■§7 A long shafted weapon designed to take out enemies at a distance. Especially good against flying dragons.§c \n■ Dragons are cursed while using this!",
+	"dragonsurvival.description.hunter_partisan_netherite": "■§7 A long shafted weapon designed to take out enemies at a distance. Especially good against flying dragons.§c \n■ Dragons are cursed while using this!"
 }

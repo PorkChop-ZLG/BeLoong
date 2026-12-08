@@ -237,5 +237,8 @@
   "astral_dragon.advancement.astral/dimensional_explorer": "Nhà Thám Hiểm Chiều",
   "astral_dragon.advancement.astral/dimensional_explorer.desc": "Ghé Overworld, The Nether và The End với vai trò Astral Dragon.",
   "projectile.dragonsurvival.singularity": "Điểm Kỳ Dị",
-  "stat.astral_dragon.same_dimension_teleports": "Số Lần Dịch Chuyển (Cùng Chiều)"
+  "stat.astral_dragon.same_dimension_teleports": "Số Lần Dịch Chuyển (Cùng Chiều)",
+  "dragonsurvival.description.dragon_hunter_sword": "■§7 Thanh kiếm của những thợ săn rồng. Chậm, nhưng mạnh mẽ. Có thể tìm thấy trong kho báu của thợ săn.§c \n■ Rồng sẽ bị nguyền rủa khi sử dụng vật phẩm này!",
+  "dragonsurvival.description.hunter_partisan_diamond": "■§7 Một vũ khí cán dài được thiết kế để hạ gục kẻ địch từ xa. Đặc biệt hiệu quả chống lại những con rồng đang bay.§c \n■ Rồng sẽ bị nguyền rủa khi sử dụng vật phẩm này!",
+  "dragonsurvival.description.hunter_partisan_netherite": "■§7 Một vũ khí cán dài được thiết kế để hạ gục kẻ địch từ xa. Đặc biệt hiệu quả chống lại những con rồng đang bay.§c \n■ Rồng sẽ bị nguyền rủa khi sử dụng vật phẩm này!"
 }
