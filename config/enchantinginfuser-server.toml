@@ -2,7 +2,7 @@
 	#Can the enchanting infuser repair items using levels in addition to enchanting.
 	#Default Value: TOOLS_AND_ARMOR
 	#Allowed Values: EVERYTHING, TOOLS_AND_ARMOR, NOTHING
-	allow_repairing = "EVERYTHING"
+	allow_repairing = "TOOLS_AND_ARMOR"
 	#Allow enchantments on an already enchanted item to be increased / removed.
 	#Default Value: ALL
 	#Allowed Values: UNENCHANTED, ALL, FULL_DURABILITY
