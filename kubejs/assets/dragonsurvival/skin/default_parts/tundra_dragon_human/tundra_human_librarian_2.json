@@ -1,0 +1,13 @@
+{
+  "species": "dragonsurvival:tundra_dragon_human",
+  "stage": "dragonsurvival:tundra_human_2",
+  "model": "dragonsurvival:liebel_librarian",
+  "parts": {
+    "base": "librarian_skin",
+    "horns": "liebel_horns",
+    "extra": "liebel_wings_librarian",
+    "extra1": "liebel_tail_librarian",
+    "extra2": "liebel_hairpin_librarian",
+    "extra3": "liebel_book_librarian"
+  }
+}

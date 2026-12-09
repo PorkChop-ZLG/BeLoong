@@ -1,7 +1,7 @@
 {
   "species": "dragonsurvival:tundra_dragon_human",
   "stage": "dragonsurvival:tundra_human_2",
-  "model": "dragonsurvival:liebel",
+  "model": "dragonsurvival:liebel_tundra",
   "parts": {
     "base": "tundra_skin",
     "horns": "liebel_horns",

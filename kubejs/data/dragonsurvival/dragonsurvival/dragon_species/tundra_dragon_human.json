@@ -9,7 +9,8 @@
     "max_mana_from_levels": 20
   },
   "bodies": [
-    "dragonsurvival:tundra_body_human"
+    "dragonsurvival:tundra_body_human",
+    "dragonsurvival:tundra_body_human_librarian"
   ],
   "custom_stage_progression": [
     "dragonsurvival:tundra_human_1",
