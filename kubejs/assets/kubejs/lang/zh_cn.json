@@ -118,9 +118,9 @@
   "dragon_stage.dragonsurvival.dihuang_progenitor": "始祖龙",
 
   "dragon_ability.dragonsurvival.be_tundra_human": "化形",
-  "dragon_ability.dragonsurvival.be_tundra_human.desc": "■苔原龙修炼到成年阶段，可以化作人形。\n\n■人形态仍然保留龙族的能力，但是需要重新修炼。§r",
-  "dragon_ability.dragonsurvival.behuman": "化形",
-  "dragon_ability.dragonsurvival.behuman.desc": "■以太龙修炼到成年阶段，可以化作人形。\n\n■人形态仍然保留龙族的能力，但是需要重新修炼。§r",
+  "dragon_ability.dragonsurvival.be_tundra_human.desc": "■苔原龙成长到§b成年阶段§r，可以化作人形。\n\n■人形态仍然保留龙族的能力，并且可以随时换回龙形态。§r",
+  "dragon_ability.dragonsurvival.be_aether_human": "化形",
+  "dragon_ability.dragonsurvival.be_aether_human.desc": "■以太龙成长到§b成年阶段§r，可以化作人形。\n\n■人形态仍然保留龙族的能力，并且可以随时换回龙形态。§r",
   "dragon_ability.dragonsurvival.become_bigger": "变大",
   "dragon_ability.dragonsurvival.become_bigger.desc": "■升级此技能可§2放大§r§7你的体型。\n\n■同时§2增加§r§7实体和方块交互距离。§r",
   "dragon_ability.dragonsurvival.become_smaller": "变小",

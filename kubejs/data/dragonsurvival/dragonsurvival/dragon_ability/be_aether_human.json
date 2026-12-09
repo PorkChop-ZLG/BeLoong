@@ -3,7 +3,7 @@
     "activation_type": "dragonsurvival:simple",
     "initial_mana_cost": 1,
     "cast_time": 100,
-    "cooldown": 1200,
+    "cooldown": 200,
     "can_move_while_casting": true,
     "animations": {
       "start_and_charging": {
@@ -85,11 +85,11 @@
   "icon": {
     "texture_entries": [
       {
-        "texture_resource": "dragonsurvival:abilities/aether/behuman_0",
+        "texture_resource": "dragonsurvival:abilities/aether/be_aether_human_0",
         "from_level": 0
       },
       {
-        "texture_resource": "dragonsurvival:abilities/aether/behuman_1",
+        "texture_resource": "dragonsurvival:abilities/aether/be_aether_human_1",
         "from_level": 1
       }
     ]
