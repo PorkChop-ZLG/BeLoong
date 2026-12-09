@@ -1,6 +1,10 @@
 {
   "animation": "dragonsurvival:custom_qinglong_animation",
-   "model": "dragonsurvival:qinglong",
+  "model": "dragonsurvival:qinglong",
+  "texture_size": {
+    "height": 512,
+    "width": 512
+  },
   "backpack_offset": {
     "position_offset": [
       0.0,
@@ -29,56 +33,11 @@
       "operation": "add_value"
     },
     {
-      "amount": 0.15,
-      "attribute": "dragonsurvival:flight_speed",
-      "operation": "add_multiplied_total"
-    },
-	  {
-      "amount": 0.15,
-      "attribute": "neoforge:swim_speed",
-      "operation": "add_multiplied_total"
-    },
-    {
-      "amount": 2.0,
-      "attribute": "dragonsurvival:mana",
-      "operation": "add_value"
-    },
-	  {
-      "amount": 0.15,
-      "attribute": "minecraft:generic.movement_speed",
-      "operation": "add_multiplied_total"
-    },
-	  {
-      "amount": 0.15,
-      "attribute": "minecraft:generic.jump_strength",
-      "operation": "add_value"
-    },
-	  {
-      "amount": 0.2,
-      "attribute": "minecraft:generic.attack_damage",
-      "operation": "add_multiplied_total"
-    },
-    {
-      "amount": 1.0,
-      "attribute": "dragonsurvival:flight_stamina",
-      "operation": "add_multiplied_total"
-    },
-	  {
-      "amount": -0.1,
-      "attribute": "minecraft:generic.armor",
-      "operation": "add_multiplied_total"
-    },
-    {
       "amount": -0.1,
       "attribute": "minecraft:generic.scale",
       "operation": "add_value"
     }
   ],
-  "texture_size":
-  {
-    "width": 512,
-	"height": 512
-  },
   "mounting_offset": {
     "dragon_offset": [
       0.0,
