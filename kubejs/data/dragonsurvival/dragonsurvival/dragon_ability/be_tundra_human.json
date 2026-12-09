@@ -12,6 +12,9 @@
         "locks_neck": false,
         "locks_tail": false
       }
+    },
+    "sound": {
+      "end": "minecraft:entity.ender_dragon.ambient"
     }
   },
   "upgrade": {
@@ -26,8 +29,50 @@
         "applied_effects": {
           "entity_effect": [
             {
-              "effect_type": "dragonsurvival:run_function",
-              "function": "beloong:be_tundra_human"
+              "effect_type": "beloong:behuman",
+              "sync_growth": true,
+              "sync_mana": true,
+              "sync_cooldown": true,
+              "sync_extra_abilities": true,
+              "sync_hotbar": true,
+              "dismount": true,
+              "transform": [
+                {
+                  "dragon_species": "dragonsurvival:tundra_dragon",
+                  "dragon_body": "dragonsurvival:center",
+                  "human_species": "dragonsurvival:tundra_dragon_human",
+                  "human_body": "dragonsurvival:tundra_body_human"
+                }
+              ]
+            }
+          ],
+          "targeting_mode": "allies_and_self"
+        }
+      },
+      "trigger_rate": 1.0
+    },
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:self",
+        "applied_effects": {
+          "entity_effect": [
+            {
+              "effect_type": "dragonsurvival:particle",
+              "particle_count": 200.0,
+              "particle_data": {
+                "particle": {
+                  "type": "minecraft:witch"
+                },
+                "horizontal_position": {
+                  "type": "in_bounding_box"
+                },
+                "vertical_position": {
+                  "type": "in_bounding_box"
+                },
+                "horizontal_velocity": {},
+                "vertical_velocity": {},
+                "speed": 0.01
+              }
             }
           ],
           "targeting_mode": "allies_and_self"

@@ -1,1 +1,0 @@
-$dragon-growth @s $(growth)
