@@ -1,0 +1,14 @@
+{
+  "species": "dragonsurvival:tundra_dragon_human",
+  "stage": "dragonsurvival:tundra_human_4",
+  "model": "dragonsurvival:liebel",
+  "parts": {
+    "base": "tundra_skin",
+    "horns": "liebel_horns",
+    "extra": "liebel_wings_tundra",
+    "extra1": "liebel_tail_tundra",
+    "extra2": "liebel_hat_tundra",
+    "extra3": "liebel_hairpin_tundra",
+    "extra4": "liebel_book_tundra"
+  }
+}

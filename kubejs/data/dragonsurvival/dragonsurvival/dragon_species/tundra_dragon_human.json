@@ -8,8 +8,17 @@
     "mana_xp_conversion": 0,
     "max_mana_from_levels": 20
   },
-  "bodies": ["dragonsurvival:tundra_body_human"],
-  "custom_stage_progression": ["dragonsurvival:tundra_human"],
+  "bodies": [
+    "dragonsurvival:tundra_body_human"
+  ],
+  "custom_stage_progression": [
+    "dragonsurvival:tundra_human_1",
+    "dragonsurvival:tundra_human_2",
+    "dragonsurvival:tundra_human_3",
+    "dragonsurvival:tundra_human_4",
+    "dragonsurvival:tundra_human_5",
+    "dragonsurvival:tundra_human_6"
+  ],
   "misc_resources": {
     "ability_bar": "dragonsurvival:textures/gui/custom/casting_bars/tundra/cast_bar.png",
     "altar_banner": "dragonsurvival:textures/gui/custom/altar/tundra/altar_icon.png",

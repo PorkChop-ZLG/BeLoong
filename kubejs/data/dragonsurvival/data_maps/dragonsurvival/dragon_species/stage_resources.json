@@ -289,7 +289,57 @@
       }
     },
     "dragonsurvival:tundra_dragon_human": {
-      "dragonsurvival:tundra_human": {
+      "dragonsurvival:tundra_human_1": {
+        "default_skin": {
+          "glow_skin": "dragonsurvival:textures/dragon/tundra_human/liebel_tundra_glow.png",
+          "skin": "dragonsurvival:textures/dragon/tundra_human/liebel_tundra.png"
+        },
+        "growth_icon": {
+          "hover_icon": "dragonsurvival:textures/gui/custom/stage/tundra/newborn_stage_hover.png",
+          "icon": "dragonsurvival:textures/gui/custom/stage/tundra/newborn_stage_main.png"
+        }
+      },
+      "dragonsurvival:tundra_human_2": {
+        "default_skin": {
+          "glow_skin": "dragonsurvival:textures/dragon/tundra_human/liebel_tundra_glow.png",
+          "skin": "dragonsurvival:textures/dragon/tundra_human/liebel_tundra.png"
+        },
+        "growth_icon": {
+          "hover_icon": "dragonsurvival:textures/gui/custom/stage/tundra/young_stage_hover.png",
+          "icon": "dragonsurvival:textures/gui/custom/stage/tundra/young_stage_main.png"
+        }
+      },
+      "dragonsurvival:tundra_human_3": {
+        "default_skin": {
+          "glow_skin": "dragonsurvival:textures/dragon/tundra_human/liebel_tundra_glow.png",
+          "skin": "dragonsurvival:textures/dragon/tundra_human/liebel_tundra.png"
+        },
+        "growth_icon": {
+          "hover_icon": "dragonsurvival:textures/gui/custom/stage/tundra/adult_stage_hover.png",
+          "icon": "dragonsurvival:textures/gui/custom/stage/tundra/adult_stage_main.png"
+        }
+      },
+      "dragonsurvival:tundra_human_4": {
+        "default_skin": {
+          "glow_skin": "dragonsurvival:textures/dragon/tundra_human/liebel_tundra_glow.png",
+          "skin": "dragonsurvival:textures/dragon/tundra_human/liebel_tundra.png"
+        },
+        "growth_icon": {
+          "hover_icon": "dragonsurvival:textures/gui/custom/stage/tundra/ancient_stage_hover.png",
+          "icon": "dragonsurvival:textures/gui/custom/stage/tundra/ancient_stage_main.png"
+        }
+      },
+      "dragonsurvival:tundra_human_5": {
+        "default_skin": {
+          "glow_skin": "dragonsurvival:textures/dragon/tundra_human/liebel_tundra_glow.png",
+          "skin": "dragonsurvival:textures/dragon/tundra_human/liebel_tundra.png"
+        },
+        "growth_icon": {
+          "hover_icon": "dragonsurvival:textures/gui/custom/stage/tundra/ancient_stage_hover.png",
+          "icon": "dragonsurvival:textures/gui/custom/stage/tundra/ancient_stage_main.png"
+        }
+      },
+      "dragonsurvival:tundra_human_6": {
         "default_skin": {
           "glow_skin": "dragonsurvival:textures/dragon/tundra_human/liebel_tundra_glow.png",
           "skin": "dragonsurvival:textures/dragon/tundra_human/liebel_tundra.png"
@@ -363,7 +413,57 @@
       }
     },
     "dragonsurvival:aether_dragon_human": {
-      "dragonsurvival:aether_ancient_human": {
+      "dragonsurvival:aether_human_1": {
+        "default_skin": {
+          "glow_skin": "dragonsurvival:textures/dragon/aether_human/qinglong_glow.png",
+          "skin": "dragonsurvival:textures/dragon/aether_human/qinglong.png"
+        },
+        "growth_icon": {
+          "hover_icon": "dragonsurvival:textures/gui/custom/stage/aether/newborn_stage_hover.png",
+          "icon": "dragonsurvival:textures/gui/custom/stage/aether/newborn_stage_main.png"
+        }
+      },
+      "dragonsurvival:aether_human_2": {
+        "default_skin": {
+          "glow_skin": "dragonsurvival:textures/dragon/aether_human/qinglong_glow.png",
+          "skin": "dragonsurvival:textures/dragon/aether_human/qinglong.png"
+        },
+        "growth_icon": {
+          "hover_icon": "dragonsurvival:textures/gui/custom/stage/aether/young_stage_hover.png",
+          "icon": "dragonsurvival:textures/gui/custom/stage/aether/young_stage_main.png"
+        }
+      },
+      "dragonsurvival:aether_human_3": {
+        "default_skin": {
+          "glow_skin": "dragonsurvival:textures/dragon/aether_human/qinglong_glow.png",
+          "skin": "dragonsurvival:textures/dragon/aether_human/qinglong.png"
+        },
+        "growth_icon": {
+          "hover_icon": "dragonsurvival:textures/gui/custom/stage/aether/adult_stage_hover.png",
+          "icon": "dragonsurvival:textures/gui/custom/stage/aether/adult_stage_main.png"
+        }
+      },
+      "dragonsurvival:aether_human_4": {
+        "default_skin": {
+          "glow_skin": "dragonsurvival:textures/dragon/aether_human/qinglong_glow.png",
+          "skin": "dragonsurvival:textures/dragon/aether_human/qinglong.png"
+        },
+        "growth_icon": {
+          "hover_icon": "dragonsurvival:textures/gui/custom/stage/aether/adult_stage_hover.png",
+          "icon": "dragonsurvival:textures/gui/custom/stage/aether/adult_stage_main.png"
+        }
+      },
+      "dragonsurvival:aether_human_5": {
+        "default_skin": {
+          "glow_skin": "dragonsurvival:textures/dragon/aether_human/qinglong_glow.png",
+          "skin": "dragonsurvival:textures/dragon/aether_human/qinglong.png"
+        },
+        "growth_icon": {
+          "hover_icon": "dragonsurvival:textures/gui/custom/stage/aether/adult_stage_hover.png",
+          "icon": "dragonsurvival:textures/gui/custom/stage/aether/adult_stage_main.png"
+        }
+      },
+      "dragonsurvival:aether_human_6": {
         "default_skin": {
           "glow_skin": "dragonsurvival:textures/dragon/aether_human/qinglong_glow.png",
           "skin": "dragonsurvival:textures/dragon/aether_human/qinglong.png"

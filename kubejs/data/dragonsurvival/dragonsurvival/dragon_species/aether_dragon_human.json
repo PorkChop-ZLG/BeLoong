@@ -8,8 +8,17 @@
     "mana_xp_conversion": 0,
     "max_mana_from_levels": 20
   },
-  "bodies": ["dragonsurvival:aether_body_human"],
-  "custom_stage_progression": ["dragonsurvival:aether_ancient_human"],
+  "bodies": [
+    "dragonsurvival:aether_body_human"
+  ],
+  "custom_stage_progression": [
+    "dragonsurvival:aether_human_1",
+    "dragonsurvival:aether_human_2",
+    "dragonsurvival:aether_human_3",
+    "dragonsurvival:aether_human_4",
+    "dragonsurvival:aether_human_5",
+    "dragonsurvival:aether_human_6"
+  ],
   "misc_resources": {
     "ability_bar": "dragonsurvival:textures/gui/custom/casting_bars/air/cast_bar.png",
     "altar_banner": "dragonsurvival:textures/gui/custom/altar/air/altar_icon.png",

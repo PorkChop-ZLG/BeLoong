@@ -1,0 +1,133 @@
+{
+  "growth_items": [
+    {
+      "growth_in_ticks": 1200,
+      "items": "dragonsurvival:elder_dragon_bone"
+    },
+    {
+      "growth_in_ticks": 6000,
+      "items": "dragonsurvival:heart_element"
+    },
+    {
+      "growth_in_ticks": 36000,
+      "items": "dragonsurvival:weak_dragon_heart"
+    },
+    {
+      "growth_in_ticks": 108000,
+      "items": "dragonsurvival:elder_dragon_heart"
+    },
+    {
+      "growth_in_ticks": 864000,
+      "items": "kubejs:tundra_dragon_heart"
+    },
+    {
+      "growth_in_ticks": 20736000,
+      "items": "kubejs:progenitor_dragon_heart"
+    },
+    {
+      "growth_in_ticks": -20736000,
+      "items": "dragonsurvival:star_bone"
+    },
+    {
+      "growth_in_ticks": 0,
+      "items": "dragonsurvival:star_heart"
+    }
+  ],
+  "growth_range": {
+    "min": 250.0,
+    "max": 300.0
+  },
+  "is_default": false,
+  "is_natural_growth_stopped": {
+    "type_specific": {
+      "type": "dragonsurvival:dragon_predicate",
+      "is_growth_stopped": true
+    }
+  },
+  "modifiers": [
+    {
+      "attribute": "minecraft:generic.scale",
+      "operation": "add_value",
+      "amount": 0.0
+    },
+    {
+      "attribute": "minecraft:generic.max_health",
+      "operation": "add_value",
+      "amount": {
+        "precise_base": 580.0,
+        "precise_amount": 8.0
+      }
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "operation": "add_value",
+      "amount": {
+        "precise_base": 59.0,
+        "precise_amount": 0.8
+      }
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "operation": "add_value",
+      "amount": 10.0
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "operation": "add_value",
+      "amount": {
+        "precise_base": 0.09,
+        "precise_amount": 0.0
+      }
+    },
+    {
+      "attribute": "minecraft:generic.jump_strength",
+      "operation": "add_value",
+      "amount": {
+        "precise_base": 0.54,
+        "precise_amount": 0.0
+      }
+    },
+    {
+      "attribute": "minecraft:generic.step_height",
+      "operation": "add_value",
+      "amount": 2.4
+    },
+    {
+      "attribute": "minecraft:generic.safe_fall_distance",
+      "operation": "add_value",
+      "amount": 12.0
+    },
+    {
+      "attribute": "minecraft:player.block_interaction_range",
+      "operation": "add_value",
+      "amount": 12.0
+    },
+    {
+      "attribute": "minecraft:player.entity_interaction_range",
+      "operation": "add_value",
+      "amount": 12.0
+    },
+    {
+      "attribute": "dragonsurvival:dragon_breath_range",
+      "operation": "add_value",
+      "amount": 12.0
+    },
+    {
+      "attribute": "dragonsurvival:mana",
+      "operation": "add_value",
+      "amount": {
+        "precise_base": 29.0,
+        "precise_amount": 0.4
+      }
+    },
+    {
+      "attribute": "dragonsurvival:mana_regeneration",
+      "operation": "add_value",
+      "amount": {
+        "precise_base": 0.15,
+        "precise_amount": 0.002
+      }
+    }
+  ],
+  "ticks_until_grown": 622080000
+}
