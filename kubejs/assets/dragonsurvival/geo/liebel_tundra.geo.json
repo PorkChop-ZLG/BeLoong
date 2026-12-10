@@ -2959,8 +2959,13 @@
 					]
 				},
 				{
-					"name": "bone15",
+					"name": "MolangHandlerTail1",
 					"parent": "bone14",
+					"pivot": [0, 5.03, 10.68]
+				},
+				{
+					"name": "bone15",
+					"parent": "MolangHandlerTail1",
 					"pivot": [0, 5.03, 10.68],
 					"rotation": [22.5, 0, 0],
 					"cubes": [
@@ -3132,8 +3137,13 @@
 					]
 				},
 				{
-					"name": "bone16",
+					"name": "MolangHandlerTail2",
 					"parent": "bone18",
+					"pivot": [0, -0.87, 14.13]
+				},
+				{
+					"name": "bone16",
+					"parent": "MolangHandlerTail2",
 					"pivot": [0, -0.87, 14.13],
 					"rotation": [12.5, 0, 0],
 					"cubes": [
@@ -6288,8 +6298,13 @@
 					]
 				},
 				{
-					"name": "Mhead",
+					"name": "MolangHandlerHead",
 					"parent": "Neck",
+					"pivot": [0, 22, 4]
+				},
+				{
+					"name": "Mhead",
+					"parent": "MolangHandlerHead",
 					"pivot": [0, 21.99, 4]
 				},
 				{
@@ -9323,8 +9338,13 @@
 					]
 				},
 				{
-					"name": "Mhair",
+					"name": "MolangHandlerHair",
 					"parent": "HairFemaleH_Matching",
+					"pivot": [0, 23.23, 7.01]
+				},
+				{
+					"name": "Mhair",
+					"parent": "MolangHandlerHair",
 					"pivot": [0, 23.23, 7.01]
 				},
 				{
@@ -9994,8 +10014,13 @@
 					]
 				},
 				{
-					"name": "bchair",
+					"name": "MolangHandlerSideHair",
 					"parent": "HairFemaleH_Matching",
+					"pivot": [0, 23.3, 4.6]
+				},
+				{
+					"name": "bchair",
+					"parent": "MolangHandlerSideHair",
 					"pivot": [-2.84, 23.33, 5.26],
 					"rotation": [10, 0, 7.5],
 					"cubes": [
@@ -10057,7 +10082,7 @@
 				},
 				{
 					"name": "bchair5",
-					"parent": "HairFemaleH_Matching",
+					"parent": "MolangHandlerSideHair",
 					"pivot": [-3.1, 23.81, 3.8],
 					"rotation": [9.9, 1.3, 0.1],
 					"cubes": [
@@ -10119,7 +10144,7 @@
 				},
 				{
 					"name": "bchair6",
-					"parent": "HairFemaleH_Matching",
+					"parent": "MolangHandlerSideHair",
 					"pivot": [3.1, 23.14, 3.92],
 					"rotation": [9.9, -1.3, -0.1],
 					"cubes": [
@@ -10181,7 +10206,7 @@
 				},
 				{
 					"name": "bchair2",
-					"parent": "HairFemaleH_Matching",
+					"parent": "MolangHandlerSideHair",
 					"pivot": [2.84, 23.33, 5.26],
 					"rotation": [10, 0, -7.5],
 					"cubes": [
@@ -10242,8 +10267,13 @@
 					]
 				},
 				{
-					"name": "cefa",
+					"name": "MolangHandlerCefaRight",
 					"parent": "HairFemaleH_Matching",
+					"pivot": [-2.46, 22.8, 1.22]
+				},
+				{
+					"name": "cefa",
+					"parent": "MolangHandlerCefaRight",
 					"pivot": [-2.46, 22.8, 1.22],
 					"cubes": [
 						{
@@ -10277,8 +10307,13 @@
 					]
 				},
 				{
-					"name": "cefa2",
+					"name": "MolangHandlerCefaLeft",
 					"parent": "HairFemaleH_Matching",
+					"pivot": [2.46, 22.8, 1.22]
+				},
+				{
+					"name": "cefa2",
+					"parent": "MolangHandlerCefaLeft",
 					"pivot": [2.46, 22.8, 1.22],
 					"cubes": [
 						{
