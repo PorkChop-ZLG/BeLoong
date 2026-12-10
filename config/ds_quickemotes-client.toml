@@ -1,0 +1,31 @@
+#Wheel layout
+[wheel]
+	#Maximum wheel radius (GUI pixels)
+	# Default: 100
+	# Range: 48 ~ 160
+	maxRadius = 100
+	#Size multiplier: actual radius = min(usable half-screen space × multiplier, max radius)
+	# Default: 1.0
+	# Range: 0.5 ~ 1.5
+	sizeMultiplier = 1.0
+	#Emotes per page (1~9), excluding the fixed "Cancel all emotes" sector
+	# Default: 9
+	# Range: 1 ~ 9
+	pageSize = 9
+	#Label layout: RADIAL = along sectors; FLOATING = horizontal labels outside the wheel
+	#Allowed Values: RADIAL, FLOATING
+	labelStyle = "RADIAL"
+	#Wheel opened by the universal wheel key; also updated by the mode switch button when the wheel was opened with that key
+	#Allowed Values: QUICK, FULL
+	universalMode = "FULL"
+	#Preview lock: keep the last previewed emote after the cursor leaves the sector (hover "Cancel all emotes" to reset)
+	previewLock = false
+	#Click to stay: a short press of the wheel key (under 250 ms, cursor not on any sector) keeps the wheel open; press the same key again or Esc to close. Long press keeps the original hold-to-select behaviour
+	clickToStay = false
+
+#Combo editor
+[editor]
+	#Editor preview lock: keep the last preview after the mouse leaves an emote/combo
+	previewLock = false
+	#Auto-collapse the side columns when the window is too narrow to fit all three (collapse the right column when only two fit; collapse both when only one fits)
+	autoCollapse = true

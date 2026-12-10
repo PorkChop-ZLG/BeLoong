@@ -2,48 +2,102 @@
   "emotes": [
     {
       "animation_key": "liebel_relax",
-      "blend": true,
-      "can_move": true
+      "speed": 1.0,
+      "duration": -1,
+      "loops": false,
+      "blend": false,
+      "locks_head": true,
+      "locks_tail": true,
+      "third_person": true,
+      "can_move": false
     },
     {
       "animation_key": "liebel_reading",
-      "can_move": true,
-      "loops": true
+      "speed": 1.0,
+      "duration": 2147483647,
+      "loops": false,
+      "blend": false,
+      "locks_head": true,
+      "locks_tail": true,
+      "third_person": true,
+      "can_move": false
     },
     {
       "animation_key": "liebel_laugh",
-      "can_move": true,
-      "loops": true
+      "speed": 1.0,
+      "duration": -1,
+      "loops": true,
+      "blend": false,
+      "locks_head": false,
+      "locks_tail": false,
+      "third_person": false,
+      "can_move": false
     },
     {
       "animation_key": "liebel_hello",
-      "can_move": true,
-      "loops": true
+      "speed": 1.0,
+      "duration": -1,
+      "loops": false,
+      "blend": false,
+      "locks_head": false,
+      "locks_tail": false,
+      "third_person": false,
+      "can_move": false
     },
     {
       "animation_key": "liebel_clap",
-      "can_move": true,
-      "loops": true
+      "speed": 1.0,
+      "duration": -1,
+      "loops": false,
+      "blend": false,
+      "locks_head": false,
+      "locks_tail": false,
+      "third_person": false,
+      "can_move": false
     },
     {
       "animation_key": "liebel_yes",
-      "can_move": true,
-      "loops": true
+      "speed": 1.0,
+      "duration": -1,
+      "loops": false,
+      "blend": false,
+      "locks_head": false,
+      "locks_tail": false,
+      "third_person": false,
+      "can_move": false
     },
     {
       "animation_key": "liebel_no",
-      "can_move": true,
-      "loops": true
+      "speed": 1.0,
+      "duration": -1,
+      "loops": false,
+      "blend": false,
+      "locks_head": false,
+      "locks_tail": false,
+      "third_person": false,
+      "can_move": false
     },
     {
       "animation_key": "liebel_cheer",
-      "can_move": true,
-      "loops": true
+      "speed": 1.0,
+      "duration": -1,
+      "loops": false,
+      "blend": false,
+      "locks_head": false,
+      "locks_tail": false,
+      "third_person": false,
+      "can_move": false
     },
     {
       "animation_key": "liebel_dance",
-      "can_move": true,
-      "loops": true
+      "speed": 1.0,
+      "duration": -1,
+      "loops": true,
+      "blend": false,
+      "locks_head": false,
+      "locks_tail": false,
+      "third_person": false,
+      "can_move": false
     }
   ]
 }
