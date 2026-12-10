@@ -9,13 +9,13 @@
 | 域 | DS 动画 | YSM 里能不能直接对上 | 结论 |
 |---|---|---|---|
 | 基础动作 | 走/跑/跳/潜行/游泳/飞/坐/睡 | ✅ 基本 1:1（莉贝尔 YSM 模型就是这套动作的移植版） | 按 §2.1 表直接对应 |
-| 飞行特化 | 俯冲/盘旋/落地/坠落 | ⚠️ YSM 只有 `fly`/`elytra_fly`/`jump` 三个空中状态 | 归并映射，见 §2.2 |
-| 攀爬 | 上/下 | ✅ 对应 `ladder_up`/`ladder_down`（YSM 无"攀墙"状态） | 见 §2.2 |
-| 交互/攻击 | 用物品/吃/咬/挖 | ⚠️ 只有 `use_mainhand`/`use_offhand`/`swing_hand` | 见 §2.3 |
-| 表情 | 9 个 `liebel_*` | ✅ 8 个是 `extra0~7` 的同源移植（逐帧内容差 0.0~0.7，见 §2.4） | 见 §2.4，仅 `relax` 缺 |
-| 施法 | 8 个 `cast/self/mass/breath/…` | ❌ 莉贝尔 YSM 模型没有 `iss` 系列；且 DS 文件里 3 条施法键复用了表情内容（见 §2.6） | 需按 §3 设计映射到 `iss:*` |
+| 飞行特化 | 俯冲/盘旋/落地/坠落 | ⚠️ YSM 只有 `fly`/`elytra_fly`/`jump` 三个空中状态 | 归并映射，见 §2.1 |
+| 攀爬 | 上/下 | ✅ 对应 `ladder_up`/`ladder_down`（YSM 无"攀墙"状态） | 见 §2.1 |
+| 交互/攻击 | 用物品/吃/咬/挖 | ⚠️ 只有 `use_mainhand`/`use_offhand`/`swing_hand` | 见 §2.1 |
+| 表情 | 9 个 `liebel_*` | ✅ 8 个是 `extra0~7` 的同源移植（逐帧内容差 0.0~0.7，见 §2.3） | 见 §2.3，仅 `relax` 缺 |
+| 施法 | 8 个 `cast/self/mass/breath/…` | ❌ 莉贝尔 YSM 模型没有 `iss` 系列；且 DS 文件里 3 条施法键复用了表情内容（见 §2.4） | 需按 §3 设计映射到 `iss:*` |
 
-一句话：**莉贝尔的 YSM 模型与 DS 动画是同一套动作的两份资产**，基础状态几乎逐条对应；真正的空白只有"施法"一类，用 `iss` 系列补齐。另有几处**动画内容本身**的问题（`run`=扇翅、`bite`=`dig`、施法键=表情、`breath` 静态），已在 §2.6 按源码功能逐条标注。
+一句话：**莉贝尔的 YSM 模型与 DS 动画是同一套动作的两份资产**，基础状态几乎逐条对应；真正的空白只有"施法"一类，用 `iss` 系列补齐。另有几处**动画内容本身**的问题（`run`=扇翅、`bite`=`dig`、施法键=表情、`breath` 静态），已在 §2.4 按源码功能逐条标注。
 
 ## 一、判定方法
 
@@ -41,67 +41,87 @@
 | `climbing_up` / `climbing_down` | `ladder_up` / `ladder_down` | 0.0 | 同一份 |
 | `bite` / `dig` | `swing_hand` | 0.0（子集） | DS 侧只保留了右臂两条骨骼，见 §4.4 |
 | `sit` / `sleep_left` | `sit` / `sleep` | 0.0 | 同一份 |
-| `liebel_*` 表情 | `extra0~7` | 0.0~0.7 | 一一对应，见 §2.4 |
+| `liebel_*` 表情 | `extra0~7` | 0.0~0.7 | 一一对应，见 §2.3 |
 
 > 注意：DS 的 `sneak` = 潜行**静止**，`sneak_walk` = 潜行**移动**；YSM 恰好相反——`sneaking` = 潜行静止，`sneak` = 潜行移动。两者名字相同、语义对调，是最容易写错的一处。
 
-## 二、映射总表（DS → YSM）
+## 二、映射总表（DS → YSM，按必选/可选/其他分类）
 
-### 2.1 基础状态
+> 分类口径对齐《【龙之生存】自定义模型总结》§三：**必选** = 主状态机引用的 28 个；**可选** = 按存在性启用的 2 个 + 能力动画；**其他** = 内置表情与模型内的剩余动画。**其他动画只有莉贝尔这类自带表情的模型需要映射**；DS 自带模型的约 60 条表情不在本表，也不需要映射。
 
-| DS 动画 ID | YSM 动画 ID | 来源文件 | 说明 |
-|---|---|---|---|
-| `idle` | `idle` | main | 站姿循环 |
-| `walk` | `walk` | main | 行走 |
-| `run` | `run` | main | 疾跑。⚠️ 内容与 `fly` 完全相同（只有 wing2/3/5/6 扇翅），见 §4.4 |
-| `jump` | `jump` | main | 起跳/空中（YSM 也是唯一空中状态）。两者的 `jump` 都是单帧静态姿态 |
-| `sneak` | `sneaking` | main | 潜行静止（注意语义对调） |
-| `sneak_walk` | `sneak` | main | 潜行移动（注意语义对调） |
-| `swim` | `swim_stand` | main | 水中慢速/待机游动 |
-| `swim_fast` | `swim` | main | 水中快速游动 |
-| `sit` | `sit` | main | 坐 |
-| `sit_on_magic_source` | `sit` | main | DS 的"坐在魔法源上"是坐姿变体，YSM 只保留一个 `sit` |
-| `sit_dentist` | `sit` | main | 同上（DS 侧牙医椅变体） |
-| `sleep_left` | `sleep` | main | 侧睡左 |
-| `sleep_right` | `sleep` | main | 侧睡右（YSM 不支持左右镜像，共用 `sleep`） |
-| `sleep` | `sleep` | main | DS 兼容键 |
-| `empty` | —（`idle`） | main | DS 空动画占位，无实际姿态；YSM 无对应，直接当 idle |
+### 2.1 必选动画（28 个）
 
-### 2.2 飞行与攀爬
+| # | 分类 | DS 动画 ID | YSM 动画 ID | 说明 |
+|---|---|---|---|---|
+| 1 | 待机 | `idle` | `idle` | 站立不动 |
+| 2 | 行走 | `walk` | `walk` | 水平移动 |
+| 3 | 疾跑 | `run` | `run` | 疾跑。⚠️ DS 内容与 `fly` 完全相同（扇翅），见 §2.4 |
+| 4 | 跳跃 | `jump` | `jump` | 起跳；两边的 `jump` 都是单帧静态姿态 |
+| 5 | 潜行 | `sneak` | `sneaking` | 潜行静止（语义对调，见下） |
+| 6 | 潜行 | `sneak_walk` | `sneak` | 潜行移动（语义对调，见下） |
+| 7 | 潜行 | `dig_sneak` | `sneaking` | 潜行挖掘；YSM 无挖掘动作，用潜行姿态近似 |
+| 8 | 挖掘 | `dig` | `swing_hand` | 站立挖掘；DS 内容=右臂挥击（与 `bite` 同内容） |
+| 9 | 下落 | `fall_loop` | `jump` | 离地且未飞行；YSM 用 `jump` 覆盖全部离地状态 |
+| 10 | 攀爬 | `climbing_up` | `ladder_up` | 爬梯/爬墙向上 |
+| 11 | 攀爬 | `climbing_down` | `ladder_down` | 向下（YSM 只有梯子三态，无墙面攀爬） |
+| 12 | 游泳 | `swim` | `swim_stand` | 水中慢速/待机 |
+| 13 | 游泳 | `swim_fast` | `swim` | 快速游动 |
+| 14 | 飞行 | `fly` | `fly` | 悬停/平飞 |
+| 15 | 飞行 | `fly_soaring` | `elytra_fly` | 展翼滑翔；YSM 归在鞘翅飞行 |
+| 16 | 飞行 | `fly_dive` | `fly` | 俯冲；YSM 无独立俯冲 |
+| 17 | 飞行 | `fly_dive_alt` | `fly` | 俯冲变体 |
+| 18 | 飞行 | `fly_spin` | `riptide` | 翻滚飞行；与三叉戟旋转姿态完全一致（0.00） |
+| 19 | 飞行 | `fly_land` | `fly` | 降落过程；YSM 无 |
+| 20 | 飞行 | `fly_land_end` | `jump` | 落地收尾，用 `jump` 的落地帧近似 |
+| 21 | 坐/卧 | `sit` | `sit` | 骑乘中（乘客） |
+| 22 | 坐/卧 | `sit_on_magic_source` | `sit` | 静止站在魔力源上；DS 的坐姿变体，YSM 只保留一个 `sit` |
+| 23 | 坐/卧 | `sleep_left` | `sleep` | 睡觉/财宝休息（YSM 不支持左右镜像，共用 `sleep`） |
+| 24 | 交互 | `bite` | `swing_hand` | 空手攻击；DS 侧只有右臂两条骨骼（大臂 48°+前臂 116°），无头颈咬合 |
+| 25 | 交互 | `eat_item_right` | `use_mainhand` | 进食；YSM 无独立进食身体动画，手部细节在 `arm.animation.json` 的 `use_mainhand:eat` |
+| 26 | 交互 | `eat_item_left` | `use_offhand` | 同上（`use_offhand:eat`） |
+| 27 | 交互 | `use_item_right` | `use_mainhand` | 使用物品（右手） |
+| 28 | 交互 | `use_item_left` | `use_offhand` | 使用物品（左手） |
 
-| DS 动画 ID | YSM 动画 ID | 来源文件 | 说明 |
-|---|---|---|---|
-| `fly` | `fly` | main | 悬停/平飞 |
-| `fly_soaring` | `elytra_fly` | main | 展翼滑翔；YSM 把它归在鞘翅飞行 |
-| `fly_dive` | `fly` | main | 俯冲（YSM 无独立俯冲） |
-| `fly_dive_alt` | `fly` | main | 俯冲变体（同上） |
-| `fly_land` | `fly` | main | 降落过程（YSM 无） |
-| `fly_land_end` | `jump` | main | 落地收尾，用 `jump` 的落地帧近似 |
-| `fly_spin` | `riptide` | main | DS 空中旋转与 YSM 三叉戟旋转姿态**完全一致**（0.00） |
-| `fall_loop` | `jump` | main | 坠落；YSM 用 `jump` 覆盖全部离地状态 |
-| `climbing_up` | `ladder_up` | main | 向上攀爬 |
-| `climbing_down` | `ladder_down` | main | 向下攀爬（YSM 只有梯子三态，无墙面攀爬） |
-| `fly_animation_magic` | 见 §3 | iss | 整合包自加的"飞行中施法"，归入施法设计 |
+> ⚠️ 其中 7 个键（`fly`、`fly_dive`、`fly_dive_alt`、`fly_land`、`fly_land_end`、`fall_loop`、`run`）在 DS 文件里**共用同一份内容**（逐帧完全一致），所以"归并到 `fly`/`jump`"不是偷懒——源文件本身就是一份动画，见 §2.4、§4.4。
+> 另：DS 的 `sneak` = 潜行**静止**、`sneak_walk` = 潜行**移动**；YSM 恰好相反（`sneaking` = 潜行静止、`sneak` = 潜行移动）。名字相同、语义对调，是最容易写错的一处。
 
-> ⚠️ 这七个飞行键（`fly`、`fly_dive`、`fly_dive_alt`、`fly_land`、`fly_land_end`、`fall_loop`、`fly_animation_magic`）在 DS 文件里**共用同一份内容**（逐帧完全一致），所以"归并到 `fly`/`jump`"不是偷懒——源文件本身就是一份动画，见 §4.4。
+### 2.2 可选动画
 
-### 2.3 交互、攻击与采集
+#### 2.2.1 按存在性启用的动画（2 个）
 
-| DS 动画 ID | YSM 动画 ID | 来源文件 | 说明 |
-|---|---|---|---|
-| `use_item_right` | `use_mainhand` | main | 右手使用物品 |
-| `use_item_left` | `use_offhand` | main | 左手使用物品 |
-| `eat_item_right` | `use_mainhand` | main | YSM 无独立进食身体动画；手部细节在 `arm.animation.json` 的 `use_mainhand:eat` |
-| `eat_item_left` | `use_offhand` | main | 同上（`use_offhand:eat`） |
-| `bite` | `swing_hand` | main | DS 侧 `bite` 只有右臂两条骨骼（右大臂 48°、右前臂 116°），是从 YSM `swing_hand` 里裁出来的一部分；无头部/咬合动作 |
-| `dig` | `swing_hand` | main | 与 `bite` 内容完全相同（DS 侧 `bite == dig`，见 §4.4）；YSM 无挖掘动作 |
-| `dig_sneak` | `sneaking` | main | 潜行挖掘；DS 内容只有右臂小幅摆动（与 `sneaking` 差 2.1），YSM 无对应，只能用姿态近似 |
-| `create_skyhook_riding` | `ride` | main | 钩爪骑乘，用骑乘姿态近似 |
-| `breath` | 见 §3 | iss | 吐息按施法设计处理 |
+| DS 动画 ID | YSM 动画 ID | 说明 |
+|---|---|---|
+| `fly_idle` | `fly` | 飞行中几乎静止（速度 < 0.3）时播放；DS 缺这个键就直接播 `fly` |
+| `create_skyhook_riding` | `ride` | 乘坐 Create 天空钩；YSM 无钩爪姿态，用骑乘近似 |
 
-### 2.4 表情（DS emote → YSM extra）
+> 两者都由 `AnimationUtils.doesAnimationExist` 运行时判断，**可以故意不写**来关闭对应表现。
 
-DS 的 9 个 `liebel_*` 表情在 YSM 侧就是 `extra0~7` 的同源移植。这次做了**逐帧内容比对**（41 个采样点、所有通道），8 个表情的内容差都在 0.0~0.7 之间，一一对应成立：
+#### 2.2.2 能力动画
+
+- 三种层：`BASE`（主控制器）、`BREATH`（独立控制器，可与其它动作叠加）、`BITE`（咬控制器）。
+- 数据格式：`SimpleAbilityAnimation`（`animation_key`/`layer`/`transition_length`/`locks_neck`/`locks_tail`）或 `CompoundAbilityAnimation`（`starting_animation_key` + `looping_animation_key`）。
+- 不写这些键时技能照常生效，只是没有施法动作（日志各报一次 `Unable to find animation`）。
+
+| DS 动画 ID | 循环方式 | 时长 | 用途 | 莉贝尔的 YSM 侧 |
+|---|---|---|---|---|
+| `spell_charge` | hold_on_last_frame | 4.0s | 蓄力型技能读条 | `iss:charge_*`（§3.3） |
+| `cast_magic_alt` | hold_on_last_frame | 1.5s | 引导型技能起手 | `iss:cross_arms`（§3.4） |
+| `magic_alt` | hold_on_last_frame | 1.5s | 引导型技能循环 | `iss:long_cast` |
+| `cast_self_buff` | loop | 1.0s | 自身增益起手 | `iss:charge_raised_hand` |
+| `self_buff` | loop | 1.0s | 自身增益循环 | `iss:instant_self` |
+| `cast_mass_buff` | loop | 0.83s | 群体增益起手（化形技能也用它） | `iss:cast_t_pose` |
+| `mass_buff` | loop | 0.83s | 群体增益循环 | `iss:cast_t_pose` |
+| `breath` | loop | 1.0s | 吐息（layer=BREATH） | `iss:charge_spit` + `charge_spit_finish` |
+| `fly_animation_magic` | loop | 0.67s | 飞行中施法（整合包自加） | `iss:continuous_overhead` |
+
+> 注：`spell_charge` 是唯一内容到位的施法动画；`cast_magic_alt`/`magic_alt`、`cast_mass_buff`/`mass_buff`、`cast_self_buff`/`self_buff` 的实际内容分别是表情"招手/大笑/欢呼"，`breath` 是单帧静态——详见 §2.4。
+> 附属模组还用了 `ground_stomp`、`tailswipe_*`、`pawswipe_*`、`breath_laser` 等自定义键；莉贝尔模型没做这些动作，需要时按 §3 的方式新增。
+
+### 2.3 其他动画（内置表情，仅莉贝尔需要映射）
+
+DS 内置表情约 60 条（见《自定义模型总结》§3.4）。DS 自带模型里，剔除 28 个必选、2 个存在性动画和无效键之后，剩下的就是这些表情与休息/娱乐类动画（`sitting_*`、`resting_*`、`lying_*`、`rocking_*`、`vibing_*` 等）。**用 DS 自带模型时它们不需要映射**；只有模型自己带表情时才需要映射（莉贝尔属于这种情况）。
+
+莉贝尔使用的是一套自制表情集（`kubejs/data/.../liebel_emotes.json` 引用的 9 条 `liebel_*`，不是 DS 内置那 60 条），它们被移植成了 YSM 的 `extra0~7`（逐帧内容差 0.0~0.7，一一对应）：
 
 | DS 动画 ID | YSM 动画 ID | 来源文件 | YSM 槽位名（`ysm.json`） | 时长对照 |
 |---|---|---|---|---|
@@ -113,28 +133,13 @@ DS 的 9 个 `liebel_*` 表情在 YSM 侧就是 `extra0~7` 的同源移植。这
 | `liebel_cheer` | `extra5` | extra | 胜利 | 1.0s → 1.0s |
 | `liebel_dance` | `extra6` | extra | 手摇（实际是跳舞） | 1.25s → 1.25s |
 | `liebel_laugh` | `extra7` | extra | doodle（实际是笑） | 0.83s → 0.83s |
-| `liebel_relax` | — | — | 无 | DS 独有（读书待机，含书/椅骨骼）；YSM 无对应，可新增 `extra8` 或复用 `extra0` |
+| `liebel_relax` | — | — | 无 | DS 独有（读书待机）；YSM 无对应，可新增 `extra8` 或复用 `extra0` |
 
 > 实测内容差：`extra0` 0.0、`extra1` 0.4、`extra2` 0.2、`extra3` 0.1、`extra4` 0.1、`extra5` 0.2、`extra6` 0.7、`extra7` 0.1——全部是同一份动画。
-> 另：`ysm.json` 里 `extra6`/`extra7` 的显示名（手摇/doodle）与实际动画内容（跳舞/大笑）不符，但 ID 对应关系已由逐帧比对确认，按上表即可。
+> `ysm.json` 里 `extra6`/`extra7` 的显示名（手摇/doodle）与实际内容（跳舞/大笑）不符，但 ID 对应已由逐帧比对确认，按上表即可。
+> **无效/兼容键不需要映射**：`sleep`、`sleep_right`（DS 兼容键，代码不单独引用）、`sit_dentist`（牙医椅变体）、`empty`（空动画占位）、`land`/`fly_alt`/`head_turn`（旧版遗留，代码已不引用）。
 
-### 2.5 施法（DS 侧一览）
-
-| DS 动画 ID | 循环方式 | 时长 | 用途（DS 能力数据里的 layer=BASE） |
-|---|---|---|---|
-| `spell_charge` | hold_on_last_frame | 4.0s | 蓄力型技能读条 |
-| `cast_magic_alt` | hold_on_last_frame | 1.5s | 引导型技能起手 |
-| `magic_alt` | hold_on_last_frame | 1.5s | 引导型技能循环 |
-| `cast_self_buff` | loop | 1.0s | 自身增益起手 |
-| `self_buff` | loop | 1.0s | 自身增益循环 |
-| `cast_mass_buff` | loop | 0.83s | 群体增益起手（化形技能也用它） |
-| `mass_buff` | loop | 0.83s | 群体增益循环 |
-| `breath` | loop | 1.0s | 吐息（layer=BREATH） |
-| `fly_animation_magic` | loop | 0.67s | 飞行中施法（整合包自加） |
-
-> 注：`spell_charge` 是唯一内容到位的施法动画；`cast_magic_alt`/`magic_alt`、`cast_mass_buff`/`mass_buff`、`cast_self_buff`/`self_buff` 的实际内容分别是表情"招手/大笑/欢呼"（逐帧与 `liebel_hello`/`liebel_laugh`/`liebel_cheer` 完全一致），`breath` 是单帧静态——详见 §2.6。
-
-### 2.6 复核结论（按源码功能 + 逐帧内容）
+### 2.4 复核结论（按源码功能 + 逐帧内容）
 
 把 44 条 DS 动画逐条查了"内容实况"与"DS 源码里的功能"是否对得上，结论如下——**映射表本身基本无误，真正有问题的是 DS 文件里若干条动画的内容**：
 
@@ -279,7 +284,7 @@ YSM 的施法动画由铁魔法（Iron's Spells）驱动：`SpellbookBinding.ext
 | LOW | `walk` | 移动 |
 | LOWEST | `idle` | 兜底 |
 
-> DS 的 `fly_dive`/`fly_land`/`fall_loop` 在 YSM 无独立状态，都会落到 `fly` 或 `jump`，这就是 §2.2 归并映射的原因。
+> DS 的 `fly_dive`/`fly_land`/`fall_loop` 在 YSM 无独立状态，都会落到 `fly` 或 `jump`，这就是 §2.1 归并映射的原因。
 
 ### 5.2 触发通道
 
