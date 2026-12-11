@@ -1713,7 +1713,7 @@
 			"loop": true,
 			"animation_length": 0.5,
 			"bones": {
-				"Root": {"rotation": [0, 0, 0], "position": [0, 14, 30], "scale": 1},
+				"Root": {"rotation": [90, 0, 0], "position": [0, 14, 30], "scale": 1},
 				"UpBody": {"rotation": [0, 0, 0], "position": [0, 0, 0]},
 				"LeftArm": {
 					"rotation": {
