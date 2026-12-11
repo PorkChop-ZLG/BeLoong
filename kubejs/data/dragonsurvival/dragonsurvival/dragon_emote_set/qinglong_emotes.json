@@ -34,6 +34,28 @@
       "can_move": false
     },
     {
+      "animation_key": "qinglong_formal_stance",
+      "speed": 1.0,
+      "duration": 2147483647,
+      "loops": false,
+      "blend": false,
+      "locks_head": false,
+      "locks_tail": false,
+      "third_person": false,
+      "can_move": false
+    },
+    {
+      "animation_key": "qinglong_ground_sleep",
+      "speed": 1.0,
+      "duration": 2147483647,
+      "loops": false,
+      "blend": false,
+      "locks_head": true,
+      "locks_tail": true,
+      "third_person": false,
+      "can_move": false
+    },
+    {
       "animation_key": "qinglong_cross_arms",
       "speed": 1.0,
       "duration": -1,
@@ -45,7 +67,18 @@
       "can_move": false
     },
     {
-      "animation_key": "qinglong_cheer",
+      "animation_key": "qinglong_shy",
+      "speed": 1.0,
+      "duration": -1,
+      "loops": false,
+      "blend": false,
+      "locks_head": false,
+      "locks_tail": false,
+      "third_person": false,
+      "can_move": false
+    },
+    {
+      "animation_key": "qinglong_zombie_dance",
       "speed": 1.0,
       "duration": -1,
       "loops": false,

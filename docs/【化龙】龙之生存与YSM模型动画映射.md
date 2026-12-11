@@ -190,15 +190,18 @@
 
 #### 青龙（以太龙娘）
 
-青龙共 46 条动画，其中包括下表的 5 条模型专有动作。两条 DS 常驻动画分别负责头眼与光环、头发与尾巴和裙摆。几何保留单套服装、Z=+8 基准和原 UV 布局。 [青龙几何](../kubejs/assets/dragonsurvival/geo/qinglong.geo.json) · [青龙动画](../kubejs/assets/dragonsurvival/animations/qinglong.animation.json) · [青龙表情集](../kubejs/data/dragonsurvival/dragonsurvival/dragon_emote_set/qinglong_emotes.json)
+青龙以 YSM「青龙正式版」为动作来源，共 49 条动画，其中包括下表的 8 条模型专有动作。两条 DS 常驻动画分别负责头眼与光环、头发与尾巴和裙摆。几何保留单套服装、Z=+8 基准和原 UV 布局。 [青龙几何](../kubejs/assets/dragonsurvival/geo/qinglong.geo.json) · [青龙动画](../kubejs/assets/dragonsurvival/animations/qinglong.animation.json) · [青龙表情集](../kubejs/data/dragonsurvival/dragonsurvival/dragon_emote_set/qinglong_emotes.json)
 
 | 青龙专有键 | YSM 来源 | 备注 |
 | --- | --- | --- |
 | `dance` | `extra7` | 铃兰摇，10.5 秒循环。表情轮盘、以太龙娘化形能力和 `weather_dance` 共用此键。 |
 | `qinglong_duck_sit` | `extra6` | 鸭子坐，1.25 秒起手后保持末帧。按新骨架调整了落座高度、裙摆和尾梢，避免穿地。 |
-| `qinglong_wave` | `extra1` | 招手，单次播放 1.5 秒。 |
-| `qinglong_cross_arms` | `extra4` | 抱臂，单次播放 1.5 秒。 |
-| `qinglong_cheer` | `extra5` | 加油，单次播放 1 秒。 |
+| `qinglong_wave` | `extra1` | 打招呼，单次播放 1.5 秒。 |
+| `qinglong_formal_stance` | `extra2` | 前腹式站姿，0.75 秒起手后保持末帧。 |
+| `qinglong_ground_sleep` | `extra3` | 席地而眠，1.375 秒起手后保持末帧。按目标骨架调整了接地姿势。 |
+| `qinglong_cross_arms` | `extra4` | 抱胸拒绝，单次播放 1.5 秒。 |
+| `qinglong_shy` | `extra5` | 羞涩，使用正式版的 3 秒动作。 |
+| `qinglong_zombie_dance` | `extra0` | 僵尸舞，单次播放 18.5 秒。在 DS 表情轮盘中作为独立动作。 |
 
 ## 三、施法映射设计（`iss` 系列）
 
@@ -237,7 +240,7 @@ YSM 模型可以只包含部分动作。如果找不到 DS 所需姿势，按用
 ### 4.3 建议移植顺序
 
 1. 查阅原模的 `ysm.json`，列出实际使用的主体、手部、表情和并行动画文件。
-2. 从体型配置找到目标模型和动画，对照 §2.1 逐项核对 DS 键。青龙补齐五个键的素材选择见 §4.1。迁移其他模型时，按该模型的原始素材挑选动作，保留其骨骼比例和贴图，并核对 DS 功能挂点。
+2. 从体型配置找到目标模型和动画，对照 §2.1 逐项核对 DS 键。青龙补齐五个键的素材选择见 §4.1。原模与正式版同时存在时，先核对版本、表情名称和实际动作，再迁移对应素材。保留目标模型的骨骼比例和贴图，并核对 DS 功能挂点。
 3. 按能力和表情集补可选动作。检查双手、头颈、接地姿势和道具，再导出并回到游戏中确认。 [青龙体型](../kubejs/data/dragonsurvival/dragonsurvival/dragon_body/aether_body_human.json) · [青龙几何](../kubejs/assets/dragonsurvival/geo/qinglong.geo.json)
 
 ### 4.4 莉贝尔阅读修复
