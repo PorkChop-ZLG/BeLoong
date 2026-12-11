@@ -79,7 +79,7 @@
 | --- | --- | --- |
 | `breath` | `iss:charge_spit_finish` | 以喷吐末段重新制作持续循环 |
 | `cast_magic_alt` | `iss:cross_arms` | 引导起手 |
-| `cast_mass_buff` | `iss:cast_t_pose` | 群体增益起手 |
+| `cast_mass_buff` | `iss:cast_t_pose` | 群体增益起手；该键会被循环播放，需要重制为 8.5 秒循环（起手→维持→收势，首尾同帧） |
 | `cast_self_buff` | `iss:charge_raised_hand` | 自身增益起手 |
 | `magic_alt` | `iss:long_cast` | 引导阶段 |
 | `mass_buff` | `iss:cast_t_pose` | 群体增益 |
@@ -237,6 +237,8 @@ YSM 模型可以只包含部分动作。如果找不到 DS 所需姿势，按用
 ### 5.3 循环与时长的坑
 
 以 DS 的实际调用为准。需要起手一次后保持时，在动画文件写 `hold_on_last_frame`，表情集写 `loops: false`，另给表情较长的 `duration`。莉贝尔当前用整数上限 `2147483647` tick，约 3.4 年连续游戏时间，可提前手动取消。
+
+施法键里只有 `end` 是一次性（`PLAY_ONCE`）；`start_and_charging` 和 `looping` 一律循环。`cast_mass_buff` 会在精密听觉这类 60–90 秒的增益期间持续循环，必须按“长循环”来做，不能拿 0.25 秒的起手片段顶替。
 
 ## 附录 A：莉贝尔 YSM 原模动画全表
 
