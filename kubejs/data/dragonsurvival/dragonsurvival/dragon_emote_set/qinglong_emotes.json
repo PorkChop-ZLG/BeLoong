@@ -1,44 +1,59 @@
 {
   "emotes": [
     {
-      "animation_key": "create_skyhook_riding",
-      "blend": true,
-      "can_move": true
+      "animation_key": "dance",
+      "speed": 1.0,
+      "duration": -1,
+      "loops": true,
+      "blend": false,
+      "locks_head": false,
+      "locks_tail": false,
+      "third_person": false,
+      "can_move": false
     },
     {
-      "animation_key": "sit",
-      "can_move": true,
-      "loops": true
+      "animation_key": "qinglong_duck_sit",
+      "speed": 1.0,
+      "duration": 2147483647,
+      "loops": false,
+      "blend": false,
+      "locks_head": true,
+      "locks_tail": true,
+      "third_person": false,
+      "can_move": false
     },
-	 {
-      "animation_key": "vibing_standing",
-      "can_move": true,
-      "loops": true
+    {
+      "animation_key": "qinglong_wave",
+      "speed": 1.0,
+      "duration": -1,
+      "loops": false,
+      "blend": false,
+      "locks_head": false,
+      "locks_tail": false,
+      "third_person": false,
+      "can_move": false
     },
-	 {
-      "animation_key": "idle_fly",
-      "can_move": true,
-      "loops": true
+    {
+      "animation_key": "qinglong_cross_arms",
+      "speed": 1.0,
+      "duration": -1,
+      "loops": false,
+      "blend": false,
+      "locks_head": false,
+      "locks_tail": false,
+      "third_person": false,
+      "can_move": false
     },
-	 {
-      "animation_key": "sleep",
-      "can_move": true,
-      "loops": true
-    },
-	 {
-      "animation_key": "sleep_left",
-      "can_move": true,
-      "loops": true
-    },
-	 {
-      "animation_key": "shy_sitting",
-      "can_move": true,
-      "loops": true
-    },
-	 {
-      "animation_key": "sit_dentist",
-      "can_move": true,
-      "loops": true
+    {
+      "animation_key": "qinglong_cheer",
+      "speed": 1.0,
+      "duration": -1,
+      "loops": false,
+      "blend": false,
+      "locks_head": false,
+      "locks_tail": false,
+      "third_person": false,
+      "can_move": false
     }
   ]
 }

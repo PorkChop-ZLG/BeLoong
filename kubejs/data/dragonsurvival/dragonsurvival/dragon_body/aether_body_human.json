@@ -1,5 +1,5 @@
 {
-  "animation": "dragonsurvival:custom_qinglong_animation",
+  "animation": "dragonsurvival:qinglong.animation",
   "model": "dragonsurvival:qinglong",
   "texture_size": {
     "height": 512,
@@ -7,9 +7,9 @@
   },
   "backpack_offset": {
     "position_offset": [
-      0.0,
-      0.0,
-      10.0
+      0,
+      0,
+      0
     ],
     "scale": [
       0.5,
@@ -18,7 +18,7 @@
     ]
   },
   "bettercombat_weapon_offset": -3.0,
-  "can_hide_wings": false,
+  "can_hide_wings": true,
   "crouch_height_ratio": 0.83333333,
   "default_icon": "dragonsurvival:textures/gui/custom/body/center/aether_dragon.png",
   "emotes": "dragonsurvival:qinglong_emotes",
@@ -40,26 +40,30 @@
   ],
   "mounting_offset": {
     "dragon_offset": [
-      0.0,
-      0.05,
-      -1.2
+      0,
+      0,
+      0
     ],
     "human_offset": [
-      0.0,
-      -0.15,
-      -1.2
+      0,
+      0,
+      0
     ],
     "offset_per_scale_above_one": [
-      0.0,
-      -0.25,
-      -0.5
+      0,
+      0,
+      0
     ]
   },
   "scaling_proportions": {
-    "eye_height": 1.70,
+    "eye_height": 1.7,
     "height": 2.0,
     "width": 0.6,
     "scale_multiplier": 0,
     "shadow_multiplier": 0
-  }
+  },
+  "bones_to_hide_for_toggle": [
+    "CB"
+  ],
+  "rideable": true
 }

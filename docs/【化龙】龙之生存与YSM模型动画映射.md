@@ -188,6 +188,18 @@
 
 莉贝尔共 50 条动画，其中 9 条是表中的专有表情。它的 `continuous_0` 用于头眼跟随和眨眼，`continuous_1` 用于头发和尾巴随动。两个名字都是 DS 的通用槽。
 
+#### 青龙（以太龙娘）
+
+青龙共 46 条动画，其中包括下表的 5 条模型专有动作。两条 DS 常驻动画分别负责头眼与光环、头发与尾巴和裙摆。几何保留单套服装、Z=+8 基准和原 UV 布局。 [青龙几何](../kubejs/assets/dragonsurvival/geo/qinglong.geo.json) · [青龙动画](../kubejs/assets/dragonsurvival/animations/qinglong.animation.json) · [青龙表情集](../kubejs/data/dragonsurvival/dragonsurvival/dragon_emote_set/qinglong_emotes.json)
+
+| 青龙专有键 | YSM 来源 | 备注 |
+| --- | --- | --- |
+| `dance` | `extra7` | 铃兰摇，10.5 秒循环。表情轮盘、以太龙娘化形能力和 `weather_dance` 共用此键。 |
+| `qinglong_duck_sit` | `extra6` | 鸭子坐，1.25 秒起手后保持末帧。按新骨架调整了落座高度、裙摆和尾梢，避免穿地。 |
+| `qinglong_wave` | `extra1` | 招手，单次播放 1.5 秒。 |
+| `qinglong_cross_arms` | `extra4` | 抱臂，单次播放 1.5 秒。 |
+| `qinglong_cheer` | `extra5` | 加油，单次播放 1 秒。 |
+
 ## 三、施法映射设计（`iss` 系列）
 
 下列来源是可复用的候选。先看能力配置的目标键和阶段，再挑接近的原动作。
@@ -206,7 +218,17 @@ YSM 的铁魔法适配用 `iss:动作名` 选择素材。模板在 `default/anim
 
 ### 4.1 DS 侧文件缺口
 
-莉贝尔已具备 28 个必选键。青龙现有文件缺少 `sit_on_magic_source`、`eat_item_right`、`eat_item_left`、`use_item_right`、`use_item_left`。其 `sleep`、`idle_fly` 和 `sneak_dig` 不能代替 DS 查找的标准键。 [青龙动画](../kubejs/assets/dragonsurvival/animations/custom_qinglong_animation.json)
+莉贝尔和青龙均已具备 §2.1 的 28 个必选键。青龙重建动画时补齐了原来缺少的 5 个键。 [青龙动画](../kubejs/assets/dragonsurvival/animations/qinglong.animation.json)
+
+| 补齐的 DS 键 | 青龙 YSM 来源 |
+| --- | --- |
+| `sit_on_magic_source` | 主动画 `sit` |
+| `eat_item_right` | 手部动画 `use_mainhand:eat` |
+| `eat_item_left` | 手部动画 `use_offhand:eat` |
+| `use_item_right` | 主动画 `use_mainhand` |
+| `use_item_left` | 主动画 `use_offhand` |
+
+青龙体型现在引用 `dragonsurvival:qinglong.animation`，旧动画文件已移除。顺风能力 `fair_wind` 改为引用 `fly_idle`。 [青龙体型](../kubejs/data/dragonsurvival/dragonsurvival/dragon_body/aether_body_human.json) · [顺风能力](../kubejs/data/dragonsurvival/dragonsurvival/dragon_ability/fair_wind.json)
 
 ### 4.2 YSM 侧缺口
 
@@ -215,7 +237,7 @@ YSM 模型可以只包含部分动作。如果找不到 DS 所需姿势，按用
 ### 4.3 建议移植顺序
 
 1. 查阅原模的 `ysm.json`，列出实际使用的主体、手部、表情和并行动画文件。
-2. 对照 §2.1 逐项核对目标 DS 键。青龙从 `aether_body_human.json` 查到当前模型和动画，再按青龙原模实际素材补缺。坐姿可先试用原模的坐姿素材，进食可查手部动画。保留青龙自身的挂点、骨骼比例和贴图。
+2. 从体型配置找到目标模型和动画，对照 §2.1 逐项核对 DS 键。青龙补齐五个键的素材选择见 §4.1。迁移其他模型时，按该模型的原始素材挑选动作，保留其骨骼比例和贴图，并核对 DS 功能挂点。
 3. 按能力和表情集补可选动作。检查双手、头颈、接地姿势和道具，再导出并回到游戏中确认。 [青龙体型](../kubejs/data/dragonsurvival/dragonsurvival/dragon_body/aether_body_human.json) · [青龙几何](../kubejs/assets/dragonsurvival/geo/qinglong.geo.json)
 
 ### 4.4 莉贝尔阅读修复
