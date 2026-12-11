@@ -141,14 +141,16 @@
 
   "dragon_body.dragonsurvival.aether_body_human": "青龙",
   "dragon_body.dragonsurvival.aether_body_human.desc": "§6■青龙§r\n§7■以太龙化形为人的躯体，挣脱了诸多枷锁，又保留了龙族的法力。",
+  "dragon_body.dragonsurvival.aether_body_human.wings": "显示龙翼",
+  "dragon_body.dragonsurvival.aether_body_human.wings.desc": "开关龙翼显示（不影响飞行能力）",
   "dragon_body.dragonsurvival.tundra_body_human": "莉贝尔·苔原战裙",
   "dragon_body.dragonsurvival.tundra_body_human.desc": "§6■莉贝尔§r\n§7■苔原龙化形为人的躯体，挣脱了诸多枷锁，又保留了龙族的法力。",
   "dragon_body.dragonsurvival.tundra_body_human.wings": "显示龙翼",
-  "dragon_body.dragonsurvival.tundra_body_human.wings.desc": "切换是否显示莉贝尔的龙翼（不影响飞行能力）",
+  "dragon_body.dragonsurvival.tundra_body_human.wings.desc": "开关龙翼显示（不影响飞行能力）",
   "dragon_body.dragonsurvival.tundra_body_human_librarian": "莉贝尔·图书管理员",
   "dragon_body.dragonsurvival.tundra_body_human_librarian.desc": "§6■莉贝尔·图书管理员§r\n§7■深渊图书馆管理员姿态的莉贝尔，轻装简雅，同样保留了龙族的法力。",
   "dragon_body.dragonsurvival.tundra_body_human_librarian.wings": "显示龙翼",
-  "dragon_body.dragonsurvival.tundra_body_human_librarian.wings.desc": "切换是否显示莉贝尔的龙翼（不影响飞行能力）",
+  "dragon_body.dragonsurvival.tundra_body_human_librarian.wings.desc": "开关龙翼显示（不影响飞行能力）",
 
   "dragon_emote.dragonsurvival.dance": "§a表情：§r铃兰摇",
   "dragon_emote.dragonsurvival.qinglong_duck_sit": "§a表情：§r鸭子坐",

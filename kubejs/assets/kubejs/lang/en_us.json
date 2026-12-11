@@ -141,6 +141,8 @@
 
   "dragon_body.dragonsurvival.aether_body_human": "Qinglong",
   "dragon_body.dragonsurvival.aether_body_human.desc": "§6■ Qinglong§r\n§7■ The human body of the Aether Dragon, freed from many shackles while still retaining the dragon's magical power.",
+  "dragon_body.dragonsurvival.aether_body_human.wings": "Show Wings",
+  "dragon_body.dragonsurvival.aether_body_human.wings.desc": "Toggle visibility of Qinglong's dragon wings (does not affect flight)",
   "dragon_body.dragonsurvival.tundra_body_human": "Liebel (Tundra Dress)",
   "dragon_body.dragonsurvival.tundra_body_human.desc": "§6■ Liebel§r\n§7■ The human body of the Tundra Dragon, freed from many shackles while still retaining the dragon's magical power.",
   "dragon_body.dragonsurvival.tundra_body_human.wings": "Show Wings",

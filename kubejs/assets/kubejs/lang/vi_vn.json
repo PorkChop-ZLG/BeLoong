@@ -137,6 +137,8 @@
   "dragon_species.dragonsurvival.tundra_dragon_human.banner.desc": "§7■§6Libel§r§7 là hình người sau khi long đài nguyên hóa hình§r§7, dùng sức mạnh băng hàn lạnh để §fkìm hãm§r§7 và §ftiêu diệt§r§7 kẻ địch.\n\n§2■Đặc tính:§r§7 Móng vuốt sắc bén, pháp băng hệ, tăng tốc độ di chuyển trên tuyết.§r",
   "dragon_body.dragonsurvival.aether_body_human": "Thanh Long",
   "dragon_body.dragonsurvival.aether_body_human.desc": "§6■Thanh Long§r\n§7■Thân người do long Ê-te hóa hình, thoát khỏi nhiều gông cùm, vẫn giữ pháp lực tộc long.",
+  "dragon_body.dragonsurvival.aether_body_human.wings": "Hiển thị cánh rồng",
+  "dragon_body.dragonsurvival.aether_body_human.wings.desc": "Bật/tắt hiển thị cánh rồng của Thanh Long (không ảnh hưởng khả năng bay)",
   "dragon_body.dragonsurvival.tundra_body_human": "Libel (Váy Đài Nguyên)",
   "dragon_body.dragonsurvival.tundra_body_human.desc": "§6■Libel§r\n§7■Thân người do long đài nguyên hóa hình, thoát khỏi nhiều gông cùm, vẫn giữ pháp lực tộc long.",
   "dragon_body.dragonsurvival.tundra_body_human.wings": "Hiển thị cánh rồng",

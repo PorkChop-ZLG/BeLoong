@@ -6748,28 +6748,22 @@
 				"LeftArm": {
 					"rotation": {
 						"0.0": {
-							"post": [0, 0, 0],
-							"lerp_mode": "catmullrom"
+							"post": [0, 0, 0]
 						},
 						"0.25": {
-							"post": [-27.3532, -17.3189, -18.6415],
-							"lerp_mode": "catmullrom"
+							"post": [-27.3532, -17.3189, -18.6415]
 						},
 						"0.375": {
-							"post": [-48.4126, -28.5031, 3.2275],
-							"lerp_mode": "catmullrom"
+							"post": [-48.4126, -28.5031, 3.2275]
 						},
 						"0.5": {
-							"post": [-140.3351, -37.9294, 29.4273],
-							"lerp_mode": "catmullrom"
+							"post": [-140.3351, -37.9294, 29.4273]
 						},
 						"0.75": {
-							"post": ["-175.3484481307+math.random(1, 0)", "-41.6246+math.random(1, 0)", "44.898+math.random(1, 0)"],
-							"lerp_mode": "catmullrom"
+							"post": ["-175.3484481307+math.random(1, 0)", "-41.6246+math.random(1, 0)", "44.898+math.random(1, 0)"]
 						},
 						"2.0": {
-							"post": ["-175.3484481307+math.random(2, 0)", "-41.6246+math.random(2, 0)", "44.898+math.random(2, 0)"],
-							"lerp_mode": "catmullrom"
+							"post": ["-175.3484481307+math.random(2, 0)", "-41.6246+math.random(2, 0)", "44.898+math.random(2, 0)"]
 						}
 					}
 				},
@@ -6804,28 +6798,22 @@
 				"RightArm": {
 					"rotation": {
 						"0.0": {
-							"post": [0, 0, 0],
-							"lerp_mode": "catmullrom"
+							"post": [0, 0, 0]
 						},
 						"0.25": {
-							"post": [-27.3532, 17.3189, 18.6415],
-							"lerp_mode": "catmullrom"
+							"post": [-27.3532, 17.3189, 18.6415]
 						},
 						"0.375": {
-							"post": [-48.4126, 28.5031, -3.2275],
-							"lerp_mode": "catmullrom"
+							"post": [-48.4126, 28.5031, -3.2275]
 						},
 						"0.5": {
-							"post": [-140.3351, 37.9294, -29.4273],
-							"lerp_mode": "catmullrom"
+							"post": [-140.3351, 37.9294, -29.4273]
 						},
 						"0.75": {
-							"post": ["-175.3484481307+math.random(1, 0)", "41.6245595587+math.random(1, 0)", "-44.8980450386+math.random(1, 0)"],
-							"lerp_mode": "catmullrom"
+							"post": ["-175.3484481307+math.random(1, 0)", "41.6245595587+math.random(1, 0)", "-44.8980450386+math.random(1, 0)"]
 						},
 						"2.0": {
-							"post": ["-175.3484481307+math.random(2, 0)", "41.6245595587+math.random(2, 0)", "-44.8980450386+math.random(2, 0)"],
-							"lerp_mode": "catmullrom"
+							"post": ["-175.3484481307+math.random(2, 0)", "41.6245595587+math.random(2, 0)", "-44.8980450386+math.random(2, 0)"]
 						}
 					}
 				},
