@@ -10791,11 +10791,11 @@
 				{
 					"name": "MountingBone",
 					"parent": "UpperBody",
-					"pivot": [0, 21.8, 9.2],
+					"pivot": [0.1, 21.5, 10.5],
 					"cubes": [
 						{
-							"origin": [-0.6, 21.2, 8.6],
-							"size": [1.2, 1.2, 1.2],
+							"origin": [-0.4, 21, 10],
+							"size": [1, 1, 1],
 							"uv": {
 								"north": {"uv": [0, 0], "uv_size": [0, 0]},
 								"east": {"uv": [0, 0], "uv_size": [0, 0]},
@@ -10810,12 +10810,12 @@
 				{
 					"name": "BackpackBone",
 					"parent": "UpperBody",
-					"pivot": [0, 18.5, 9.8],
+					"pivot": [-0.1, 19.5, 8.1],
 					"rotation": [0, 180, 0],
 					"cubes": [
 						{
-							"origin": [-0.6, 17.9, 9.2],
-							"size": [1.2, 1.2, 1.2],
+							"origin": [-0.6, 19, 8.5],
+							"size": [1, 1, 1],
 							"uv": {
 								"north": {"uv": [0, 0], "uv_size": [0, 0]},
 								"east": {"uv": [0, 0], "uv_size": [0, 0]},
