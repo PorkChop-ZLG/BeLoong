@@ -1,62 +1,283 @@
 # 【化龙】龙之生存与 YSM 模型动画映射
 
-本文记录莉贝尔在 BeLoong 中的实际移植。运行规则见[《【龙之生存】自定义模型总结》](./【龙之生存】自定义模型总结.md)。
+## 零、结论速览
 
-## 当前资产
+本文用于把 YSM 动作移植到 BeLoong 的 Dragon Survival 2.0.78。先完成 28 个必选键，再按能力和表情需求补可选键。原模和新模同名的骨骼仍可能有不同枢轴、父骨或默认角度。
 
-- 苔原版和图书馆员版使用独立几何，共用动画和表情集。动画文件共有 50 条，含 28 个常规动作键、2 个按存在性启用的键、9 条施法及吐息、2 条常驻动画、9 条表情。 [苔原几何](../kubejs/assets/dragonsurvival/geo/liebel_tundra.geo.json) · [图书馆员几何](../kubejs/assets/dragonsurvival/geo/liebel_librarian.geo.json) · [动画文件](../kubejs/assets/dragonsurvival/animations/liebel.animation.json) · [表情集](../kubejs/data/dragonsurvival/dragonsurvival/dragon_emote_set/liebel_emotes.json)
-- 原模在 `D:\Minecraft\Models\YSM\莉贝尔原模`，主要参考 `main.animation.json`、`extra.animation.json` 和 `arm.animation.json`。施法参考 `D:\Minecraft\Models\YSM\default\animations\iss.animation.json`。
-- 编辑源文件是 `D:\Minecraft\Models\YSM\liebel_tundra.bbmodel` 和 `liebel_librarian.bbmodel`。改共用动画后同步两份工程，保留各自的内嵌预览贴图。整合包读取仓库里的导出文件。
+莉贝尔的苔原版和图书馆员版共用一份动画和一套表情。 [动画](../kubejs/assets/dragonsurvival/animations/liebel.animation.json) · [表情集](../kubejs/data/dragonsurvival/dragonsurvival/dragon_emote_set/liebel_emotes.json)
 
-## 常规动作来源
+## 一、判定方法
 
-同一行中的 DS 键可以共用素材作为起点。动作名称和原始轨道相近时，仍要在目标模型上检查结果。
+1. 看动作在两边何时触发。YSM 先查 `ysm.json` 和实际动画文件，DS 用下表确定目标键。
+2. 在新旧模型中对照起手、中间帧和末帧。检查头、手、脚、尾和道具的位置，核对骨骼的父子关系与枢轴。
+3. 把缺少专用素材的动作记为近似。两边动作名字相同也要看实际姿势，例如 DS 的 `sneak` 是静止潜行，而 YSM 的 `sneak` 是移动潜行。
 
-| DS 动画键 | YSM 来源与取舍 |
-| --- | --- |
-| `idle` / `walk` / `run` | YSM `main` 中有同名状态。当前 `idle` 保留原来的 3 秒基础待机，长段悬浮翻书已拆到 `liebel_relax`。`run` 有躯干和四肢轨道。 |
-| `sneak` / `sneak_walk` / `dig_sneak` | 分别用 `sneaking`（静止）、`sneak`（移动）、`sneaking`（挖掘近似）。 |
-| `dig` / `bite` | `swing_hand`。两项来自同一套挥臂素材，咬击目前仍以挥臂近似。 |
-| `jump` / `fall_loop` / `fly_land_end` | `jump`。起跳和落地收尾单次播放，下落循环。 |
-| `climbing_up` / `climbing_down` | `ladder_up` / `ladder_down`。 |
-| `swim` / `swim_fast` | `swim_stand` / `swim`。 |
-| `fly` / `fly_dive` / `fly_dive_alt` / `fly_land` / `fly_idle` | `fly`。飞行、俯冲和降落仍有共用素材，`fly_idle` 为可选键。 |
-| `fly_soaring` / `fly_spin` | `elytra_fly` / `riptide`。滑翔的整体俯仰和滚转由 DS 渲染器处理。当前滑翔动画已移除重复的俯仰和滚转，保留少量转向。 |
-| `sit` / `sit_on_magic_source` / `sleep_left` | `sit` / `sit` / `sleep`。莉贝尔已有 `sleep_left`，常规睡眠走这个键。 |
-| `use_item_right` / `use_item_left` | `main` 的 `use_mainhand` / `use_offhand`。 |
-| `eat_item_right` / `eat_item_left` | `arm` 的 `use_mainhand:eat` / `use_offhand:eat`。 |
-| `create_skyhook_riding` | `ride`，以骑乘姿势近似 Create 天空钩，属于可选键。 |
+## 二、映射总表（DS → YSM，按必选和可选分类）
 
-## 表情与施法来源
+必选键覆盖原生常规动作。可选键用于能力、表情、常驻效果和特定兼容场景，也包含仍留在内置资产里的旧键。旧键的实际用途见备注。
 
-| DS 键 | 来源或当前行为 |
-| --- | --- |
-| `liebel_reading` | `extra0`。保留 0.5 秒原版起手，之后保持末帧，详见下节。 |
-| `liebel_hello` / `liebel_clap` / `liebel_yes` / `liebel_no` | `extra1` / `extra2` / `extra3` / `extra4`。 |
-| `liebel_cheer` / `liebel_dance` / `liebel_laugh` | `extra5` / `extra6` / `extra7`。 |
-| `liebel_relax` | 原 `idle` 后半段，保留升起、悬浮起伏和翻页，单次播放 56 秒。 |
-| `spell_charge` / `cast_magic_alt` / `magic_alt` | `iss:charge_black_hole` / `iss:cross_arms` / `iss:long_cast`。 |
-| `cast_self_buff` / `self_buff` | `iss:charge_raised_hand` / `iss:instant_self`。 |
-| `cast_mass_buff` / `mass_buff` | `iss:cast_t_pose`。 |
-| `fly_animation_magic` | `iss:continuous_overhead`。 |
-| `breath` | 以 `iss:charge_spit_finish` 的喷吐姿态制作 1 秒无缝循环。DS 持续播放 `BREATH` 层时会循环，避免把蓄力与收尾拼进同一个循环。 |
+### 2.1 必选动画（28 个）
 
-## 常驻层与 Molang
+| DS 键 | YSM 候选 | 用途与备注 |
+| --- | --- | --- |
+| `idle` | `idle` | 站立待机 |
+| `walk` | `walk` | 行走 |
+| `run` | `run` | 疾跑 |
+| `jump` | `jump` | 起跳，单次播放 |
+| `sneak` | `sneaking` | 原地潜行 |
+| `sneak_walk` | `sneak` | 潜行移动 |
+| `dig_sneak` | `sneaking` | 潜行挖掘，需要 sneaking 和 swing_hand 合成 |
+| `dig` | `swing_hand` | 挖掘，可用挥臂近似 |
+| `fall_loop` | `jump` | 下落循环，从离地姿势制作 |
+| `climbing_up` | `ladder_up` | 向上攀爬 |
+| `climbing_down` | `ladder_down` | 向下攀爬 |
+| `swim` | `swim_stand` | 水中慢速或停留 |
+| `swim_fast` | `swim` | 快速游动 |
+| `fly` | `fly` | 普通飞行 |
+| `fly_soaring` | `elytra_fly` | 滑翔，避免再次加入渲染器的整体倾斜 |
+| `fly_dive` | `fly` | 俯冲，按目标模型调整 |
+| `fly_dive_alt` | `fly` | 另一种俯冲 |
+| `fly_spin` | `riptide` | 旋转飞行 |
+| `fly_land` | `fly` | 下降接近地面 |
+| `fly_land_end` | `jump` | 落地收尾，单次播放 |
+| `sit` | `sit` | 乘坐姿势 |
+| `sit_on_magic_source` | `sit` | 魔力源上的坐姿 |
+| `sleep_left` | `sleep` | 常规睡眠 |
+| `bite` | `swing_hand` | 咬击，缺咬合素材时可暂用挥臂 |
+| `eat_item_right` | `arm/use_mainhand:eat` | 右手进食 |
+| `eat_item_left` | `arm/use_offhand:eat` | 左手进食 |
+| `use_item_right` | `use_mainhand` | 右手使用物品 |
+| `use_item_left` | `use_offhand` | 左手使用物品 |
 
-| 常驻动画 | 当前用途 |
-| --- | --- |
-| `continuous_0` | `MolangHandlerHead` 负责限幅转头，两侧 `EyelidBase` 负责眼球跟随，两侧 `Eyelid2` 每 4.5 秒眨眼一次，闭眼窗口约 0.25 秒，按实体 ID 错峰。 |
-| `continuous_1` | 头发按头部俯仰、速度和转身随动，侧发小幅摆动。尾根 `Mtail` 和两根尾部处理骨分段响应升降与转身。 |
+### 2.2 可选动画
 
-两份几何各有 7 根 `MolangHandler*` 空父骨。它们与原动作骨分开写关键帧，姿势通过父子层级传递。翼呼吸和主动摇尾写进适用动作，阅读保留原有翼、尾姿势，避免被常驻轨道抢写。普通待机与多数动作隐藏书本，阅读显式写 `book.scale = 1`。
+下表包括 DS 内置五份动画文件的其余键，以及原生可用的常驻槽。数据包和附属模组可以引用额外的自定义键，按能力或表情配置补齐。
 
-- 头部转向以当前资产为准。头的 X 轴用 `math.clamp(query.head_pitch, -45, 45)`，Y 轴用 `-math.clamp(query.head_yaw, -75, 75)`。眼球位置使用经限幅的 `query.head_yaw / 180` 和 `-query.head_pitch / 720`。
-- GeckoLib 速度查询返回格/tick。原式按格/秒设计时先换算，例如速度幅度为 0.5 倍的表达式迁移为 `math.clamp(10 * query.ground_speed, 0, 35)`。垂直速度为零时直接返回零，避免速度除以自身绝对值。
-- 原 YSM 的 `ysm.second_order`、私有 `ysm.*` 查询及依赖 `timeline` 写入的中间变量需要替换。尾巴和头发改用 DS 的 `query.tail_motion_up`、`query.body_yaw_change` 和头部查询。原跑步和跳落的持物条件采用空手摆臂分支。
+#### 2.2.1 按存在性启用的动画
 
-## 阅读移植实例
+| DS 键 | YSM 候选 | 备注 |
+| --- | --- | --- |
+| `fly_idle` | `fly` | 接近悬停时播放，缺失时继续用 fly |
+| `create_skyhook_riding` | `ride` | 机械动力 天空钩 的可选骑乘动作，需要把 ride 倒过来 |
+| `continuous_0` | `并行动画` | 有这个键时由第 1 个常驻槽读取 |
+| `continuous_1` | `并行动画` | 有这个键时由第 2 个常驻槽读取 |
+| `continuous_2` | `并行动画` | 有这个键时由第 3 个常驻槽读取 |
+| `continuous_3` | `并行动画` | 有这个键时由第 4 个常驻槽读取 |
+| `empty` | — | 空白动作，默认表情集仍用来配合锁头等效果。 |
+| `sit_dentist` | — | 造型编辑器仍可选用。 |
 
-1. 从 `extra0` 保留原有的 0–0.5 秒关键帧，去掉原模用于延长姿势的 10000 秒时长。动画用 `"loop": "hold_on_last_frame"`，表情集用 `"loops": false` 和 `"duration": 2147483647`。前者控制动画末帧，后者让 DS 单次进入并在原生计时上限内保持到手动取消，详见[表情播放规则](./【龙之生存】自定义模型总结.md#表情播放与末帧保持)。
-2. 书仍在 `Root → … → RightHand → book` 链上，但新旧模型的关节枢轴、比例和书页默认角度有变化。复制原局部值后，Blockbench MCP 测到末帧整本书低于地面，书底约为 `y = -2.75`。
-3. 在两套模型的 0.5 秒末帧抬高 `Root.position` 的 Y 值，再按已变换的右手坐标系换算 `book.position`，让书在双手之间并贴近地面。当前导出末帧分别为 `[0, 6.4249, -2.4514]` 和 `[3.0677, 3.1982, 6.8006]`。两套模型在 Blockbench 中的书底均约为 `y = 0.60`，这组数据来自编辑器预览。
-4. 迁移同类道具时，在目标模型上检查起手、中间帧和末帧的世界位置与最低点。先处理根骨和姿势，再用父骨变换把道具所需的世界偏移换到局部坐标。通过 Blockbench 导出坐标，避免把编辑器数值直接抄进游戏 JSON。
+#### 2.2.2 常用的施法可选动画
+
+| DS 键 | YSM 候选 | 备注 |
+| --- | --- | --- |
+| `breath` | `iss:charge_spit_finish` | 以喷吐末段重新制作持续循环 |
+| `cast_magic_alt` | `iss:cross_arms` | 引导起手 |
+| `cast_mass_buff` | `iss:cast_t_pose` | 群体增益起手 |
+| `cast_self_buff` | `iss:charge_raised_hand` | 自身增益起手 |
+| `fly_animation_magic` | `iss:continuous_overhead` | 飞行施法姿势，DS 皮肤界面也会引用 |
+| `magic_alt` | `iss:long_cast` | 引导阶段 |
+| `mass_buff` | `iss:cast_t_pose` | 群体增益 |
+| `self_buff` | `iss:instant_self` | 自身增益 |
+| `spell_charge` | `iss:charge_black_hole` | 蓄力 |
+| `spell_shot` | — | 默认表情集的咬击混合动作使用。 |
+
+#### 2.2.3 表情及其他可选动画
+
+| DS 键 | YSM 候选 | 备注 |
+| --- | --- | --- |
+| `blend_angry` | 按姿势选取 | 可作为混合表情，按表情集引用。 |
+| `blend_blep` | 按姿势选取 | 可作为混合表情，按表情集引用。 |
+| `blend_close_eyes` | 按姿势选取 | 可作为混合表情，按表情集引用。 |
+| `blend_dig` | 按姿势选取 | 可作为混合表情，按表情集引用。 |
+| `blend_hand_paper` | 按姿势选取 | 可作为混合表情，按表情集引用。 |
+| `blend_hand_rock` | 按姿势选取 | 可作为混合表情，按表情集引用。 |
+| `blend_hand_scissors` | 按姿势选取 | 可作为混合表情，按表情集引用。 |
+| `blend_licking` | 按姿势选取 | 可作为混合表情，按表情集引用。 |
+| `blend_maw` | 按姿势选取 | 可作为混合表情，按表情集引用。 |
+| `blend_sad` | 按姿势选取 | 可作为混合表情，按表情集引用。 |
+| `blend_sniffing` | 按姿势选取 | 可作为混合表情，按表情集引用。 |
+| `blend_wing_hug` | 按姿势选取 | 可作为混合表情，按表情集引用。 |
+| `blend_yawning` | 按姿势选取 | 可作为混合表情，按表情集引用。 |
+| `flapping_wings_standing` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `flapping_wings_standing_biped` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `holding_passenger_standing_biped` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `holding_paws_sitting` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `hugging_sitting` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `hugging_sitting_winged` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `kissing_sitting` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `kissing_sitting_winged` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `resting_covering_with_wing_left` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `resting_covering_with_wing_right` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `resting_leaning_on_wall` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `resting_left` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `resting_on_back` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `resting_right` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `resting_sleepy_left` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `resting_sleepy_right` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `resting_straight` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `rocking_on_back` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `sad_lying` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `sad_sitting` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `shaking_standing` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `shy_lying` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `shy_sitting` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `sitting_curled_tail_left` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `sitting_curled_tail_right` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `sitting_spinning_item` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `sleep_right` | — | 默认表情集仍引用，常规睡眠读取 sleep_left。 |
+| `sleeping_on_back` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `sleeping_on_side_left` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `sleeping_on_side_right` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `sleeping_on_side_straight_left` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `sleeping_on_side_straight_right` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `sleeping_right` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `sleeping_straight` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `spinning_on_back` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `spinning_on_back_fast` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `statue_pose_0` | 按姿势选取 | 内置雕像姿势，常规状态机不调用。 |
+| `statue_pose_1` | 按姿势选取 | 内置雕像姿势，常规状态机不调用。 |
+| `statue_pose_10` | 按姿势选取 | 内置雕像姿势，常规状态机不调用。 |
+| `statue_pose_11` | 按姿势选取 | 内置雕像姿势，常规状态机不调用。 |
+| `statue_pose_12` | 按姿势选取 | 内置雕像姿势，常规状态机不调用。 |
+| `statue_pose_2` | 按姿势选取 | 内置雕像姿势，常规状态机不调用。 |
+| `statue_pose_3` | 按姿势选取 | 内置雕像姿势，常规状态机不调用。 |
+| `statue_pose_4` | 按姿势选取 | 内置雕像姿势，常规状态机不调用。 |
+| `statue_pose_5` | 按姿势选取 | 内置雕像姿势，常规状态机不调用。 |
+| `statue_pose_6` | 按姿势选取 | 内置雕像姿势，常规状态机不调用。 |
+| `statue_pose_7` | 按姿势选取 | 内置雕像姿势，常规状态机不调用。 |
+| `statue_pose_8` | 按姿势选取 | 内置雕像姿势，常规状态机不调用。 |
+| `statue_pose_9` | 按姿势选取 | 内置雕像姿势，常规状态机不调用。 |
+| `vibing_sitting` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+| `vibing_standing` | 按姿势选取 | 内置表情素材，按需从表情集引用。 |
+
+#### 2.2.4 已经废弃但是依旧保留的动画
+
+| DS 键 | YSM 候选 | 备注 |
+| --- | --- | --- |
+| `fly_alt` | — | 旧键，当前飞行状态不读取。 |
+| `land` | — | 旧键，当前落地改用 fly_land、fly_land_end。 |
+| `head_turn` | — | 旧键，当前控制器未单独读取。 |
+| `sleep` | — | 旧键，当前常规睡眠读取 sleep_left。 |
+| `tail_turn` | — | 内置文件保留，当前控制器未单独读取。 |
+
+### 2.3 模型专有动画
+
+#### 莉贝尔
+
+| DS 键 | YSM 来源 | 备注 |
+| --- | --- | --- |
+| `liebel_reading` | `extra0` | 0.5 秒起手后保持末帧 |
+| `liebel_hello` | `extra1` | 招呼 |
+| `liebel_clap` | `extra2` | 鼓掌 |
+| `liebel_yes` | `extra3` | 点头 |
+| `liebel_no` | `extra4` | 摇头 |
+| `liebel_cheer` | `extra5` | 欢呼 |
+| `liebel_dance` | `extra6` | 跳舞 |
+| `liebel_laugh` | `extra7` | 大笑 |
+| `liebel_relax` | `原 idle 后半段` | 悬浮、起伏和翻书，单次播放 56 秒 |
+
+莉贝尔共 50 条动画，其中 9 条是表中的专有表情。它的 `continuous_0` 用于头眼跟随和眨眼，`continuous_1` 用于头发和尾巴随动。两个名字都是 DS 的通用槽。
+
+## 三、施法映射设计（`iss` 系列）
+
+下列来源是可复用的候选。先看能力配置的目标键和阶段，再挑接近的原动作。
+
+### 3.1 为什么是 `iss`
+
+YSM 的铁魔法适配用 `iss:动作名` 选择素材。模板在 `default/animations/iss.animation.json`，莉贝尔原模的施法素材是从该模板补入 DS 侧的。
+
+### 3.2 设计原则
+
+区分起手、持续和收尾。吐息持续阶段会反复播放，使用稳定喷吐姿势做循环。迁移通道时检查新模型能否做出原姿势。
+
+### 3.3 映射表
+
+| DS 键 | 模板来源 | 备注 |
+| --- | --- | --- |
+| `spell_charge` | `iss:charge_black_hole` | 蓄力 |
+| `cast_magic_alt` | `iss:cross_arms` | 引导起手 |
+| `magic_alt` | `iss:long_cast` | 引导阶段 |
+| `cast_self_buff` | `iss:charge_raised_hand` | 自身增益起手 |
+| `self_buff` | `iss:instant_self` | 自身增益 |
+| `cast_mass_buff` | `iss:cast_t_pose` | 群体增益起手 |
+| `mass_buff` | `iss:cast_t_pose` | 群体增益 |
+| `breath` | `iss:charge_spit_finish` | 以喷吐末段重新制作持续循环 |
+| `fly_animation_magic` | `iss:continuous_overhead` | 飞行施法姿势，DS 皮肤界面也会引用 |
+
+### 3.4 落地步骤
+
+挑选模板动作，改为能力配置需要的 DS 键，逐骨检查手臂、嘴部和道具。进入游戏后核对起手与持续阶段的衔接。
+
+## 四、缺口与建议
+
+先修补实际会触发且缺失的键，再处理已有素材的姿势和循环。
+
+### 4.1 DS 侧文件缺口
+
+莉贝尔已具备 28 个必选键。青龙现有文件缺少 `sit_on_magic_source`、`eat_item_right`、`eat_item_left`、`use_item_right`、`use_item_left`。其 `sleep`、`idle_fly` 和 `sneak_dig` 不能代替 DS 查找的标准键。 [青龙动画](../kubejs/assets/dragonsurvival/animations/custom_qinglong_animation.json)
+
+### 4.2 YSM 侧缺口
+
+YSM 模型可以只包含部分动作。如果找不到 DS 所需姿势，按用途选近似动作，记录共用情况，再补专用素材。
+
+### 4.3 建议移植顺序
+
+1. 查阅原模的 `ysm.json`，列出实际使用的主体、手部、表情和并行动画文件。
+2. 对照 §2.1 逐项核对目标 DS 键。青龙从 `aether_body_human.json` 查到当前模型和动画，再按青龙原模实际素材补缺。坐姿可先试用原模的坐姿素材，进食可查手部动画。保留青龙自身的挂点、骨骼比例和贴图。
+3. 按能力和表情集补可选动作。检查双手、头颈、接地姿势和道具，再导出并回到游戏中确认。 [青龙体型](../kubejs/data/dragonsurvival/dragonsurvival/dragon_body/aether_body_human.json) · [青龙几何](../kubejs/assets/dragonsurvival/geo/qinglong.geo.json)
+
+### 4.4 莉贝尔阅读修复
+
+阅读的前 0.5 秒来自 `extra0`，末帧保持由动画和表情集配合。原局部位移照搬后，Blockbench 预览的书底约为 `y = -2.75`。先抬高末帧根骨，再把书本所需的世界偏移换算到右手的局部坐标。两份新模预览中的书底约为 `y = 0.60`。其他模型应重新测量自己的位置。
+
+## 五、落地要点（YSM 侧怎么触发这些动画）
+
+自动状态、按键表情和其他模组触发的动画需要分别查找。
+
+### 5.1 YSM 自动状态
+
+从原模的行走、潜行、游泳、攀爬、飞行和睡觉状态找候选。不同模型可有不同素材，优先核对该模型自己的配置和实际姿势。
+
+### 5.2 触发通道
+
+手部文件常包含物品和进食动作，`extra_animation` 对应手动表情，`parallel_controllers.json` 可驱动头发、尾巴或眨眼。迁移并行动画时，把持续随动放进 DS 原生 `continuous` 槽，并用独立父骨承载随动。
+
+### 5.3 循环与时长的坑
+
+以 DS 的实际调用为准。需要起手一次后保持时，在动画文件写 `hold_on_last_frame`，表情集写 `loops: false`，另给表情较长的 `duration`。莉贝尔当前用整数上限 `2147483647` tick，约 3.4 年连续游戏时间，可提前手动取消。
+
+## 附录 A：莉贝尔 YSM 原模动画全表（47）
+
+`main.animation.json`（39）：`GUI`、`attacked`、`boat`、`climb`、`climbing`、`death`、`elytra_fly`、`fly`、`idle`、`jump`、`ladder_down`、`ladder_stillness`、`ladder_up`、`parallel0`~`parallel6`、`pre_parallel0`~`pre_parallel4`、`ride`、`ride_pig`、`riptide`、`run`、`sit`、`sleep`、`sneak`、`sneaking`、`swim`、`swim_stand`、`swing_hand`、`use_mainhand`、`use_offhand`、`walk`、`变身`。
+
+`extra.animation.json`（8）：`extra0`~`extra7`。
+
+另有 `arm.animation.json`（62，手部层：`use_mainhand:eat`、`swing:sword` 等）、`tac.animation.json`（43，TACZ 枪械）、`swem.animation.json`（11，SWEM 马术）、`carryon.animation.json`（4）。
+
+## 附录 B：default 的 19 个 `iss` 动画用途
+
+| ID | 时长 | 循环 | 设计用途 |
+|---|---|---|---|
+| `iss:cast_t_pose` | 0.25 | 否 | 双臂展开（群体施法起手） |
+| `iss:charge_arrow` | 1.5 | 否 | 拉弓蓄力 |
+| `iss:charge_black_hole` | 5.0 | **是** | 双手凝聚（蓄力循环） |
+| `iss:charge_raised_hand` | 1.5 | 否 | 单手上举蓄力 |
+| `iss:charge_spit` | 0.71 | 否 | 口部蓄力（吐息前摇） |
+| `iss:charge_spit_finish` | 0.25 | 否 | 吐息收尾 |
+| `iss:charge_wavy` | 0.67 | 否 | 波动蓄力 |
+| `iss:charged_throw` | 2.0 | 否 | 蓄力投掷 |
+| `iss:continuous_overhead` | 0.88 | 否 | 单手过头持续施法 |
+| `iss:continuous_thrust` | 0.44 | 否 | 单手前推持续施法 |
+| `iss:cross_arms` | 1.0 | **是** | 双手交叉（引导起手） |
+| `iss:horizontal_slash_one_handed` | 0.96 | 否 | 单手横斩 |
+| `iss:instant_projectile` | 0.5 | 否 | 瞬间弹道施法 |
+| `iss:instant_self` | 0.375 | 否 | 瞬间自身施法 |
+| `iss:instant_slash` | 0.5 | 否 | 瞬间斩击 |
+| `iss:long_cast` | 5.0 | 否 | 长施法（引导循环本体） |
+| `iss:long_cast_finish` | 0.375 | 否 | 长施法收尾 |
+| `iss:stomp` | 1.04 | 否 | 踏地爆发 |
+| `iss:touch_ground` | 0.71 | 否 | 触地施法 |
+
+## 附录 C：验证方法与源码索引
+
+查看 DS 的 `DragonAnimations`、`DragonEntity`，以及 YSM 的 `AnimationRegister` 和原模配置。用 Blockbench 查看两套模型在关键帧的实际位置，保存动画 JSON 并同步各自的 `.bbmodel`，保留工程内嵌贴图。
