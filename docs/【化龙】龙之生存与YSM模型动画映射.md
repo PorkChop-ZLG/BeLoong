@@ -2,9 +2,9 @@
 
 ## 零、结论速览
 
-本文用于把 YSM 动作移植到 BeLoong 的 Dragon Survival 2.0.78。先完成 34 个必选键，再按能力和表情需求补可选键。原模和新模同名的骨骼仍可能有不同枢轴、父骨或默认角度。总表新增「循环」列，以 DS 代码为准判定，共 24 处 YSM 素材需要调整，见 §4.5。
+本文用于把 YSM 动作移植到 BeLoong 的 Dragon Survival 2.0.78。龙娘先完成 34 个必选键和 8 个项目要求的通用施法键，再按能力和表情需求补其他动作。原模和新模同名的骨骼仍可能有不同枢轴、父骨或默认角度。总表新增「循环」列，以 DS 代码为准判定，共 24 处 YSM 素材需要调整，见 §4.5。
 
-莉贝尔的苔原版和图书馆员版共用一份动画和一套表情。 [动画](../kubejs/assets/dragonsurvival/animations/liebel.animation.json) · [表情集](../kubejs/data/dragonsurvival/dragonsurvival/dragon_emote_set/liebel_emotes.json)
+莉贝尔·苔原战裙和莉贝尔·图书管理员共用一份动画和一套表情。 [动画](../kubejs/assets/dragonsurvival/animations/liebel.animation.json) · [表情集](../kubejs/data/dragonsurvival/dragonsurvival/dragon_emote_set/liebel_emotes.json)
 
 ## 一、判定方法
 
@@ -50,7 +50,7 @@
 | `use_item_right` | `use_mainhand` | 是（需要调整） | 右手使用物品 |
 | `use_item_left` | `use_offhand` | 是（需要调整） | 左手使用物品 |
 | `fly_animation_magic` | `fly` | 是（无需调整） | 皮肤预览，悬停扇翼、轻微起伏 |
-| `sit_dentist` | `idle` | 是 | 造型编辑器默认坐姿，使用待机动画方便玩家预览 |
+| `sit_dentist` | `idle` | 是 | 造型编辑器默认预览，沿用自然站立待机 |
 | `spinning_on_back` | `sleep` | 是（需要调整） | 改为仰卧，绕身体中心竖轴旋转，4.16 秒转三圈 |
 | `vibing_sitting` | `sit` | 是（需要调整） | 固定坐姿，随节拍点头左右摆动，3.2 秒一轮 |
 | `shy_sitting` | `sit` | 是（需要调整） | 坐姿含胸低头，双手遮脸，4.2 秒一轮 |
@@ -194,11 +194,11 @@
 | `liebel_laugh` | `extra7` | 大笑 |
 | `liebel_relax` | `原 idle 后半段` | 悬浮、起伏和翻书，单次播放 56 秒 |
 
-莉贝尔共 50 条动画，其中 9 条是表中的专有表情。它的 `continuous_0` 用于头眼跟随和眨眼，`continuous_1` 用于头发和尾巴随动。两个名字都是 DS 的通用槽。
+莉贝尔共 55 条动画，正式轮盘只收录表中的 9 个专有表情。它的 `continuous_0` 用于头眼跟随和眨眼，`continuous_1` 用于头发和尾巴随动。两个名字都是 DS 的通用槽。
 
 #### 青龙（以太龙娘）
 
-青龙以 YSM「青龙正式版」为动作来源，共 49 条动画，其中包括下表的 8 条模型专有动作。两条 DS 常驻动画分别负责头眼与光环、头发与尾巴和裙摆。几何保留单套服装、Z=+8 基准和原 UV 布局。 [青龙几何](../kubejs/assets/dragonsurvival/geo/qinglong.geo.json) · [青龙动画](../kubejs/assets/dragonsurvival/animations/qinglong.animation.json) · [青龙表情集](../kubejs/data/dragonsurvival/dragonsurvival/dragon_emote_set/qinglong_emotes.json)
+青龙以 YSM「青龙正式版」为动作来源，共 54 条动画，正式轮盘只收录下表的 8 个专有动作。两条 DS 常驻动画分别负责头眼与光环、头发与尾巴和裙摆。几何保留单套服装、Z=+8 基准和原 UV 布局。 [青龙几何](../kubejs/assets/dragonsurvival/geo/qinglong.geo.json) · [青龙动画](../kubejs/assets/dragonsurvival/animations/qinglong.animation.json) · [青龙表情集](../kubejs/data/dragonsurvival/dragonsurvival/dragon_emote_set/qinglong_emotes.json)
 
 | 青龙专有键 | YSM 来源 | 备注 |
 | --- | --- | --- |
@@ -223,13 +223,15 @@ OpenYSM 的 `SpellbookBinding.determinePlayState` 从铁魔法当前动画的 `e
 
 区分起手、持续和收尾。吐息持续阶段会反复播放，使用稳定喷吐姿势做循环。迁移通道时检查新模型能否做出原姿势。
 
-## 四、缺口与建议
+## 四、现有覆盖与移植建议
 
-先修补实际会触发且缺失的键，再处理已有素材的姿势和循环。
+### 4.1 DS 侧覆盖情况
 
-### 4.1 DS 侧文件缺口
+青龙和莉贝尔均已通过玩家验收。两人各有 §2.1 的 34 个必选键和 §2.2.3 的 8 个通用施法键。通用施法在 DS 中可选，在本项目的龙娘交付清单中要求做齐。
 
-莉贝尔和青龙均已覆盖 29 个必选键，尚缺 §2.1 末尾的 5 个展示键。 [青龙动画](../kubejs/assets/dragonsurvival/animations/qinglong.animation.json)
+造型编辑器和祭坛使用的 5 个展示键均已补齐。`fly_animation_magic` 用于皮肤预览，播放 2.52 秒悬停循环。上述动作保留在动画文件中，正式轮盘仅开放角色专属表情。具体清单见[适配设计第五节](./【化龙】龙娘模型替换与适配设计.md#五正式表情轮盘)。
+
+下表记录青龙原模缺少的平台坐姿、进食和物品使用动作所采用的素材。
 
 | 补齐的 DS 键 | 青龙 YSM 来源 |
 | --- | --- |
@@ -239,7 +241,7 @@ OpenYSM 的 `SpellbookBinding.determinePlayState` 从铁魔法当前动画的 `e
 | `use_item_right` | 主动画 `use_mainhand` |
 | `use_item_left` | 主动画 `use_offhand` |
 
-青龙体型现在引用 `dragonsurvival:qinglong.animation`，旧动画文件已移除。顺风能力 `fair_wind` 改为引用 `fly_idle`。 [青龙体型](../kubejs/data/dragonsurvival/dragonsurvival/dragon_body/aether_body_human.json) · [顺风能力](../kubejs/data/dragonsurvival/dragonsurvival/dragon_ability/fair_wind.json)
+青龙体型现在引用 `dragonsurvival:qinglong.animation`，旧动画文件已移除。扶摇直上 `fair_wind` 改为引用 `fly_idle`。 [青龙体型](../kubejs/data/dragonsurvival/dragonsurvival/dragon_body/aether_body_human.json) · [扶摇直上](../kubejs/data/dragonsurvival/dragonsurvival/dragon_ability/fair_wind.json)
 
 ### 4.2 YSM 侧缺口
 
@@ -248,8 +250,8 @@ YSM 模型可以只包含部分动作。如果找不到 DS 所需姿势，按用
 ### 4.3 建议移植顺序
 
 1. 查阅原模的 `ysm.json`，列出实际使用的主体、手部、表情和并行动画文件。
-2. 从体型配置找到目标模型和动画，对照 §2.1 逐项核对 DS 键。青龙补齐五个键的素材选择见 §4.1。原模与正式版同时存在时，先核对版本、表情名称和实际动作，再迁移对应素材。保留目标模型的骨骼比例和贴图，并核对 DS 功能挂点。
-3. 按能力和表情集补可选动作。检查双手、头颈、接地姿势和道具，再导出并回到游戏中确认。 [青龙体型](../kubejs/data/dragonsurvival/dragonsurvival/dragon_body/aether_body_human.json) · [青龙几何](../kubejs/assets/dragonsurvival/geo/qinglong.geo.json)
+2. 从体型配置找到目标模型和动画，对照 §2.1 逐项核对 DS 键。青龙平台坐姿与双手交互的素材选择见 §4.1。原模与正式版同时存在时，先核对版本、表情名称和实际动作，再迁移对应素材。保留目标模型的骨骼比例和贴图，并核对 DS 功能挂点。
+3. 为龙娘做齐 §2.2.3 的 8 个施法动作，再按能力和表情集补其他可选动作。检查双手、头颈、接地姿势和道具，再导出并回到游戏中确认。 [青龙体型](../kubejs/data/dragonsurvival/dragonsurvival/dragon_body/aether_body_human.json) · [青龙几何](../kubejs/assets/dragonsurvival/geo/qinglong.geo.json)
 
 ### 4.4 莉贝尔阅读修复
 
@@ -273,7 +275,7 @@ DS 自带的动画文件本身就和代码不一致，不能拿文件反推：`d
 
 模型之间还有两处差异：青龙的 `sit` 是单次、莉贝尔是循环，所以 `sit` 与 `sit_on_magic_source` 在青龙侧必须调整；`use_mainhand:eat`、`use_offhand:eat` 在青龙是循环、莉贝尔是单次，进食键在莉贝尔侧需要调整。青龙没有 `ladder_up`、`ladder_down`，攀爬两键要另找素材，这与循环无关。
 
-§2.3 的模型专有表情（`liebel_*`、`qinglong_*`）按动画文件自身的 `loop` 决定：`true` 用 `loops:true`、`duration:-1`；单次用 `loops:false`、`duration:-1`；`hold_on_last_frame` 用 `loops:false`、`duration: 2147483647` 以停在末帧。表情集与动画文件要同步，改一处就要改另一处。
+§2.3 的模型专有表情（`dance`、`liebel_*`、`qinglong_*`）按动画文件自身的 `loop` 决定：`true` 用 `loops:true`、`duration:-1`；单次用 `loops:false`、`duration:-1`；`hold_on_last_frame` 用 `loops:false`、`duration: 2147483647` 以停在末帧。表情集与动画文件要同步，改一处就要改另一处。
 
 ## 五、落地要点（YSM 侧怎么触发这些动画）
 
