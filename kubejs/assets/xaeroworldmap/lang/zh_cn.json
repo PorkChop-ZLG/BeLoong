@@ -287,5 +287,7 @@
   "gui.xaero_wm_display_tracked_players" : "显示已追踪玩家",
   "gui.xaero_wm_reset_config_profile_default" : "重置配置档案默认值",
   "gui.xaero_wm_reset_config_profile_default_message" : "确定要恢复配置档案中的默认值吗？",
-  "gui.xaero_wm_reset_config_profile_default_message2" : "此操作无法撤销！非档案选项不受影响。"
+  "gui.xaero_wm_reset_config_profile_default_message2" : "此操作无法撤销！非档案选项不受影响。",
+  "gui.xaero_wm_max_loaded_regions" : "最大已加载区域数",
+  "gui.xaero_wm_box_max_loaded_regions" : "保持加载的地图区域（512x512）的大致最大数量，包含在更低（更远）缩放级别渲染的“分支”区域。其他因素也会增加或减少实际生效的上限。数值越高性能越好，但会占用更多内存和显存，可能因此耗尽。"
 }

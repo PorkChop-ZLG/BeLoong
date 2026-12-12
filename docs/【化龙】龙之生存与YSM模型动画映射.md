@@ -2,7 +2,7 @@
 
 ## 零、结论速览
 
-本文用于把 YSM 动作移植到 BeLoong 的 Dragon Survival 2.0.78。先完成 28 个必选键，再按能力和表情需求补可选键。原模和新模同名的骨骼仍可能有不同枢轴、父骨或默认角度。总表新增「循环」列，以 DS 代码为准判定，共 16 处 YSM 素材需要调整，见 §4.5。
+本文用于把 YSM 动作移植到 BeLoong 的 Dragon Survival 2.0.78。先完成 34 个必选键，再按能力和表情需求补可选键。原模和新模同名的骨骼仍可能有不同枢轴、父骨或默认角度。总表新增「循环」列，以 DS 代码为准判定，共 24 处 YSM 素材需要调整，见 §4.5。
 
 莉贝尔的苔原版和图书馆员版共用一份动画和一套表情。 [动画](../kubejs/assets/dragonsurvival/animations/liebel.animation.json) · [表情集](../kubejs/data/dragonsurvival/dragonsurvival/dragon_emote_set/liebel_emotes.json)
 
@@ -15,9 +15,9 @@
 
 ## 二、映射总表（DS → YSM，按必选和可选分类）
 
-必选键覆盖原生常规动作。可选键用于能力、表情、常驻效果和特定兼容场景，也包含仍留在内置资产里的旧键。旧键的实际用途见备注。
+必选键覆盖常规动作和界面预览。可选键用于能力、表情、常驻效果和特定兼容场景，也包含仍留在内置资产里的旧键。旧键的实际用途见备注。
 
-### 2.1 必选动画（28 个）
+### 2.1 必选动画（34 个）
 
 | DS 键 | YSM 候选 | 循环 | 用途与备注 |
 | --- | --- | --- | --- |
@@ -49,6 +49,12 @@
 | `eat_item_left` | `arm/use_offhand:eat` | 是（需要调整） | 左手进食 |
 | `use_item_right` | `use_mainhand` | 是（需要调整） | 右手使用物品 |
 | `use_item_left` | `use_offhand` | 是（需要调整） | 左手使用物品 |
+| `fly_animation_magic` | `fly` | 是（无需调整） | 皮肤预览，悬停扇翼、轻微起伏 |
+| `sit_dentist` | `idle` | 是 | 造型编辑器默认坐姿，使用待机动画方便玩家预览 |
+| `spinning_on_back` | `sleep` | 是（需要调整） | 改为仰卧，绕身体中心竖轴旋转，4.16 秒转三圈 |
+| `vibing_sitting` | `sit` | 是（需要调整） | 固定坐姿，随节拍点头左右摆动，3.2 秒一轮 |
+| `shy_sitting` | `sit` | 是（需要调整） | 坐姿含胸低头，双手遮脸，4.2 秒一轮 |
+| `rocking_on_back` | `sleep` | 是（需要调整） | 改为仰卧，屈膝前后摇摆，3.04 秒一轮 |
 
 ### 2.2 可选动画
 
@@ -70,22 +76,27 @@
 | DS 键 | YSM 候选 | 循环 | 备注 |
 | --- | --- | --- | --- |
 | `empty` | — | — | 空白动作，默认表情集仍用来配合锁头等效果。 |
-| `sit_dentist` | — | — | 造型编辑器仍可选用。 |
 | `spell_shot` | — | — | 默认表情集的咬击混合动作使用。 |
-| `fly_animation_magic` | `iss:continuous_overhead` | 是（需要调整） | 飞行施法姿势，DS 皮肤界面也会引用 |
 
 #### 2.2.3 常用的施法动画
 
 | DS 键 | YSM 候选 | 循环 | 备注 |
 | --- | --- | --- | --- |
-| `breath` | `iss:charge_spit_finish` | 是（需要调整） | 以喷吐末段重新制作持续循环 |
-| `cast_magic_alt` | `iss:cross_arms` | 是（无需调整） | 引导起手 |
-| `cast_mass_buff` | `iss:cast_t_pose` | 是（需要调整） | 群体增益起手；该键会被循环播放，需要重制为 8.5 秒循环（起手→维持→收势，首尾同帧） |
-| `cast_self_buff` | `iss:charge_raised_hand` | 是（需要调整） | 自身增益起手 |
-| `magic_alt` | `iss:long_cast` | 否（无需调整） | 引导阶段 |
-| `mass_buff` | `iss:cast_t_pose` | 否（无需调整） | 群体增益 |
-| `self_buff` | `iss:instant_self` | 否（无需调整） | 自身增益 |
-| `spell_charge` | `iss:charge_black_hole` | 是（无需调整） | 蓄力 |
+| `spell_charge` | `iss:charge_spit` | 是（需要调整） | 收臂蓄力，头部轻颤 |
+| `breath` | `iss:charge_spit_finish` | 是（需要调整） | 前倾持续吐息 |
+| `cast_magic_alt` | `fly` + `iss:long_cast_finish` | 是（需要调整） | 悬停引导，双手蓄势 |
+| `magic_alt` | `iss:long_cast_finish` + `fly` | 否（需要调整） | 双手前推，收翼回正 |
+| `cast_mass_buff` | `iss:long_cast` + `fly` | 是（需要调整） | 双臂高举，展翼维持 |
+| `mass_buff` | `iss:long_cast` + `iss:cast_t_pose` | 否（需要调整） | 双臂向外展开后落下 |
+| `cast_self_buff` | `iss:instant_self` + `idle` | 是（需要调整） | 单手靠胸，随呼吸起伏 |
+| `self_buff` | `iss:instant_self` | 否（需要调整） | 手向内收，低头回正 |
+
+**合并备注**　按 `default/animations/iss.animation.json` 的秒数取帧，`fly`、`idle` 取自 `main.animation.json`。把选中的轨道合成一个 DS 键。同一骨骼只保留一条同类轨道，循环首尾对齐，结束动作从维持姿势接起。以下节奏参考 `dragon_center`，可按目标模型调整。
+
+- **蓄力与吐息**　取 `charge_spit` 末帧的屈肘姿势，头部略低，每 0.08 秒左右交替侧倾 1°，0.32 秒一轮。吐息取 `charge_spit_finish` 的 0.125 秒展臂姿势和 0.25 秒头部角度，保持口部朝前，2.08 秒内轻抬头再回落。有下颌骨时补两次小幅开合。两段均不写根骨和腿部。
+- **引导与释放**　取 `fly` 的悬停起伏和腿姿，双臂固定在 `long_cast_finish` 第 0 秒的屈肘姿势，配合 2.52 秒的低头、抬头循环。释放时把原 0～0.1667 秒的前推拉到 0.44 秒，0.84 秒收手，1.16 秒回正。翼骨按目标模型补扇动，结束时收翼。
+- **群体增益**　取 `long_cast` 0.75 秒的双臂高举姿势，去掉随机抖动，叠加 `fly` 的上身起伏和目标模型的展翼动作。维持时只做小幅起伏，避免每轮重新举手。释放时从高举姿势过渡到 `cast_t_pose` 0.125 秒的展臂姿势，跳过交叉臂起手。0.36 秒展平，0.60 秒微俯身，0.84 秒回正。
+- **自身增益**　保留 `idle` 的呼吸，取 `instant_self` 0.125 秒的右臂和前臂，将手调到胸前，左臂放松，4.2 秒一轮。结束时用 0.125～0.375 秒的收手段，先让手贴近胸口，0.28 秒低头，0.52 秒放手回正。
 
 #### 2.2.4 默认表情集实际引用的动画
 
@@ -116,19 +127,15 @@
 | `resting_on_back` | — | — | 内置表情素材，按需从表情集引用。 |
 | `resting_right` | — | — | 内置表情素材，按需从表情集引用。 |
 | `resting_straight` | — | — | 内置表情素材，按需从表情集引用。 |
-| `rocking_on_back` | — | — | 内置表情素材，按需从表情集引用。 |
 | `sad_sitting` | — | — | 内置表情素材，按需从表情集引用。 |
 | `shaking_standing` | — | — | 内置表情素材，按需从表情集引用。 |
 | `shy_lying` | — | — | 内置表情素材，按需从表情集引用。 |
-| `shy_sitting` | — | — | 内置表情素材，按需从表情集引用。 |
 | `sitting_curled_tail_left` | — | — | 内置表情素材，按需从表情集引用。 |
 | `sitting_curled_tail_right` | — | — | 内置表情素材，按需从表情集引用。 |
 | `sitting_spinning_item` | — | — | 内置表情素材，按需从表情集引用。 |
 | `sleep_right` | — | — | 默认表情集仍引用，常规睡眠读取 sleep_left。 |
 | `sleeping_on_side_left` | — | — | 内置表情素材，按需从表情集引用。 |
 | `sleeping_on_side_straight_left` | — | — | 内置表情素材，按需从表情集引用。 |
-| `spinning_on_back` | — | — | 内置表情素材，按需从表情集引用。 |
-| `vibing_sitting` | — | — | 内置表情素材，按需从表情集引用。 |
 | `vibing_standing` | — | — | 内置表情素材，按需从表情集引用。 |
 
 #### 2.2.5 动画文件里保留但无用的动画
@@ -210,7 +217,7 @@
 
 ### 3.1 为什么是 `iss`
 
-YSM 的铁魔法适配用 `iss:动作名` 选择素材。模板在 `default/animations/iss.animation.json`，莉贝尔原模的施法素材是从该模板补入 DS 侧的。
+OpenYSM 的 `SpellbookBinding.determinePlayState` 从铁魔法当前动画的 `extraData.name` 取名，拼接 `iss:` 后查找同名动作。§2.2.3 的组合是移植方案，需在导出前合并。模板在 `default/animations/iss.animation.json`，莉贝尔原模的施法素材是从该模板补入 DS 侧的。
 
 ### 3.2 设计原则
 
@@ -222,7 +229,7 @@ YSM 的铁魔法适配用 `iss:动作名` 选择素材。模板在 `default/anim
 
 ### 4.1 DS 侧文件缺口
 
-莉贝尔和青龙均已具备 §2.1 的 28 个必选键。青龙重建动画时补齐了原来缺少的 5 个键。 [青龙动画](../kubejs/assets/dragonsurvival/animations/qinglong.animation.json)
+莉贝尔和青龙均已覆盖 29 个必选键，尚缺 §2.1 末尾的 5 个展示键。 [青龙动画](../kubejs/assets/dragonsurvival/animations/qinglong.animation.json)
 
 | 补齐的 DS 键 | 青龙 YSM 来源 |
 | --- | --- |
@@ -250,18 +257,19 @@ YSM 模型可以只包含部分动作。如果找不到 DS 所需姿势，按用
 
 ### 4.5 循环一致性核对
 
-「循环」列的判断依据是 DS 的播放请求，而不是动画文件里的 `loop` 字段。常规状态由 `DragonAnimations` 决定：只有 `jump` 和 `fly_land_end` 用 `PLAY_ONCE`，其余（含 `fly_idle`、`create_skyhook_riding`）都是 `thenLoop`。能力动画由 `SimpleAbilityAnimation` 决定：`start_and_charging` 与 `looping` 走 `AnimationType.LOOPING`，`end` 走 `PLAY_ONCE`；`CompoundAbilityAnimation` 则是「起手单次 + 后续循环」。YSM 候选为「—」的行没有对应素材，循环列也填「—」。
+「循环」列的判断依据是 DS 的播放请求，而不是动画文件里的 `loop` 字段。常规状态由 `DragonAnimations` 决定：只有 `jump` 和 `fly_land_end` 用 `PLAY_ONCE`，其余（含 `fly_idle`、`create_skyhook_riding`）都是 `thenLoop`。能力动画由 `SimpleAbilityAnimation` 决定：`start_and_charging` 与 `looping` 走 `AnimationType.LOOPING`，`end` 走 `PLAY_ONCE`；`CompoundAbilityAnimation` 则是「起手单次 + 后续循环」。界面预览即使没有直接对应的 YSM 素材，也按 `thenLoop` 标明循环。
 
 DS 自带的动画文件本身就和代码不一致，不能拿文件反推：`dragon_center.json` 把 `jump`、`mass_buff`、`magic_alt`、`self_buff` 标成了循环，`dragon_west.json` 把 `cast_mass_buff` 标成了不循环，实机都以代码请求为准。GeckoLib 侧要分两种请求：`thenLoop` 强制循环、忽略 JSON 的 `loop`；`thenPlay`（`LoopType.DEFAULT`）会回落到 JSON 的 `loop` 标记（`true` 循环、`false` 单次、`hold_on_last_frame` 停在末帧）。所以 DS 用 `thenPlay` 的路径（表情、`continuous_*`、单次状态、能力 `end` 槽）仍受 JSON 影响。
 
-按此标准，需要调整的 YSM 素材共 16 处：
+按此标准，需要调整的 YSM 素材共 24 处：
 
 | 问题 | DS 键（YSM 来源） | 处理方向 |
 | --- | --- | --- |
 | 单次被当成循环 | `jump`、`fly_land_end`（`jump`） | 在 YSM 侧改为单次，或按单次重新裁剪 |
 | 循环被当成单次 | `dig`、`bite`（`swing_hand`）、`sleep_left`（`sleep`）、`sit`、`sit_on_magic_source`（`sit`）、`use_item_right`、`use_item_left`（`use_mainhand`、`use_offhand`）、`eat_item_right`、`eat_item_left`（`use_mainhand:eat`、`use_offhand:eat`） | DS 会持续循环，需补循环素材或做成首尾同帧 |
-| 常驻动作用了单次 | `create_skyhook_riding`（`ride`）、`fly_animation_magic`（`iss:continuous_overhead`） | 同上 |
-| 施法循环不足 | `breath`（`iss:charge_spit_finish`）、`cast_mass_buff`（`iss:cast_t_pose`）、`cast_self_buff`（`iss:charge_raised_hand`） | 按循环重制，`cast_mass_buff` 见 §2.2.3 |
+| 常驻动作用了单次 | `create_skyhook_riding`（`ride`） | 同上 |
+| 展示动作需重制 | `spinning_on_back`、`rocking_on_back`（`sleep`）、`vibing_sitting`、`shy_sitting`（`sit`） | 取模板基础姿势，按默认龙 `dragon_center` 的节奏制作循环 |
+| 施法动作分段 | §2.2.3 的 8 个键 | 5 个维持循环、3 个单次收尾，按表后备注取帧合并 |
 
 模型之间还有两处差异：青龙的 `sit` 是单次、莉贝尔是循环，所以 `sit` 与 `sit_on_magic_source` 在青龙侧必须调整；`use_mainhand:eat`、`use_offhand:eat` 在青龙是循环、莉贝尔是单次，进食键在莉贝尔侧需要调整。青龙没有 `ladder_up`、`ladder_down`，攀爬两键要另找素材，这与循环无关。
 
@@ -283,7 +291,7 @@ DS 自带的动画文件本身就和代码不一致，不能拿文件反推：`d
 
 以 DS 的实际调用为准。需要起手一次后保持时，在动画文件写 `hold_on_last_frame`，表情集写 `loops: false`，另给表情较长的 `duration`。莉贝尔当前用整数上限 `2147483647` tick，约 3.4 年连续游戏时间，可提前手动取消。
 
-施法键里只有 `end` 是一次性（`PLAY_ONCE`）；`start_and_charging` 和 `looping` 一律循环。`cast_mass_buff` 会在精密听觉这类 60–90 秒的增益期间持续循环，必须按“长循环”来做，不能拿 0.25 秒的起手片段顶替。逐键的循环判定和需要改的 YSM 素材见 §4.5。
+本包的 `start_and_charging`、`looping` 请求循环，`end` 请求单次。以施法阶段的时长为准，增益持续时间不决定动画时长。默认五种龙的 `cast_mass_buff` 长度为 8.24～11.24 秒，无需统一为 8.5 秒。
 
 ## 附录 A：莉贝尔 YSM 原模动画全表
 
@@ -297,23 +305,23 @@ DS 自带的动画文件本身就和代码不一致，不能拿文件反推：`d
 
 | ID | 时长 | 循环 | 设计用途 |
 |---|---|---|---|
-| `iss:cast_t_pose` | 0.25 | 否 | 双臂展开（群体施法起手） |
+| `iss:cast_t_pose` | 0.25 | 否 | 交叉臂向两侧展开 |
 | `iss:charge_arrow` | 1.5 | 否 | 拉弓蓄力 |
-| `iss:charge_black_hole` | 5.0 | **是** | 双手凝聚（蓄力循环） |
+| `iss:charge_black_hole` | 5.0 | **是** | 右手举起后维持，首尾姿势不同 |
 | `iss:charge_raised_hand` | 1.5 | 否 | 单手上举蓄力 |
 | `iss:charge_spit` | 0.71 | 否 | 口部蓄力（吐息前摇） |
-| `iss:charge_spit_finish` | 0.25 | 否 | 吐息收尾 |
+| `iss:charge_spit_finish` | 0.25 | 否 | 收臂转为前倾喷吐 |
 | `iss:charge_wavy` | 0.67 | 否 | 波动蓄力 |
 | `iss:charged_throw` | 2.0 | 否 | 蓄力投掷 |
 | `iss:continuous_overhead` | 0.88 | 否 | 单手过头持续施法 |
 | `iss:continuous_thrust` | 0.44 | 否 | 单手前推持续施法 |
-| `iss:cross_arms` | 1.0 | **是** | 双手交叉（引导起手） |
+| `iss:cross_arms` | 1.0 | **是** | 双臂交叉，首尾姿势不同 |
 | `iss:horizontal_slash_one_handed` | 0.96 | 否 | 单手横斩 |
 | `iss:instant_projectile` | 0.5 | 否 | 瞬间弹道施法 |
 | `iss:instant_self` | 0.375 | 否 | 瞬间自身施法 |
 | `iss:instant_slash` | 0.5 | 否 | 瞬间斩击 |
-| `iss:long_cast` | 5.0 | 否 | 长施法（引导循环本体） |
-| `iss:long_cast_finish` | 0.375 | 否 | 长施法收尾 |
+| `iss:long_cast` | 5.0 | 否 | 双臂上举后维持 |
+| `iss:long_cast_finish` | 0.375 | 否 | 屈肘后双手前推 |
 | `iss:stomp` | 1.04 | 否 | 踏地爆发 |
 | `iss:touch_ground` | 0.71 | 否 | 触地施法 |
 
