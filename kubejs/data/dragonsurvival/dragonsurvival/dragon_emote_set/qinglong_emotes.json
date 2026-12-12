@@ -516,6 +516,61 @@
       "locks_tail": false,
       "third_person": false,
       "can_move": false
+    },
+    {
+      "animation_key": "sit_dentist",
+      "speed": 1.0,
+      "duration": -1,
+      "loops": true,
+      "blend": false,
+      "locks_head": false,
+      "locks_tail": false,
+      "third_person": true,
+      "can_move": false
+    },
+    {
+      "animation_key": "spinning_on_back",
+      "speed": 1.0,
+      "duration": -1,
+      "loops": true,
+      "blend": false,
+      "locks_head": true,
+      "locks_tail": true,
+      "third_person": true,
+      "can_move": false
+    },
+    {
+      "animation_key": "vibing_sitting",
+      "speed": 1.0,
+      "duration": -1,
+      "loops": true,
+      "blend": false,
+      "locks_head": true,
+      "locks_tail": false,
+      "third_person": true,
+      "can_move": false
+    },
+    {
+      "animation_key": "shy_sitting",
+      "speed": 1.0,
+      "duration": -1,
+      "loops": true,
+      "blend": false,
+      "locks_head": true,
+      "locks_tail": false,
+      "third_person": true,
+      "can_move": false
+    },
+    {
+      "animation_key": "rocking_on_back",
+      "speed": 1.0,
+      "duration": -1,
+      "loops": true,
+      "blend": false,
+      "locks_head": true,
+      "locks_tail": true,
+      "third_person": true,
+      "can_move": false
     }
   ]
 }
