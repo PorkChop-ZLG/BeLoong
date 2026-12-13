@@ -8,6 +8,15 @@
           "entity_effect": [
             {
               "effect_type": "star_dragon:gravitational_field",
+              "fixed_when": {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "flags": {
+                    "is_sneaking": true
+                  }
+                }
+              },
               "domain_radius": {
                 "type": "minecraft:linear",
                 "base": 30,
