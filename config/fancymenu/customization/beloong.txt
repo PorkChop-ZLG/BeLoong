@@ -9,7 +9,7 @@ layout-meta {
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:ed6b67bd-55a7-44cb-9b3a-584e9746481f-1791466832066] = [groups:][instances:a4408109-2a98-4091-befe-a45854196e0b-1790847181281;]
+  [loading_requirement_container_meta:e075d1c6-e563-4041-a0f7-8bd41cafa580-1797150935491] = [groups:][instances:a4408109-2a98-4091-befe-a45854196e0b-1790847181281;]
   [loading_requirement:fancymenu_visibility_requirement_is_layout_enabled][requirement_mode:if_not][req_id:a4408109-2a98-4091-befe-a45854196e0b-1790847181281] = beloong_vanilla
 }
 
@@ -30,12 +30,13 @@ menu_background {
   instance_identifier = 6cfd0d88-2043-43d2-9558-10718278e7e1-1751802593201
   background_type = image
   show_background = true
-  image_path = [source:local]/config/fancymenu/assets/bg1.png
+  image_path = [source:local]/config/fancymenu/assets/bg_jiangnan_qinglong.afma
+  fallback_path = [source:local]/config/fancymenu/assets/bg_jiangnan_qinglong_fallback.png
   slide = false
   repeat_texture = false
-  parallax = false
-  parallax_intensity_x = 0.02
-  parallax_intensity_y = 0.02
+  parallax = true
+  parallax_intensity_x = 0.014
+  parallax_intensity_y = 0.008
   invert_parallax = false
   restart_animated_on_menu_load = false
 }
@@ -327,7 +328,7 @@ decoration_overlay {
 
 customization {
   action = backgroundoptions
-  keepaspectratio = false
+  keepaspectratio = true
 }
 
 scroll_list_customization {
@@ -470,8 +471,8 @@ element {
   button_element_executable_block_identifier = 8513838e-2cd9-426c-b4d7-51b73d048bb2-1790786982052
   [executable_action_instance:99c74648-d4fc-4476-80b0-3e3d829c619c-1790787242260][action_type:openlink] = https://pd.qq.com/g/beloong888
   [executable_block:8513838e-2cd9-426c-b4d7-51b73d048bb2-1790786982052][type:generic] = [executables:99c74648-d4fc-4476-80b0-3e3d829c619c-1790787242260;]
-  backgroundnormal = [source:local]/config/fancymenu/assets/qq-normal.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/qq-hover.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/icon_qq_jiangnan_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/icon_qq_jiangnan_hover.png
   underline_label_on_hover = false
   transparent_background = false
   restartbackgroundanimations = true
@@ -506,10 +507,10 @@ element {
   auto_sizing_base_gui_height = 240
   sticky_anchor = false
   anchor_point = bottom-centered
-  x = 38
-  y = -25
-  width = 20
-  height = 20
+  x = 45
+  y = -28
+  width = 22
+  height = 22
   stay_on_screen = true
   element_loading_requirement_container_identifier = 7ab2595f-07de-4047-bb94-7e49208b61a3-1790786982052
   [loading_requirement_container_meta:7ab2595f-07de-4047-bb94-7e49208b61a3-1790786982052] = [groups:][instances:]
@@ -549,14 +550,15 @@ element {
   nine_slice_border_y = 5
   nine_slice_slider_handle_border_x = 5
   nine_slice_slider_handle_border_y = 5
+  background_texture_inactive = [source:local]/config/fancymenu/assets/icon_qq_jiangnan_normal.png
 }
 
 element {
   button_element_executable_block_identifier = 8513838e-2cd9-426c-b4d7-51b73d048bb2-1790786982052
   [executable_action_instance:99c74648-d4fc-4476-80b0-3e3d829c619c-1790787242260][action_type:openlink] = https://discord.com/invite/5hE7zjJT7q
   [executable_block:8513838e-2cd9-426c-b4d7-51b73d048bb2-1790786982052][type:generic] = [executables:99c74648-d4fc-4476-80b0-3e3d829c619c-1790787242260;]
-  backgroundnormal = [source:local]/config/fancymenu/assets/discord-normal.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/discord-hover.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/icon_discord_jiangnan_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/icon_discord_jiangnan_hover.png
   underline_label_on_hover = false
   transparent_background = false
   restartbackgroundanimations = true
@@ -591,10 +593,10 @@ element {
   auto_sizing_base_gui_height = 240
   sticky_anchor = false
   anchor_point = bottom-centered
-  x = -60
-  y = -25
-  width = 20
-  height = 20
+  x = -67
+  y = -28
+  width = 22
+  height = 22
   stay_on_screen = true
   element_loading_requirement_container_identifier = 7ab2595f-07de-4047-bb94-7e49208b61a3-1790786982052
   [loading_requirement_container_meta:7ab2595f-07de-4047-bb94-7e49208b61a3-1790786982052] = [groups:][instances:]
@@ -634,14 +636,15 @@ element {
   nine_slice_border_y = 5
   nine_slice_slider_handle_border_x = 5
   nine_slice_slider_handle_border_y = 5
+  background_texture_inactive = [source:local]/config/fancymenu/assets/icon_discord_jiangnan_normal.png
 }
 
 element {
   button_element_executable_block_identifier = 8513838e-2cd9-426c-b4d7-51b73d048bb2-1790786982052
   [executable_action_instance:99c74648-d4fc-4476-80b0-3e3d829c619c-1790787242260][action_type:openlink] = https://github.com/PorkChop-ZLG/BeLoong
   [executable_block:8513838e-2cd9-426c-b4d7-51b73d048bb2-1790786982052][type:generic] = [executables:99c74648-d4fc-4476-80b0-3e3d829c619c-1790787242260;]
-  backgroundnormal = [source:local]/config/fancymenu/assets/github-normal.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/github-hover.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/icon_github_jiangnan_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/icon_github_jiangnan_hover.png
   underline_label_on_hover = false
   transparent_background = false
   restartbackgroundanimations = true
@@ -676,10 +679,10 @@ element {
   auto_sizing_base_gui_height = 240
   sticky_anchor = false
   anchor_point = bottom-centered
-  x = -35
-  y = -25
-  width = 20
-  height = 20
+  x = -39
+  y = -28
+  width = 22
+  height = 22
   stay_on_screen = true
   element_loading_requirement_container_identifier = 7ab2595f-07de-4047-bb94-7e49208b61a3-1790786982052
   [loading_requirement_container_meta:7ab2595f-07de-4047-bb94-7e49208b61a3-1790786982052] = [groups:][instances:]
@@ -719,14 +722,15 @@ element {
   nine_slice_border_y = 5
   nine_slice_slider_handle_border_x = 5
   nine_slice_slider_handle_border_y = 5
+  background_texture_inactive = [source:local]/config/fancymenu/assets/icon_github_jiangnan_normal.png
 }
 
 element {
   button_element_executable_block_identifier = 8513838e-2cd9-426c-b4d7-51b73d048bb2-1790786982052
   [executable_action_instance:99c74648-d4fc-4476-80b0-3e3d829c619c-1790787242260][action_type:openlink] = https://ifdian.net/a/beloong
   [executable_block:8513838e-2cd9-426c-b4d7-51b73d048bb2-1790786982052][type:generic] = [executables:99c74648-d4fc-4476-80b0-3e3d829c619c-1790787242260;]
-  backgroundnormal = [source:local]/config/fancymenu/assets/afdian-normal.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/afdian-hover.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/icon_afdian_jiangnan_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/icon_afdian_jiangnan_hover.png
   underline_label_on_hover = false
   transparent_background = false
   restartbackgroundanimations = true
@@ -761,10 +765,10 @@ element {
   auto_sizing_base_gui_height = 240
   sticky_anchor = false
   anchor_point = bottom-centered
-  x = 13
-  y = -25
-  width = 20
-  height = 20
+  x = 17
+  y = -28
+  width = 22
+  height = 22
   stay_on_screen = true
   element_loading_requirement_container_identifier = 7ab2595f-07de-4047-bb94-7e49208b61a3-1790786982052
   [loading_requirement_container_meta:7ab2595f-07de-4047-bb94-7e49208b61a3-1790786982052] = [groups:][instances:]
@@ -804,6 +808,7 @@ element {
   nine_slice_border_y = 5
   nine_slice_slider_handle_border_x = 5
   nine_slice_slider_handle_border_y = 5
+  background_texture_inactive = [source:local]/config/fancymenu/assets/icon_afdian_jiangnan_normal.png
 }
 
 element {
@@ -821,10 +826,10 @@ element {
   auto_sizing_base_gui_height = 240
   sticky_anchor = false
   anchor_point = top-right
-  x = -119
-  y = 22
-  width = 80
-  height = 48
+  x = -162
+  y = 10
+  width = 128
+  height = 63
   stay_on_screen = false
   element_loading_requirement_container_identifier = 2597937d-16a5-4860-9dd4-0ac8a0ae19d0-1790791663825
   [loading_requirement_container_meta:2597937d-16a5-4860-9dd4-0ac8a0ae19d0-1790791663825] = [groups:][instances:]
@@ -858,7 +863,7 @@ element {
   advanced_vertical_tilt_degrees = 0.0
   horizontal_tilt_degrees = 0.0
   advanced_horizontal_tilt_degrees = 0.0
-  source = [source:local]/config/fancymenu/assets/logo-hualong.png
+  source = [source:local]/config/fancymenu/assets/logo_hualong_jiangnan.png
   repeat_texture = false
   nine_slice_texture = false
   nine_slice_texture_border_x = 5
@@ -886,10 +891,10 @@ element {
   auto_sizing_base_gui_height = 240
   sticky_anchor = false
   anchor_point = top-right
-  x = -109
-  y = 65
-  width = 60
-  height = 20
+  x = -160
+  y = 72
+  width = 124
+  height = 22
   stay_on_screen = false
   element_loading_requirement_container_identifier = f8aabc5f-b4ec-4dbb-873b-39fb78be7183-1790791936090
   [loading_requirement_container_meta:f8aabc5f-b4ec-4dbb-873b-39fb78be7183-1790791936090] = [groups:][instances:]
@@ -923,7 +928,7 @@ element {
   advanced_vertical_tilt_degrees = 0.0
   horizontal_tilt_degrees = 0.0
   advanced_horizontal_tilt_degrees = 0.0
-  source = [source:local]/config/fancymenu/assets/logo-beloong.png
+  source = [source:local]/config/fancymenu/assets/logo_beloong_jiangnan.png
   repeat_texture = false
   nine_slice_texture = false
   nine_slice_texture_border_x = 5
@@ -942,9 +947,9 @@ element {
   [executable_action_instance:4069a6e2-aa9b-4273-ae39-e2b6cdda4bde-1790847181328][action_type:disable_layout] = beloong
   [executable_action_instance:c243ad2d-5f39-479d-9367-b69ddb8aed18-1790847181344][action_type:update_screen] = 
   [executable_block:b7f59669-feaf-4e51-bedf-49095a2e3140-1790847181296][type:generic] = [executables:10172155-07c8-47c7-8f76-1c679060a553-1790847181312;4069a6e2-aa9b-4273-ae39-e2b6cdda4bde-1790847181328;c243ad2d-5f39-479d-9367-b69ddb8aed18-1790847181344;]
-  backgroundnormal = [source:local]/config/fancymenu/assets/button_0.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/button_1.png
-  background_texture_inactive = [source:local]/config/fancymenu/assets/button_0.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/btn_jiangnan_small_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/btn_jiangnan_small_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/btn_jiangnan_small_normal.png
   underline_label_on_hover = false
   transparent_background = false
   restartbackgroundanimations = true
@@ -977,9 +982,9 @@ element {
   auto_sizing_base_gui_height = 337
   sticky_anchor = false
   anchor_point = top-left
-  x = 3
-  y = -38
-  width = 80
+  x = 8
+  y = 8
+  width = 84
   height = 20
   stay_on_screen = true
   element_loading_requirement_container_identifier = 89315a41-cdae-4ef3-b0aa-b67ded5b984a-1790848744071
@@ -1026,9 +1031,9 @@ element {
   button_element_executable_block_identifier = 5b1737ed-159a-458e-b67c-6c93813b7df9-1791461676884
   [executable_action_instance:2d2302b4-fa04-482b-9543-96887f15a409-1791461676898][action_type:generalfeedback_open_feedback] = default
   [executable_block:5b1737ed-159a-458e-b67c-6c93813b7df9-1791461676884][type:generic] = [executables:2d2302b4-fa04-482b-9543-96887f15a409-1791461676898;]
-  backgroundnormal = [source:local]/config/fancymenu/assets/button_0.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/button_1.png
-  background_texture_inactive = [source:local]/config/fancymenu/assets/button_0.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/btn_jiangnan_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/btn_jiangnan_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/btn_jiangnan_normal.png
   underline_label_on_hover = false
   transparent_background = false
   restartbackgroundanimations = true
@@ -1061,10 +1066,10 @@ element {
   auto_sizing_base_gui_height = 240
   sticky_anchor = false
   anchor_point = mid-right
-  x = -149
-  y = 60
-  width = 145
-  height = 20
+  x = -176
+  y = 46
+  width = 156
+  height = 22
   stay_on_screen = true
   element_loading_requirement_container_identifier = 303b5ad5-f3e0-4171-b276-24eebc0f0ab7-1791461711082
   [loading_requirement_container_meta:303b5ad5-f3e0-4171-b276-24eebc0f0ab7-1791461711082] = [groups:][instances:]
@@ -1271,9 +1276,9 @@ vanilla_button {
 vanilla_button {
   button_element_executable_block_identifier = 52652dcd-12b4-4d68-9ee1-08edd01ce186-1743586989111
   [executable_block:52652dcd-12b4-4d68-9ee1-08edd01ce186-1743586989111][type:generic] = [executables:]
-  backgroundnormal = [source:local]/config/fancymenu/assets/button_0.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/button_1.png
-  background_texture_inactive = [source:local]/config/fancymenu/assets/button_0.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/btn_jiangnan_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/btn_jiangnan_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/btn_jiangnan_normal.png
   underline_label_on_hover = false
   transparent_background = false
   restartbackgroundanimations = true
@@ -1306,9 +1311,9 @@ vanilla_button {
   auto_sizing_base_gui_height = 240
   sticky_anchor = false
   anchor_point = mid-right
-  x = -149
-  y = 90
-  width = 145
+  x = -176
+  y = 74
+  width = 156
   height = 20
   stay_on_screen = true
   element_loading_requirement_container_identifier = 0b87de18-f8b5-4c2c-b473-1b0a16a58f4b-1743586989111
@@ -1437,9 +1442,9 @@ vanilla_button {
 vanilla_button {
   button_element_executable_block_identifier = c4cbaff2-a94c-4c34-bb50-3c554e47fcd8-1743586989111
   [executable_block:c4cbaff2-a94c-4c34-bb50-3c554e47fcd8-1743586989111][type:generic] = [executables:]
-  backgroundnormal = [source:local]/config/fancymenu/assets/button_0.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/button_1.png
-  background_texture_inactive = [source:local]/config/fancymenu/assets/button_0.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/btn_jiangnan_small_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/btn_jiangnan_small_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/btn_jiangnan_small_normal.png
   underline_label_on_hover = false
   transparent_background = false
   restartbackgroundanimations = true
@@ -1472,10 +1477,10 @@ vanilla_button {
   auto_sizing_base_gui_height = 240
   sticky_anchor = false
   anchor_point = mid-right
-  x = -149
-  y = 30
-  width = 70
-  height = 20
+  x = -176
+  y = 18
+  width = 75
+  height = 22
   stay_on_screen = true
   element_loading_requirement_container_identifier = e02f4fc8-a51b-4eb3-a0d6-6c162f9294cf-1743586989111
   [loading_requirement_container_meta:e02f4fc8-a51b-4eb3-a0d6-6c162f9294cf-1743586989111] = [groups:][instances:]
@@ -1522,9 +1527,9 @@ vanilla_button {
 vanilla_button {
   button_element_executable_block_identifier = 53957365-24af-4cef-8037-c225fe9c1fdf-1743586989111
   [executable_block:53957365-24af-4cef-8037-c225fe9c1fdf-1743586989111][type:generic] = [executables:]
-  backgroundnormal = [source:local]/config/fancymenu/assets/button_0.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/button_1.png
-  background_texture_inactive = [source:local]/config/fancymenu/assets/button_0.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/btn_jiangnan_primary_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/btn_jiangnan_primary_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/btn_jiangnan_primary_normal.png
   underline_label_on_hover = false
   transparent_background = false
   restartbackgroundanimations = true
@@ -1557,10 +1562,10 @@ vanilla_button {
   auto_sizing_base_gui_height = 240
   sticky_anchor = false
   anchor_point = mid-right
-  x = -149
-  y = -30
-  width = 145
-  height = 20
+  x = -176
+  y = -40
+  width = 156
+  height = 24
   stay_on_screen = true
   element_loading_requirement_container_identifier = 27509eb8-f889-41ab-ab24-6624d951db9f-1743586989111
   [loading_requirement_container_meta:27509eb8-f889-41ab-ab24-6624d951db9f-1743586989111] = [groups:][instances:]
@@ -1769,9 +1774,9 @@ vanilla_button {
 vanilla_button {
   button_element_executable_block_identifier = 600e31dd-1b39-45cb-b536-75f5b43eec01-1743586989111
   [executable_block:600e31dd-1b39-45cb-b536-75f5b43eec01-1743586989111][type:generic] = [executables:]
-  backgroundnormal = [source:local]/config/fancymenu/assets/button_0.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/button_1.png
-  background_texture_inactive = [source:local]/config/fancymenu/assets/button_0.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/btn_jiangnan_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/btn_jiangnan_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/btn_jiangnan_normal.png
   underline_label_on_hover = false
   transparent_background = false
   restartbackgroundanimations = true
@@ -1804,10 +1809,10 @@ vanilla_button {
   auto_sizing_base_gui_height = 240
   sticky_anchor = false
   anchor_point = mid-right
-  x = -149
-  y = 0
-  width = 145
-  height = 20
+  x = -176
+  y = -10
+  width = 156
+  height = 22
   stay_on_screen = true
   element_loading_requirement_container_identifier = 2d9efc53-24c6-4f21-9851-cc3fa2742ea4-1743586989111
   [loading_requirement_container_meta:2d9efc53-24c6-4f21-9851-cc3fa2742ea4-1743586989111] = [groups:][instances:]
@@ -2017,8 +2022,8 @@ vanilla_button {
 vanilla_button {
   button_element_executable_block_identifier = 34ac453e-021d-486f-89ab-3d709726e279-1743586989111
   [executable_block:34ac453e-021d-486f-89ab-3d709726e279-1743586989111][type:generic] = [executables:]
-  backgroundnormal = [source:local]/config/fancymenu/assets/language-normal.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/language-hover.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/icon_language_jiangnan_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/icon_language_jiangnan_hover.png
   underline_label_on_hover = false
   transparent_background = false
   restartbackgroundanimations = true
@@ -2052,10 +2057,10 @@ vanilla_button {
   auto_sizing_base_gui_height = 240
   sticky_anchor = false
   anchor_point = bottom-centered
-  x = -10
-  y = -25
-  width = 20
-  height = 20
+  x = -11
+  y = -28
+  width = 22
+  height = 22
   stay_on_screen = true
   element_loading_requirement_container_identifier = 9748a4ca-20b3-4ebb-af7e-f63251e6c2e2-1743586989111
   [loading_requirement_container_meta:9748a4ca-20b3-4ebb-af7e-f63251e6c2e2-1743586989111] = [groups:][instances:]
@@ -2097,14 +2102,15 @@ vanilla_button {
   nine_slice_slider_handle_border_y = 5
   automated_button_clicks = 0
   is_hidden = false
+  background_texture_inactive = [source:local]/config/fancymenu/assets/icon_language_jiangnan_normal.png
 }
 
 vanilla_button {
   button_element_executable_block_identifier = 40ba4d9e-66f0-4516-9065-2ecf42e9d184-1743586989111
   [executable_block:40ba4d9e-66f0-4516-9065-2ecf42e9d184-1743586989111][type:generic] = [executables:]
-  backgroundnormal = [source:local]/config/fancymenu/assets/button_0.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/button_1.png
-  background_texture_inactive = [source:local]/config/fancymenu/assets/button_0.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/btn_jiangnan_small_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/btn_jiangnan_small_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/btn_jiangnan_small_normal.png
   underline_label_on_hover = false
   transparent_background = false
   restartbackgroundanimations = true
@@ -2137,10 +2143,10 @@ vanilla_button {
   auto_sizing_base_gui_height = 240
   sticky_anchor = false
   anchor_point = mid-right
-  x = -74
-  y = 30
-  width = 70
-  height = 20
+  x = -95
+  y = 18
+  width = 75
+  height = 22
   stay_on_screen = true
   element_loading_requirement_container_identifier = 6601adce-79a6-4a02-8b15-e58377ff2f90-1743586989111
   [loading_requirement_container_meta:6601adce-79a6-4a02-8b15-e58377ff2f90-1743586989111] = [groups:][instances:]
