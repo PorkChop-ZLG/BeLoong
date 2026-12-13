@@ -822,10 +822,10 @@ element {
   auto_sizing_base_gui_height = 240
   sticky_anchor = false
   anchor_point = top-right
-  x = -162
-  y = 10
-  width = 128
-  height = 63
+  x = -152
+  y = 14
+  width = 108
+  height = 49
   stay_on_screen = false
   element_loading_requirement_container_identifier = 2597937d-16a5-4860-9dd4-0ac8a0ae19d0-1790791663825
   [loading_requirement_container_meta:2597937d-16a5-4860-9dd4-0ac8a0ae19d0-1790791663825] = [groups:][instances:]
@@ -887,10 +887,10 @@ element {
   auto_sizing_base_gui_height = 240
   sticky_anchor = false
   anchor_point = top-right
-  x = -160
-  y = 72
-  width = 124
-  height = 22
+  x = -150
+  y = 66
+  width = 104
+  height = 15
   stay_on_screen = false
   element_loading_requirement_container_identifier = f8aabc5f-b4ec-4dbb-873b-39fb78be7183-1790791936090
   [loading_requirement_container_meta:f8aabc5f-b4ec-4dbb-873b-39fb78be7183-1790791936090] = [groups:][instances:]
@@ -2183,4 +2183,3 @@ vanilla_button {
   automated_button_clicks = 0
   is_hidden = true
 }
-
