@@ -1,6 +1,6 @@
 # 【化龙】星辰龙化形「末」迁移与适配计划
 
-**2026-12-13 · 迁移方案已确认，尚未制作。** 本文只规划整合包侧的玩家形态。整合包基线 `c79ec029`，资产基线为化龙核心 `4a0e2ad`。实际制作前重新读取工作区、当前模组和源文件，保留其间已有改动。
+**2026-12-13 · 第 1、2 批已制作，未实机验收。** 整合包制作基线 `bf431a5e`，资产基线为化龙核心 `4a0e2ad`。下一步从第 3 批接续。已确认采用第五批的一张完整底图和八张独立换色图。
 
 **目标**　星辰龙在成长值 100（新星巨龙）解锁双向化形。将化龙核心 NPC「末」的几何复制到独立玩家工程，等比缩至 1.8 格高。body 直接写入站立高度 1.8 格，体型与六个人形阶段均不配置 `minecraft:generic.scale`。玩家动作以 YSM「末影龙娘原模」的关键帧为主。单套服装、六段成长、47 条玩家动画，正式轮盘仅保留 NPC 的舞蹈。NPC、剧情及已有两位龙娘继续独立工作。
 
@@ -83,7 +83,22 @@
 
 ## 三、实施顺序
 
-每批先记录原始状态，再制作和核对。临时调试入口不进入正式包。以下均为后续实施步骤，尚未执行。
+每批先记录原始状态，再制作和核对。临时调试入口不进入正式包。
+
+**第 2 批交接**
+
+- 用 Blockbench MCP 接续 `D:\Minecraft\Models\YSM\mo.bbmodel`，已同步[玩家几何](../../kubejs/assets/dragonsurvival/geo/mo.geo.json)和[玩家动画](../../kubejs/assets/dragonsurvival/animations/mo.animation.json)。现为 265 骨、709 个方块，新增的 7 个挂点标记使用透明 UV，保留第一批的几何比例与底图。新增父骨保持原子树静态位置。回退副本、逐键来源表、转换前后骨名和表达式索引见 `D:\Minecraft\Models\YSM\mo_migration\batch-02\` 中的 `before.*`、`动画来源表.md` 与 `batch-02.json`。
+- 头部链为 `UpperBody → Neck → AllHead → FlightHeadTilt → Head_Molang → Head`。飞行时以限幅速度和转向量驱动躯干，`FlightHeadTilt` 做小幅反向补偿。转头只在 `continuous_0` 执行。走、跑以限幅偏航角分别除以 8、3。坐姿移除了 6 根眼部辅助骨和 2 根手部定位骨的恒等轨道，保留原骨与手部动作。
+- `continuous_0` 包含转头、四条视线轨道和独立的眨眼父骨，8.4 秒一轮，含一次单眨与一次双眨。`continuous_1` 使用长发、侧发、披风和尾部四段父骨，保留主动作已有的发、翼、尾轨道。现有 8 键共 77,210 个通道采样点，未抽稀。后续导入新动作仍需按第二批规则转换。
+- [体型](../../kubejs/data/dragonsurvival/dragonsurvival/dragon_body/star_body_human.json)直接设高 1.8、宽 0.6、眼高 1.58，只收起 `Wings`。DS 的 `DragonBody.MODEL_CODEC` 要求 `emotes` 引用已注册的表情集，故先建[空表情集](../../kubejs/data/dragonsurvival/dragonsurvival/dragon_emote_set/mo_emotes.json)。第四批只填入 `mo_dance`。尚未注册玩家物种。
+- 第三批复用现有 `idle / walk / run / fly / sit / continuous_0 / continuous_1`，补 31 个新键并适配骑乘。第三批清单应有 38 键，另有已导入的 `mo_dance`，整个工程届时共 39 键。第四批再补 8 个施法键至 47。不要重复导入舞蹈或对已换算的位移再次缩放。
+- 本批按要求未做测试。手持挂点按掌心及莉贝尔左右手校准值初配，嘴叼挂点沿用 DS 的双父骨朝向。实际握持、吐息位置、眨眼、飞行补偿、收翼、背包、骑乘与 Carry On 留待实机反馈校准。
+
+**第 1 批交接（历史）**
+
+- 已用 Blockbench MCP 保存 `D:\Minecraft\Models\YSM\mo.bbmodel`，导出[玩家几何](../../kubejs/assets/dragonsurvival/geo/mo.geo.json)和[完整底图](../../kubejs/assets/dragonsurvival/textures/dragon/star_human/mo.png)。现有 241 骨、702 个方块，保留原逐面 UV。静态足底至头顶 28.8 单位，眼位约 1.577 格。底图保留 25,768 个非透明像素，八张局部图留到第五批。
+- `idle / walk / run / fly / sit / mo_dance` 已导入工程，共 77,056 个通道采样点。几何和六段动作的位移都已换算一次。后续从工程派生时不要重复缩放。新增原尺寸轨道仍按本批比例处理。当前 `sit` 为坐姿底稿，第三批再引入 `ride`。
+- 仓库外的 `D:\Minecraft\Models\YSM\mo_migration\batch-01\` 保存 47 键的 `动画来源表.md`、逐骨索引与哈希 `sources.json`、源片段、裁剪清单以及原始、裁剪后、缩放后三个工程副本。第二批从 `mo.bbmodel` 接续功能骨、显隐和 Molang 转换。尚未导出游戏动画或接入物种。按本批要求未做重开、播放或实机测试。
 
 ### 第 1 批 · 玩家工程、部件裁剪与几何缩放
 
@@ -209,7 +224,7 @@
 3. 体型设 `is_default: false`、`rideable: true`、`can_hide_wings: true`，`bones_to_hide_for_toggle` 仅含 `Wings`。单套隐藏体型沿用[青龙](../../kubejs/data/dragonsurvival/dragonsurvival/dragon_body/aether_body_human.json)模式。体型引用 `dragonsurvival:mo.animation`，贴图画布 512 × 512。按本批的 body 配置表直接设置尺寸，复查第二批挂点。
 #### 由 NPC 单张贴图制作 DS 皮肤
 
-沿用[青龙和莉贝尔的分层规则](../【化龙】龙娘化形设计.md#23-底图和透明部件如何拆分)与[部件制作流程](../【化龙】龙娘模型替换与适配设计.md#b4-制作皮肤和可编辑部件)。本节是按当前 NPC 资产提出的分色建议，未生成贴图或定义。维持单套服装，保留原色和原始穿戴效果。
+沿用[青龙和莉贝尔的分层规则](../【化龙】龙娘化形设计.md#23-底图和透明部件如何拆分)与[部件制作流程](../【化龙】龙娘模型替换与适配设计.md#b4-制作皮肤和可编辑部件)。第一批已生成完整底图，第五批从该底图提取八张换色图并登记部件。维持单套服装，保留原色和原始穿戴效果。
 
 **UV 核对。** 对原始 `mo.geo.json` 逐面读取 `uv / uv_size`，镜像面交换端点，按 512 × 512 画布统计各骨骼子树覆盖的非透明像素，同组去重。源贴图共 27,728 个非透明像素，其中 `Weapen` 与 `LeftClaw_Root` 两棵子树独占 1,960 个，与保留部件没有交集。仅在玩家贴图副本清空这些位置，剩余 25,768 个。表中 8 组局部区域之间，以及它们与其余保留区域之间未发现非透明像素共用。若源文件变化或重新排 UV，制作前重算。几何等比缩到 1.8 格时保留 UV 和贴图分辨率。
 
