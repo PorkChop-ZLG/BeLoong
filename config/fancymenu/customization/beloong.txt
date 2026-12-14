@@ -9,7 +9,7 @@ layout-meta {
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:b8926700-e93f-40aa-8ff9-c273e8578456-1797234554783] = [groups:][instances:a4408109-2a98-4091-befe-a45854196e0b-1790847181281;]
+  [loading_requirement_container_meta:0a1ad43a-6330-420b-82b9-1dfefd48a212-1797241294481] = [groups:][instances:a4408109-2a98-4091-befe-a45854196e0b-1790847181281;]
   [loading_requirement:fancymenu_visibility_requirement_is_layout_enabled][requirement_mode:if_not][req_id:a4408109-2a98-4091-befe-a45854196e0b-1790847181281] = beloong_vanilla
 }
 
@@ -495,7 +495,7 @@ element {
   nine_slice_slider_handle = false
   element_type = custom_button
   instance_identifier = 9ef23ca4-5f78-4128-a6d9-dd261989c2b0-1790786982052
-  appearance_delay = no_delay
+  appearance_delay = first_time
   disappearance_delay = no_delay
   fade_in_v2 = first_time
   fade_out = no_fading
@@ -531,9 +531,9 @@ element {
   advanced_height = -2147483648
   stretch_x = false
   stretch_y = false
-  appearance_delay_seconds = 1.0
+  appearance_delay_seconds = 0.34
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 1.0
+  fade_in_speed = 3.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   parallax_intensity_x = 0.5
@@ -550,6 +550,7 @@ element {
   nine_slice_border_y = 5
   nine_slice_slider_handle_border_x = 5
   nine_slice_slider_handle_border_y = 5
+  hoversound = [source:location]minecraft:sounds/note/xylobone.ogg
 }
 
 element {
@@ -580,7 +581,7 @@ element {
   nine_slice_slider_handle = false
   element_type = custom_button
   instance_identifier = d42ef27d-e728-48c6-ae01-4c72671d4ce6-1790787466069
-  appearance_delay = no_delay
+  appearance_delay = first_time
   disappearance_delay = no_delay
   fade_in_v2 = first_time
   fade_out = no_fading
@@ -616,9 +617,9 @@ element {
   advanced_height = -2147483648
   stretch_x = false
   stretch_y = false
-  appearance_delay_seconds = 1.0
+  appearance_delay_seconds = 0.34
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 1.0
+  fade_in_speed = 3.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   parallax_intensity_x = 0.5
@@ -635,6 +636,7 @@ element {
   nine_slice_border_y = 5
   nine_slice_slider_handle_border_x = 5
   nine_slice_slider_handle_border_y = 5
+  hoversound = [source:location]minecraft:sounds/note/xylobone.ogg
 }
 
 element {
@@ -665,7 +667,7 @@ element {
   nine_slice_slider_handle = false
   element_type = custom_button
   instance_identifier = 7d2bf4f0-de1d-4c82-8aaa-09c012db482b-1790787469806
-  appearance_delay = no_delay
+  appearance_delay = first_time
   disappearance_delay = no_delay
   fade_in_v2 = first_time
   fade_out = no_fading
@@ -701,9 +703,9 @@ element {
   advanced_height = -2147483648
   stretch_x = false
   stretch_y = false
-  appearance_delay_seconds = 1.0
+  appearance_delay_seconds = 0.34
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 1.0
+  fade_in_speed = 3.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   parallax_intensity_x = 0.5
@@ -720,6 +722,7 @@ element {
   nine_slice_border_y = 5
   nine_slice_slider_handle_border_x = 5
   nine_slice_slider_handle_border_y = 5
+  hoversound = [source:location]minecraft:sounds/note/xylobone.ogg
 }
 
 element {
@@ -750,7 +753,7 @@ element {
   nine_slice_slider_handle = false
   element_type = custom_button
   instance_identifier = 73fdf9dd-7d57-4994-bf74-66f5e911746f-1790787472294
-  appearance_delay = no_delay
+  appearance_delay = first_time
   disappearance_delay = no_delay
   fade_in_v2 = first_time
   fade_out = no_fading
@@ -786,9 +789,9 @@ element {
   advanced_height = -2147483648
   stretch_x = false
   stretch_y = false
-  appearance_delay_seconds = 1.0
+  appearance_delay_seconds = 0.34
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 1.0
+  fade_in_speed = 3.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   parallax_intensity_x = 0.5
@@ -805,14 +808,15 @@ element {
   nine_slice_border_y = 5
   nine_slice_slider_handle_border_x = 5
   nine_slice_slider_handle_border_y = 5
+  hoversound = [source:location]minecraft:sounds/note/xylobone.ogg
 }
 
 element {
   element_type = image
   instance_identifier = ff3e18b2-8c85-455b-ab9a-56136cb9116e-1790791663825
-  appearance_delay = no_delay
+  appearance_delay = first_time
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
+  fade_in_v2 = first_time
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 854
@@ -846,9 +850,9 @@ element {
   advanced_height = -2147483648
   stretch_x = false
   stretch_y = false
-  appearance_delay_seconds = 1.0
+  appearance_delay_seconds = 0.0
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 1.0
+  fade_in_speed = 3.2
   fade_out_speed = 1.0
   base_opacity = 1.0
   parallax_intensity_x = 0.5
@@ -875,9 +879,9 @@ element {
 element {
   element_type = image
   instance_identifier = 291e7026-98a3-4233-a61c-42f776a34c10-1790791936090
-  appearance_delay = no_delay
+  appearance_delay = first_time
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
+  fade_in_v2 = first_time
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 854
@@ -911,9 +915,9 @@ element {
   advanced_height = -2147483648
   stretch_x = false
   stretch_y = false
-  appearance_delay_seconds = 1.0
+  appearance_delay_seconds = 0.0
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 1.0
+  fade_in_speed = 3.2
   fade_out_speed = 1.0
   base_opacity = 1.0
   parallax_intensity_x = 0.5
@@ -966,9 +970,9 @@ element {
   nine_slice_slider_handle = false
   element_type = custom_button
   instance_identifier = 19c2efdd-244c-4464-88b2-dc79427d817e-1790847181359
-  appearance_delay = no_delay
+  appearance_delay = first_time
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
+  fade_in_v2 = first_time
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -1002,9 +1006,9 @@ element {
   advanced_height = -2147483648
   stretch_x = false
   stretch_y = false
-  appearance_delay_seconds = 1.0
+  appearance_delay_seconds = 0.38
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 1.0
+  fade_in_speed = 3.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   parallax_intensity_x = 0.5
@@ -1021,6 +1025,7 @@ element {
   nine_slice_border_y = 5
   nine_slice_slider_handle_border_x = 5
   nine_slice_slider_handle_border_y = 5
+  hoversound = [source:location]minecraft:sounds/note/hat.ogg
 }
 
 element {
@@ -1050,9 +1055,9 @@ element {
   nine_slice_slider_handle = false
   element_type = custom_button
   instance_identifier = 083dcfe8-ff41-4f9a-af3c-40f1b795aefe-1791461676863
-  appearance_delay = no_delay
+  appearance_delay = first_time
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
+  fade_in_v2 = first_time
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 854
@@ -1086,9 +1091,9 @@ element {
   advanced_height = -2147483648
   stretch_x = false
   stretch_y = false
-  appearance_delay_seconds = 1.0
+  appearance_delay_seconds = 0.26
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 1.0
+  fade_in_speed = 3.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   parallax_intensity_x = 0.5
@@ -1105,6 +1110,7 @@ element {
   nine_slice_border_y = 5
   nine_slice_slider_handle_border_x = 5
   nine_slice_slider_handle_border_y = 5
+  hoversound = [source:location]minecraft:sounds/note/hat.ogg
 }
 
 vanilla_button {
@@ -1133,9 +1139,9 @@ vanilla_button {
   nine_slice_slider_handle = false
   element_type = vanilla_button
   instance_identifier = mc_titlescreen_quit_button
-  appearance_delay = no_delay
+  appearance_delay = first_time
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
+  fade_in_v2 = first_time
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 854
@@ -1169,9 +1175,9 @@ vanilla_button {
   advanced_height = -2147483648
   stretch_x = false
   stretch_y = false
-  appearance_delay_seconds = 1.0
+  appearance_delay_seconds = 0.32
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 1.0
+  fade_in_speed = 3.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   parallax_intensity_x = 0.5
@@ -1190,6 +1196,7 @@ vanilla_button {
   nine_slice_slider_handle_border_y = 5
   automated_button_clicks = 0
   is_hidden = false
+  hoversound = [source:location]minecraft:sounds/note/hat.ogg
 }
 
 vanilla_button {
@@ -1380,9 +1387,9 @@ vanilla_button {
   nine_slice_slider_handle = false
   element_type = vanilla_button
   instance_identifier = mc_titlescreen_multiplayer_button
-  appearance_delay = no_delay
+  appearance_delay = first_time
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
+  fade_in_v2 = first_time
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 854
@@ -1416,9 +1423,9 @@ vanilla_button {
   advanced_height = -2147483648
   stretch_x = false
   stretch_y = false
-  appearance_delay_seconds = 1.0
+  appearance_delay_seconds = 0.14
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 1.0
+  fade_in_speed = 3.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   parallax_intensity_x = 0.5
@@ -1437,6 +1444,7 @@ vanilla_button {
   nine_slice_slider_handle_border_y = 5
   automated_button_clicks = 0
   is_hidden = false
+  hoversound = [source:location]minecraft:sounds/note/hat.ogg
 }
 
 vanilla_button {
@@ -1546,9 +1554,9 @@ vanilla_button {
   nine_slice_slider_handle = false
   element_type = vanilla_button
   instance_identifier = mc_titlescreen_options_button
-  appearance_delay = no_delay
+  appearance_delay = first_time
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
+  fade_in_v2 = first_time
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 854
@@ -1582,9 +1590,9 @@ vanilla_button {
   advanced_height = -2147483648
   stretch_x = false
   stretch_y = false
-  appearance_delay_seconds = 1.0
+  appearance_delay_seconds = 0.20
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 1.0
+  fade_in_speed = 3.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   parallax_intensity_x = 0.5
@@ -1603,6 +1611,7 @@ vanilla_button {
   nine_slice_slider_handle_border_y = 5
   automated_button_clicks = 0
   is_hidden = false
+  hoversound = [source:location]minecraft:sounds/note/hat.ogg
 }
 
 vanilla_button {
@@ -1631,9 +1640,9 @@ vanilla_button {
   nine_slice_slider_handle = false
   element_type = vanilla_button
   instance_identifier = mc_titlescreen_singleplayer_button
-  appearance_delay = no_delay
+  appearance_delay = first_time
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
+  fade_in_v2 = first_time
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 854
@@ -1667,9 +1676,9 @@ vanilla_button {
   advanced_height = -2147483648
   stretch_x = false
   stretch_y = false
-  appearance_delay_seconds = 1.0
+  appearance_delay_seconds = 0.08
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 1.0
+  fade_in_speed = 3.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   parallax_intensity_x = 0.5
@@ -1688,6 +1697,7 @@ vanilla_button {
   nine_slice_slider_handle_border_y = 5
   automated_button_clicks = 0
   is_hidden = false
+  hoversound = [source:location]minecraft:sounds/note/hat.ogg
 }
 
 vanilla_button {
@@ -1712,9 +1722,9 @@ vanilla_button {
   nine_slice_slider_handle = false
   element_type = vanilla_button
   instance_identifier = title_screen_copyright_button
-  appearance_delay = no_delay
+  appearance_delay = first_time
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
+  fade_in_v2 = first_time
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 854
@@ -1748,9 +1758,9 @@ vanilla_button {
   advanced_height = -2147483648
   stretch_x = false
   stretch_y = false
-  appearance_delay_seconds = 1.0
+  appearance_delay_seconds = 0.38
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 1.0
+  fade_in_speed = 3.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   parallax_intensity_x = 0.5
@@ -1797,9 +1807,9 @@ vanilla_button {
   nine_slice_slider_handle = false
   element_type = vanilla_button
   instance_identifier = forge_titlescreen_mods_button
-  appearance_delay = no_delay
+  appearance_delay = first_time
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
+  fade_in_v2 = first_time
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 854
@@ -1833,9 +1843,9 @@ vanilla_button {
   advanced_height = -2147483648
   stretch_x = false
   stretch_y = false
-  appearance_delay_seconds = 1.0
+  appearance_delay_seconds = 0.20
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 1.0
+  fade_in_speed = 3.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   parallax_intensity_x = 0.5
@@ -1854,6 +1864,7 @@ vanilla_button {
   nine_slice_slider_handle_border_y = 5
   automated_button_clicks = 0
   is_hidden = false
+  hoversound = [source:location]minecraft:sounds/note/hat.ogg
 }
 
 vanilla_button {
@@ -2044,7 +2055,7 @@ vanilla_button {
   nine_slice_slider_handle = false
   element_type = vanilla_button
   instance_identifier = 376388
-  appearance_delay = no_delay
+  appearance_delay = first_time
   disappearance_delay = no_delay
   fade_in_v2 = first_time
   fade_out = no_fading
@@ -2080,9 +2091,9 @@ vanilla_button {
   advanced_height = -2147483648
   stretch_x = false
   stretch_y = false
-  appearance_delay_seconds = 1.0
+  appearance_delay_seconds = 0.34
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 1.0
+  fade_in_speed = 3.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   parallax_intensity_x = 0.5
@@ -2101,6 +2112,7 @@ vanilla_button {
   nine_slice_slider_handle_border_y = 5
   automated_button_clicks = 0
   is_hidden = false
+  hoversound = [source:location]minecraft:sounds/note/xylobone.ogg
 }
 
 vanilla_button {

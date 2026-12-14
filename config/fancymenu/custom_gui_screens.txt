@@ -3,3 +3,13 @@ type = custom_gui_screens
 overridden_screens {
 }
 
+custom_gui {
+  identifier = beloong_intro
+  title = 
+  allow_esc = false
+  transparent_world_background = true
+  transparent_world_background_overlay = false
+  pause_game = false
+  popup_mode = false
+  popup_mode_background_overlay = false
+}

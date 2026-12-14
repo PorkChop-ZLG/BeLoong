@@ -302,5 +302,6 @@
   "ui.fancymenu.tooltip.github": "GitHub 仓库",
   "ui.fancymenu.tooltip.language": "切换游戏语言",
   "ui.fancymenu.tooltip.afdian": "爱发电 · 赞助作者",
-  "ui.fancymenu.tooltip.qq": "QQ 频道"
+  "ui.fancymenu.tooltip.qq": "QQ 频道",
+  "ui.fancymenu.intro_continue": "按任意键开始游戏"
 }

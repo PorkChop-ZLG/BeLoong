@@ -1,0 +1,53 @@
+type = listener_instances
+
+listener_instance {
+  listener_instance_identifier = 2b8f3d10-1001-4a01-9c01-000000000001-1797236401001
+  listener_provider_identifier = screen_open
+  listener_instance_action_script_identifier = 2b8f3d10-1001-4a01-9c01-000000000002-1797236401002
+  listener_instance_display_name = BeLoong 0级菜单启动拦截
+  [executable_action_instance:2b8f3d10-1001-4a01-9c01-000000000009-1797236401009][action_type:opengui] = beloong_intro
+  [executable_block:2b8f3d10-1001-4a01-9c01-000000000006-1797236401006][type:if] = [executables:2b8f3d10-1001-4a01-9c01-000000000009-1797236401009;]
+  [if_executable_block_body:2b8f3d10-1001-4a01-9c01-000000000006-1797236401006] = 2b8f3d10-1001-4a01-9c01-000000000007-1797236401007
+  [loading_requirement_container_meta:2b8f3d10-1001-4a01-9c01-000000000007-1797236401007] = [groups:][instances:2b8f3d10-1001-4a01-9c01-000000000008-1797236401008;]
+  [loading_requirement:fancymenu_visibility_requirement_is_layout_enabled][requirement_mode:if][req_id:2b8f3d10-1001-4a01-9c01-000000000008-1797236401008] = beloong
+  [if_executable_block_collapsed:2b8f3d10-1001-4a01-9c01-000000000006-1797236401006] = false
+  [executable_block:2b8f3d10-1001-4a01-9c01-000000000003-1797236401003][type:if] = [executables:2b8f3d10-1001-4a01-9c01-000000000006-1797236401006;]
+  [if_executable_block_body:2b8f3d10-1001-4a01-9c01-000000000003-1797236401003] = 2b8f3d10-1001-4a01-9c01-000000000004-1797236401004
+  [loading_requirement_container_meta:2b8f3d10-1001-4a01-9c01-000000000004-1797236401004] = [groups:][instances:2b8f3d10-1001-4a01-9c01-000000000005-1797236401005;2b8f3d10-1001-4a01-9c01-000000000010-1797236401010;]
+  [loading_requirement:fancymenu_visibility_requirement_is_text][requirement_mode:if][req_id:2b8f3d10-1001-4a01-9c01-000000000005-1797236401005] = ["mode":"equals","text":"$$screen_identifier","compare_with":"title_screen"]$
+  [loading_requirement:once_per_session][requirement_mode:if][req_id:2b8f3d10-1001-4a01-9c01-000000000010-1797236401010] = 
+  [if_executable_block_collapsed:2b8f3d10-1001-4a01-9c01-000000000003-1797236401003] = false
+  [executable_block:2b8f3d10-1001-4a01-9c01-000000000002-1797236401002][type:generic] = [executables:2b8f3d10-1001-4a01-9c01-000000000003-1797236401003;]
+}
+
+listener_instance {
+  listener_instance_identifier = 2b8f3d10-2001-4a02-9c02-000000000001-1797236402001
+  listener_provider_identifier = mouse_button_clicked
+  listener_instance_action_script_identifier = 2b8f3d10-2001-4a02-9c02-000000000002-1797236402002
+  listener_instance_display_name = BeLoong 0级菜单鼠标任意键进入主菜单
+  [executable_action_instance:2b8f3d10-2001-4a02-9c02-000000000007-1797236402007][action_type:play_audio] = {"audioSource":"[source:location]minecraft:sounds/ui/toast/in.ogg","soundChannel":"master","baseVolume":0.75}
+  [executable_action_instance:2b8f3d10-2001-4a02-9c02-000000000006-1797236402006][action_type:opengui] = title_screen
+  [executable_block:2b8f3d10-2001-4a02-9c02-000000000003-1797236402003][type:if] = [executables:2b8f3d10-2001-4a02-9c02-000000000007-1797236402007;2b8f3d10-2001-4a02-9c02-000000000006-1797236402006;]
+  [if_executable_block_body:2b8f3d10-2001-4a02-9c02-000000000003-1797236402003] = 2b8f3d10-2001-4a02-9c02-000000000004-1797236402004
+  [loading_requirement_container_meta:2b8f3d10-2001-4a02-9c02-000000000004-1797236402004] = [groups:][instances:2b8f3d10-2001-4a02-9c02-000000000005-1797236402005;]
+  [loading_requirement:fancymenu_visibility_requirement_is_text][requirement_mode:if][req_id:2b8f3d10-2001-4a02-9c02-000000000005-1797236402005] = ["mode":"equals","text":"{"placeholder":"screenid"}","compare_with":"beloong_intro"]$
+  [if_executable_block_collapsed:2b8f3d10-2001-4a02-9c02-000000000003-1797236402003] = false
+  [executable_block:2b8f3d10-2001-4a02-9c02-000000000002-1797236402002][type:generic] = [executables:2b8f3d10-2001-4a02-9c02-000000000003-1797236402003;]
+}
+
+listener_instance {
+  listener_instance_identifier = 2b8f3d10-3001-4a03-9c03-000000000001-1797236403001
+  listener_provider_identifier = keyboard_key_pressed
+  listener_instance_action_script_identifier = 2b8f3d10-3001-4a03-9c03-000000000002-1797236403002
+  listener_instance_display_name = BeLoong 0级菜单键盘任意键进入主菜单
+  [executable_action_instance:2b8f3d10-3001-4a03-9c03-000000000009-1797236403009][action_type:play_audio] = {"audioSource":"[source:location]minecraft:sounds/ui/toast/in.ogg","soundChannel":"master","baseVolume":0.75}
+  [executable_action_instance:2b8f3d10-3001-4a03-9c03-000000000008-1797236403008][action_type:opengui] = title_screen
+  [executable_block:2b8f3d10-3001-4a03-9c03-000000000003-1797236403003][type:if] = [executables:2b8f3d10-3001-4a03-9c03-000000000009-1797236403009;2b8f3d10-3001-4a03-9c03-000000000008-1797236403008;]
+  [if_executable_block_body:2b8f3d10-3001-4a03-9c03-000000000003-1797236403003] = 2b8f3d10-3001-4a03-9c03-000000000004-1797236403004
+  [loading_requirement_container_meta:2b8f3d10-3001-4a03-9c03-000000000004-1797236403004] = [groups:][instances:2b8f3d10-3001-4a03-9c03-000000000005-1797236403005;2b8f3d10-3001-4a03-9c03-000000000006-1797236403006;2b8f3d10-3001-4a03-9c03-000000000007-1797236403007;]
+  [loading_requirement:fancymenu_visibility_requirement_is_text][requirement_mode:if][req_id:2b8f3d10-3001-4a03-9c03-000000000005-1797236403005] = ["mode":"equals","text":"{"placeholder":"screenid"}","compare_with":"beloong_intro"]$
+  [loading_requirement:fancymenu_visibility_requirement_is_text][requirement_mode:if][req_id:2b8f3d10-3001-4a03-9c03-000000000006-1797236403006] = ["mode":"equals","text":"$$key_modifiers","compare_with":"0"]$
+  [loading_requirement:fancymenu_visibility_requirement_is_text][requirement_mode:if_not][req_id:2b8f3d10-3001-4a03-9c03-000000000007-1797236403007] = ["mode":"contains","text":",341,342,343,345,346,347,","compare_with":",$$key_keycode,"]$
+  [if_executable_block_collapsed:2b8f3d10-3001-4a03-9c03-000000000003-1797236403003] = false
+  [executable_block:2b8f3d10-3001-4a03-9c03-000000000002-1797236403002][type:generic] = [executables:2b8f3d10-3001-4a03-9c03-000000000003-1797236403003;]
+}

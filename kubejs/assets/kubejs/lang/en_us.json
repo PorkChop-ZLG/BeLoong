@@ -302,5 +302,6 @@
   "ui.fancymenu.tooltip.github": "GitHub Repository",
   "ui.fancymenu.tooltip.language": "Change Game Language",
   "ui.fancymenu.tooltip.afdian": "Afdian - Support the Author",
-  "ui.fancymenu.tooltip.qq": "QQ Channel"
+  "ui.fancymenu.tooltip.qq": "QQ Channel",
+  "ui.fancymenu.intro_continue": "Press Any Key to Start"
 }
