@@ -23,6 +23,29 @@
         ]
       },
       "trigger": "dragonsurvival:be_dragon"
+    },
+    "stellar_human": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "dragonsurvival:dragon_predicate",
+                "dragon_species": "dragonsurvival:star_dragon_human",
+                "stage_specific": {
+                  "dragon_stage": "dragonsurvival:star_human_4",
+                  "growth_percentage": {
+                    "min": 0.01
+                  }
+                }
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "dragonsurvival:be_dragon"
     }
   },
   "display": {
@@ -39,7 +62,8 @@
   },
   "requirements": [
     [
-      "stellar"
+      "stellar",
+      "stellar_human"
     ]
   ],
   "rewards": {

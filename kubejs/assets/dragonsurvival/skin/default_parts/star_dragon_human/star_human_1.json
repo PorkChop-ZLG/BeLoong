@@ -1,0 +1,16 @@
+{
+  "species": "dragonsurvival:star_dragon_human",
+  "stage": "dragonsurvival:star_human_1",
+  "model": "dragonsurvival:mo",
+  "parts": {
+    "base": "mo_base",
+    "horns": "mo_horns",
+    "spikes": "mo_hair",
+    "extra": "mo_wings",
+    "extra1": "mo_tail",
+    "extra2": "mo_cloak",
+    "extra3": "mo_headwear",
+    "extra4": "mo_ear_deco",
+    "extra5": "mo_hair_deco"
+  }
+}

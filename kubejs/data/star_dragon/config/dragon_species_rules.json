@@ -1,0 +1,14 @@
+{
+  "higher_dimension_gaze": [
+    "star_dragon:star_dragon",
+    "dragonsurvival:star_dragon_human"
+  ],
+  "casting_starfield": [
+    "star_dragon:star_dragon",
+    "dragonsurvival:star_dragon_human"
+  ],
+  "star_source_of_magic": [
+    "star_dragon:star_dragon",
+    "dragonsurvival:star_dragon_human"
+  ]
+}

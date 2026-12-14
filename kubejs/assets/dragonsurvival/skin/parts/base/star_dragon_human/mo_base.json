@@ -1,0 +1,13 @@
+{
+  "key": "mo_base",
+  "texture": "dragonsurvival:textures/dragon/star_human/mo.png",
+  "average_hue": 0.7539056229330274,
+  "applicable_species": [
+    "dragonsurvival:star_dragon_human"
+  ],
+  "applicable_bodies": [
+    "dragonsurvival:star_body_human"
+  ],
+  "is_colorable": false,
+  "is_hue_randomizable": false
+}

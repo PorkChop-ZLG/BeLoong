@@ -825,6 +825,68 @@
           "icon": "star_dragon:textures/gui/custom/stage/star/ancient_stage_main.png"
         }
       }
+    },
+    "dragonsurvival:star_dragon_human": {
+      "dragonsurvival:star_human_1": {
+        "default_skin": {
+          "skin": "dragonsurvival:textures/dragon/star_human/mo.png",
+          "glow_skin": "dragonsurvival:textures/dragon/star_human/mo_glow.png"
+        },
+        "growth_icon": {
+          "hover_icon": "star_dragon:textures/gui/custom/stage/star/newborn_stage_hover.png",
+          "icon": "star_dragon:textures/gui/custom/stage/star/newborn_stage_main.png"
+        }
+      },
+      "dragonsurvival:star_human_2": {
+        "default_skin": {
+          "skin": "dragonsurvival:textures/dragon/star_human/mo.png",
+          "glow_skin": "dragonsurvival:textures/dragon/star_human/mo_glow.png"
+        },
+        "growth_icon": {
+          "hover_icon": "star_dragon:textures/gui/custom/stage/star/young_stage_hover.png",
+          "icon": "star_dragon:textures/gui/custom/stage/star/young_stage_main.png"
+        }
+      },
+      "dragonsurvival:star_human_3": {
+        "default_skin": {
+          "skin": "dragonsurvival:textures/dragon/star_human/mo.png",
+          "glow_skin": "dragonsurvival:textures/dragon/star_human/mo_glow.png"
+        },
+        "growth_icon": {
+          "hover_icon": "star_dragon:textures/gui/custom/stage/star/adult_stage_hover.png",
+          "icon": "star_dragon:textures/gui/custom/stage/star/adult_stage_main.png"
+        }
+      },
+      "dragonsurvival:star_human_4": {
+        "default_skin": {
+          "skin": "dragonsurvival:textures/dragon/star_human/mo.png",
+          "glow_skin": "dragonsurvival:textures/dragon/star_human/mo_glow.png"
+        },
+        "growth_icon": {
+          "hover_icon": "star_dragon:textures/gui/custom/stage/star/ancient_stage_hover.png",
+          "icon": "star_dragon:textures/gui/custom/stage/star/ancient_stage_main.png"
+        }
+      },
+      "dragonsurvival:star_human_5": {
+        "default_skin": {
+          "skin": "dragonsurvival:textures/dragon/star_human/mo.png",
+          "glow_skin": "dragonsurvival:textures/dragon/star_human/mo_glow.png"
+        },
+        "growth_icon": {
+          "hover_icon": "star_dragon:textures/gui/custom/stage/star/ancient_stage_hover.png",
+          "icon": "star_dragon:textures/gui/custom/stage/star/ancient_stage_main.png"
+        }
+      },
+      "dragonsurvival:star_human_6": {
+        "default_skin": {
+          "skin": "dragonsurvival:textures/dragon/star_human/mo.png",
+          "glow_skin": "dragonsurvival:textures/dragon/star_human/mo_glow.png"
+        },
+        "growth_icon": {
+          "hover_icon": "star_dragon:textures/gui/custom/stage/star/ancient_stage_hover.png",
+          "icon": "star_dragon:textures/gui/custom/stage/star/ancient_stage_main.png"
+        }
+      }
     }
   }
 }

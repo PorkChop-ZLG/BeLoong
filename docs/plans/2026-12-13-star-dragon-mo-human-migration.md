@@ -1,6 +1,6 @@
 # 【化龙】星辰龙化形「末」迁移与适配计划
 
-**2026-12-13 · 第 1、2 批已制作，未实机验收。** 整合包制作基线 `bf431a5e`，资产基线为化龙核心 `4a0e2ad`。下一步从第 3 批接续。已确认采用第五批的一张完整底图和八张独立换色图。
+**2026-12-14 · 第 1 至 7 批已制作，第 8 批已整理首版交付。** 本次接续整合包 `d4ac3e78`，最初基线 `bf431a5e`，化龙核心素材基线 `4a0e2ad`。按本次要求不测试、不等待验收。没有实机反馈，未执行实机复现、回补或回归。
 
 **目标**　星辰龙在成长值 100（新星巨龙）解锁双向化形。将化龙核心 NPC「末」的几何复制到独立玩家工程，等比缩至 1.8 格高。body 直接写入站立高度 1.8 格，体型与六个人形阶段均不配置 `minecraft:generic.scale`。玩家动作以 YSM「末影龙娘原模」的关键帧为主。单套服装、六段成长、47 条玩家动画，正式轮盘仅保留 NPC 的舞蹈。NPC、剧情及已有两位龙娘继续独立工作。
 
@@ -85,7 +85,16 @@
 
 每批先记录原始状态，再制作和核对。临时调试入口不进入正式包。
 
-**第 2 批交接**
+### 2026-12-14 首版交付记录
+
+- 第 3、4 批已通过 Blockbench MCP 更新 `D:\Minecraft\Models\YSM\mo.bbmodel` 与[玩家动画](../../kubejs/assets/dragonsurvival/animations/mo.animation.json)。共 47 键，含 34 个必选、4 个扩展、8 个施法与 1 个专属表情。[轮盘](../../kubejs/data/dragonsurvival/dragonsurvival/dragon_emote_set/mo_emotes.json)只开放末之舞。
+- 第 5 批已接入[隐藏物种](../../kubejs/data/dragonsurvival/dragonsurvival/dragon_species/star_dragon_human.json)、六段成长、[六份默认装配](../../kubejs/assets/dragonsurvival/skin/default_parts/star_dragon_human/)及 9 个部件。底图锁定原色，八个部件沿用完整 UV，发光回退图透明。
+- 第 6、7 批已接入[化形技能](../../kubejs/data/dragonsurvival/dragonsurvival/dragon_ability/be_star_human.json)、三组物种规则、空惩罚、食谱和阶段资源，补齐图标、进度与中英越文本。星光沿用原切换逻辑。龙魂使用模组现有物品模型。两档技能图标由玩家头部渲染生成。
+- 第 8 批的逐键记录位于 `D:\Minecraft\Models\YSM\mo_migration\batch-03-08\动画来源表.md`。同目录 `before` 保存修改前副本，`unthinned.animation.json` 保存未抽稀版，`stats.json` 为逐键统计。线性数值通道保留端点和主要极值，单独保护眨眼、显隐和非线性帧。翻滚保留一周并收窄发翼摆幅，近地收翼接屈膝站稳。潜行挖掘保留三秒底姿。
+- 单骨单通道按时间点计数，常量计一次，抽稀前 684,530 个，抽稀后 218,530 个。相同排版下动画文件从 27,108,731 字节减至 8,905,591 字节。游戏动画 SHA-256 为 `72a2cecb99c40051582fad83c17a962bb1275e26ad31774e45e9c06213f99822`。
+- 第四、五节保留为后续核对清单。未做工程重开、播放或游戏测试。手口接触、挂载、收翼、飞行姿态、施法切换与跨阶段皮肤仍待实机观察。
+
+**第 2 批交接（历史）**
 
 - 用 Blockbench MCP 接续 `D:\Minecraft\Models\YSM\mo.bbmodel`，已同步[玩家几何](../../kubejs/assets/dragonsurvival/geo/mo.geo.json)和[玩家动画](../../kubejs/assets/dragonsurvival/animations/mo.animation.json)。现为 265 骨、709 个方块，新增的 7 个挂点标记使用透明 UV，保留第一批的几何比例与底图。新增父骨保持原子树静态位置。回退副本、逐键来源表、转换前后骨名和表达式索引见 `D:\Minecraft\Models\YSM\mo_migration\batch-02\` 中的 `before.*`、`动画来源表.md` 与 `batch-02.json`。
 - 头部链为 `UpperBody → Neck → AllHead → FlightHeadTilt → Head_Molang → Head`。飞行时以限幅速度和转向量驱动躯干，`FlightHeadTilt` 做小幅反向补偿。转头只在 `continuous_0` 执行。走、跑以限幅偏航角分别除以 8、3。坐姿移除了 6 根眼部辅助骨和 2 根手部定位骨的恒等轨道，保留原骨与手部动作。

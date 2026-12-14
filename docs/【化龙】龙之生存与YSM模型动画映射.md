@@ -6,6 +6,15 @@
 
 莉贝尔·苔原战裙和莉贝尔·图书管理员共用一份动画和一套表情。 [动画](../kubejs/assets/dragonsurvival/animations/liebel.animation.json) · [表情集](../kubejs/data/dragonsurvival/dragonsurvival/dragon_emote_set/liebel_emotes.json)
 
+**星辰龙「末」** · [47 条动画](../kubejs/assets/dragonsurvival/animations/mo.animation.json) · [1 项表情](../kubejs/data/dragonsurvival/dragonsurvival/dragon_emote_set/mo_emotes.json) · [逐组映射](./plans/2026-12-13-star-dragon-mo-human-migration.md#三实施顺序)。2026-12-14 已制作，未实机验收。原模空轨 `jump / elytra_fly / hover` 分别从起跳和下落、滑翔与扇翼、飞行起伏拆出。轮盘只开放 NPC 来源的 `mo_dance`。
+
+| 末的施法键 | 星辰龙入口 |
+| --- | --- |
+| `spell_charge → breath` | `stellar_breath` 使用两段，`black_hole / white_hole` 使用蓄力 |
+| `cast_magic_alt → magic_alt` | `stardust_armor / gravitational_field` |
+| `cast_mass_buff → mass_buff` | `supernova_explosion` 使用两段，`be_star_human` 仅用维持段 |
+| `cast_self_buff → self_buff` | 预留，当前星辰龙技能未直接使用 |
+
 ## 一、判定方法
 
 1. 看动作在两边何时触发。YSM 先查 `ysm.json` 和实际动画文件，DS 用下表确定目标键。

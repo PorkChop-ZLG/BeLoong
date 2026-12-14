@@ -1,0 +1,11 @@
+{
+  "key": "mo_wings",
+  "texture": "dragonsurvival:textures/dragon/custom/mo_wings.png",
+  "average_hue": 0.7253475161259705,
+  "applicable_species": [
+    "dragonsurvival:star_dragon_human"
+  ],
+  "applicable_bodies": [
+    "dragonsurvival:star_body_human"
+  ]
+}

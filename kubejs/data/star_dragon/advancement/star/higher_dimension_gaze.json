@@ -203,6 +203,28 @@
           }
         ]
       }
+    },
+    "reach_ancient_growth_human": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "dragonsurvival:dragon_predicate",
+                "dragon_species": "dragonsurvival:star_dragon_human",
+                "stage_specific": {
+                  "growth": {
+                    "min": 250
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
     }
   },
   "display": {
@@ -296,7 +318,8 @@
       "master_white_hole"
     ],
     [
-      "reach_ancient_growth"
+      "reach_ancient_growth",
+      "reach_ancient_growth_human"
     ]
   ],
   "rewards": {

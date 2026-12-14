@@ -120,6 +120,14 @@
 				-200
 			],
 			"structure": "dragonsurvival:end_spawn_platforms/cave_end_spawn_platform"
-		}
+		},
+    "dragonsurvival:star_dragon_human": {
+      "spawn_position": [
+        -200,
+        50,
+        200
+      ],
+      "structure": "star_dragon:end_spawn_platforms/star_end_spawn_platform"
+    }
   }
 }
