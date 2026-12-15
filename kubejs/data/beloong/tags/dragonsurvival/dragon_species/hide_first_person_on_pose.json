@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "dragonsurvival:aether_dragon_human",
+    "dragonsurvival:tundra_dragon_human",
+    "dragonsurvival:star_dragon_human"
+  ]
+}
