@@ -1,4 +1,16 @@
-# 【化龙】星辰龙化形「末」迁移与适配计划
+# 【化龙】星辰龙化形「末影龙娘」迁移与适配计划
+
+## 当前交付（2026-12-15）
+
+玩家已验收两轮动作修复和九项专属表情。现有 55 条动画，含 34 个必选、4 个扩展、8 个施法和 9 个专属表情。测试轮盘已撤下，正式顺序及播放参数见[适配设计第五节](../【化龙】龙娘模型替换与适配设计.md#五正式表情轮盘)。
+
+- 玩家几何累计后移 5 单位，修正翼膜背面。待机改用 NPC 版本，调整朝向、颈部和接地，跑步与吐息调整前倾，跑步另收小摆臂。
+- `mo_dance` 保留已验收的舞步，显示名改为星辉闪耀。新增八项先转骨、换算位移和修正循环，再补裙甲随动、调整手臂避让并抽稀。八项合计第一批 5,287 个通道采样点，第二批补轨后 6,178 个，抽稀后 4,818 个。原 47 条未参与本次抽稀。
+- 工程旁的 `mo_migration/emotes-20261215/` 存放 `before`、`batch1`、`batch2` 和 `stats.json`。
+
+## 首版计划与交付记录（历史）
+
+以下的 47 键、单项轮盘、未验收状态和文件哈希仅对应首版。后续维护按上方当前交付清单执行。
 
 **2026-12-14 · 第 1 至 7 批已制作，第 8 批已整理首版交付。** 本次接续整合包 `d4ac3e78`，最初基线 `bf431a5e`，化龙核心素材基线 `4a0e2ad`。按本次要求不测试、不等待验收。没有实机反馈，未执行实机复现、回补或回归。
 
@@ -87,7 +99,7 @@
 
 ### 2026-12-14 首版交付记录
 
-- 第 3、4 批已通过 Blockbench MCP 更新 `D:\Minecraft\Models\YSM\mo.bbmodel` 与[玩家动画](../../kubejs/assets/dragonsurvival/animations/mo.animation.json)。共 47 键，含 34 个必选、4 个扩展、8 个施法与 1 个专属表情。[轮盘](../../kubejs/data/dragonsurvival/dragonsurvival/dragon_emote_set/mo_emotes.json)只开放末之舞。
+- 第 3、4 批已通过 Blockbench MCP 更新 `D:\Minecraft\Models\YSM\mo.bbmodel` 与[玩家动画](../../kubejs/assets/dragonsurvival/animations/mo.animation.json)。共 47 键，含 34 个必选、4 个扩展、8 个施法与 1 个专属表情。[轮盘](../../kubejs/data/dragonsurvival/dragonsurvival/dragon_emote_set/mo_emotes.json)只开放星辉闪耀。
 - 第 5 批已接入[隐藏物种](../../kubejs/data/dragonsurvival/dragonsurvival/dragon_species/star_dragon_human.json)、六段成长、[六份默认装配](../../kubejs/assets/dragonsurvival/skin/default_parts/star_dragon_human/)及 9 个部件。底图锁定原色，八个部件沿用完整 UV，发光回退图透明。
 - 第 6、7 批已接入[化形技能](../../kubejs/data/dragonsurvival/dragonsurvival/dragon_ability/be_star_human.json)、三组物种规则、空惩罚、食谱和阶段资源，补齐图标、进度与中英越文本。星光沿用原切换逻辑。龙魂使用模组现有物品模型。两档技能图标由玩家头部渲染生成。
 - 第 8 批的逐键记录位于 `D:\Minecraft\Models\YSM\mo_migration\batch-03-08\动画来源表.md`。同目录 `before` 保存修改前副本，`unthinned.animation.json` 保存未抽稀版，`stats.json` 为逐键统计。线性数值通道保留端点和主要极值，单独保护眨眼、显隐和非线性帧。翻滚保留一周并收窄发翼摆幅，近地收翼接屈膝站稳。潜行挖掘保留三秒底姿。
@@ -188,7 +200,7 @@
 
 ### 第 4 批 · 8 个施法键和唯一专属表情
 
-**文件**　`mo.bbmodel`、`A/animations/mo.animation.json`、`D/dragon_emote_set/mo_emotes.json`。时长参考[既有分拍](../【化龙】龙娘模型替换与适配设计.md)，手掌、肩肘和翼尖按「末」重设。以下调用来自 [S/dragonsurvival/dragon_ability](../../kubejs/data/star_dragon/dragonsurvival/dragon_ability/)。
+**文件**　`mo.bbmodel`、`A/animations/mo.animation.json`、`D/dragon_emote_set/mo_emotes.json`。时长参考[既有分拍](../【化龙】龙娘模型替换与适配设计.md)，手掌、肩肘和翼尖按「末影龙娘」重设。以下调用来自 [S/dragonsurvival/dragon_ability](../../kubejs/data/star_dragon/dragonsurvival/dragon_ability/)。
 
 | 目标键 | 参考与节奏 | 实际入口与层 |
 | --- | --- | --- |
@@ -199,7 +211,7 @@
 | `mo_dance` | 使用 NPC `mo.extra.animation.json → dance`，保留 20.5 秒循环。 | 仅供玩家点播。保留舞中翼尾隐藏，退出时恢复之前的翼开关与尾巴，取消后不影响下一动作。 |
 
 - ISS 姿势按目标骨父链换算。`long_cast_finish` 第 0.1667 秒按正视基准取姿，`long_cast` 第 0.75 秒去除随机量。施法使用迁移后的呼吸、悬停和翼尾，手部偏移不覆盖 `RightItem / LeftItem`。每个键合并成独立动作。
-- 正式轮盘只写 `mo_dance`，建议中文「末之舞」。参照[莉贝尔舞蹈](../../kubejs/data/dragonsurvival/dragonsurvival/dragon_emote_set/liebel_emotes.json)，`speed: 1.0`、`duration: -1`、`loops: true`、`blend: false`、`can_move: false`。锁头、锁尾及第三人称先沿用莉贝尔舞蹈的设置，再看实机效果。
+- 正式轮盘只写 `mo_dance`，建议中文「星辉闪耀」。参照[莉贝尔舞蹈](../../kubejs/data/dragonsurvival/dragonsurvival/dragon_emote_set/liebel_emotes.json)，`speed: 1.0`、`duration: -1`、`loops: true`、`blend: false`、`can_move: false`。锁头、锁尾及第三人称先沿用莉贝尔舞蹈的设置，再看实机效果。
 - 常规动作、展示、施法不写入正式轮盘。检查动作时如需临时点播，仅使用隔离副本。禁止覆盖通用 `dance` 或引入 NPC 运镜、黑场、剧情事件。
 - 工程编辑后通过 Blockbench MCP 导出 Bedrock 几何与动画。几何用 1.12.0，动画用 1.8.0，按现有项目整理时间戳与插值。按每段源动画实际时间点选吸附率，保留不同片段的拍点，避免统一重采样。
 
@@ -269,7 +281,7 @@
 
 排除临时效果后核对站立、蹲伏、眼位和挂点。若人物可见高度偏差，回查第一批几何与位置轨道的换算，保持 body 的 `height` 为 1.8。
 
-**通过条件**　六个阶段各自解析到同一套装配，常态身高均为 1.8 格。切换阶段不随机换体，正常选种列表不多出「末」。皮肤预览、龙翼切换、重新登录后外观正确。
+**通过条件**　六个阶段各自解析到同一套装配，常态身高均为 1.8 格。切换阶段不随机换体，正常选种列表不多出「末影龙娘」。皮肤预览、龙翼切换、重新登录后外观正确。
 
 ### 第 6 批 · 双向化形和星辰龙规则
 
@@ -304,7 +316,7 @@
 | `M/dragon_body/body_icons.json` | 以体型为外层键、物种为内层键。初版可复用 `star_dragon:textures/gui/custom/body/center/star_dragon.png`，与体型的 `default_icon` 一致。 |
 | `A/custom_soul_icons/star_dragon_human_soul.json` | 物种为新人形，模型优先复用模组已提供的 `star_dragon:item/star_dragon_soul`。若需对应人形物品模型，按现有约定新增 `A/models/item/star_dragon_human_soul.json`，纹理用 `star_dragon:item/star_soul`。 |
 | `A/textures/gui/sprites/abilities/star/be_star_human_{0,1}.png` | 两档技能图标，按既有化形技能风格制作。与技能 JSON 的 `dragonsurvival:abilities/star/be_star_human_0` 和 `_1` 对齐。 |
-| `L/{zh_cn,en_us,vi_vn}.json` | 同步物种、体型、六阶段、化形技能、皮肤部件、龙翼开关、进度与唯一正式表情。部件键按 `skin_part.dragonsurvival.star_dragon_human.<key>` 填写，另配空白 `.none`。建议中文名「末」，描述注明星辰龙化形。 |
+| `L/{zh_cn,en_us,vi_vn}.json` | 同步物种、体型、六阶段、化形技能、皮肤部件、龙翼开关、进度与唯一正式表情。部件键按 `skin_part.dragonsurvival.star_dragon_human.<key>` 填写，另配空白 `.none`。建议中文名「末影龙娘」，描述注明星辰龙化形。 |
 | `S/advancement/star/be_human.json` | 建议父进度为 `star_dragon:star/be_old_dragon`，触发器为 `dragonsurvival:be_dragon`，只匹配人形，奖励 120 经验。父进度现有 1% 阶段要求保留，技能仍按成长值 100 解锁。 |
 
 **进度条件要逐处处理。** 在 [星辰龙进度目录](../../kubejs/data/star_dragon/advancement/star/) 中按以下方式补人形分支，保持其他要求、奖励和父子关系。
@@ -320,7 +332,7 @@
 1. **交付首版供实机观察。** 完成第四节核对，记录工程版本、游戏动画文件哈希和抽稀结果。按第五节从真实入口触发，优先观察动作间的切换。分开记录玩家与 NPC 表现。编辑器预览、轮盘点播和实机状态分别标注。
 2. **按反馈定位。** 每个问题记录版本、场景、DS 键、前后动作、视角、装备与挂载、触发条件、异常时刻及截图或视频。先确认实际播放的键和层，再对比主动作、两层常驻、技能覆盖、渲染器倾斜和挂点。若仅抽稀后出现异常，回到未抽稀版本恢复局部关键帧。若两版都有异常，回查原模控制器、骨骼映射、几何与位移换算、body 参数、Molang 与循环接缝。
 3. **修复后回到相同场景。** 通过 Blockbench MCP 在独立工程中修改，重新导出、核对残留与体积，复查原问题和共用该动作的派生键。按反馈继续修复，记录每轮改动、仍待实机确认的项与玩家验收结论。没有反馈的项目保持待验收状态。
-4. **收尾。** 玩家确认后，仅更新[化形设计](../【化龙】龙娘化形设计.md)、[模型适配设计](../【化龙】龙娘模型替换与适配设计.md)、[动画映射](../【化龙】龙之生存与YSM模型动画映射.md)和[自定义模型总结](../【龙之生存】自定义模型总结.md)中的相关清单。保留青龙、莉贝尔的 54 / 55 条动画和 8 / 9 项正式表情。「末」只保留 `mo_dance`。
+4. **收尾。** 玩家确认后，仅更新[化形设计](../【化龙】龙娘化形设计.md)、[模型适配设计](../【化龙】龙娘模型替换与适配设计.md)、[动画映射](../【化龙】龙之生存与YSM模型动画映射.md)和[自定义模型总结](../【龙之生存】自定义模型总结.md)中的相关清单。保留青龙、莉贝尔的 54 / 55 条动画和 8 / 9 项正式表情。「末影龙娘」只保留 `mo_dance`。
 5. **交付与回退。** 交付玩家工程、整合包资源、逐键来源和缺轨处理表、抽稀前后统计及实机修复记录。回退时只撤销本次新增的文件、共用 JSON 中新增的条目和进度条件。若已有存档处于人形，先备份并变回原龙，再撤除物种及其阶段注册。保留用户同期改动。
 
 ## 四、实施时的核对方法

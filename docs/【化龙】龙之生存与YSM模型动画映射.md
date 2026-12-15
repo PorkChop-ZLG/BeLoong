@@ -6,9 +6,9 @@
 
 莉贝尔·苔原战裙和莉贝尔·图书管理员共用一份动画和一套表情。 [动画](../kubejs/assets/dragonsurvival/animations/liebel.animation.json) · [表情集](../kubejs/data/dragonsurvival/dragonsurvival/dragon_emote_set/liebel_emotes.json)
 
-**星辰龙「末」** · [47 条动画](../kubejs/assets/dragonsurvival/animations/mo.animation.json) · [1 项表情](../kubejs/data/dragonsurvival/dragonsurvival/dragon_emote_set/mo_emotes.json) · [逐组映射](./plans/2026-12-13-star-dragon-mo-human-migration.md#三实施顺序)。2026-12-14 已制作，未实机验收。原模空轨 `jump / elytra_fly / hover` 分别从起跳和下落、滑翔与扇翼、飞行起伏拆出。轮盘只开放 NPC 来源的 `mo_dance`。
+**星辰龙「末影龙娘」** · [55 条动画](../kubejs/assets/dragonsurvival/animations/mo.animation.json) · [9 项表情](../kubejs/data/dragonsurvival/dragonsurvival/dragon_emote_set/mo_emotes.json) · [逐组映射](./plans/2026-12-13-star-dragon-mo-human-migration.md#三实施顺序)。2026-12-15 动画和表情已通过玩家验收。原模空轨 `jump / elytra_fly / hover` 分别从起跳和下落、滑翔与扇翼、飞行起伏拆出。待机沿用 NPC 的 `idle` 并校正朝向。星辉闪耀保留 NPC 版本 `mo_dance`，其余八项从 `extra.animation.json` 的中文键转成 `mo_` 开头的玩家键，见[正式轮盘逐键表](./【化龙】龙娘模型替换与适配设计.md#五正式表情轮盘)。
 
-| 末的施法键 | 星辰龙入口 |
+| 末影龙娘的施法键 | 星辰龙入口 |
 | --- | --- |
 | `spell_charge → breath` | `stellar_breath` 使用两段，`black_hole / white_hole` 使用蓄力 |
 | `cast_magic_alt → magic_alt` | `stardust_armor / gravitational_field` |
