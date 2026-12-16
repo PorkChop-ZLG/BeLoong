@@ -1,0 +1,29 @@
+{
+  "roles": [
+    {
+      "entity": "beloong:white_dragon",
+      "name": "beloong.dialogue.white_dragon.name",
+      "right": "any",
+      "icon": "shop",
+      "nodes": {
+        "start": {
+          "pages": [
+            "beloong.dialogue.white_dragon.p1"
+          ],
+          "choices": [
+            {
+              "text": "beloong.dialogue.white_dragon.shop",
+              "icon": "shop",
+              "actions": [
+                {
+                  "type": "shop",
+                  "value": "beloong"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

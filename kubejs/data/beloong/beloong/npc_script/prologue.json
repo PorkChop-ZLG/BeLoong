@@ -1,0 +1,127 @@
+{
+  "stories": {
+    "beloong:prologue": {
+      "prologue": true,
+      "actor": "beloong:mo",
+      "start": "beloong:npc/root",
+      "dimension": "beloong:loong_palace",
+      "stages": [
+        {
+          "id": "opening",
+          "history": "beloong:npc/1_0"
+        },
+        {
+          "id": "meet",
+          "result": "follow",
+          "mirror": "beloong:npc/1_1",
+          "hints": [
+            {
+              "chatbox": "beloong:guide/call",
+              "text": "beloong.npc.call",
+              "delay": 15
+            }
+          ]
+        },
+        {
+          "id": "stone",
+          "route": "beloong:mo_route_1",
+          "event": "beloong:story/stone_use",
+          "waystone": [0, 78, -57],
+          "mirror": "beloong:npc/2_0",
+          "hints": [
+            {
+              "chatbox": "beloong:guide/stone",
+              "text": "beloong.npc.stone",
+              "delay": 0,
+              "arrival": true
+            },
+            {
+              "chatbox": "beloong:guide/reminder",
+              "text": "beloong.npc.use",
+              "delay": 360,
+              "arrival": true
+            }
+          ]
+        },
+        {
+          "id": "teach",
+          "result": "continue",
+          "mirror": "beloong:npc/2_1"
+        },
+        {
+          "id": "walk_throne",
+          "route": "beloong:mo_route_2",
+          "arrival": true,
+          "area": [
+            -5,
+            73,
+            -117,
+            5,
+            83,
+            -107
+          ],
+          "mirror": "beloong:npc/3_0"
+        },
+        {
+          "id": "audience",
+          "result": "accept",
+          "mirror": "beloong:npc/3_1",
+          "finish": [
+            {
+              "type": "stop_emote"
+            }
+          ]
+        },
+        {
+          "id": "ask",
+          "result": "lead"
+        },
+        {
+          "id": "walk_pool",
+          "route": "beloong:mo_route_3",
+          "arrival": true,
+          "area": [
+            -12,
+            68,
+            -281,
+            8,
+            88,
+            -261
+          ],
+          "mirror": "beloong:npc/4_1",
+          "enter": [
+            {
+              "type": "effect",
+              "value": "minecraft:speed",
+              "duration": 600,
+              "amplifier": 1
+            }
+          ]
+        },
+        {
+          "id": "pool",
+          "result": "ready"
+        },
+        {
+          "id": "transform",
+          "dragon": true
+        },
+        {
+          "id": "farewell",
+          "result": "goodbye",
+          "mirror": "beloong:npc/5_1",
+          "finish": [
+            {
+              "type": "teleport",
+              "position": [
+                0,
+                64,
+                -8
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "roles": [
+    {
+      "entity": "beloong:mo",
+      "name": "beloong.dialogue.mo.name",
+      "right": "any",
+      "key": true,
+      "range": 6,
+      "nodes": {
+        "start": {
+          "pages": [
+            "beloong.dialogue.mo.p1"
+          ],
+          "choices": [
+            {
+              "text": "beloong.dialogue.mo.reply1",
+              "story": "beloong:prologue",
+              "stage": "meet",
+              "icon": "story",
+              "next": "meet_start_0",
+              "actions": [
+                {
+                  "type": "stop_emote"
+                }
+              ]
+            },
+            {
+              "text": "beloong.dialogue.mo.reply2",
+              "story": "beloong:prologue",
+              "stage": "teach",
+              "icon": "story",
+              "next": "teach_waystone_0",
+              "actions": [
+                {
+                  "type": "stop_emote"
+                }
+              ]
+            },
+            {
+              "text": "beloong.dialogue.mo.lead.reply1",
+              "story": "beloong:prologue",
+              "stage": "ask",
+              "icon": "story",
+              "next": "ask_start_0"
+            },
+            {
+              "text": "beloong.dialogue.mo.pool.reply1",
+              "story": "beloong:prologue",
+              "stage": "pool",
+              "icon": "story",
+              "next": "pool_start_0"
+            },
+            {
+              "text": "beloong.dialogue.mo.dragon.reply1",
+              "story": "beloong:prologue",
+              "stage": "farewell",
+              "icon": "story",
+              "next": "farewell_start_0"
+            },
+            {
+              "text": "beloong.npc.retry",
+              "story": "beloong:prologue",
+              "stage": "stone",
+              "when": {
+                "stalled": true
+              },
+              "actions": [
+                {
+                  "type": "retry"
+                }
+              ]
+            },
+            {
+              "text": "beloong.npc.retry",
+              "story": "beloong:prologue",
+              "stage": "walk_throne",
+              "when": {
+                "stalled": true
+              },
+              "actions": [
+                {
+                  "type": "retry"
+                }
+              ]
+            },
+            {
+              "text": "beloong.npc.retry",
+              "story": "beloong:prologue",
+              "stage": "walk_pool",
+              "when": {
+                "stalled": true
+              },
+              "actions": [
+                {
+                  "type": "retry"
+                }
+              ]
+            }
+          ]
+        },
+        "meet_start_0": {
+          "pages": [
+            "beloong.chatbox.mo.p1",
+            "beloong.chatbox.mo.p2"
+          ],
+          "choices": [
+            {
+              "text": "beloong.chatbox.mo.option_ok",
+              "story": "beloong:prologue",
+              "stage": "meet",
+              "result": "follow"
+            }
+          ]
+        },
+        "teach_waystone_0": {
+          "pages": [
+            "beloong.chatbox.mo.w1",
+            "beloong.chatbox.mo.w2"
+          ],
+          "choices": [
+            {
+              "text": "beloong.chatbox.mo.w_opt1",
+              "story": "beloong:prologue",
+              "stage": "teach",
+              "next": "teach_waystone_2"
+            },
+            {
+              "text": "beloong.chatbox.mo.w_opt2",
+              "story": "beloong:prologue",
+              "stage": "teach",
+              "next": "teach_waystone_2"
+            }
+          ]
+        },
+        "teach_waystone_2": {
+          "pages": [
+            "beloong.chatbox.mo.w3",
+            "beloong.chatbox.mo.w4",
+            "beloong.chatbox.mo.w5"
+          ],
+          "choices": [
+            {
+              "text": "beloong.chatbox.mo.w_opt3",
+              "story": "beloong:prologue",
+              "stage": "teach",
+              "next": "teach_waystone_5"
+            }
+          ]
+        },
+        "teach_waystone_5": {
+          "pages": [
+            "beloong.chatbox.mo.w6"
+          ],
+          "choices": [
+            {
+              "text": "beloong.chatbox.mo.option_ok",
+              "story": "beloong:prologue",
+              "stage": "teach",
+              "result": "continue"
+            }
+          ]
+        },
+        "ask_start_0": {
+          "pages": [
+            "beloong.chatbox.mo_pool.p1",
+            "beloong.chatbox.mo_pool.p2",
+            "beloong.chatbox.mo_pool.p3"
+          ],
+          "choices": [
+            {
+              "text": "beloong.chatbox.mo_pool.opt_hurry",
+              "story": "beloong:prologue",
+              "stage": "ask",
+              "result": "lead"
+            }
+          ]
+        },
+        "pool_start_0": {
+          "pages": [
+            "beloong.chatbox.pool_talk.p1",
+            "beloong.chatbox.pool_talk.p2"
+          ],
+          "choices": [
+            {
+              "text": "beloong.chatbox.pool_talk.opt_splash",
+              "story": "beloong:prologue",
+              "stage": "pool",
+              "next": "pool_start_2"
+            }
+          ]
+        },
+        "pool_start_2": {
+          "pages": [
+            "beloong.chatbox.pool_talk.p3"
+          ],
+          "choices": [
+            {
+              "text": "beloong.chatbox.pool_talk.opt_what",
+              "story": "beloong:prologue",
+              "stage": "pool",
+              "next": "pool_yes_0"
+            }
+          ]
+        },
+        "pool_yes_0": {
+          "pages": [
+            "beloong.chatbox.pool_talk.p4"
+          ],
+          "choices": [
+            {
+              "text": "beloong.chatbox.pool_talk.opt_next",
+              "story": "beloong:prologue",
+              "stage": "pool",
+              "next": "pool_what_0"
+            }
+          ]
+        },
+        "pool_what_0": {
+          "pages": [
+            "beloong.chatbox.pool_talk.p5",
+            "beloong.chatbox.pool_talk.p6"
+          ],
+          "choices": [
+            {
+              "text": "beloong.chatbox.pool_talk.opt_soar",
+              "story": "beloong:prologue",
+              "stage": "pool",
+              "result": "ready"
+            }
+          ]
+        },
+        "farewell_start_0": {
+          "pages": [
+            "beloong.chatbox.dragon_talk.p1",
+            "beloong.chatbox.dragon_talk.p2",
+            "beloong.chatbox.dragon_talk.p3",
+            "beloong.chatbox.dragon_talk.p4"
+          ],
+          "choices": [
+            {
+              "text": "beloong.chatbox.dragon_talk.opt_wait",
+              "story": "beloong:prologue",
+              "stage": "farewell",
+              "result": "goodbye"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

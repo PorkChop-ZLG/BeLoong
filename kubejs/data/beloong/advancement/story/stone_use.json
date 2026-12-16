@@ -1,0 +1,70 @@
+{
+  "criteria": {
+    "default_block_use": {
+      "trigger": "minecraft:default_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "waystones:prismarine_waystone"
+              },
+              "dimension": "beloong:loong_palace",
+              "position": {
+                "x": {
+                  "min": -7,
+                  "max": 7
+                },
+                "y": {
+                  "min": 71,
+                  "max": 85
+                },
+                "z": {
+                  "min": -64,
+                  "max": -50
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "any_block_use": {
+      "trigger": "minecraft:any_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "waystones:prismarine_waystone"
+              },
+              "dimension": "beloong:loong_palace",
+              "position": {
+                "x": {
+                  "min": -7,
+                  "max": 7
+                },
+                "y": {
+                  "min": 71,
+                  "max": 85
+                },
+                "z": {
+                  "min": -64,
+                  "max": -50
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "default_block_use",
+      "any_block_use"
+    ]
+  ]
+}

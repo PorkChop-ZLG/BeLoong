@@ -1,0 +1,75 @@
+{
+  "roles": [
+    {
+      "entity": "beloong:dihuang_loong",
+      "name": "beloong.dialogue.dihuang_loong.name",
+      "right": "any",
+      "key": true,
+      "range": 8,
+      "nodes": {
+        "start": {
+          "pages": [
+            "beloong.dialogue.dihuang_loong.p1",
+            "beloong.dialogue.dihuang_loong.p2"
+          ],
+          "choices": [
+            {
+              "text": "beloong.dialogue.dihuang_loong.reply1",
+              "story": "beloong:prologue",
+              "stage": "audience",
+              "icon": "story",
+              "next": "audience_start_0"
+            }
+          ]
+        },
+        "audience_start_0": {
+          "pages": [
+            "beloong.chatbox.dihuang_loong.p1",
+            "beloong.chatbox.dihuang_loong.p2",
+            "beloong.chatbox.dihuang_loong.p3"
+          ],
+          "choices": [
+            {
+              "text": "beloong.chatbox.dihuang_loong.opt_awaken",
+              "story": "beloong:prologue",
+              "stage": "audience",
+              "next": "audience_awaken_0"
+            },
+            {
+              "text": "beloong.chatbox.dihuang_loong.opt_save",
+              "story": "beloong:prologue",
+              "stage": "audience",
+              "next": "audience_save_0"
+            }
+          ]
+        },
+        "audience_awaken_0": {
+          "pages": [
+            "beloong.chatbox.dihuang_loong.aw1"
+          ],
+          "choices": [
+            {
+              "text": "beloong.chatbox.dihuang_loong.option_ok",
+              "story": "beloong:prologue",
+              "stage": "audience",
+              "result": "accept"
+            }
+          ]
+        },
+        "audience_save_0": {
+          "pages": [
+            "beloong.chatbox.dihuang_loong.sv1"
+          ],
+          "choices": [
+            {
+              "text": "beloong.chatbox.dihuang_loong.option_ok",
+              "story": "beloong:prologue",
+              "stage": "audience",
+              "result": "accept"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

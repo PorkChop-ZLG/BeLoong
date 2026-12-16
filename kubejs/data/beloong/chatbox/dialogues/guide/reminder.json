@@ -1,0 +1,17 @@
+{
+  "theme": "beloong:guide",
+  "isEsc": false,
+  "isPause": false,
+  "isScreen": false,
+  "hideGui": false,
+  "dialogues": {
+    "start": [
+      {
+        "dialogBox": {
+          "name": "beloong.dialogue.mo.name",
+          "text": "beloong.npc.reminder"
+        }
+      }
+    ]
+  }
+}
