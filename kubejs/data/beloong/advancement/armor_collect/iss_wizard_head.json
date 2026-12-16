@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "head": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#beloong:iss_wizard_head"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "head"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

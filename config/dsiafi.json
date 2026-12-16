@@ -11,8 +11,8 @@
 
   "iceandfire:dragonarmor_silver_head": 3,
   "iceandfire:dragonarmor_silver_neck": 6,
-  "iceandfire:dragonarmor_silver_body": 7,
-  "iceandfire:dragonarmor_silver_tail": 1,
+  "iceandfire:dragonarmor_silver_body": 6,
+  "iceandfire:dragonarmor_silver_tail": 2,
 
   "iceandfire:dragonarmor_gold_head": 3,
   "iceandfire:dragonarmor_gold_neck": 4,
@@ -29,18 +29,18 @@
   "iceandfire:dragonarmor_netherite_body": 12,
   "iceandfire:dragonarmor_netherite_tail": 4,
 
-  "iceandfire:dragonarmor_dragon_steel_fire_head": 10,
-  "iceandfire:dragonarmor_dragon_steel_fire_neck": 13,
-  "iceandfire:dragonarmor_dragon_steel_fire_body": 18,
-  "iceandfire:dragonarmor_dragon_steel_fire_tail": 9,
+  "iceandfire:dragonarmor_dragon_steel_fire_head": 6,
+  "iceandfire:dragonarmor_dragon_steel_fire_neck": 10,
+  "iceandfire:dragonarmor_dragon_steel_fire_body": 8,
+  "iceandfire:dragonarmor_dragon_steel_fire_tail": 4,
 
-  "iceandfire:dragonarmor_dragon_steel_ice_head": 10,
-  "iceandfire:dragonarmor_dragon_steel_ice_neck": 13,
-  "iceandfire:dragonarmor_dragon_steel_ice_body": 18,
-  "iceandfire:dragonarmor_dragon_steel_ice_tail": 9,
+  "iceandfire:dragonarmor_dragon_steel_ice_head": 6,
+  "iceandfire:dragonarmor_dragon_steel_ice_neck": 10,
+  "iceandfire:dragonarmor_dragon_steel_ice_body": 8,
+  "iceandfire:dragonarmor_dragon_steel_ice_tail": 4,
 
-  "iceandfire:dragonarmor_dragon_steel_lightning_head": 10,
-  "iceandfire:dragonarmor_dragon_steel_lightning_neck": 13,
-  "iceandfire:dragonarmor_dragon_steel_lightning_body": 18,
-  "iceandfire:dragonarmor_dragon_steel_lightning_tail": 9
+  "iceandfire:dragonarmor_dragon_steel_lightning_head": 6,
+  "iceandfire:dragonarmor_dragon_steel_lightning_neck": 10,
+  "iceandfire:dragonarmor_dragon_steel_lightning_body": 8,
+  "iceandfire:dragonarmor_dragon_steel_lightning_tail": 4
 }
