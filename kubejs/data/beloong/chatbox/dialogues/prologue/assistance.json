@@ -1,0 +1,130 @@
+{
+  "theme": "beloong:gal/mo",
+  "isScreen": true,
+  "isEsc": false,
+  "isPause": false,
+  "hideGui": true,
+  "isHistoricalSkip": false,
+  "autoPlayTick": 32,
+  "dialogues": {
+    "start": [
+      {
+        "dialogBox": {
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          },
+          "text": "beloong.gal.mo.assist.check"
+        },
+        "portrait": [
+          "backdrop"
+        ],
+        "options": [
+          {
+            "text": "beloong.gal.mo.assist.find",
+            "next": "end_find"
+          },
+          {
+            "text": "beloong.gal.mo.assist.how",
+            "next": "end_use"
+          },
+          {
+            "text": "beloong.gal.mo.assist.look",
+            "next": "end_look"
+          }
+        ]
+      }
+    ],
+    "end_find": [
+      {
+        "dialogBox": {
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          },
+          "text": "beloong.gal.mo.assist.point"
+        },
+        "portrait": [
+          "backdrop",
+          "next"
+        ]
+      },
+      {
+        "dialogBox": {
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          },
+          "text": "beloong.gal.mo.assist.wait"
+        },
+        "portrait": [
+          "backdrop",
+          "next"
+        ]
+      }
+    ],
+    "end_use": [
+      {
+        "dialogBox": {
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          },
+          "text": "beloong.gal.mo.assist.tip"
+        },
+        "portrait": [
+          "backdrop",
+          "next"
+        ]
+      },
+      {
+        "dialogBox": {
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          },
+          "text": {
+            "translate": "beloong.gal.mo.assist.press",
+            "with": [
+              {
+                "keybind": "key.use"
+              }
+            ]
+          }
+        },
+        "portrait": [
+          "backdrop",
+          "next"
+        ]
+      }
+    ],
+    "end_look": [
+      {
+        "dialogBox": {
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          },
+          "text": "beloong.gal.mo.assist.relax"
+        },
+        "portrait": [
+          "backdrop",
+          "next"
+        ]
+      },
+      {
+        "dialogBox": {
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          },
+          "text": "beloong.gal.mo.assist.later"
+        },
+        "portrait": [
+          "backdrop",
+          "next"
+        ]
+      }
+    ]
+  }
+}

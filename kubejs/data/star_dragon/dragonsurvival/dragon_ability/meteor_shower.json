@@ -3,16 +3,9 @@
     "activation_type": "dragonsurvival:simple",
     "cooldown": 2400,
     "initial_mana_cost": {
-      "type": "minecraft:lookup",
-      "fallback": {
-        "type": "minecraft:linear",
-        "base": 20.0,
-        "per_level_above_first": 11.0
-      },
-      "values": [
-        55,
-        75
-      ]
+      "type": "minecraft:linear",
+      "base": 55.0,
+      "per_level_above_first": 20.0
     },
     "cast_time": 30,
     "can_move_while_casting": true

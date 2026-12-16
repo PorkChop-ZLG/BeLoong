@@ -25,7 +25,7 @@
               ]
             },
             {
-              "text": "beloong.dialogue.mo.reply2",
+              "text": "beloong.gal.mo.activated",
               "story": "beloong:prologue",
               "stage": "teach",
               "icon": "story",
@@ -114,7 +114,7 @@
         },
         "teach_waystone_0": {
           "pages": [
-            "beloong.chatbox.mo.w1",
+            "beloong.gal.mo.acknowledge",
             "beloong.chatbox.mo.w2"
           ],
           "choices": [

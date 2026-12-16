@@ -16,9 +16,10 @@
           "mirror": "beloong:npc/1_1",
           "hints": [
             {
-              "chatbox": "beloong:guide/call",
-              "text": "beloong.npc.call",
-              "delay": 15
+              "chatbox": "beloong:prologue/awakening",
+              "required": true,
+              "delay": 0,
+              "endings": ["identity", "place", "silence"]
             }
           ]
         },
@@ -30,16 +31,16 @@
           "mirror": "beloong:npc/2_0",
           "hints": [
             {
-              "chatbox": "beloong:guide/stone",
-              "text": "beloong.npc.stone",
-              "delay": 0,
-              "arrival": true
+              "chatbox": "beloong:prologue/waystone",
+              "arrival": true,
+              "radius": 9
             },
             {
-              "chatbox": "beloong:guide/reminder",
-              "text": "beloong.npc.use",
-              "delay": 360,
-              "arrival": true
+              "chatbox": "beloong:prologue/assistance",
+              "arrival": true,
+              "delay": 600,
+              "radius": 12,
+              "endings": ["find", "use", "look"]
             }
           ]
         },

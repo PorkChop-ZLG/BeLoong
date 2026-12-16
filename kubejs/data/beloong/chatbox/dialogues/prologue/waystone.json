@@ -1,0 +1,176 @@
+{
+  "theme": "beloong:gal/mo",
+  "isScreen": true,
+  "isEsc": false,
+  "isPause": false,
+  "hideGui": true,
+  "isHistoricalSkip": false,
+  "autoPlayTick": 32,
+  "dialogues": {
+    "start": [
+      {
+        "dialogBox": {
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          },
+          "text": "beloong.gal.mo.stone.see"
+        },
+        "portrait": [
+          "backdrop",
+          "next"
+        ]
+      },
+      {
+        "dialogBox": {
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          },
+          "text": "beloong.gal.mo.stone.trace"
+        },
+        "portrait": [
+          "backdrop"
+        ],
+        "options": [
+          {
+            "text": "beloong.gal.mo.stone.how",
+            "next": "use"
+          },
+          {
+            "text": "beloong.gal.mo.stone.what",
+            "next": "travel"
+          },
+          {
+            "text": "beloong.gal.mo.stone.ok",
+            "next": "end_finish"
+          }
+        ]
+      }
+    ],
+    "menu": [
+      {
+        "dialogBox": {
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          },
+          "text": "beloong.gal.mo.stone.ask"
+        },
+        "portrait": [
+          "backdrop"
+        ],
+        "options": [
+          {
+            "text": "beloong.gal.mo.stone.how",
+            "next": "use"
+          },
+          {
+            "text": "beloong.gal.mo.stone.what",
+            "next": "travel"
+          },
+          {
+            "text": "beloong.gal.mo.stone.ok",
+            "next": "end_finish"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "dialogBox": {
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          },
+          "text": {
+            "translate": "beloong.gal.mo.stone.touch",
+            "with": [
+              {
+                "keybind": "key.use"
+              }
+            ]
+          }
+        },
+        "portrait": [
+          "backdrop",
+          "next"
+        ]
+      },
+      {
+        "dialogBox": {
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          },
+          "text": "beloong.gal.mo.stone.stand"
+        },
+        "portrait": [
+          "backdrop"
+        ],
+        "options": [
+          {
+            "text": "beloong.gal.mo.stone.again",
+            "next": "menu"
+          },
+          {
+            "text": "beloong.gal.mo.stone.ok",
+            "next": "end_finish"
+          }
+        ]
+      }
+    ],
+    "travel": [
+      {
+        "dialogBox": {
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          },
+          "text": "beloong.gal.mo.stone.travel"
+        },
+        "portrait": [
+          "backdrop",
+          "next"
+        ]
+      },
+      {
+        "dialogBox": {
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          },
+          "text": "beloong.gal.mo.stone.home"
+        },
+        "portrait": [
+          "backdrop"
+        ],
+        "options": [
+          {
+            "text": "beloong.gal.mo.stone.again",
+            "next": "menu"
+          },
+          {
+            "text": "beloong.gal.mo.stone.ok",
+            "next": "end_finish"
+          }
+        ]
+      }
+    ],
+    "end_finish": [
+      {
+        "dialogBox": {
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          },
+          "text": "beloong.gal.mo.stone.finish"
+        },
+        "portrait": [
+          "backdrop",
+          "next"
+        ]
+      }
+    ]
+  }
+}

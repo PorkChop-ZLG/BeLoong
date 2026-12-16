@@ -2,18 +2,9 @@
   "activation": {
     "activation_type": "dragonsurvival:channeled",
     "initial_mana_cost": {
-      "type": "minecraft:lookup",
-      "fallback": {
-        "type": "minecraft:linear",
-        "base": 8.0,
-        "per_level_above_first": 2.8
-      },
-      "values": [
-        12,
-        14,
-        18,
-        22
-      ]
+      "type": "minecraft:linear",
+      "base": 12.0,
+      "per_level_above_first": 3.3
     },
     "continuous_mana_cost": {
       "type": "ticking",

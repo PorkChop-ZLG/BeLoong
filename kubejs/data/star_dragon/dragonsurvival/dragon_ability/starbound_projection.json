@@ -88,20 +88,9 @@
     "cast_time": 10,
     "cooldown": 80,
     "initial_mana_cost": {
-      "type": "minecraft:lookup",
-      "fallback": {
-        "type": "minecraft:linear",
-        "base": 12.0,
-        "per_level_above_first": 14.0
-      },
-      "values": [
-        12,
-        16,
-        18,
-        21,
-        23,
-        26
-      ]
+      "type": "minecraft:linear",
+      "base": 12.0,
+      "per_level_above_first": 2.8
     },
     "sound": {
       "start": "minecraft:entity.enderman.teleport",
