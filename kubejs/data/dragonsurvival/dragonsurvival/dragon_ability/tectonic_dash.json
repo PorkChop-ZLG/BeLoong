@@ -66,11 +66,11 @@
                                 },
                                 "values": [
                                     20.0,
-                                    50.0,
-                                    100.0,
-                                    200.0,
-                                    500.0,
-                                    1000.0
+                                    40.0,
+                                    80.0,
+                                    240.0,
+                                    480.0,
+                                    800.0
                                 ]
                             },
                             "radius": {
@@ -119,16 +119,16 @@
             "type": "minecraft:lookup",
             "fallback": {
                 "type": "minecraft:linear",
-                "base": 60.0,
-                "per_level_above_first": -10.0
+                "base": 80.0,
+                "per_level_above_first": -8.0
             },
             "values": [
-                60.0,
-                50.0,
-                40.0,
-                30.0,
-                20.0,
-                10.0
+                80.0,
+                72.0,
+                64.0,
+                56.0,
+                48.0,
+                40.0
             ]
         },
         "initial_mana_cost": {

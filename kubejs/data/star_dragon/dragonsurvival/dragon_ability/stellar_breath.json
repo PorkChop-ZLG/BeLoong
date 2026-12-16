@@ -9,16 +9,16 @@
                 "type": "minecraft:lookup",
                 "fallback": {
                   "type": "minecraft:linear",
-                  "base": 8.0,
-                  "per_level_above_first": 392.0
+                  "base": 2.5,
+                  "per_level_above_first": 19.5
                 },
                 "values": [
-                  8,
-                  20,
-                  40,
-                  80,
-                  200,
-                  400
+                  2.5,
+                  5.0,
+                  10.0,
+                  30.0,
+                  60.0,
+                  100.0
                 ]
               },
               "damage_type": "star_dragon:stellar_breath",

@@ -22,12 +22,12 @@
             "per_level_above_first": 5
           },
           "values": [
-            15,
-            30,
-            60,
-            100,
-            150,
-            200
+            20,
+            25,
+            35,
+            75,
+            115,
+            160
           ]
         },
         "damage_type": "dragonsurvival:spike",

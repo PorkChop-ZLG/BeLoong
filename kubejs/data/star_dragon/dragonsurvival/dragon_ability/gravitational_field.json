@@ -96,35 +96,35 @@
                   "attribute": "generic.attack_damage",
                   "amount": {
                     "type": "minecraft:linear",
-                    "base": 10,
-                    "per_level_above_first": 20
+                    "base": 0.1,
+                    "per_level_above_first": 0.05
                   },
-                  "operation": "add_value"
+                  "operation": "add_multiplied_base"
                 },
                 {
                   "attribute": "generic.attack_speed",
                   "amount": {
                     "type": "minecraft:linear",
-                    "base": 10,
-                    "per_level_above_first": 20
+                    "base": 0.1,
+                    "per_level_above_first": 0.05
                   },
-                  "operation": "add_value"
+                  "operation": "add_multiplied_base"
                 },
                 {
                   "attribute": "dragonsurvival:dragon_ability_damage",
                   "amount": {
                     "type": "minecraft:linear",
-                    "base": 0.5,
-                    "per_level_above_first": 0.5
+                    "base": 0.1,
+                    "per_level_above_first": 0.05
                   },
-                  "operation": "add_value"
+                  "operation": "add_multiplied_base"
                 },
                 {
                   "attribute": "generic.attack_knockback",
                   "amount": {
                     "type": "minecraft:linear",
-                    "base": 0.5,
-                    "per_level_above_first": 0.5
+                    "base": 0.2,
+                    "per_level_above_first": 0.2
                   },
                   "operation": "add_value"
                 }
@@ -214,10 +214,10 @@
         "per_level_above_first": 50.0
       },
       "values": [
-        10.0,
         50.0,
         100.0,
-        250.0
+        150.0,
+        200.0
       ]
     }
   },

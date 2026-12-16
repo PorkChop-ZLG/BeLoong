@@ -13,8 +13,8 @@
               },
               "damage_reduction": {
                 "type": "minecraft:linear",
-                "base": 0.4,
-                "per_level_above_first": 0.2
+                "base": 0.15,
+                "per_level_above_first": 0.1
               },
               "absorption_health": {
                 "type": "minecraft:linear",
@@ -29,12 +29,11 @@
               "regeneration_interval": {
                 "type": "minecraft:lookup",
                 "values": [
-                  25,
-                  12,
-                  6,
-                  3
+                  40,
+                  30,
+                  20
                 ],
-                "fallback": 1
+                "fallback": 20
               },
               "regeneration_amount": 1
             },
@@ -158,8 +157,8 @@
       },
       "values": [
         10.0,
-        50.0,
-        250.0
+        100.0,
+        200.0
       ]
     }
   }

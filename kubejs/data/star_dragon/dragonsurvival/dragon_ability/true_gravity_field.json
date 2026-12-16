@@ -9,8 +9,6 @@
         "per_level_above_first": 2.8
       },
       "values": [
-        8,
-        10,
         12,
         14,
         18,
@@ -28,7 +26,7 @@
   },
   "upgrade": {
     "upgrade_type": "dragonsurvival:dragon_growth",
-    "maximum_level": 6,
+    "maximum_level": 4,
     "growth_requirement": {
       "type": "minecraft:lookup",
       "fallback": {
@@ -37,8 +35,6 @@
         "per_level_above_first": 50.0
       },
       "values": [
-        10.0,
-        50.0,
         100.0,
         150.0,
         200.0,
@@ -63,8 +59,6 @@
                   "per_level_above_first": 20.0
                 },
                 "values": [
-                  10,
-                  15,
                   20,
                   25,
                   28,
@@ -79,8 +73,6 @@
                   "per_level_above_first": 4.0
                 },
                 "values": [
-                  4.0,
-                  5.0,
                   6.0,
                   7.0,
                   7.5,

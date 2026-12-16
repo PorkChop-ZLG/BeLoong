@@ -23,12 +23,10 @@
                 "type": "minecraft:lookup",
                 "fallback": {
                   "type": "minecraft:linear",
-                  "base": 10.0,
-                  "per_level_above_first": 6.0
+                  "base": 12.4,
+                  "per_level_above_first": 1.2
                 },
                 "values": [
-                  10.0,
-                  11.2,
                   12.4,
                   13.6,
                   14.8,
@@ -40,15 +38,13 @@
                 "fallback": {
                   "type": "minecraft:linear",
                   "base": 10.0,
-                  "per_level_above_first": 490.0
+                  "per_level_above_first": 30.0
                 },
                 "values": [
                   10,
-                  25,
-                  50,
-                  100,
-                  250,
-                  500
+                  30,
+                  60,
+                  100
                 ]
               },
               "damage_interval": 20.0,
@@ -58,14 +54,12 @@
                 "fallback": {
                   "type": "minecraft:linear",
                   "base": 10.0,
-                  "per_level_above_first": 6.0
+                  "per_level_above_first": 2.0
                 },
                 "values": [
                   10.0,
-                  11.2,
-                  12.4,
-                  13.6,
-                  14.8,
+                  12.0,
+                  14.0,
                   16.0
                 ]
               },
@@ -73,28 +67,24 @@
                 "type": "minecraft:lookup",
                 "fallback": {
                   "type": "minecraft:linear",
-                  "base": 100.0,
-                  "per_level_above_first": 4900.0
+                  "base": 200.0,
+                  "per_level_above_first": 600.0
                 },
                 "values": [
-                  100,
-                  250,
-                  500,
-                  1000,
-                  2500,
-                  5000
+                  200,
+                  600,
+                  1200,
+                  2000
                 ]
               },
               "merge_damage_radius": {
                 "type": "minecraft:lookup",
                 "fallback": {
                   "type": "minecraft:linear",
-                  "base": 14.0,
-                  "per_level_above_first": 6.0
+                  "base": 16.4,
+                  "per_level_above_first": 1.2
                 },
                 "values": [
-                  14.0,
-                  15.2,
                   16.4,
                   17.6,
                   18.8,
@@ -111,16 +101,14 @@
                 "type": "minecraft:lookup",
                 "fallback": {
                   "type": "minecraft:linear",
-                  "base": 20.0,
-                  "per_level_above_first": 980.0
+                  "base": 25.0,
+                  "per_level_above_first": 75.0
                 },
                 "values": [
-                  20,
-                  50,
-                  100,
-                  200,
-                  500,
-                  1000
+                  25,
+                  75,
+                  150,
+                  250
                 ]
               },
               "release_push": 0.8,
@@ -172,17 +160,15 @@
   },
   "upgrade": {
     "upgrade_type": "dragonsurvival:dragon_growth",
-    "maximum_level": 6,
+    "maximum_level": 4,
     "growth_requirement": {
       "type": "minecraft:lookup",
       "fallback": {
         "type": "minecraft:linear",
-        "base": 10.0,
-        "per_level_above_first": 240.0
+        "base": 100.0,
+        "per_level_above_first": 50.0
       },
       "values": [
-        10,
-        50,
         100,
         150,
         200,

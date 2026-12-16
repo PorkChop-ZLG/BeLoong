@@ -10,10 +10,6 @@
         "per_level_above_first": 11.0
       },
       "values": [
-        20,
-        25,
-        30,
-        40,
         55,
         75
       ]
@@ -23,7 +19,7 @@
   },
   "upgrade": {
     "upgrade_type": "dragonsurvival:dragon_growth",
-    "maximum_level": 6,
+    "maximum_level": 2,
     "growth_requirement": {
       "type": "minecraft:lookup",
       "fallback": {
@@ -32,10 +28,6 @@
         "per_level_above_first": 50.0
       },
       "values": [
-        10.0,
-        50.0,
-        100.0,
-        150.0,
         200.0,
         250.0
       ]
@@ -50,23 +42,26 @@
             {
               "effect_type": "star_dragon:meteor_shower",
               "harm": {
-                "type": "minecraft:linear",
-                "base": 250,
-                "per_level_above_first": 50
+                "type": "minecraft:lookup",
+                "fallback": {
+                  "type": "minecraft:linear",
+                  "base": 36.0,
+                  "per_level_above_first": 24.0
+                },
+                "values": [
+                  36,
+                  60
+                ]
               },
               "radius": {
                 "type": "minecraft:lookup",
                 "fallback": {
                   "type": "minecraft:linear",
-                  "base": 50.0,
-                  "per_level_above_first": 10.0
+                  "base": 55.0,
+                  "per_level_above_first": 5.0
                 },
                 "values": [
-                  50,
-                  52,
-                  54,
-                  56,
-                  58,
+                  55,
                   60
                 ]
               },
@@ -74,15 +69,11 @@
                 "type": "minecraft:lookup",
                 "fallback": {
                   "type": "minecraft:linear",
-                  "base": 400.0,
-                  "per_level_above_first": 1600.0
+                  "base": 1500.0,
+                  "per_level_above_first": 500.0
                 },
                 "values": [
-                  400,
-                  700,
-                  1100,
                   1500,
-                  1750,
                   2000
                 ]
               },
@@ -90,15 +81,11 @@
                 "type": "minecraft:lookup",
                 "fallback": {
                   "type": "minecraft:linear",
-                  "base": 240.0,
-                  "per_level_above_first": 100.0
+                  "base": 300.0,
+                  "per_level_above_first": 40.0
                 },
                 "values": [
-                  240,
-                  260,
-                  280,
                   300,
-                  320,
                   340
                 ]
               },
@@ -106,14 +93,10 @@
                 "type": "minecraft:lookup",
                 "fallback": {
                   "type": "minecraft:linear",
-                  "base": 10.0,
-                  "per_level_above_first": 10.0
+                  "base": 18.0,
+                  "per_level_above_first": 2.0
                 },
                 "values": [
-                  10,
-                  12,
-                  14,
-                  17,
                   18,
                   20
                 ]

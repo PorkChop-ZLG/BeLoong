@@ -15,10 +15,10 @@ function crystcursed_dragon:lib/level_based_value/main { \
             "values": [ \
                 10.0, \
                 20.0, \
-                50.0, \
-                100.0, \
-                200.0, \
-                500.0 \
+                40.0, \
+                120.0, \
+                240.0, \
+                400.0 \
             ] \
     } \
 }

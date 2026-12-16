@@ -27,7 +27,6 @@
                   "per_level_above_first": 25.0
                 },
                 "values": [
-                  20,
                   26,
                   33,
                   37,
@@ -43,7 +42,6 @@
                   "per_level_above_first": 0.25
                 },
                 "values": [
-                  0.2,
                   0.28,
                   0.36,
                   0.39,
@@ -59,7 +57,6 @@
                   "per_level_above_first": 0.025
                 },
                 "values": [
-                  0.025,
                   0.03,
                   0.035,
                   0.04,
@@ -72,15 +69,14 @@
                 "fallback": {
                   "type": "minecraft:linear",
                   "base": 3.0,
-                  "per_level_above_first": 151.0
+                  "per_level_above_first": 14.25
                 },
                 "values": [
-                  5,
-                  10,
-                  15,
-                  35,
-                  80,
-                  160
+                  3,
+                  6,
+                  18,
+                  36,
+                  60
                 ]
               },
               "damage_radius": 1.5,
@@ -94,10 +90,9 @@
                 "values": [
                   6,
                   8,
-                  11,
+                  10,
                   12,
-                  14,
-                  15
+                  14
                 ]
               },
               "lifespan": 130.0,
@@ -121,7 +116,6 @@
         "per_level_above_first": 8.0
       },
       "values": [
-        10,
         12,
         15,
         16,
@@ -165,7 +159,7 @@
   },
   "upgrade": {
     "upgrade_type": "dragonsurvival:dragon_growth",
-    "maximum_level": 6,
+    "maximum_level": 5,
     "growth_requirement": {
       "type": "minecraft:lookup",
       "fallback": {
@@ -174,7 +168,6 @@
         "per_level_above_first": 50.0
       },
       "values": [
-        10.0,
         50.0,
         100.0,
         150.0,

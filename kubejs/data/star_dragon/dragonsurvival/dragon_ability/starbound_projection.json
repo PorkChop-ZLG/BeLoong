@@ -30,16 +30,16 @@
                 "type": "minecraft:lookup",
                 "fallback": {
                   "type": "minecraft:linear",
-                  "base": 20.0,
-                  "per_level_above_first": 980.0
+                  "base": 15.0,
+                  "per_level_above_first": 117.0
                 },
                 "values": [
-                  20,
-                  50,
-                  100,
-                  200,
-                  500,
-                  1000
+                  15,
+                  30,
+                  60,
+                  180,
+                  360,
+                  600
                 ]
               },
               "damage_type": "star_dragon:starbound_projection",
@@ -86,7 +86,7 @@
     "activation_type": "dragonsurvival:simple",
     "can_move_while_casting": true,
     "cast_time": 10,
-    "cooldown": 20,
+    "cooldown": 80,
     "initial_mana_cost": {
       "type": "minecraft:lookup",
       "fallback": {
