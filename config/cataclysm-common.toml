@@ -182,7 +182,7 @@
 		#Missile Damage
 		# Default: 16.0
 		# Range: 0.0 ~ 100000.0
-		missile_damage = 16.0
+		missile_damage = 260.0
 		#Howitzer Cooldown
 		# Default: 100
 		# Range: 0 ~ 1000
@@ -196,7 +196,7 @@
 		#VASW Rune Damage
 		# Default: 7.0
 		# Range: 0.0 ~ 1000000.0
-		vasw_rune_damage = 7.0
+		vasw_rune_damage = 110.0
 
 	[tools_and_abilities.void_core]
 		#Cooldown
@@ -206,7 +206,7 @@
 		#Void Core Rune Damage
 		# Default: 7.0
 		# Range: 0.0 ~ 1000000.0
-		void_core_rune_damage = 7.0
+		void_core_rune_damage = 110.0
 
 	[tools_and_abilities.sandstorm]
 		#Cooldown
@@ -328,19 +328,19 @@
 		#Cursed Bow Damage
 		# Default: 8.0
 		# Range: 0.0 ~ 1000000.0
-		cursed_bow_damage = 8.0
+		cursed_bow_damage = 190.0
 
 	[tools_and_abilities.wrath_of_the_desert]
 		#Wrath Of The Desert Damage
 		# Default: 7.5
 		# Range: 0.0 ~ 1000000.0
-		wrath_of_the_desert_damage = 7.5
+		wrath_of_the_desert_damage = 175.0
 
 	[tools_and_abilities.laser_gatling]
 		#Laser Damage
 		# Default: 7.0
 		# Range: 0.0 ~ 1000000.0
-		laser_damage = 7.0
+		laser_damage = 45.0
 
 	[tools_and_abilities.ancient_spear]
 		#SandStorm

@@ -256,7 +256,7 @@
 		#Atom Splitter Damage Multiplier
 		# Default: 1.0
 		# Range: 0.0 ~ 1000.0
-		"Atom Splitter Damage multiplier" = 1.0
+		"Atom Splitter Damage multiplier" = 8.0
 
 	["Mob Settings"."Cloud Golem Settings"]
 		#Maximum damage that can be dealt to Cloud Golem

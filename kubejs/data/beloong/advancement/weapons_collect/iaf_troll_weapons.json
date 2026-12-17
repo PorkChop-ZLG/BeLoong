@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "troll_weapon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#beloong:iaf_troll_weapons"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "troll_weapon"
+    ]
+  ],
+  "sends_telemetry_event": false
+}
