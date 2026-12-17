@@ -18,6 +18,7 @@
         },
         "portrait": [
           "backdrop",
+          "actor_point",
           "next"
         ]
       },
@@ -30,7 +31,8 @@
           "text": "beloong.gal.mo.stone.trace"
         },
         "portrait": [
-          "backdrop"
+          "backdrop",
+          "actor_serious"
         ],
         "options": [
           {
@@ -58,7 +60,8 @@
           "text": "beloong.gal.mo.stone.ask"
         },
         "portrait": [
-          "backdrop"
+          "backdrop",
+          "actor_curious"
         ],
         "options": [
           {
@@ -94,6 +97,7 @@
         },
         "portrait": [
           "backdrop",
+          "actor_explain",
           "next"
         ]
       },
@@ -106,7 +110,8 @@
           "text": "beloong.gal.mo.stone.stand"
         },
         "portrait": [
-          "backdrop"
+          "backdrop",
+          "actor_tease"
         ],
         "options": [
           {
@@ -131,6 +136,7 @@
         },
         "portrait": [
           "backdrop",
+          "actor_calm",
           "next"
         ]
       },
@@ -143,7 +149,8 @@
           "text": "beloong.gal.mo.stone.home"
         },
         "portrait": [
-          "backdrop"
+          "backdrop",
+          "actor_happy"
         ],
         "options": [
           {
@@ -168,6 +175,7 @@
         },
         "portrait": [
           "backdrop",
+          "actor_smile",
           "next"
         ]
       }

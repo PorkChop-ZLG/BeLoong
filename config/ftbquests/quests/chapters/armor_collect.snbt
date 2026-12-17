@@ -771,6 +771,7 @@
 			id: "2B76DCDD8EC87C9C"
 			rewards: [
 				{
+					count: 10
 					id: "50DC7E8D3B43C121"
 					item: {
 						count: 1
@@ -1949,6 +1950,7 @@
 			id: "3740B682626B9742"
 			rewards: [
 				{
+					count: 10
 					id: "226B141717B08B55"
 					item: {
 						count: 1
@@ -2278,6 +2280,7 @@
 			id: "776C9AC9991318CD"
 			rewards: [
 				{
+					count: 10
 					id: "37BF80BC514B1BDC"
 					item: {
 						count: 1
@@ -3073,6 +3076,7 @@
 			id: "49D95DF1811CAEF8"
 			rewards: [
 				{
+					count: 10
 					id: "417B9EB0435B2665"
 					item: {
 						count: 1

@@ -5,37 +5,86 @@
 //   Minecraft 1.21.1 的 ArmorItem 及各模组护甲（铁魔法、灾变、永恒星光、冰火、龙之生存等）
 //   默认属性通过 getDefaultAttributeModifiers() 提供而非 DataComponents.ATTRIBUTE_MODIFIERS；
 //   若使用 ItemEvents.modification 的 addAttributeModifier 会覆写组件并吞掉原属性。
-//   因此改用 NeoForge 的 ItemAttributeModifierEvent（EventPriority.LOW），
-//   先清除旧的 ARMOR / ARMOR_TOUGHNESS，再写入新值并追加 MAX_HEALTH，
-//   100% 保留所有模组原有的法力、法强、击退抗性、星光属性与套装特效。
+//   因此改用 NeoForge 的 ItemAttributeModifierEvent（EventPriority.HIGH），
+//   先在基础阶段清除旧的 ARMOR / ARMOR_TOUGHNESS、写入新值并追加 MAX_HEALTH，
+//   100% 保留所有模组原有的法力、法强、击退抗性、星光属性、套装特效，以及铁魔法升级宝珠加成。
+//   所有 Java 属性 Holder / EquipmentSlotGroup / AttributeModifier 均在启动期预构建缓存，
+//   热路径事件回调中零对象分配、零 Rhino 类型转换、零注册表锁查询。
 //
 // 明确不改：Minecraft 原版全部护甲（含 VB 铜甲）、冰火无效铜甲、冰焰龙、炽海生机、奇异饰品、首领崛起等非主线模组。
 
 const $ItemAttributeModifierEvent = Java.loadClass('net.neoforged.neoforge.event.ItemAttributeModifierEvent')
 const $EventPriority = Java.loadClass('net.neoforged.bus.api.EventPriority')
+const $Attributes = Java.loadClass('net.minecraft.world.entity.ai.attributes.Attributes')
+const $AttributeModifier = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier')
+const $Operation = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier$Operation')
+const $EquipmentSlotGroup = Java.loadClass('net.minecraft.world.entity.EquipmentSlotGroup')
+const $ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
+const $BuiltInRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+
+const ATTR_ARMOR = $Attributes.ARMOR
+const ATTR_TOUGHNESS = $Attributes.ARMOR_TOUGHNESS
+const ATTR_MAX_HEALTH = $Attributes.MAX_HEALTH
 
 const SLOT_SUFFIX_STD = ['helmet', 'chestplate', 'leggings', 'boots']
 const SLOT_SUFFIX_DRAGON = ['head', 'neck', 'body', 'tail']
-const SLOT_GROUPS = ['head', 'chest', 'legs', 'feet']
-const VANILLA_SLOT_IDS = ['minecraft:armor.helmet', 'minecraft:armor.chestplate', 'minecraft:armor.leggings', 'minecraft:armor.boots']
+const SLOT_GROUPS = [
+  $EquipmentSlotGroup.HEAD,
+  $EquipmentSlotGroup.CHEST,
+  $EquipmentSlotGroup.LEGS,
+  $EquipmentSlotGroup.FEET,
+]
+const VANILLA_SLOT_IDS = [
+  $ResourceLocation.parse('minecraft:armor.helmet'),
+  $ResourceLocation.parse('minecraft:armor.chestplate'),
+  $ResourceLocation.parse('minecraft:armor.leggings'),
+  $ResourceLocation.parse('minecraft:armor.boots'),
+]
+const HP_SLOT_IDS = [
+  $ResourceLocation.parse('kubejs:armor_hp_head'),
+  $ResourceLocation.parse('kubejs:armor_hp_chest'),
+  $ResourceLocation.parse('kubejs:armor_hp_legs'),
+  $ResourceLocation.parse('kubejs:armor_hp_feet'),
+]
+const OP_MAP = {
+  add_value: $Operation.ADD_VALUE,
+  add_multiplied_base: $Operation.ADD_MULTIPLIED_BASE,
+  add_multiplied_total: $Operation.ADD_MULTIPLIED_TOTAL,
+}
 
-// itemId -> { slotIdx, armor, toughness, hp, extra?: [{ attr, id, amount, op }] }
-const ARMOR_TABLE = {}
+// itemId -> { slot, armorMod, toughMod, hpMod, extra?: [{ attrName, holder, resolved, mod }] }
+const ARMOR_TABLE = Object.create(null)
+const EXTRA_ENTRIES = []
 
 function addPiece(id, slotIdx, armor, toughness, hp, extra) {
+  let compiledExtra = null
+  if (extra) {
+    compiledExtra = []
+    for (let j = 0; j < extra.length; j++) {
+      let ex = extra[j]
+      let entry = {
+        attrName: ex.attr,
+        holder: null,
+        resolved: false,
+        mod: new $AttributeModifier($ResourceLocation.parse(ex.id), ex.amount, OP_MAP[ex.op]),
+      }
+      compiledExtra.push(entry)
+      EXTRA_ENTRIES.push(entry)
+    }
+  }
   ARMOR_TABLE[id] = {
-    slotIdx: slotIdx,
-    armor: armor,
-    toughness: toughness,
-    hp: hp,
-    extra: extra || null,
+    slot: SLOT_GROUPS[slotIdx],
+    armorMod: armor > 0 ? new $AttributeModifier(VANILLA_SLOT_IDS[slotIdx], armor, $Operation.ADD_VALUE) : null,
+    toughMod: toughness > 0 ? new $AttributeModifier(VANILLA_SLOT_IDS[slotIdx], toughness, $Operation.ADD_VALUE) : null,
+    hpMod: hp > 0 ? new $AttributeModifier(HP_SLOT_IDS[slotIdx], hp, $Operation.ADD_VALUE) : null,
+    extra: compiledExtra,
   }
 }
 
 function addSet(prefix, armorArr, toughArr, hpArr, suffixes, extraFn) {
   const sf = suffixes || SLOT_SUFFIX_STD
   for (let i = 0; i < 4; i++) {
-    const id = `${prefix}_${sf[i]}`
+    let id = `${prefix}_${sf[i]}`
     addPiece(id, i, armorArr[i], toughArr[i], hpArr[i], extraFn ? extraFn(i, id) : null)
   }
 }
@@ -182,50 +231,39 @@ addPiece('cataclysm:bone_reptile_chestplate',    1, 24, 15, 160)
 addPiece('cataclysm:monstrous_helm',             0, 14, 9,  85)
 addPiece('cataclysm:bloom_stone_pauldrons',      1, 23, 14, 150)
 
+// ==================== 启动后解析模组自定义属性 Holder（仅执行一次） ====================
+
+function resolveExtraHolder(ex) {
+  ex.resolved = true
+  let opt = $BuiltInRegistries.ATTRIBUTE.getHolder($ResourceLocation.parse(ex.attrName))
+  ex.holder = opt && typeof opt.orElse === 'function' ? opt.orElse(null) : opt
+}
+
+StartupEvents.postInit(() => {
+  for (let i = 0; i < EXTRA_ENTRIES.length; i++) {
+    let ex = EXTRA_ENTRIES[i]
+    if (!ex.resolved) resolveExtraHolder(ex)
+  }
+})
+
 // ==================== 事件监听：覆写三项防御属性 + 保留原模组副属性 ====================
 
-NativeEvents.onEvent($EventPriority.LOW, $ItemAttributeModifierEvent, event => {
+NativeEvents.onEvent($EventPriority.HIGH, $ItemAttributeModifierEvent, event => {
   const cfg = ARMOR_TABLE[event.itemStack.id]
   if (!cfg) return
 
-  const slot = SLOT_GROUPS[cfg.slotIdx]
-  const vanillaId = VANILLA_SLOT_IDS[cfg.slotIdx]
+  event.removeAllModifiersFor(ATTR_ARMOR)
+  event.removeAllModifiersFor(ATTR_TOUGHNESS)
 
-  event.removeAllModifiersFor('minecraft:generic.armor')
-  event.removeAllModifiersFor('minecraft:generic.armor_toughness')
-
-  if (cfg.armor > 0) {
-    event.addModifier('minecraft:generic.armor', {
-      id: vanillaId,
-      amount: cfg.armor,
-      operation: 'add_value',
-    }, slot)
-  }
-
-  if (cfg.toughness > 0) {
-    event.addModifier('minecraft:generic.armor_toughness', {
-      id: vanillaId,
-      amount: cfg.toughness,
-      operation: 'add_value',
-    }, slot)
-  }
-
-  if (cfg.hp > 0) {
-    event.replaceModifier('minecraft:generic.max_health', {
-      id: `kubejs:armor_hp_${slot}`,
-      amount: cfg.hp,
-      operation: 'add_value',
-    }, slot)
-  }
+  if (cfg.armorMod) event.replaceModifier(ATTR_ARMOR, cfg.armorMod, cfg.slot)
+  if (cfg.toughMod) event.replaceModifier(ATTR_TOUGHNESS, cfg.toughMod, cfg.slot)
+  if (cfg.hpMod) event.replaceModifier(ATTR_MAX_HEALTH, cfg.hpMod, cfg.slot)
 
   if (cfg.extra) {
     for (let i = 0; i < cfg.extra.length; i++) {
-      const ex = cfg.extra[i]
-      event.replaceModifier(ex.attr, {
-        id: ex.id,
-        amount: ex.amount,
-        operation: ex.op,
-      }, slot)
+      let ex = cfg.extra[i]
+      if (!ex.resolved) resolveExtraHolder(ex)
+      if (ex.holder) event.replaceModifier(ex.holder, ex.mod, cfg.slot)
     }
   }
 })

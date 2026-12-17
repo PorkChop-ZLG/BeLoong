@@ -38,6 +38,7 @@
         },
         "portrait": [
           "backdrop",
+          "actor_gentle",
           "next"
         ]
       },
@@ -50,7 +51,8 @@
           "text": "beloong.gal.mo.awake.listen"
         },
         "portrait": [
-          "backdrop"
+          "backdrop",
+          "actor_curious"
         ],
         "options": [
           {
@@ -79,6 +81,7 @@
         },
         "portrait": [
           "backdrop",
+          "actor_tease",
           "next"
         ]
       },
@@ -92,6 +95,7 @@
         },
         "portrait": [
           "backdrop",
+          "actor_smile",
           "next"
         ]
       },
@@ -105,6 +109,7 @@
         },
         "portrait": [
           "backdrop",
+          "actor_invite",
           "next"
         ]
       }
@@ -120,6 +125,7 @@
         },
         "portrait": [
           "backdrop",
+          "actor_point",
           "next"
         ]
       },
@@ -133,6 +139,7 @@
         },
         "portrait": [
           "backdrop",
+          "actor_gentle",
           "next"
         ]
       },
@@ -146,6 +153,7 @@
         },
         "portrait": [
           "backdrop",
+          "actor_invite",
           "next"
         ]
       }
@@ -171,6 +179,7 @@
         },
         "portrait": [
           "backdrop",
+          "actor_calm",
           "next"
         ]
       },
@@ -184,6 +193,7 @@
         },
         "portrait": [
           "backdrop",
+          "actor_invite",
           "next"
         ]
       }

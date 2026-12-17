@@ -17,7 +17,8 @@
           "text": "beloong.gal.mo.assist.check"
         },
         "portrait": [
-          "backdrop"
+          "backdrop",
+          "actor_worried"
         ],
         "options": [
           {
@@ -46,6 +47,7 @@
         },
         "portrait": [
           "backdrop",
+          "actor_point",
           "next"
         ]
       },
@@ -59,6 +61,7 @@
         },
         "portrait": [
           "backdrop",
+          "actor_invite",
           "next"
         ]
       }
@@ -74,6 +77,7 @@
         },
         "portrait": [
           "backdrop",
+          "actor_serious",
           "next"
         ]
       },
@@ -94,6 +98,7 @@
         },
         "portrait": [
           "backdrop",
+          "actor_explain",
           "next"
         ]
       }
@@ -109,6 +114,7 @@
         },
         "portrait": [
           "backdrop",
+          "actor_relieved",
           "next"
         ]
       },
@@ -122,6 +128,7 @@
         },
         "portrait": [
           "backdrop",
+          "actor_happy",
           "next"
         ]
       }
