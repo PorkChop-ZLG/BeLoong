@@ -6,7 +6,7 @@
 	#Max health multiplier
 	# Default: 1.0
 	# Range: 0.1 ~ 100.0
-	health_multiplier = 8.0
+	health_multiplier = 4.0
 	#攻击力倍率，所有技能伤害都以攻击力为基础
 	#Attack damage multiplier; every skill scales from attack damage
 	# Default: 1.0
