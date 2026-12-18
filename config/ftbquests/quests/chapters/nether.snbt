@@ -1838,6 +1838,25 @@
 		}
 		{
 			dependencies: ["72885815B807121A"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "dog:draconic_soul_fragment"
+			}
+			id: "4D6F1D920CF89E2B"
+			optional: true
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "59D44E79D01C2B20"
+				item: { count: 1, id: "dog:draconic_soul_fragment" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -58.0d
+		}
+		{
+			dependencies: ["72885815B807121A"]
 			id: "0D4A1D70C73B98D3"
 			rewards: [
 				{

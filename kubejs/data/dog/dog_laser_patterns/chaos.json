@@ -1,0 +1,20 @@
+{
+  "spawn": "target",
+  "emitters": [
+    {
+      "type": "dog:shell",
+      "count": 100,
+      "shell_radius": 100,
+      "scatter": 35,
+      "length": 220
+    },
+    {
+      "type": "dog:converge",
+      "count": 24,
+      "shell_radius": 70,
+      "focus": "target_eyes",
+      "length": 160
+    }
+  ],
+  "min_health": 0.3
+}

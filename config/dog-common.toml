@@ -1,0 +1,501 @@
+[taunts]
+	#Whether the Devourer shows taunt text on screen.
+	enabled = true
+	#Minimum seconds between taunts he throws for hurting a player.
+	#Applies to ON_BITE and ANY_DAMAGE; INTERVAL uses its own timer.
+	# Default: 60
+	# Range: 1 ~ 600
+	cooldownSeconds = 25
+	#What makes him talk.
+	#ON_BITE: his bite only. ANY_DAMAGE: body contact, lasers and fireball impacts
+	#too, though still held to cooldownSeconds. INTERVAL: on a timer instead.
+	#Allowed Values: ON_BITE, ANY_DAMAGE, INTERVAL
+	trigger = "ANY_DAMAGE"
+	#Seconds between taunts when trigger is INTERVAL. Each one counts as an
+	#escalation, so the tiers below still advance.
+	# Default: 45
+	# Range: 1 ~ 600
+	intervalSeconds = 45
+	#Damage taunts only start once his health is below this fraction of
+	#his maximum.
+	# Default: 0.9
+	# Range: 0.0 ~ 1.0
+	healthThreshold = 0.9
+	#Hits he lands before taunts move up to tier 2. Calamity escalates
+	#at 6 hits; this is about 3x that, since a Minecraft boss is hit more
+	#often. Under INTERVAL each taunt counts as one hit instead.
+	# Default: 40
+	# Range: 1 ~ 10000
+	tier2Hits = 12
+	#Hits he lands before taunts move up to tier 3. Calamity escalates
+	#at 10 hits; this is about 3x that.
+	# Default: 80
+	# Range: 1 ~ 10000
+	tier3Hits = 28
+
+[auras]
+	#Whether players near the boss are given Slowness I.
+	gravityAuraEnabled = true
+	#Radius of the gravity aura, in blocks.
+	# Default: 96.0
+	# Range: 8.0 ~ 256.0
+	gravityAuraRange = 96.0
+
+[lasers]
+	#Ticks between a laser telegraph appearing and the laser firing.
+	#20 ticks = 1 second.
+	# Default: 24
+	# Range: 5 ~ 100
+	telegraphTicks = 32
+	#Chance from 0 to 1 that a volley mixes two firing patterns instead
+	#of using one.
+	# Default: 0.35
+	# Range: 0.0 ~ 1.0
+	deceptiveChance = 0.3
+	#Number of volleys fired per laser phase.
+	# Default: 8
+	# Range: 1 ~ 32
+	volleyCount = 6
+	#Ticks between a volley's last shot and the next telegraph.
+	# Default: 10
+	# Range: 0 ~ 200
+	fireToNextGapTicks = 16
+
+[movement]
+	#Speed during the passive phase, in blocks per tick.
+	# Default: 1.4
+	# Range: 0.2 ~ 10.0
+	passiveSpeed = 1.2
+	#Speed during the aggressive phase, in blocks per tick, before the
+	#charge surge multiplier is applied.
+	# Default: 3.6
+	# Range: 0.2 ~ 10.0
+	aggressiveSpeed = 2.8
+	#Speed multiplier applied during a locked-on charge.
+	# Default: 2.25
+	# Range: 1.0 ~ 6.0
+	surgeSpeedMultiplier = 1.6
+	#Turn rate during the passive phase, in degrees per tick. Turning
+	#radius is speed / radians(rate), so lower values give wider arcs and
+	#he overshoots and swings back instead of tracking the player closely.
+	#8 degrees at speed 1.4 is roughly a 10 block radius.
+	# Default: 8.0
+	# Range: 1.0 ~ 90.0
+	passiveTurnRateDeg = 8.0
+	#Turn rate during the aggressive phase, in degrees per tick.
+	#10 degrees at speed 3.6 is roughly a 21 block radius.
+	# Default: 10.0
+	# Range: 1.0 ~ 90.0
+	aggressiveTurnRateDeg = 10.0
+	#How hard he is pushed back up when he ends up in the ground.
+	#He flies through terrain, and aiming at a player standing on it used
+	#to carry him underground and keep him there. Raise if he still spends
+	#time in the floor, lower for more willingness to dive.
+	#0 restores the old behaviour.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	groundAvoidance = 1.0
+	#Blocks above the terrain he tries to stay. He can still dip below it
+	#briefly during a charge; the deeper he goes the harder he climbs out.
+	# Default: 8.0
+	# Range: 0.0 ~ 64.0
+	groundClearance = 8.0
+
+[combat]
+	#Base maximum health, for a single player. Only applies to a newly
+	#spawned boss: one already in the world keeps its current health and
+	#maximum until it is respawned.
+	# Default: 2000.0
+	# Range: 1.0 ~ 1000000.0
+	maxHealth = 20000.0
+	#Armor points. 30 is Minecraft's own ceiling for the attribute, not a limit here.
+	#Armor is weak against big hits by design, so for a boss that survives endgame
+	#gear use playerDamageMultiplier below instead.
+	# Default: 0.0
+	# Range: 0.0 ~ 30.0
+	armor = 10.0
+	#Armor toughness, capped at 20 by the attribute. Resists armor being eaten
+	#through by heavy hits. Does nothing while armor is 0.
+	# Default: 0.0
+	# Range: 0.0 ~ 20.0
+	armorToughness = 0.0
+	#Body segments behind the head. Applies to a newly summoned boss only.
+	#Every segment is a ticked, tracked entity, so this is the most expensive number
+	#in the file.
+	# Default: 102
+	# Range: 2 ~ 512
+	segmentCount = 102
+	#Blocks between segments along his path. Applies to a newly summoned boss only.
+	#Raise it if you have remodelled him with longer segments, lower it for a denser
+	#body.
+	# Default: 3.28125
+	# Range: 0.25 ~ 32.0
+	segmentSpacing = 3.28125
+	#Resistance to knockback, 0 to 1. 1 is Minecraft's ceiling.
+	#He never moves either way; this is what mods that read the attribute see.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	knockbackResistance = 1.0
+	#Multiplies damage HE DEALS to players: bite, body, lasers, fireballs
+	#and Cosmic Flame. Stacks with the phase 2 and co-op multipliers.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	attackDamageMultiplier = 1.0
+	#Most beams one Doombeam volley may contain. Extra beams are dropped and logged.
+	#Every beam is sent to every nearby client, so this is bandwidth as well as work.
+	# Default: 2048
+	# Range: 16 ~ 20000
+	maxBeamsPerVolley = 2048
+	#Health he regains each time regeneration fires. 0 is off.
+	#Paused during the entrance, the phase 2 transition, the death and the departure.
+	# Default: 0.0
+	# Range: 0.0 ~ 100000.0
+	regenAmount = 0.0
+	#Ticks between regeneration attempts. 20 is once a second.
+	# Default: 20
+	# Range: 1 ~ 12000
+	regenIntervalTicks = 20
+	#Chance each attempt heals him, 0 to 1.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	regenChance = 1.0
+	#Armor points of yours he ignores. 20 ignores a fully armored player.
+	#Armor is percentage reduction, so raising attackDamageMultiplier only multiplies
+	#what survives it; this removes the reduction instead.
+	# Default: 0.0
+	# Range: 0.0 ~ 30.0
+	armorPierce = 0.0
+	#Armor toughness of yours he ignores. -1 tracks half of armorPierce.
+	# Default: -1.0
+	# Range: -1.0 ~ 20.0
+	armorToughnessPierce = 0.0
+	#Protection levels of yours he ignores, counted the way vanilla counts them.
+	#Separate from armorPierce, because Protection is a separate reduction step.
+	# Default: 0.0
+	# Range: 0.0 ~ 20.0
+	enchantmentPierce = 4.0
+	#Seconds his attacks seal your healing for, shown as Devoured Vitality. 0 is off.
+	# Default: 0
+	# Range: 0 ~ 600
+	regenHaltSeconds = 10
+	#How deeply Devoured Vitality bites, 1 to 5.
+	#1 stops natural regeneration only, so potions and golden apples still work.
+	#2 to 5 also cut every other source a quarter at a time; 5 stops healing entirely.
+	# Default: 1
+	# Range: 1 ~ 5
+	regenHaltLevel = 3
+	#Seconds before a hit can seal your healing again, counted from the last time it
+	#was applied.
+	# Default: 30
+	# Range: 0 ~ 600
+	regenHaltCooldownSeconds = 25
+	#Whether he eats levels off your enchanted gear, healing on what he takes.
+	#Curses are left alone. What he takes comes back when he is dead or gone.
+	enchantDevourEnabled = false
+	#Seconds between one player having gear eaten and the next time it can happen to
+	#them.
+	# Default: 30
+	# Range: 1 ~ 600
+	enchantDevourCooldownSeconds = 30
+	#Enchantment levels taken from the chosen item each time.
+	# Default: 1
+	# Range: 1 ~ 10
+	enchantDevourCount = 1
+	#Percent of his maximum health he regains for a common enchantment.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	enchantDevourHealMinPercent = 1.0
+	#Percent for a very rare one. The rarities between are spread across the two.
+	# Default: 5.0
+	# Range: 0.0 ~ 100.0
+	enchantDevourHealMaxPercent = 5.0
+	#NOT RECOMMENDED. Keeps what he ate after he is gone.
+	#Every fight then degrades gear permanently, with no way to undo it short of
+	#re-enchanting.
+	enchantDevourPermanent = false
+	#Multiplies damage PLAYERS DEAL to him, including from their summons.
+	#Below 1 makes him tankier without changing his health bar, which is
+	#useful when a pack's weapons outscale him. Above 1 makes him softer.
+	#Applied before armor, and it stacks with segmentDamageToHeadRatio.
+	#Damage from anything with no player behind it is unaffected.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	playerDamageMultiplier = 0.75
+	#Multiplies his outgoing damage in phase 2, covering the bite, body
+	#contact, fireballs and lasers. 1.0 means phase 2 deals the same
+	#damage as phase 1.
+	# Default: 1.5
+	# Range: 1.0 ~ 10.0
+	phase2DamageMultiplier = 1.4
+	#Multiplies his movement speed in phase 2. 1.0 means phase 2 moves at
+	#the same speed as phase 1.
+	# Default: 1.3
+	# Range: 1.0 ~ 6.0
+	phase2SpeedMultiplier = 1.2
+	#Damage dealt by the head touching a living entity. Applied through
+	#the attack damage attribute when he spawns.
+	# Default: 10.0
+	# Range: 0.0 ~ 10000.0
+	biteDamage = 500.0
+	#Whether touching him deals damage at all, covering both the head
+	#bite and body contact. Turning this off makes the fight friendlier to
+	#melee builds, since the body is about 335 blocks long and passes
+	#through the player constantly. Lasers, fireballs and Cosmic Flame are
+	#not affected.
+	contactDamageEnabled = true
+	#Outline him through terrain, head and body.
+	#Draws every body part twice, so turn it off if the fight runs badly.
+	#Renamed from headGlow; an older config reverts to the default.
+	bodyGlow = true
+	#Knockback applied when he touches an entity. Vanilla melee is around
+	#0.4. High values push melee players out of range faster than they can
+	#attack. 0 disables knockback.
+	# Default: 0.5
+	# Range: 0.0 ~ 5.0
+	contactKnockback = 0.5
+	#Damage dealt by the body segments touching a living entity. Read per
+	#hit, so changes apply immediately.
+	# Default: 8.0
+	# Range: 0.0 ~ 10000.0
+	segmentContactDamage = 200.0
+	#Fraction of damage dealt to a body segment that is passed on to his
+	#health. 1.0 makes the body as vulnerable as the head; lower values
+	#make hitting the head more effective. A single hit overlapping several
+	#segments still counts once, so this only scales damage.
+	# Default: 0.9
+	# Range: 0.0 ~ 1.0
+	segmentDamageToHeadRatio = 0.7
+	#Whether one melee swing damages him only once when it overlaps
+	#several body segments, which is easy to do up close and with sweeping
+	#weapons. true counts a swing as a single hit. false lets every
+	#overlapped segment deal damage, multiplying melee damage by the number
+	#of segments caught. Projectiles are never merged either way, so each
+	#arrow or bullet that connects always counts.
+	mergeMeleeSegmentHits = true
+	#Invulnerability window covering his whole body, in ticks. 20 is one second.
+	#Caps the damage a ~100 segment worm multiplies from one area attack, and caps
+	#genuine multi-hit weapons with it.
+	#0 turns off this window only. mergeMeleeSegmentHits above is separate and still
+	#merges a swing; set both for no throttling at all.
+	# Default: 2
+	# Range: 0 ~ 100
+	bossHitCooldownTicks = 2
+	#Whether vanilla status effects such as poison, wither and slowness
+	#are blocked from applying to him. Modded effects are not covered,
+	#because weapon mods often build their mechanics on their own effects.
+	#Use blockedEffects below to block specific ids.
+	blockVanillaEffects = true
+	#Effect ids that never apply to him, from any source. Defaults to his
+	#own Cosmic Flame. Add ids here to block anything that trivialises the
+	#fight in your pack.
+	blockedEffects = ["dog:cosmic_flame"]
+	#Damage dealt by each laser hit. Read per hit, so changes apply
+	#immediately.
+	# Default: 12.0
+	# Range: 0.0 ~ 10000.0
+	laserDamage = 280.0
+	#Damage dealt by a fireball hit, which also sets the target on fire.
+	# Default: 7.0
+	# Range: 0.0 ~ 10000.0
+	fireballDamage = 160.0
+	#Fireballs become available once his health is below this fraction of
+	#his maximum. Calamity uses 0.75.
+	# Default: 0.75
+	# Range: 0.0 ~ 1.0
+	fireballHealthThreshold = 0.75
+	#Most Faith Incinerators in the air at once, per dimension.
+	#At the limit the oldest is retired to make room for the new one.
+	# Default: 48
+	# Range: 1 ~ 500
+	maxConcurrentFireballs = 48
+	#Ticks between fireballs during the passive phase. 20 ticks = 1
+	#second.
+	# Default: 45
+	# Range: 5 ~ 400
+	fireballIntervalTicks = 50
+	#Fireball speed in blocks per tick. 2.5 is 50 blocks per second.
+	# Default: 2.5
+	# Range: 0.2 ~ 10.0
+	fireballSpeed = 2.2
+	#Damage per Cosmic Flame tick, plus 1 per amplifier level. Damage per
+	#second is damage x 20 / procIntervalTicks, so the defaults give about
+	#4 per second. Vanilla fire is 1 per second.
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	cosmicFlameDamage = 40.0
+	#Ticks between Cosmic Flame damage ticks. 20 is once per second.
+	# Default: 10
+	# Range: 1 ~ 100
+	cosmicFlameProcIntervalTicks = 10
+	#Cosmic Flame duration applied by a fireball hit, in ticks.
+	#20 ticks = 1 second.
+	# Default: 100
+	# Range: 1 ~ 2400
+	cosmicFlameDurationTicks = 100
+	#Armor points removed while Cosmic Flame is active. Armor toughness is
+	#reduced by a quarter of this value. Applied as an attribute modifier,
+	#so it shows in tooltips and is removed when the effect ends.
+	#0 disables it.
+	# Default: 0.0
+	# Range: 0.0 ~ 30.0
+	cosmicFlameArmorReduction = 8.0
+	#Levels of Resistance removed while Cosmic Flame is active, if the
+	#entity has any. Restored when the effect ends. 0 disables it.
+	# Default: 1
+	# Range: 0 ~ 10
+	cosmicFlameResistanceReduction = 1
+
+[coopScaling]
+	#Health multiplier applied per player beyond the first, compounding.
+	#The player count is taken once, when he is summoned. At 1.5 with a
+	#base of 2000: 2 players 3000, 3 players 4500, 4 players 6750.
+	#1.0 disables health scaling.
+	# Default: 1.5
+	# Range: 1.0 ~ 10.0
+	coopHealthMultiplierPerPlayer = 1.3
+	#Outgoing damage multiplier applied per player beyond the first,
+	#compounding. The player count is taken once, when he is summoned.
+	#1.0 disables damage scaling.
+	# Default: 1.15
+	# Range: 1.0 ~ 10.0
+	coopDamageMultiplierPerPlayer = 1.02
+	#Radius in blocks used to count players for the co-op scaling above.
+	#Counted once, when he is summoned, so players who arrive later do not
+	#raise his health mid-fight.
+	# Default: 256.0
+	# Range: 16.0 ~ 1024.0
+	coopPlayerRange = 256.0
+	#Whether creative mode players count toward the co-op scaling above.
+	#Spectators never count.
+	coopCountCreativePlayers = false
+
+[despawn]
+	#What ends the fight when the players cannot.
+	#NEVER: he stays until something kills him.
+	#ABANDONED: if no living player is within despawnRadius for
+	#despawnGraceSeconds, he opens a vortex and returns to his own realm.
+	#DEATH_COUNTDOWN: the party shares a budget of deaths, sized from the
+	#players present at the summon. Each death spends one, and he leaves
+	#when it reaches zero.
+	#Allowed Values: NEVER, ABANDONED, DEATH_COUNTDOWN
+	despawnMode = "DEATH_COUNTDOWN"
+	#ABANDONED only. How far from him a living player can be and still
+	#count as fighting, in blocks. Large by default, since he covers ground
+	#quickly and a player kiting him at range is still in the fight.
+	# Default: 256.0
+	# Range: 16.0 ~ 1024.0
+	despawnRadius = 256.0
+	#ABANDONED only. Seconds with no living player in range before he
+	#leaves. Short by default, matching Terraria. The radius above is large
+	#enough that an empty one means a wipe rather than someone briefly
+	#stepping away.
+	# Default: 3
+	# Range: 1 ~ 60
+	despawnGraceSeconds = 3
+	#DEATH_COUNTDOWN only. Deaths granted per player counted at the
+	#summon, using the same count as the co-op scaling above.
+	# Default: 2
+	# Range: 1 ~ 100
+	deathBudgetPerPlayer = 2
+	#DEATH_COUNTDOWN only. Multiplies the whole budget, for a softer or
+	#harsher run without changing the per-player figure.
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	deathBudgetMultiplier = 1.0
+	#DEATH_COUNTDOWN only. Minimum total budget, whatever the player count
+	#and multiplier work out to.
+	# Default: 2
+	# Range: 1 ~ 100
+	deathBudgetMinimum = 2
+
+[server]
+	#Warn when the server's view distance is too low for him.
+	#He is only sent to a client within the view distance, so a low
+	#setting makes him go invisible mid-fight while still attacking.
+	#Recommended: view-distance 12+.
+	#NEVER / LOG_ONLY / OPERATORS / EVERYONE.
+	#Allowed Values: NEVER, LOG_ONLY, OPERATORS, EVERYONE
+	lowViewDistanceNotice = "EVERYONE"
+	#Mention it when this config still has pre-1.1.0 balance defaults.
+	#Existing config files never receive new defaults, so a balance pass
+	#only reaches fresh installs. Run '/dog config defaults' to take them;
+	#it only replaces values you have not changed yourself.
+	#Never shown if you have tuned any of them.
+	notifyOnOutdatedDefaults = true
+	#Send his whole body to clients regardless of view distance.
+	#Minecraft normally only sends an entity within the view distance, so
+	#on a low setting most of his 340 block body is never sent and players
+	#see segments missing or the boss invisible while it still attacks.
+	#Turn off if another mod conflicts over entity tracking.
+	extendBossTrackingRange = true
+
+[progression]
+	#Whether the first Ender Dragon kill plays the devour cutscene, in
+	#which the Devourer tears in, eats the dragon and vanishes. Cosmetic
+	#only: the reward below still drops when this is off.
+	dragonDevourCutscene = true
+	#Whether killing the Ender Dragon gives the devour reward.
+	#What it gives is the loot table dog:gameplay/dragon_devour; empty it in a
+	#datapack to grant nothing.
+	#Renamed from dragonDropsCosmicLarva, so an older config reverts to the default.
+	dragonDropsReward = true
+	#Whether the Cosmic Worm is used up when it summons him.
+	#Off by default, so one Worm can summon him repeatedly. Turn on to
+	#make every summon cost the full craft, which is the stricter
+	#progression and closer to how Terraria treats boss summons.
+	#Creative mode never consumes it either way.
+	consumeSummonItem = false
+	#Whether summoning him changes the time of day.
+	#False leaves the clock alone entirely, including the gradual shift
+	#during the summon ritual.
+	shiftTimeOnSummon = true
+	#Time of day he arrives at, in vanilla ticks.
+	#0 dawn, 6000 noon, 12000 dusk, 18000 midnight.
+	#The ritual slews toward it, then his arrival sets it exactly.
+	# Default: 18000
+	# Range: 0 ~ 23999
+	summonTimeOfDay = 18000
+	#Whether the daylight cycle stops while he is alive, holding the sky
+	#at the time above. It is restored when he dies or leaves.
+	freezeDaylightCycle = true
+	#Whether summoning him changes the weather. The old weather is put back when he
+	#dies or leaves.
+	setWeatherOnSummon = true
+	#The sky he arrives under. THUNDER also darkens it.
+	#Allowed Values: CLEAR, RAIN, THUNDER
+	summonWeather = "THUNDER"
+	#Whether the weather cycle stops while he is alive.
+	freezeWeather = true
+	#Commands run once when he arrives, without the leading slash.
+	#Run as the server at permission 4, positioned on him: @s is him and ~ ~ ~ is
+	#where he is. Output is suppressed; failures are logged.
+	summonCommands = ["execute if dimension beloong:disaster if predicate {condition:\"minecraft:time_check\",period:24000L,value:{min:18001}} run time add 6000", "execute if dimension beloong:disaster if predicate {condition:\"minecraft:time_check\",period:24000L,value:{max:1616}} run time add 16384", "execute if dimension beloong:disaster if predicate {condition:\"minecraft:time_check\",period:24000L,value:{max:9808}} run time add 8192", "execute if dimension beloong:disaster if predicate {condition:\"minecraft:time_check\",period:24000L,value:{max:13904}} run time add 4096", "execute if dimension beloong:disaster if predicate {condition:\"minecraft:time_check\",period:24000L,value:{max:15952}} run time add 2048", "execute if dimension beloong:disaster if predicate {condition:\"minecraft:time_check\",period:24000L,value:{max:16976}} run time add 1024", "execute if dimension beloong:disaster if predicate {condition:\"minecraft:time_check\",period:24000L,value:{max:17488}} run time add 512", "execute if dimension beloong:disaster if predicate {condition:\"minecraft:time_check\",period:24000L,value:{max:17744}} run time add 256", "execute if dimension beloong:disaster if predicate {condition:\"minecraft:time_check\",period:24000L,value:{max:17872}} run time add 128", "execute if dimension beloong:disaster if predicate {condition:\"minecraft:time_check\",period:24000L,value:{max:17936}} run time add 64", "execute if dimension beloong:disaster if predicate {condition:\"minecraft:time_check\",period:24000L,value:{max:17968}} run time add 32", "execute if dimension beloong:disaster if predicate {condition:\"minecraft:time_check\",period:24000L,value:{max:17984}} run time add 16", "execute if dimension beloong:disaster if predicate {condition:\"minecraft:time_check\",period:24000L,value:{max:17992}} run time add 8", "execute if dimension beloong:disaster if predicate {condition:\"minecraft:time_check\",period:24000L,value:{max:17996}} run time add 4", "execute if dimension beloong:disaster if predicate {condition:\"minecraft:time_check\",period:24000L,value:{max:17998}} run time add 2", "execute if dimension beloong:disaster if predicate {condition:\"minecraft:time_check\",period:24000L,value:{max:17999}} run time add 1", "execute if dimension beloong:disaster run data modify storage beloong:dog_sky previous set value \"clear\"", "execute if dimension beloong:disaster in minecraft:overworld if predicate {condition:\"minecraft:weather_check\",raining:1b} run data modify storage beloong:dog_sky previous set value \"rain\"", "execute if dimension beloong:disaster in minecraft:overworld if predicate {condition:\"minecraft:weather_check\",thundering:1b} run data modify storage beloong:dog_sky previous set value \"thunder\"", "execute if dimension beloong:disaster run weather thunder 1200s"]
+	#Commands run once when he dies or leaves, same rules as above.
+	departureCommands = ["execute if dimension beloong:disaster if data storage beloong:dog_sky {previous:\"clear\"} run weather clear", "execute if dimension beloong:disaster if data storage beloong:dog_sky {previous:\"rain\"} run weather rain", "execute if dimension beloong:disaster if data storage beloong:dog_sky {previous:\"thunder\"} run weather thunder", "execute if dimension beloong:disaster run data remove storage beloong:dog_sky previous"]
+	#Dimension ids in which the Cosmic Worm can summon him, for example
+	#"minecraft:overworld". An empty list allows any dimension.
+	summonableDimensions = ["beloong:disaster"]
+	#Whether summoning needs open sky above you.
+	#Ignored in dimensions with no open sky anywhere, like the End and the Nether,
+	#so adding one to the list above is enough on its own.
+	requireOpenSky = true
+	#Compatibility with Ender Dragon overhaul mods, which replace the
+	#dragon with a custom entity that a vanilla-only check would miss,
+	#breaking progression. When true, any sufficiently strong entity whose
+	#id contains "dragon" and which dies in the End also counts as the
+	#Ender Dragon. Set false to accept only the vanilla dragon and the list
+	#below.
+	autoDetectModdedDragons = false
+	#Additional entity type ids to treat as the Ender Dragon, for reworks
+	#the detection above misses, for example
+	#"somemod:true_ender_dragon". Always used, even when
+	#autoDetectModdedDragons is false.
+	extraDragonEntityTypes = []
+	#Sound ids stopped on nearby clients while the Devourer eats the
+	#dragon, so it never plays its death sound. Muting the entity is not
+	#enough, because dragon overhaul datapacks play their own death audio
+	#with /playsound, which only /stopsound can cancel. Ids that do not
+	#exist are ignored, so entries for other overhauls are harmless. The
+	#MUSIC category is also stopped; boss music is unaffected because it
+	#plays on the master channel.
+	dragonDeathSilencedSounds = ["minecraft:entity.ender_dragon.death", "minecraft:entity.ender_dragon.growl", "minecraft:entity.ender_dragon.hurt", "minecraft:entity.warden.sonic_boom", "minecraft:entity.warden.death", "stellarity:music.kill_dragon", "stellarity:music.boss.ender_dragon", "true_ending:music.dragon_defeat"]

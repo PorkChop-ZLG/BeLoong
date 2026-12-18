@@ -1386,18 +1386,10 @@
 		{
 			dependencies: ["203DA3A3EA44F457"]
 			icon: {
-				id: "zenith:zenith"
+				id: "fdbosses:justice_core"
 			}
 			id: "1357BC1537058D15"
 			rewards: [
-				{
-					id: "5244F9E9058C6B57"
-					item: {
-						count: 1
-						id: "zenith:zenith"
-					}
-					type: "item"
-				}
 				{
 					id: "1337B5986A5077C3"
 					type: "xp_levels"
@@ -1439,11 +1431,67 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["1357BC1537058D15"]
+			icon: {
+				id: "dog:cosmic_worm"
+			}
+			id: "50F16246C77FE283"
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				consume_items: false
+				id: "386B9EC8AA029FA9"
+				item: { count: 1, id: "dog:cosmic_worm" }
+				type: "item"
+			}]
+			x: 68.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["50F16246C77FE283"]
+			icon: {
+				id: "zenith:zenith"
+			}
+			id: "30A160D65B76F8A1"
+			rewards: [{
+				id: "7977652356F5A422"
+				item: {
+					count: 1
+					id: "zenith:zenith"
+				}
+				team_reward: false
+				type: "item"
+			}]
+			shape: "octagon"
+			size: 3.0d
+			tasks: [{
+				advancement: "dog:slayer_of_god"
+				criterion: ""
+				id: "705E2CFD41440A93"
+				type: "advancement"
+			}]
+			x: 72.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["30A160D65B76F8A1"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "dog:draconic_soul_fragment"
+			}
+			id: "29A11B47BC9674C3"
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "2C2424FFED7BC952"
+				type: "checkmark"
+			}]
+			x: 76.0d
+			y: 0.0d
+		}
+		{
 			can_repeat: true
-			dependencies: [
-				"63EE66C72921DB29"
-				"1357BC1537058D15"
-			]
+			dependencies: ["30A160D65B76F8A1"]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: {
@@ -1469,8 +1517,8 @@
 				item: { count: 1, id: "kubejs:progenitor_dragon_heart" }
 				type: "item"
 			}]
-			x: 67.0d
-			y: 0.0d
+			x: 72.0d
+			y: 3.0d
 		}
 	]
 }

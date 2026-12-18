@@ -4286,6 +4286,48 @@
 			append = ""
 			format = ""
 
+		[type.dog.laser]
+			#Color of the damage number. [NO-VALUE] to use default color.
+			color = "[NO-VALUE]"
+			priority = 0
+
+			[type.dog.laser.icon]
+				tex = ""
+				item = ""
+
+			[type.dog.laser.format]
+				prepend = ""
+				append = ""
+				format = ""
+
+		[type.dog.fireball]
+			#Color of the damage number. [NO-VALUE] to use default color.
+			color = "[NO-VALUE]"
+			priority = 0
+
+			[type.dog.fireball.icon]
+				tex = ""
+				item = ""
+
+			[type.dog.fireball.format]
+				prepend = ""
+				append = ""
+				format = ""
+
+		[type.dog.devour]
+			#Color of the damage number. [NO-VALUE] to use default color.
+			color = "[NO-VALUE]"
+			priority = 0
+
+			[type.dog.devour.icon]
+				tex = ""
+				item = ""
+
+			[type.dog.devour.format]
+				prepend = ""
+				append = ""
+				format = ""
+
 	[tag."iss_magicfromtheeast:bypass_reversal_healing"]
 		#Color of the damage number. [NO-VALUE] to use default color.
 		color = "[NO-VALUE]"

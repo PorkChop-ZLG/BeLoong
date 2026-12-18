@@ -1,0 +1,36 @@
+{
+  "spawn": "target",
+  "phases": [
+    2
+  ],
+  "max_health": 0.29999998,
+  "emitters": [
+    {
+      "type": "dog:ring",
+      "count": 4,
+      "radius_blocks": 8,
+      "height": 1,
+      "aim": "down",
+      "length": 140,
+      "radius": 2,
+      "random_phase": true
+    },
+    {
+      "type": "dog:cone",
+      "origin": "caster",
+      "aim_at": "target_eyes",
+      "pitch_steps": 7,
+      "pitch_span": 90,
+      "yaw_steps": 13,
+      "yaw_span": 120,
+      "length": 200
+    },
+    {
+      "type": "dog:converge",
+      "count": 16,
+      "shell_radius": 70,
+      "focus": "target_eyes",
+      "length": 160
+    }
+  ]
+}

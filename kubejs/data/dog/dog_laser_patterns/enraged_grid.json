@@ -1,0 +1,48 @@
+{
+  "spawn": "target",
+  "phases": [
+    2
+  ],
+  "max_health": 0.29999998,
+  "emitters": [
+    {
+      "type": "dog:ring",
+      "count": 4,
+      "radius_blocks": 8,
+      "height": 1,
+      "aim": "down",
+      "length": 140,
+      "radius": 2,
+      "random_phase": true
+    },
+    {
+      "type": "dog:repeat",
+      "count": 9,
+      "translate": [
+        0,
+        12,
+        0
+      ],
+      "rotate_y": 45,
+      "of": {
+        "type": "dog:lattice",
+        "height": -32,
+        "lanes": 8,
+        "spacing": 5,
+        "distance": 70,
+        "sets": 2,
+        "both_sides": true,
+        "length": 250,
+        "random_phase": true,
+        "spread": true
+      }
+    },
+    {
+      "type": "dog:converge",
+      "count": 16,
+      "shell_radius": 70,
+      "focus": "target_eyes",
+      "length": 160
+    }
+  ]
+}

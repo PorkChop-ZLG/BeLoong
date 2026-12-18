@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "dog:draconic_soul_fragment"
+    },
+    {
+      "item": "fdbosses:lightning_core"
+    },
+    {
+      "item": "fdbosses:fire_and_ice_core"
+    },
+    {
+      "item": "fdbosses:justice_core"
+    }
+  ],
+  "result": {
+    "id": "dog:cosmic_worm",
+    "count": 1
+  }
+}

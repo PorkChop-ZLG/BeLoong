@@ -606,7 +606,7 @@
 	quest.0D4A1D70C73B98D3.quest_desc: [
 		"&6Nhiệm vụ: nhận được Trứng Long"
 		""
-		"Trước khi chết, Ảnh Long sinh ra một&dTrứng Long&r，đồng thời giữa đảo chính của địa ngục hiện ra&3một hồ nước thần bí&r."
+		"Khi con rắn biến mất, Mạt tìm thấy một quả trứng bên hồ nước trên đảo chính. Mảnh long hồn phản chiếu hình ảnh một khu rừng."
 		""
 		"&dTrứng Long&r chìm vào hồ nước, một tiếng sấm chớp nhoàng giáng xuống, hồ nước thần bí biến thành&3Cổng Dịch Rừng Hoàng Hôn&r."
 	]
@@ -834,18 +834,11 @@
 	quest.13427D639FF8D906.quest_desc: ["&cMở khoá sau khi hoàn thành【Chương 2 tuyến chính】！"]
 	quest.13427D639FF8D906.title: "Đổi: Đại Đao U ám"
 	quest.1357BC1537058D15.quest_desc: [
-		"&6Nhiệm vụ: nộp ba Giải BOSS"
+		"Nộp ba chiếc cúp của Chesed, Malkuth và Geburah. Giữ lại ba lõi."
 		""
-		"&aHành trình dài đằng đẵng, tới đích điểm. Nhiệm vụ chính tuyến, từ nay khép lại."
-		""
-		"&bTuy nhiên, cuộc phiêu lưu hóa long vẫn chưa kết thúc. Thử thách mới sắp trình diễn."
-		""
-		"&eBị thời gian hãm hãn, không bằng năm tháng. Vội vàng, vấn đề bận tận."
-		""
-		"&dChuyến này chưa viên mãn, mong tương lai dâng lên một bài thi hài lòng."
+		"Con rắn máy từng bị Thuỷ Tổ đánh bại đã nuốt sức mạnh của loài rồng để chữa lành vết thương. Chính nó đã khiến Long Vương mất trí."
 	]
-	quest.1357BC1537058D15.quest_subtitle: "【Chương 6    Hoàn tất】"
-	quest.1357BC1537058D15.title: "&lKết Thúc Tạm Thời"
+	quest.1357BC1537058D15.title: "Ba chiếc cúp"
 	quest.136ED357B1C436B8.quest_subtitle: "Ướp khói hun~"
 	quest.13756DEBEDF71236.quest_desc: [
 		"&6Muốn có&eThực Phẩm Băng Tươi và Băng Nướng&6，"
@@ -1274,7 +1267,7 @@
 	quest.1FCB1AD94F2996B2.title: "Linh Tiên"
 	quest.203D481DA0DFD214.title: "Một cây... tác phẩm nghệ thuật?"
 	quest.203DA3A3EA44F457.quest_desc: [
-		"&cTạm thời là BOSS cuối cùng"
+		"&6Giữ lại Lõi Chính Nghĩa để triệu hồi kẻ thù cuối cùng."
 		""
 		"{ \"text\": \"【Nhảy tới hướng dẫn Boss】\", \"underlined\": true, \"color\": green, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0FC068CD405DBBD4\" } }"
 	]
@@ -1290,7 +1283,9 @@
 		""
 		"&6Khi chuyển sẽ tính tổng kinh nghiệm thực tế theo tiến độ cấp độ của người chơi, mỗi điểm kinh nghiệm chuyển được thành 20mb kinh nghiệm lỏng."
 	]
-	quest.20D070B161E96410.quest_desc: ["&cMở khoá sau khi hoàn thành【Chương 6 tuyến chính】！"]
+	quest.20D070B161E96410.quest_desc: [
+		"Sau khi đánh bại Kẻ Nuốt Thần Long, dùng 6 trái tim Rồng Thuỷ Tổ để đổi thêm một Thiên Đỉnh Kiếm."
+	]
 	quest.20D070B161E96410.title: "Đổi: Thiên Đỉnh Kiếm"
 	quest.20FA399F30BF33A4.quest_subtitle: "Cho ta thêm một lát chanh"
 	quest.21323E99CF41C966.quest_desc: [
@@ -1547,6 +1542,13 @@
 	quest.294DCB1F2F69927E.title: "&a&lLong Hồn Truyền Thừa"
 	quest.29874A2088326B37.quest_subtitle: "Công Vẫn bay nghênh đón, đàn hạc tung tận huy quang"
 	quest.29874A2088326B37.title: "&eDao Quang"
+	quest.29A11B47BC9674C3.quest_desc: [
+		"Lõi vỡ tan trước khi con rắn kịp trốn qua khe nứt. Linh hồn Long Vương đã được giải thoát. Bà sẽ không hồi sinh nữa."
+		""
+		"Mạt chào từ biệt mẹ. Bên kia khe nứt vẫn còn ánh sáng. Lối đi ấy chưa mở."
+	]
+	quest.29A11B47BC9674C3.quest_subtitle: "Chương 6 · Hoàn tất"
+	quest.29A11B47BC9674C3.title: "Bên kia khe nứt"
 	quest.2A221FA065AEECA3.quest_desc: [
 		"&6Nhiệm vụ: tìm Dư Tích Tháp Cao Cổ"
 		""
@@ -1753,6 +1755,13 @@
 	quest.304DAEBEEFE681C6.title: "Luyện Thú"
 	quest.309615294A70B9E9.quest_desc: ["&9La Bàn Cấu Trúc：&b【YUNG】Điện Lâm Sa Mạc&r"]
 	quest.309615294A70B9E9.title: "Thử thách: Điện Lâm Sa Mạc"
+	quest.30A160D65B76F8A1.quest_desc: [
+		"Đánh bại Kẻ Nuốt Thần Long và nhận thành tựu. Nhắm vào đầu. Mỗi người đóng góp hai lượt tử trận cho cả đội."
+		""
+		"Ở 65% máu, bay ngang để né đòn lao tới. Ở 30%, tránh bốn tia sáng lớn. Dưới 25%, đề phòng năm cú lao liên tiếp và ba đợt tia sáng. Chờ thân máy tan rã để nhận Thiên Đỉnh Kiếm."
+	]
+	quest.30A160D65B76F8A1.quest_subtitle: "Cực khó · Trận chiến cuối cùng"
+	quest.30A160D65B76F8A1.title: "Kẻ Nuốt Thần Long"
 	quest.30A3124E55AA6C4F.title: "Trang Bị Đại Triều Ma Sư"
 	quest.312B58307C35BF7B.title: "Điểm Danh: Rừng Rậm"
 	quest.314CC9DE3650F016.quest_subtitle: "Điều ngươi muốn biết đều ở đây"
@@ -2800,6 +2809,11 @@
 	quest.4D01D14ECFF753E3.quest_subtitle: "Hướng dẫn nuôi long"
 	quest.4D0EC1E180924188.quest_subtitle: "Mỗi con long bảo đảm một lần"
 	quest.4D0EC1E180924188.title: "Nhẫn Song Sinh Bảo Đảm"
+	quest.4D6F1D920CF89E2B.quest_desc: [
+		"Con rắn máy đã cướp thi thể Long Vương. Đến gần mảnh long hồn lơ lửng trên cổng trở về giữa đảo chính. Hãy giữ nó cho Chương 6. Nếu đánh mất, hãy đánh bại Ảnh Long lần nữa."
+	]
+	quest.4D6F1D920CF89E2B.quest_subtitle: "Tuỳ chọn · Hãy giữ mảnh này"
+	quest.4D6F1D920CF89E2B.title: "Di vật của Long Vương"
 	quest.4D951950709A61AE.quest_subtitle: "Màn đêm buông thấp che ngọc đĩa, huyền cơ vận chuyển thăm thiên quan"
 	quest.4D951950709A61AE.title: "&bThiên Cơ"
 	quest.4DB8F1F62D30A922.quest_subtitle: "Túi nang nhơ nhút..."
@@ -2942,6 +2956,12 @@
 	]
 	quest.50F0679111551BC1.quest_subtitle: "Vũ Khí Chuyên Dụng Của Long Tộc"
 	quest.50F0679111551BC1.title: "&d&lChu Thiết"
+	quest.50F16246C77FE283.quest_desc: [
+		"Ghép lõi sấm sét, lõi băng lửa, lõi chính nghĩa và mảnh long hồn theo thứ tự bất kỳ. Giữ vật phẩm triệu hồi trong hành trang."
+		""
+		"Nhấp chuột phải ở nơi thoáng trời trong chiều Thiên Tai, tránh xa các di tích cấm bay. Không cần bàn thờ. Có thể dùng lại."
+	]
+	quest.50F16246C77FE283.title: "Theo tiếng vọng"
 	quest.51238BE8AF0EA852.title: "Điểm Danh: Thành Cổ Đại"
 	quest.5130F25C6849C219.quest_desc: [
 		"&6Nhiệm vụ: nhận được Phúc Đức Mặt Trời, dùng kỹ năng Mặt Trời"
@@ -4194,7 +4214,7 @@
 	quest.722C45B9E7707F91.quest_desc: [
 		"&6Nhiệm vụ: sau khi hồi sinh Ảnh Long, quan sát nàng 1.5 giây"
 		""
-		"Dùng sức thăng tiến chứa trong&6Bệ Thăng Tiến&r có thể tạm thời phá vỡ phong ấn của đảo chính Địa Đế, để Ảnh Long bay lên bầu trời trở lại. Rõ ràng đây không phải hồi sinh thật sự, nhưng nếu chỉ để hỏi một câu thì đã đủ."
+		"Phong ấn đã mở. Sau hai mươi năm chờ đợi, Mạt cuối cùng cũng được nhìn thấy mẹ mình."
 	]
 	quest.722C45B9E7707F91.quest_subtitle: "Sống lại rồi, còn là nàng sao?"
 	quest.722C45B9E7707F91.title: "Hồi Sinh Ảnh Long"
@@ -4202,11 +4222,11 @@
 	quest.72885815B807121A.quest_desc: [
 		"&6Nhiệm vụ: đánh bại Ảnh Long"
 		""
-		"&dẢnh Long&r dù sao đã chết quá lâu, thần hồn đã tản đi gần hết. Nay tuy đã hồi sinh nhưng hỗn loạn mờ mịt, đòn đánh không phân địch ta. Sau khi có được đáp án, hãy để nàng được an nghỉ."
+		"Long Vương không nhận ra cả con gái lẫn đồng tộc. Hãy chặn đòn tấn công của bà!"
 		""
 		"{ \"text\": \"Bấm tôi để nhảy tới hướng dẫn Boss\", \"underlined\": true, \"color\": green, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"37DD5B8A42ABC578\" } }"
 	]
-	quest.72885815B807121A.quest_subtitle: "Cường hoá rồi, nhưng chưa cường hoá hoàn toàn"
+	quest.72885815B807121A.quest_subtitle: "Vì sao Long Vương tấn công đồng tộc?"
 	quest.72885815B807121A.title: "&l&dẢnh Long"
 	quest.72D2474557AFE788.quest_subtitle: "Thu thập đủ mọi thắt lưng"
 	quest.72D2474557AFE788.title: "&aThắt Lưng Tốt Nghiệp"
