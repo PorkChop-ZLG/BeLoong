@@ -701,7 +701,11 @@
 	quest.1357BC1537058D15.quest_desc: [
 		"Submit the trophies of Chesed, Malkuth and Geburah. Keep their cores."
 		""
-		"The Progenitor once drove this serpent into exile. It fed on powerful dragons to mend its wounds and drove the Queen mad. It fled the End to avoid Di, dismissing you as a mere hatchling."
+		"Di recognized the low rumble coming from the fragment and told you the story of Yinglong."
+		""
+		"What remained of the power of creation could turn any living being into a true dragon. Jiaolong, the Horned Dragon, defeated the Devourer of Gods, a colossal worm from another world, and claimed that power. Jiaolong became Yinglong, ancestor of all dragons."
+		""
+		"The worm escaped through a rift and hid for ages. After Yinglong fell, it returned as the Devourer of Dragons. It hunted the strongest dragons to heal its wounds and drove the Queen mad. It fled the End to avoid Di, dismissing you as a mere hatchling."
 	]
 	quest.1357BC1537058D15.title: "Three Trophies"
 	quest.136ED357B1C436B8.quest_subtitle: "Smoked and Roasted~"
@@ -1174,7 +1178,7 @@
 	quest.29874A2088326B37.quest_subtitle: "When the Bird Welcomes, Cranes Soar in Glow"
 	quest.29874A2088326B37.title: "&eGlow"
 	quest.29A11B47BC9674C3.quest_desc: [
-		"The serpent tore open a rift to escape, but its core shattered first. The Queen’s soul is free. She will never return."
+		"The worm tore open a rift to escape, but its core shattered first. The Queen’s soul is free. She will never return."
 		""
 		"Mo whispers a final farewell. As you lift Zenith from the wreckage, a light flickers beyond the rift. The way forward remains closed."
 	]
@@ -1280,9 +1284,9 @@
 	quest.309615294A70B9E9.quest_desc: ["&9Structure Compass: &b【YUNG】Desert Pyramid&r"]
 	quest.309615294A70B9E9.title: "Challenge: Desert Pyramid"
 	quest.30A160D65B76F8A1.quest_desc: [
-		"Earn The Serpent Falls by defeating the Devourer. Aim for the head. The party shares two deaths per player."
+		"Earn The Devourer Falls by defeating the Devourer. Aim for the head. The party shares two deaths per player."
 		""
-		"Strafe at 65% to avoid its opening charge. At 30%, watch for four extra heavy beams. Below 25%, keep moving through five rift dives and triple volleys. Wait until the serpent breaks apart to claim Zenith."
+		"Strafe at 65% to avoid its opening charge. At 30%, watch for four extra heavy beams. Below 25%, keep moving through five rift dives and triple volleys. Wait until the worm breaks apart to claim Zenith."
 	]
 	quest.30A160D65B76F8A1.quest_subtitle: "Extreme · Final battle"
 	quest.30A160D65B76F8A1.title: "Devourer of Dragons"
@@ -1927,7 +1931,7 @@
 	quest.4D0EC1E180924188.quest_subtitle: "Guaranteed once per dragon"
 	quest.4D0EC1E180924188.title: "Doppelganger Ring Guarantee"
 	quest.4D6F1D920CF89E2B.quest_desc: [
-		"A mechanical serpent stole the Queen’s remains and vanished through a rift. Approach the floating Draconic Soul Fragment above the central exit portal. Save it for Chapter VI. Defeat the Ender Dragon again if you lose it."
+		"A colossal worm stole the Queen’s remains and vanished through a rift. Approach the floating Draconic Soul Fragment above the central exit portal. Save it for Chapter VI. Defeat the Ender Dragon again if you lose it."
 	]
 	quest.4D6F1D920CF89E2B.quest_subtitle: "Optional · Keep this fragment"
 	quest.4D6F1D920CF89E2B.title: "What the Queen Left Behind"
@@ -2001,9 +2005,9 @@
 	quest.5096264BBB1C9577.quest_subtitle: "Infinite Mana"
 	quest.50BB90328AFA019B.title: "Kill: Breeze"
 	quest.50F16246C77FE283.quest_desc: [
-		"Combine a Lightning Core, a Fire and Ice Core, a Justice Core and the Draconic Soul Fragment in any order. Hold on to the result."
+		"Combine a Lightning Core, a Fire and Ice Core, a Justice Core and the Draconic Soul Fragment in any order. Keep the Devourer Core in your inventory."
 		""
-		"The serpent has finally absorbed the Queen’s power. Use the item under open sky in the Disaster dimension, away from ruins that prevent flight. No altar is needed. The item is reusable."
+		"The worm has finally absorbed the Queen’s power. Use the Devourer Core under open sky in the Disaster dimension, away from ruins that prevent flight. No altar is needed. The item is reusable."
 	]
 	quest.50F16246C77FE283.title: "Following the Echo"
 	quest.51238BE8AF0EA852.title: "Check-in: Ancient City"

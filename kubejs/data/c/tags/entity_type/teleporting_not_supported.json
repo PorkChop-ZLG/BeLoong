@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "dog:devourer_head", "required": false },
+    { "id": "dog:devourer_segment", "required": false },
+    { "id": "dog:devourer_tail", "required": false }
+  ]
+}

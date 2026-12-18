@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "dog:devourer_head", "required": false }
+  ]
+}

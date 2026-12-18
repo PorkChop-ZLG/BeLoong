@@ -606,7 +606,7 @@
 	quest.0D4A1D70C73B98D3.quest_desc: [
 		"&6Nhiệm vụ: nhận được Trứng Long"
 		""
-		"Khi con rắn biến mất, Mạt tìm thấy một quả trứng bên hồ nước trên đảo chính. Mảnh long hồn phản chiếu hình ảnh một khu rừng."
+		"Khi con giun khổng lồ biến mất, Mạt tìm thấy một quả trứng bên hồ nước trên đảo chính. Mảnh long hồn phản chiếu hình ảnh một khu rừng."
 		""
 		"&dTrứng Long&r chìm vào hồ nước, một tiếng sấm chớp nhoàng giáng xuống, hồ nước thần bí biến thành&3Cổng Dịch Rừng Hoàng Hôn&r."
 	]
@@ -836,7 +836,11 @@
 	quest.1357BC1537058D15.quest_desc: [
 		"Nộp ba chiếc cúp của Chesed, Malkuth và Geburah. Giữ lại ba lõi."
 		""
-		"Con rắn máy từng bị Thuỷ Tổ đánh bại đã nuốt sức mạnh của loài rồng để chữa lành vết thương. Chính nó đã khiến Long Vương mất trí."
+		"Thuở khai thiên lập địa, sức mạnh sáng thế còn sót lại hóa thành sức mạnh Hóa Long. Sinh linh nào có được sức mạnh ấy đều có thể hóa thành chân long."
+		""
+		"Giác Long đánh bại Kẻ Nuốt Thần Minh, một con giun khổng lồ đến từ dị giới, rồi giành được sức mạnh Hóa Long và hóa thành Ứng Long, thủy tổ của muôn loài rồng."
+		""
+		"Con giun khổng lồ trốn sang chiều không gian khác. Mãi sau khi Ứng Long ngã xuống, nó mới trở lại với tên Kẻ Nuốt Thần Long, âm thầm săn những con rồng mạnh nhất để chữa lành vết thương. Chính nó đã khiến Long Vương mất trí."
 	]
 	quest.1357BC1537058D15.title: "Ba chiếc cúp"
 	quest.136ED357B1C436B8.quest_subtitle: "Ướp khói hun~"
@@ -1543,7 +1547,7 @@
 	quest.29874A2088326B37.quest_subtitle: "Công Vẫn bay nghênh đón, đàn hạc tung tận huy quang"
 	quest.29874A2088326B37.title: "&eDao Quang"
 	quest.29A11B47BC9674C3.quest_desc: [
-		"Lõi vỡ tan trước khi con rắn kịp trốn qua khe nứt. Linh hồn Long Vương đã được giải thoát. Bà sẽ không hồi sinh nữa."
+		"Lõi vỡ tan trước khi con giun khổng lồ kịp trốn qua khe nứt. Linh hồn Long Vương đã được giải thoát. Bà sẽ không hồi sinh nữa."
 		""
 		"Mạt chào từ biệt mẹ. Bên kia khe nứt vẫn còn ánh sáng. Lối đi ấy chưa mở."
 	]
@@ -2810,7 +2814,7 @@
 	quest.4D0EC1E180924188.quest_subtitle: "Mỗi con long bảo đảm một lần"
 	quest.4D0EC1E180924188.title: "Nhẫn Song Sinh Bảo Đảm"
 	quest.4D6F1D920CF89E2B.quest_desc: [
-		"Con rắn máy đã cướp thi thể Long Vương. Đến gần mảnh long hồn lơ lửng trên cổng trở về giữa đảo chính. Hãy giữ nó cho Chương 6. Nếu đánh mất, hãy đánh bại Ảnh Long lần nữa."
+		"Con giun khổng lồ đã cướp thi thể Long Vương. Đến gần mảnh long hồn lơ lửng trên cổng trở về giữa đảo chính. Hãy giữ nó cho Chương 6. Nếu đánh mất, hãy đánh bại Ảnh Long lần nữa."
 	]
 	quest.4D6F1D920CF89E2B.quest_subtitle: "Tuỳ chọn · Hãy giữ mảnh này"
 	quest.4D6F1D920CF89E2B.title: "Di vật của Long Vương"
@@ -2957,7 +2961,7 @@
 	quest.50F0679111551BC1.quest_subtitle: "Vũ Khí Chuyên Dụng Của Long Tộc"
 	quest.50F0679111551BC1.title: "&d&lChu Thiết"
 	quest.50F16246C77FE283.quest_desc: [
-		"Ghép lõi sấm sét, lõi băng lửa, lõi chính nghĩa và mảnh long hồn theo thứ tự bất kỳ. Giữ vật phẩm triệu hồi trong hành trang."
+		"Ghép lõi sấm sét, lõi băng lửa, lõi chính nghĩa và mảnh long hồn theo thứ tự bất kỳ. Giữ Lõi Thần Thôn trong hành trang."
 		""
 		"Nhấp chuột phải ở nơi thoáng trời trong chiều Thiên Tai, tránh xa các di tích cấm bay. Không cần bàn thờ. Có thể dùng lại."
 	]

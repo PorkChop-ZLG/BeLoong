@@ -38,6 +38,7 @@
     "minecraft:arrow": false,
     "create": false,
     "fdbosses": false,
+    "dog": false,
     "dragonsurvival": false,
     "darkdoppelganger": false,
     "legendary_monsters": false,

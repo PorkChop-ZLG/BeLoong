@@ -25,7 +25,7 @@
 	#Skip drawing body segments buried inside solid blocks.
 	#He passes through terrain, so much of the body is often inside rock.
 	#Turn off if segments vanish while you can still see them.
-	cullBuriedSegments = true
+	cullBuriedSegments = false
 	#How far away segments keep their spikes. Past it they draw plain.
 	#Spikes are most of the body's rendering cost, and most of a 340 block
 	#worm is far away at any moment, so this is the biggest performance
