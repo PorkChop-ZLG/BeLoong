@@ -53,7 +53,6 @@
 		"Xem là hoàn thành『Hóa Long』"
 	]
 	chapter.508CCA54F0BC90CA.title: "Đồ Thư Long Tộc"
-	chapter.528AB993E89B118B.title: "Di tích Thiên Tai"
 	chapter.55C8A3D60EBA8E20.chapter_subtitle: ["Tu Mi Tàng Cải Tử, Cải Tử Nạp Tu Mi"]
 	chapter.55C8A3D60EBA8E20.title: "Siêu Việt Chiều Không"
 	chapter.5659CE99755DE90F.chapter_subtitle: [
@@ -120,9 +119,6 @@
 	]
 	quest.0088F3221CD99A3D.quest_subtitle: "★★★★★★"
 	quest.0088F3221CD99A3D.title: "Tai Biến: Uy Ản Canh Vệ"
-	quest.00C4F6D36E47A526.quest_desc: ["&6Nhiệm vụ: đánh bại Cự Khuyển Canh Vệ"]
-	quest.00C4F6D36E47A526.quest_subtitle: "Ông Giám Đốc Cua"
-	quest.00C4F6D36E47A526.title: "Cự Khuyển Canh Vệ"
 	quest.0117683476F067D1.quest_subtitle: "Ngũ Tạng Điều Hoà~"
 	quest.0148D8DF96431BD6.quest_desc: [
 		"&6Nhiệm vụ: nhận được Bàn Chải, quét Long Xáp"
@@ -350,9 +346,6 @@
 	quest.053BA563D0DBF380.quest_desc: ["{ \"text\": \"Nhảy tới giới thiệu BOSS\", \"underlined\": true, \"color\": green, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"37E22E2A0F31B536\" } }"]
 	quest.053BA563D0DBF380.quest_subtitle: "Hạ Thiết Chi Thủ Dưới Địa Ngục, nộp vật phẩm rơi ra"
 	quest.053BA563D0DBF380.title: "Đúc Thân Long Hỏa"
-	quest.055CFD42279AA355.quest_desc: ["&6Nhiệm vụ: tìm Khổ Hàn Lao Phạm"]
-	quest.055CFD42279AA355.quest_subtitle: "Cánh cửa ấy, hình như từng quen"
-	quest.055CFD42279AA355.title: "Khổ Hàn Lao Phạm"
 	quest.055D72E0BC34E041.quest_desc: [
 		"&l&d「Chúc Dịch Linh Hài」"
 		"&6Sinh lực：&a12600"
@@ -620,8 +613,6 @@
 	]
 	quest.0DD185730F003AC4.quest_subtitle: "Tùy Ý"
 	quest.0DD185730F003AC4.title: "Bàn Phú Phép Cao Cấp"
-	quest.0EF9F340C937973F.quest_subtitle: "Thứ này không nên nằm ở dưới biển sao?"
-	quest.0EF9F340C937973F.title: "Thành Trì Trầm Tích"
 	quest.0F00F91A36533F86.quest_desc: ["&6Nhiệm vụ: quan sát một con Điện Long"]
 	quest.0F00F91A36533F86.quest_subtitle: "Hiểu tính cách Điện Long"
 	quest.0F00F91A36533F86.title: "Quan sát Điện Long"
@@ -1287,10 +1278,6 @@
 		""
 		"&6Khi chuyển sẽ tính tổng kinh nghiệm thực tế theo tiến độ cấp độ của người chơi, mỗi điểm kinh nghiệm chuyển được thành 20mb kinh nghiệm lỏng."
 	]
-	quest.20D070B161E96410.quest_desc: [
-		"Sau khi đánh bại Kẻ Nuốt Thần Long, dùng 6 trái tim Rồng Thuỷ Tổ để đổi thêm một Thiên Đỉnh Kiếm."
-	]
-	quest.20D070B161E96410.title: "Đổi: Thiên Đỉnh Kiếm"
 	quest.20FA399F30BF33A4.quest_subtitle: "Cho ta thêm một lát chanh"
 	quest.21323E99CF41C966.quest_desc: [
 		"&6Nhiệm vụ: đánh bại Skua"
@@ -1422,8 +1409,6 @@
 		""
 		"&6Khối này có thể lộ toàn bộ không gian lưu trữ của mạng chiều không gian. Kết nối bằng bus lưu trữ của cácmô-đun khác là có thể quản lý mọi vật phẩm trong mạng. Cũng hỗ trợ tương tác trực tiếp với ống dẫn và phễu."
 	]
-	quest.2496BA7FE3927940.quest_subtitle: "Chuyển từ Địa Đế qua"
-	quest.2496BA7FE3927940.title: "Phế Tích Pháo Đài"
 	quest.24A1E8B804776D1F.quest_subtitle: "Trưởng thành tới giai đoạn Long Thanh Niên"
 	quest.24A1E8B804776D1F.title: "Động Long Thanh Niên"
 	quest.24AF8C0A4EC3CE90.quest_subtitle: "Nộp 4 loại sản phẩm mật ong"
@@ -1588,9 +1573,6 @@
 	quest.2A93227E5737BF76.quest_subtitle: "Thu thập đủ mọi sách phép"
 	quest.2A93227E5737BF76.title: "&aSách Phép Tốt Nghiệp"
 	quest.2ABB4BB2CFABC303.title: "Hạ: Lưu Vãng Giả"
-	quest.2AF844061C7662A5.quest_desc: ["&6Nhiệm vụ: nhận được Quái Kỳ Chi, mở Cửa Phong Ấn"]
-	quest.2AF844061C7662A5.quest_subtitle: "Chia Sesame Mở Cửa"
-	quest.2AF844061C7662A5.title: "Quái Kỳ Chi"
 	quest.2B28373035E0963F.quest_subtitle: "&5&l「Ảnh」&r&eMột chiếc nhẫn không gian thần kỳ"
 	quest.2B28373035E0963F.title: "Hồi 3: Tặng Vật"
 	quest.2B9D5B62DD244102.quest_subtitle: "Nâng 4 kỹ năng bị động của Tuyết Nguyên Long lên tối đa"
@@ -1787,9 +1769,6 @@
 	]
 	quest.316AFA91B0365E94.quest_subtitle: "【Chương 3    Hoàn tất】"
 	quest.316AFA91B0365E94.title: "&d&lHoàng Hôn Tàn, Tinh Quang Hiện"
-	quest.316BD5A51A314AEF.quest_desc: ["&6Nhiệm vụ: tìm Đấu Trường dung nham"]
-	quest.316BD5A51A314AEF.quest_subtitle: "Trên trời lấy đâu ra dung nham"
-	quest.316BD5A51A314AEF.title: "Đấu Trường Dung Nham"
 	quest.317B23426E06295F.title: "Vũ Khí Đạo Sĩ Mao Sơn"
 	quest.317F86F342B23460.quest_desc: [
 		"&6Nhiệm vụ: quan sát Lò Rèn Mạng trong nhà tân thủ"
@@ -1830,8 +1809,6 @@
 	]
 	quest.32499F89EEAA2C31.quest_subtitle: "Bày tỏ bí mật bị phủ bụi"
 	quest.32499F89EEAA2C31.title: "Bàn Chép Thuật Cuộn"
-	quest.326579A2CE8EBC43.quest_subtitle: "Một con khủng long nhỏ"
-	quest.326579A2CE8EBC43.title: "Hiện Thế Diệt Hồn"
 	quest.32F93BDD9F3692F9.title: "Hạ: Sâu Mộc Thôn"
 	quest.330CE4B915D1BB41.quest_subtitle: "Trưởng thành tới giai đoạn Long Cổ Đại"
 	quest.330CE4B915D1BB41.title: "Hải Long Cổ Đại"
@@ -1882,12 +1859,6 @@
 	]
 	quest.347C54BAEC42A4AA.quest_subtitle: "Tinh Hà vỡ nát, đại đạo diệt vong!"
 	quest.347C54BAEC42A4AA.title: "&l&#6BBB0BDiệt Vong Cấu Thể"
-	quest.34A977FA41D9743A.quest_desc: [
-		"&6Nhiệm vụ: nhận được Khối Hợp Kim Ảnh"
-		""
-		"Tạm thời rơi từ&5&lUy Ản Canh Vệ&r."
-	]
-	quest.34A977FA41D9743A.quest_subtitle: "Ta đang đợi ngươi, Onyx"
 	quest.34F81E5815B0AB4B.quest_desc: [
 		"&6Chiến Trường Cổ Đại&r tên đã bị quên từ rất lâu."
 		""
@@ -1999,8 +1970,6 @@
 	quest.36AB6B47419CE439.quest_subtitle: "Trưởng lão giữa hồ"
 	quest.36AB6B47419CE439.title: "Tinh Thạch Cự Giáp"
 	quest.36D18D859382FB7D.quest_subtitle: "Thơm ngọt ngon lành"
-	quest.36DAF8F55B5D8891.quest_subtitle: "Kim tự tháp cũng bay được"
-	quest.36DAF8F55B5D8891.title: "Kim Tự Tháp Bị Nguyền Rủa"
 	quest.36F664568D6F7A92.title: "BOSS Tai Biến Tốt Nghiệp"
 	quest.3753EB478219DC26.quest_desc: ["&9La Bàn Cấu Trúc：&b【Sắt Ma Thuật】Chiến Trường Cổ Đại&r"]
 	quest.3753EB478219DC26.title: "Thử thách: Chiến Trường Cổ Đại"
@@ -2121,15 +2090,6 @@
 	]
 	quest.3A2BAF5D46546864.quest_subtitle: "Sửa trận đánh Ảnh Long"
 	quest.3A2BAF5D46546864.title: "Đặt Lại Đảo Chính Địa Đế"
-	quest.3A9794C2985F3DC4.quest_desc: [
-		"&6Nhiệm vụ: đánh bại San Hô Khiêu Tượng"
-		""
-		"Từ&ecửa ra thác nước của Thành Trì Trầm Tích&r, đi thẳng vào tới tận sâu nhất, sẽ có một căn phòng trang trí bằng tinh thạch."
-		""
-		"Trên bàn tế trong phòng đặt một&eLồng Sinh Thử Thách&r，tới gần sẽ sinh ra một&#FF60A4San Hô Khiêu Tượng&r. Nếu mang&ehiệu ứng Bất Cát&r，còn sinh ra &a&nđộ khó cao hơn nhưng phần thưởng tốt hơn &r&#FF60A4Siêu San Hô Khiêu Tượng&r."
-	]
-	quest.3A9794C2985F3DC4.quest_subtitle: "Boss nhỏ không ai để ý"
-	quest.3A9794C2985F3DC4.title: "San Hô Khiêu Tượng"
 	quest.3AF8293458FE7927.quest_desc: [
 		"Làm một hồ nước nhỏ 2×2, đặt đầy cây quanh hồ, rồi ném một viên kim cương xuống hồ. Chỉ thấy một tia chớp lóe qua, cổng dịch thế giới Hoàng Hôn sẽ mở ra!"
 		"Giờ dùng Trứng Long cũng kích hoạt được cổng dịch Rừng Hoàng Hôn!"
@@ -2266,8 +2226,6 @@
 	]
 	quest.3D74C6BF68CB4A92.quest_subtitle: "Bấm để xem chi tiết"
 	quest.3D74C6BF68CB4A92.title: "Tập Huấn Thực Chiến"
-	quest.3DB0F2C1096A29B4.quest_subtitle: "Kỹ thuật khâu vá của cổ nhân"
-	quest.3DB0F2C1096A29B4.title: "Thiền Cơ Khí Hợp Nhất"
 	quest.3DB21E73BA8C8682.quest_desc: [
 		"&a&lHướng dẫn sử dụng:"
 		"bước1：Chuẩn bị&dhình ảnh&d ngươi muốn chiếu vào thế giới"
@@ -2327,8 +2285,6 @@
 	]
 	quest.3F053183F9C244AD.quest_subtitle: "Tinh túy trí tuệ của nền văn minh cổ đại"
 	quest.3F053183F9C244AD.title: "Lâu Đài"
-	quest.3F6C84E422ACA0D2.quest_subtitle: "Chuyển từ địa ngục qua"
-	quest.3F6C84E422ACA0D2.title: "Nhà Máy Rèn Linh Hồn"
 	quest.3FB2C999F046AAE3.quest_desc: [
 		"&6Nhiệm vụ: dùng hắc diện thạch dựng Cổng Dịch Giới, vào địa ngục.&r"
 		""
@@ -2813,9 +2769,7 @@
 	quest.4D01D14ECFF753E3.quest_subtitle: "Hướng dẫn nuôi long"
 	quest.4D0EC1E180924188.quest_subtitle: "Mỗi con long bảo đảm một lần"
 	quest.4D0EC1E180924188.title: "Nhẫn Song Sinh Bảo Đảm"
-	quest.4D6F1D920CF89E2B.quest_desc: [
-		"Con giun khổng lồ đã cướp thi thể Long Vương. Đến gần mảnh long hồn lơ lửng trên cổng trở về giữa đảo chính. Hãy giữ nó cho Chương 6. Nếu đánh mất, hãy đánh bại Ảnh Long lần nữa."
-	]
+	quest.4D6F1D920CF89E2B.quest_desc: ["Con giun khổng lồ đã cướp thi thể Long Vương. Đến gần mảnh long hồn lơ lửng trên cổng trở về giữa đảo chính. Hãy giữ nó cho Chương 6. Nếu đánh mất, hãy đánh bại Ảnh Long lần nữa."]
 	quest.4D6F1D920CF89E2B.quest_subtitle: "Tuỳ chọn · Hãy giữ mảnh này"
 	quest.4D6F1D920CF89E2B.title: "Di vật của Long Vương"
 	quest.4D951950709A61AE.quest_subtitle: "Màn đêm buông thấp che ngọc đĩa, huyền cơ vận chuyển thăm thiên quan"
@@ -2999,9 +2953,6 @@
 	quest.51683C60A0CE8843.title: "Trang Bị Đạo Sĩ Mao Sơn"
 	quest.517B7C0FB7C6E380.quest_subtitle: "Thu thập đủ mọi món trang sức"
 	quest.517B7C0FB7C6E380.title: "&aTrang Sức Tốt Nghiệp"
-	quest.51C9D50A38A3DC3E.quest_desc: ["&6Nhiệm vụ: nhận được Troa Nhiên Hồng"]
-	quest.51C9D50A38A3DC3E.quest_subtitle: "Cửa hàng này cũng bán"
-	quest.51C9D50A38A3DC3E.title: "Troa Nhiên Hồng"
 	quest.51CE47B1ADD35248.quest_desc: [
 		"&6Nhiệm vụ: tới Thế Giới Chính"
 		""
@@ -3476,14 +3427,6 @@
 	quest.5D43D87C46BA7F7C.title: "Băng Sương Kết Tinh"
 	quest.5D56B0917C5223A6.quest_desc: ["&6Nhẫn Ái Hợp cộng với cuộn phép thuật có thể đập trên Thiền Ảo Thuật thành nhẫn có cấp phép tương ứng cộng thêm một cấp"]
 	quest.5D56B0917C5223A6.title: "Nhẫn T0"
-	quest.5DA5F1EDA9E7D45D.quest_desc: [
-		"&6Nhiệm vụ: nhận được Hiến Tế Thâm Uyên, triệu hồi Hàm Xà"
-		""
-		"San Hô Khiêu Tượng rơi ra&eSan Hô Tinh Hoá&r，dùng để chế tạo&eHiến Tế Thâm Uyên&r."
-		""
-		"Dâng&eHiến Tế Thâm Uyên&r lên&eBàn Tế Thâm Uyên&r dưới đáy nước ở trung tâm Thành Trì Trầm Tích là có thể triệu hồi kẻ làm chủ biển — &9&lHàm Xà&r."
-	]
-	quest.5DA5F1EDA9E7D45D.quest_subtitle: "Thật ra có thể mua thẳng trong cửa hàng"
 	quest.5DB104CFE665CC09.quest_desc: [
 		"&2La Bàn Tự Nhiên：&aNội Lập Sa Mạc&r"
 		"&2La Bàn Tự Nhiên：&aCột Khổng Lồ Sa Mạc&r"
@@ -4298,8 +4241,6 @@
 	quest.741C678902C1BC72.quest_desc: ["Bấm ✅ để sinh ra một con&aheo&r ở giữa Diễn Vũ Đài"]
 	quest.741C678902C1BC72.title: "Sinh Một Con Heo"
 	quest.745D36D1D182C0CD.title: "Trang Bị Mục Sư"
-	quest.746411658E2D2C08.quest_subtitle: "Trí tuệ của cổ nhân"
-	quest.746411658E2D2C08.title: "Nhà Máy Rèn Cổ Đại"
 	quest.747F45AAE1161962.quest_subtitle: "Rẻ mà ngon"
 	quest.74AD0E230F7A62A1.quest_subtitle: "Nộp 7 loại cây non bản gốc và 10 loại cây non Rừng Hoàng Hôn"
 	quest.74AD0E230F7A62A1.title: "Nhà thực vật còn lý trí"
@@ -4616,9 +4557,6 @@
 	]
 	quest.7E8A3F928299D963.quest_subtitle: "★★"
 	quest.7E8A3F928299D963.title: "Rừng Hoàng Hôn: Thủ Lĩnh Tuyết Quái"
-	quest.7E96F04FE6461853.quest_desc: ["&6Nhiệm vụ: tìm Vệ Thành"]
-	quest.7E96F04FE6461853.quest_subtitle: "Duy nhất khớp với nguyên tác"
-	quest.7E96F04FE6461853.title: "Vệ Thành"
 	quest.7F59185C7CD743A1.quest_subtitle: "Gió từ đâu tới"
 	quest.7F59185C7CD743A1.title: "Nhận: Quạt Lông Công"
 	quest.7F5AC4043CEA54E3.quest_desc: ["&6Nhiệm vụ: đánh bại Héo Rũ Ác Sát"]

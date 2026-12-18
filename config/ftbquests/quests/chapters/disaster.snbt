@@ -78,40 +78,12 @@
 					type: "item"
 				}
 				{
-					count: 10
-					id: "6E4BE93EA3BF034D"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
-				}
-				{
-					id: "15DBB61E999EF67F"
-					type: "xp"
-					xp: 600
-				}
-				{
 					id: "10A3FA4C540F6AE4"
 					item: {
 						count: 1
 						id: "irons_spellbooks:amethyst_resonance_charm"
 					}
 					type: "item"
-				}
-				{
-					count: 10
-					id: "2332B308399E395A"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
-				}
-				{
-					id: "3891671362639026"
-					type: "xp"
-					xp: 600
 				}
 				{
 					count: 10
@@ -175,6 +147,22 @@
 					}
 					type: "item"
 				}
+				{
+					id: "79E839D020BFCEF0"
+					item: {
+						count: 1
+						id: "cataclysm:monstrous_horn"
+					}
+					type: "item"
+				}
+				{
+					id: "7BBEB11AECD0F813"
+					item: {
+						count: 1
+						id: "cataclysm:lava_power_cell"
+					}
+					type: "item"
+				}
 			]
 			shape: "none"
 			size: 3.33333333d
@@ -213,6 +201,14 @@
 					}
 					type: "item"
 				}
+				{
+					id: "74C21B0C3867C6F8"
+					item: {
+						count: 1
+						id: "cataclysm:enderite_block"
+					}
+					type: "item"
+				}
 			]
 			shape: "none"
 			size: 3.33333333d
@@ -244,10 +240,27 @@
 					xp_levels: 6
 				}
 				{
+					count: 2
 					id: "5E2418779E0CAC9F"
 					item: {
 						count: 1
 						id: "kubejs:progenitor_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "5064523E91EA10BA"
+					item: {
+						count: 1
+						id: "cataclysm:witherite_block"
+					}
+					type: "item"
+				}
+				{
+					id: "1E9A450767B9A646"
+					item: {
+						count: 1
+						id: "twilightforest:coronation_carpet"
 					}
 					type: "item"
 				}
@@ -282,10 +295,27 @@
 					xp_levels: 6
 				}
 				{
+					count: 2
 					id: "590DEB4336B03ABE"
 					item: {
 						count: 1
 						id: "kubejs:progenitor_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "571306B3562FED85"
+					item: {
+						count: 1
+						id: "cataclysm:ancient_metal_block"
+					}
+					type: "item"
+				}
+				{
+					id: "554DCB4678E8A5F9"
+					item: {
+						count: 1
+						id: "cataclysm:remnant_skull"
 					}
 					type: "item"
 				}
@@ -320,11 +350,35 @@
 					xp_levels: 6
 				}
 				{
-					count: 2
+					count: 3
 					id: "7CFE231730B353F0"
 					item: {
 						count: 1
 						id: "kubejs:progenitor_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "3394AB3F66178A26"
+					item: {
+						count: 1
+						id: "cataclysm:abyssal_egg"
+					}
+					type: "item"
+				}
+				{
+					id: "6F7A056584C23ECC"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_cluster"
+					}
+					type: "item"
+				}
+				{
+					id: "152729214E759B47"
+					item: {
+						count: 1
+						id: "dragonsurvival:amethyst_dragon_altar"
 					}
 					type: "item"
 				}
@@ -367,6 +421,22 @@
 					}
 					type: "item"
 				}
+				{
+					id: "4BEDE20978866FD1"
+					item: {
+						count: 1
+						id: "cataclysm:lacrima"
+					}
+					type: "item"
+				}
+				{
+					id: "7BEB6075A44621B2"
+					item: {
+						count: 1
+						id: "cataclysm:essence_of_the_storm"
+					}
+					type: "item"
+				}
 			]
 			shape: "none"
 			size: 3.33333333d
@@ -398,11 +468,19 @@
 					xp_levels: 6
 				}
 				{
-					count: 5
+					count: 4
 					id: "0BE056C2EC64F58B"
 					item: {
 						count: 1
 						id: "kubejs:progenitor_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "2EF6E6CB418BAF0A"
+					item: {
+						count: 1
+						id: "cataclysm:ignitium_block"
 					}
 					type: "item"
 				}
@@ -445,6 +523,14 @@
 					}
 					type: "item"
 				}
+				{
+					id: "10FBAFDEDB9D1A79"
+					item: {
+						count: 1
+						id: "cataclysm:cursium_block"
+					}
+					type: "item"
+				}
 			]
 			shape: "none"
 			size: 3.66666667d
@@ -468,7 +554,7 @@
 				"7BD8AC615F70D4E2"
 				"1B0B122E34652FB1"
 			]
-			hide_dependency_lines: false
+			hide_dependency_lines: true
 			hide_lock_icon: true
 			icon: {
 				components: {
@@ -482,7 +568,7 @@
 				{
 					id: "1DA0F63A6B3FE0CE"
 					type: "xp"
-					xp: 1000
+					xp: 6000
 				}
 				{
 					count: 10
@@ -500,11 +586,6 @@
 						id: "cataclysm:amethyst_crab_meat"
 					}
 					type: "item"
-				}
-				{
-					id: "20C22621646E39F1"
-					type: "xp"
-					xp: 1200
 				}
 			]
 			shape: "none"
@@ -536,8 +617,16 @@
 					xp: 1200
 				}
 				{
-					count: 20
-					id: "63FE8A488765B803"
+					id: "5B1413C22017572A"
+					item: {
+						count: 1
+						id: "kubejs:progenitor_dragon_scale"
+					}
+					type: "item"
+				}
+				{
+					count: 10
+					id: "766154CB151C8777"
 					item: {
 						count: 1
 						id: "dragonsurvival:elder_dragon_heart"
@@ -574,7 +663,7 @@
 					xp_levels: 7
 				}
 				{
-					count: 6
+					count: 5
 					id: "7952E5D8CF988836"
 					item: {
 						count: 1
@@ -583,10 +672,18 @@
 					type: "item"
 				}
 				{
-					id: "5935CB71CAC59BAC"
+					id: "71254525D01D0D3B"
 					item: {
 						count: 1
-						id: "kubejs:progenitor_dragon_scale"
+						id: "fdbosses:lightning_core"
+					}
+					type: "item"
+				}
+				{
+					id: "157837AB42D2215F"
+					item: {
+						count: 1
+						id: "fdbosses:phase_sphere"
 					}
 					type: "item"
 				}
@@ -621,7 +718,7 @@
 					xp_levels: 7
 				}
 				{
-					count: 6
+					count: 5
 					id: "60F29A777D542ABD"
 					item: {
 						count: 1
@@ -630,10 +727,24 @@
 					type: "item"
 				}
 				{
-					id: "121F6872DBB9744D"
+					id: "2FC282892C46A332"
 					item: {
 						count: 1
-						id: "kubejs:progenitor_dragon_scale"
+						id: "fdbosses:fire_and_ice_core"
+					}
+					type: "item"
+				}
+				{
+					id: "4630235F6A8CC8C0"
+					item: {
+						components: {
+							"fdbosses:malkuth_fist": {
+								canSkipCooldown: 0b
+								entityHookCooldown: 0
+							}
+						}
+						count: 1
+						id: "fdbosses:malkuth_fist"
 					}
 					type: "item"
 				}
@@ -668,7 +779,7 @@
 					xp_levels: 7
 				}
 				{
-					count: 7
+					count: 5
 					id: "2AF99B9EE8B571C2"
 					item: {
 						count: 1
@@ -677,10 +788,18 @@
 					type: "item"
 				}
 				{
-					id: "71CCF4BA363ED8BB"
+					id: "4BDAC5D5E644A1D9"
 					item: {
 						count: 1
-						id: "kubejs:progenitor_dragon_power"
+						id: "fdbosses:justice_core"
+					}
+					type: "item"
+				}
+				{
+					id: "64FEE5844C924334"
+					item: {
+						count: 1
+						id: "fdbosses:divine_gear"
 					}
 					type: "item"
 				}
@@ -716,14 +835,30 @@
 				{
 					id: "1337B5986A5077C3"
 					type: "xp_levels"
-					xp_levels: 60
+					xp_levels: 6000
 				}
 				{
-					count: 10
-					id: "4351F7345AD674BC"
+					count: 3
+					id: "145474D508A387D0"
 					item: {
 						count: 1
-						id: "kubejs:progenitor_dragon_heart"
+						id: "kubejs:progenitor_dragon_scale"
+					}
+					type: "item"
+				}
+				{
+					id: "5D779AC3D6990AC6"
+					item: {
+						count: 1
+						id: "kubejs:progenitor_dragon_power"
+					}
+					type: "item"
+				}
+				{
+					id: "18BE686CC01859D1"
+					item: {
+						count: 1
+						id: "dog:draconic_soul_fragment"
 					}
 					type: "item"
 				}
@@ -765,6 +900,37 @@
 			}
 			icon_scale: 1.76086957d
 			id: "50F16246C77FE283"
+			rewards: [
+				{
+					id: "5C1C933643516459"
+					type: "xp"
+					xp: 6000
+				}
+				{
+					id: "6F15201E4C9BD7C7"
+					item: {
+						count: 1
+						id: "fdbosses:lightning_core"
+					}
+					type: "item"
+				}
+				{
+					id: "08138AF201DE4CD0"
+					item: {
+						count: 1
+						id: "fdbosses:fire_and_ice_core"
+					}
+					type: "item"
+				}
+				{
+					id: "415B5721DD64BB3D"
+					item: {
+						count: 1
+						id: "fdbosses:justice_core"
+					}
+					type: "item"
+				}
+			]
 			shape: "none"
 			size: 3.83333333d
 			tasks: [{
@@ -788,15 +954,26 @@
 			}
 			icon_scale: 1.76086957d
 			id: "30A160D65B76F8A1"
-			rewards: [{
-				id: "7977652356F5A422"
-				item: {
-					count: 1
-					id: "zenith:zenith"
+			rewards: [
+				{
+					id: "7977652356F5A422"
+					item: {
+						count: 1
+						id: "zenith:zenith"
+					}
+					team_reward: false
+					type: "item"
 				}
-				team_reward: false
-				type: "item"
-			}]
+				{
+					count: 10
+					id: "7D5DDF03EAADF21B"
+					item: {
+						count: 1
+						id: "kubejs:progenitor_dragon_heart"
+					}
+					type: "item"
+				}
+			]
 			shape: "none"
 			size: 7.66666667d
 			tasks: [{
@@ -821,11 +998,22 @@
 			}
 			icon_scale: 1.78571429d
 			id: "29A11B47BC9674C3"
+			rewards: [{
+				id: "75F2D783DD41FE74"
+				item: {
+					count: 1
+					id: "zenith:zenith"
+				}
+				type: "item"
+			}]
 			shape: "none"
 			size: 3.5d
 			tasks: [{
-				id: "2C2424FFED7BC952"
-				type: "checkmark"
+				consume_items: true
+				count: 6L
+				id: "028AF90629ED3F8C"
+				item: { count: 1, id: "kubejs:progenitor_dragon_heart" }
+				type: "item"
 			}]
 			x: 19.4047619d
 			y: 5.3452381d

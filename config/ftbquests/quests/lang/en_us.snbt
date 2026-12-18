@@ -50,7 +50,6 @@
 		"Officially clear 『BeLoong』"
 	]
 	chapter.508CCA54F0BC90CA.title: "Dragon Compendium"
-	chapter.528AB993E89B118B.title: "Relics of the Calamity"
 	chapter.55C8A3D60EBA8E20.chapter_subtitle: ["A Mustard Seed Holds the Universe"]
 	chapter.55C8A3D60EBA8E20.title: "Backpacks and Storage"
 	chapter.5659CE99755DE90F.chapter_subtitle: [
@@ -512,9 +511,7 @@
 	quest.0C6C9EF6B3BA9388.title: "Observe: Heart of the Sea"
 	quest.0C7E174EA1711BFA.title: "Observe: Bamboo"
 	quest.0C7F298F1FA0C8D4.title: "KeepInventory"
-	quest.0D4A1D70C73B98D3.quest_desc: [
-		"Recover the egg. The soul fragment reflects a forest in the pool on the central island. Cast the egg into the pool to open the way."
-	]
+	quest.0D4A1D70C73B98D3.quest_desc: ["Recover the egg. The soul fragment reflects a forest in the pool on the central island. Cast the egg into the pool to open the way."]
 	quest.0D4A1D70C73B98D3.title: "The Dragon Egg"
 	quest.0D59D12207F20A4C.title: "Observe: Shimmering Hydrangea"
 	quest.0DD185730F003AC4.quest_desc: [
@@ -1002,10 +999,6 @@
 	quest.203DA3A3EA44F457.title: "Geburah"
 	quest.20418663EEBB6E73.quest_subtitle: "Tianquan is neither near nor far, cannot be disclosed"
 	quest.20418663EEBB6E73.title: "&2Tianquan"
-	quest.20D070B161E96410.quest_desc: [
-		"After defeating the Devourer of Dragons, trade six Progenitor Dragon Hearts for another Zenith."
-	]
-	quest.20D070B161E96410.title: "Redeem Zenith"
 	quest.20FA399F30BF33A4.quest_subtitle: "Add a slice of lemon for me"
 	quest.21323E99CF41C966.quest_desc: ["Defeat Scylla. The eight lords can be challenged in any order."]
 	quest.21323E99CF41C966.title: "Scylla"
@@ -1964,9 +1957,7 @@
 	quest.4D01D14ECFF753E3.quest_subtitle: "Dragon Raising Guide"
 	quest.4D0EC1E180924188.quest_subtitle: "Guaranteed once per dragon"
 	quest.4D0EC1E180924188.title: "Doppelganger Ring Guarantee"
-	quest.4D6F1D920CF89E2B.quest_desc: [
-		"A colossal worm stole the Queen’s remains and vanished through a rift. Approach the floating Draconic Soul Fragment above the central exit portal. Save it for Chapter VI. Defeat the Ender Dragon again if you lose it."
-	]
+	quest.4D6F1D920CF89E2B.quest_desc: ["A colossal worm stole the Queen’s remains and vanished through a rift. Approach the floating Draconic Soul Fragment above the central exit portal. Save it for Chapter VI. Defeat the Ender Dragon again if you lose it."]
 	quest.4D6F1D920CF89E2B.quest_subtitle: "Optional · Keep this fragment"
 	quest.4D6F1D920CF89E2B.title: "What the Queen Left Behind"
 	quest.4D951950709A61AE.quest_subtitle: "Night falls, veiling the jade plate; the Ji mechanism turns, probing the heavenly gate."
@@ -2735,14 +2726,10 @@
 	quest.71BFA3CE3156E064.quest_desc: ["{ \"text\": \"Click to jump to boss introduction\", \"underlined\": true, \"color\": green, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"073A531B004C31E3\" } }"]
 	quest.71BFA3CE3156E064.quest_subtitle: "Kill the Leviathan and submit its drops"
 	quest.71BFA3CE3156E064.title: "Crowning the Throne of Water"
-	quest.722C45B9E7707F91.quest_desc: [
-		"Observe the revived Ender Dragon for 1.5 seconds. For the first time in her life, Mo sees her mother."
-	]
+	quest.722C45B9E7707F91.quest_desc: ["Observe the revived Ender Dragon for 1.5 seconds. For the first time in her life, Mo sees her mother."]
 	quest.722C45B9E7707F91.title: "The Queen Returns"
 	quest.7233CCCC69215923.quest_subtitle: "Red Dog's Delight"
-	quest.72885815B807121A.quest_desc: [
-		"Stop the Queen. Something has clouded her mind. She recognizes neither her daughter nor her kin."
-	]
+	quest.72885815B807121A.quest_desc: ["Stop the Queen. Something has clouded her mind. She recognizes neither her daughter nor her kin."]
 	quest.72885815B807121A.title: "The Ender Dragon"
 	quest.72D2474557AFE788.quest_subtitle: "Collect all belts"
 	quest.72D2474557AFE788.title: "&aBelts Completion"
