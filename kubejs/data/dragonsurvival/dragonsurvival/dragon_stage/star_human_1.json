@@ -91,7 +91,7 @@
       "operation": "add_value"
     },
     {
-      "amount": 0.0,
+      "amount": 5.0,
       "attribute": "dragonsurvival:dragon_breath_range",
       "operation": "add_value"
     },

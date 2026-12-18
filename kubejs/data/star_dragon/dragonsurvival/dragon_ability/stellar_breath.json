@@ -380,7 +380,7 @@
                 "lifetime": 30,
                 "link_chance": 0.1
               },
-              "speed_per_growth": 0.02,
+              "speed_per_growth": 0.0075,
               "spread": 0.06
             }
           ],
@@ -418,7 +418,7 @@
                 "lifetime": 24,
                 "alpha": 0.7
               },
-              "speed_per_growth": 0.02,
+              "speed_per_growth": 0.0075,
               "spread": 0.06
             }
           ],

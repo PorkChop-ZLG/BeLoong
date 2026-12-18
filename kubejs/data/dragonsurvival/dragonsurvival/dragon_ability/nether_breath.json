@@ -154,7 +154,7 @@
                 "duration": 37.0,
                 "swirls": false
               },
-              "speed_per_growth": 0.02,
+              "speed_per_growth": 0.0083,
               "spread": 0.04
             }
           ],

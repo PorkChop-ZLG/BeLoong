@@ -158,7 +158,7 @@
                 "duration": 37.0,
                 "swirls": true
               },
-              "speed_per_growth": 0.02,
+              "speed_per_growth": 0.01,
               "spread": 0.025
             }
           ],

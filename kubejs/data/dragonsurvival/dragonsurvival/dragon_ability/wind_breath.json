@@ -130,7 +130,7 @@
               "secondary_particle": {
                 "type": "minecraft:white_smoke"
               },
-              "speed_per_growth": 0.01,
+              "speed_per_growth": 0.0145,
               "spread": 0.03
             }
           ],

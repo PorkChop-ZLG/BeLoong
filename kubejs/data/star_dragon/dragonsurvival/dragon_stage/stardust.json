@@ -99,7 +99,7 @@
       "operation": "add_value"
     },
     {
-      "amount": 0.0,
+      "amount": 5.0,
       "attribute": "dragonsurvival:dragon_breath_range",
       "operation": "add_value"
     },
@@ -114,7 +114,7 @@
     {
       "amount": {
         "precise_base": 0.0025,
-        "precise_amount": 0.0000875
+        "precise_amount": 8.75e-05
       },
       "attribute": "dragonsurvival:mana_regeneration",
       "operation": "add_value"

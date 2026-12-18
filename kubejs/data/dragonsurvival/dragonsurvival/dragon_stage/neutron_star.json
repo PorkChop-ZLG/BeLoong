@@ -132,8 +132,8 @@
       "attribute": "dragonsurvival:dragon_breath_range",
       "operation": "add_value",
       "amount": {
-        "precise_base": 6.0,
-        "precise_amount": 0.04
+        "precise_base": 17.0,
+        "precise_amount": 0.08
       }
     },
     {
