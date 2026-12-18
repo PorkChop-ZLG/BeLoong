@@ -182,7 +182,7 @@
 		#Missile Damage
 		# Default: 16.0
 		# Range: 0.0 ~ 100000.0
-		missile_damage = 260.0
+		missile_damage = 100.0
 		#Howitzer Cooldown
 		# Default: 100
 		# Range: 0 ~ 1000
@@ -196,7 +196,7 @@
 		#VASW Rune Damage
 		# Default: 7.0
 		# Range: 0.0 ~ 1000000.0
-		vasw_rune_damage = 110.0
+		vasw_rune_damage = 48.0
 
 	[tools_and_abilities.void_core]
 		#Cooldown
@@ -206,7 +206,7 @@
 		#Void Core Rune Damage
 		# Default: 7.0
 		# Range: 0.0 ~ 1000000.0
-		void_core_rune_damage = 110.0
+		void_core_rune_damage = 48.0
 
 	[tools_and_abilities.sandstorm]
 		#Cooldown
@@ -328,19 +328,19 @@
 		#Cursed Bow Damage
 		# Default: 8.0
 		# Range: 0.0 ~ 1000000.0
-		cursed_bow_damage = 190.0
+		cursed_bow_damage = 82.0
 
 	[tools_and_abilities.wrath_of_the_desert]
 		#Wrath Of The Desert Damage
 		# Default: 7.5
 		# Range: 0.0 ~ 1000000.0
-		wrath_of_the_desert_damage = 175.0
+		wrath_of_the_desert_damage = 78.0
 
 	[tools_and_abilities.laser_gatling]
 		#Laser Damage
 		# Default: 7.0
 		# Range: 0.0 ~ 1000000.0
-		laser_damage = 45.0
+		laser_damage = 22.0
 
 	[tools_and_abilities.ancient_spear]
 		#SandStorm
@@ -368,27 +368,27 @@
 		#Gravity Punch Hp Damage
 		# Default: 0.05
 		# Range: 0.0 ~ 1.0
-		gravity_punch_hp_damage = 0.5
+		gravity_punch_hp_damage = 0.05
 		#Teleport Attack Hp Damage
 		# Default: 0.05
 		# Range: 0.0 ~ 1.0
-		teleport_attack_hp_damage = 0.5
+		teleport_attack_hp_damage = 0.05
 		#Knockback Hp Damage
 		# Default: 0.06
 		# Range: 0.0 ~ 1.0
-		knockback_hp_damage = 0.6
+		knockback_hp_damage = 0.06
 		#Uppercut Hp Damage
 		# Default: 0.1
 		# Range: 0.0 ~ 1.0
-		uppercut_hp_damage = 1.0
+		uppercut_hp_damage = 0.1
 		#Rocket Punch Hp Damage
 		# Default: 0.1
 		# Range: 0.0 ~ 1.0
-		rocket_punch_hp_damage = 1.0
+		rocket_punch_hp_damage = 0.1
 		#Area Attack Hp Damage
 		# Default: 0.08
 		# Range: 0.0 ~ 1.0
-		area_attack_hp_damage = 0.8
+		area_attack_hp_damage = 0.08
 		#Block Breaking X
 		# Default: 15
 		# Range: 0 ~ 20
@@ -404,7 +404,7 @@
 		#Void Rune Damage
 		# Default: 9.0
 		# Range: 0.0 ~ 1000000.0
-		void_rune_damage = 216.0
+		void_rune_damage = 220.0
 		#Enable separate music per boss phase
 		separate_phase_music = true
 
@@ -412,11 +412,11 @@
 			#Scale mob health by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			health_multiplier = 40.0
+			health_multiplier = 36.0
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 24.0
+			attack_multiplier = 16.0
 
 		[mobs.ender_guardian.cap_config]
 			#Damage Cap
@@ -454,7 +454,7 @@
 		#Void Rune Damage
 		# Default: 7.0
 		# Range: 0.0 ~ 1000000.0
-		void_rune_damage = 13.0
+		void_rune_damage = 180.0
 
 		[mobs.ender_golem.combat_config]
 			#Scale mob health by this value
@@ -464,7 +464,7 @@
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 19.0
+			attack_multiplier = 20.0
 
 		[mobs.ender_golem.cap_config]
 			#Damage Cap
@@ -498,11 +498,11 @@
 		#Lava bomb Magazine
 		# Default: 3
 		# Range: 0 ~ 20
-		lava_bomb_magazine = 6
+		lava_bomb_magazine = 4
 		#Lava bomb Amount
 		# Default: 3
 		# Range: 1 ~ 1000
-		lava_bomb_amount = 6
+		lava_bomb_amount = 4
 		#Lava bomb Duration
 		# Default: 350
 		# Range: 1 ~ 10000
@@ -516,25 +516,25 @@
 		#Smash Hp Damage
 		# Default: 0.08
 		# Range: 0.0 ~ 1.0
-		smash_hp_damage = 0.8
+		smash_hp_damage = 0.08
 		#Flame Jet Damage
 		# Default: 7.0
 		# Range: 0.0 ~ 1000000.0
-		flame_jet_damage = 112.0
+		flame_jet_damage = 200.0
 		#Flare Bomb Damage
 		# Default: 10.0
 		# Range: 0.0 ~ 1000000.0
-		flare_bomb_damage = 160.0
+		flare_bomb_damage = 260.0
 
 		[mobs.netherite_monstrosity.combat_config]
 			#Scale mob health by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			health_multiplier = 24.0
+			health_multiplier = 20.0
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 16.0
+			attack_multiplier = 11.5
 
 		[mobs.netherite_monstrosity.cap_config]
 			#Damage Cap
@@ -572,17 +572,17 @@
 			#Scale mob health by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			health_multiplier = 60.0
+			health_multiplier = 20.0
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 50.0
+			attack_multiplier = 15.0
 
 	[mobs.ignis]
 		#Ignis's Life steal Multiplier
 		# Default: 1.0
 		# Range: 0.0 ~ 1000000.0
-		healing_multiplier = 10.0
+		healing_multiplier = 6.0
 		#Enable separate music per boss phase
 		separate_phase_music = true
 
@@ -594,7 +594,7 @@
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 55.0
+			attack_multiplier = 25.0
 
 		[mobs.ignis.cap_config]
 			#Damage Cap
@@ -628,31 +628,31 @@
 		#Ashen Breath Damage
 		# Default: 4.0
 		# Range: 0.0 ~ 1000000.0
-		ashen_breath_damage = 256.0
+		ashen_breath_damage = 190.0
 		#Blazing Bone Damage
 		# Default: 5.0
 		# Range: 0.0 ~ 1000000.0
-		blazing_bone_damage = 320.0
+		blazing_bone_damage = 250.0
 
 		[mobs.ignited_revenant.combat_config]
 			#Scale mob health by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			health_multiplier = 112.5
+			health_multiplier = 125.0
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 64.0
+			attack_multiplier = 48.0
 
 	[mobs.harbinger]
 		#Harbinger Auto Heal
 		# Default: 2.0
 		# Range: 0.0 ~ 1000000.0
-		harbinger_auto_heal = 70.0
+		harbinger_auto_heal = 40.0
 		#Harbinger Life Steal
 		# Default: 5.0
 		# Range: 0.0 ~ 1000000.0
-		harbinger_life_steal = 175.0
+		harbinger_life_steal = 90.0
 		#Wither Missile Damage
 		# Default: 8.0
 		# Range: 0.0 ~ 1000000.0
@@ -660,29 +660,29 @@
 		#Laser Damage
 		# Default: 5.0
 		# Range: 0.0 ~ 1000000.0
-		laser_damage = 175.0
+		laser_damage = 165.0
 		#Death Laser Damage
 		# Default: 5.0
 		# Range: 0.0 ~ 1000000.0
-		death_laser_damage = 175.0
+		death_laser_damage = 220.0
 		#Death Laser HP Damage
 		# Default: 0.05
 		# Range: 0.0 ~ 1.0
-		death_laser_hp_damage = 0.5
+		death_laser_hp_damage = 0.05
 		#Charge Attack Hp Damage
 		# Default: 0.06
 		# Range: 0.0 ~ 1.0
-		charge_hp_damage = 0.6
+		charge_hp_damage = 0.06
 
 		[mobs.harbinger.combat_config]
 			#Scale mob health by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			health_multiplier = 30.0
+			health_multiplier = 36.0
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 35.0
+			attack_multiplier = 30.0
 
 		[mobs.harbinger.cap_config]
 			#Damage Cap
@@ -724,79 +724,79 @@
 		#Wither Homing Missile
 		# Default: 5.0
 		# Range: 0.0 ~ 1000000.0
-		homing_missile = 57.0
+		homing_missile = 170.0
 		#Death Laser Damage
 		# Default: 5.0
 		# Range: 0.0 ~ 1000000.0
-		death_laser_damage = 57.0
+		death_laser_damage = 160.0
 		#Death Laser HP Damage
 		# Default: 0.05
 		# Range: 0.0 ~ 1.0
-		death_laser_hp_damage = 0.5
+		death_laser_hp_damage = 0.05
 
 		[mobs.prowler.combat_config]
 			#Scale mob health by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			health_multiplier = 36.5
+			health_multiplier = 46.0
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 11.3
+			attack_multiplier = 16.0
 
 	[mobs.amethyst_crab]
 		#Earth Quake Damage
 		# Default: 5.0
 		# Range: 0.0 ~ 1000000.0
-		earth_quake_damage = 340.0
+		earth_quake_damage = 150.0
 		#Amethyst Cluster Damage
 		# Default: 12.0
 		# Range: 0.0 ~ 1000000.0
-		amethyst_cluster_damage = 204.0
+		amethyst_cluster_damage = 220.0
 
 		[mobs.amethyst_crab.combat_config]
 			#Scale mob health by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			health_multiplier = 37.5
+			health_multiplier = 30.0
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 17.0
+			attack_multiplier = 15.0
 
 	[mobs.leviathan]
 		#Bite Hp Damage
 		# Default: 0.1
 		# Range: 0.0 ~ 1.0
-		bite_hp_damage = 1.0
+		bite_hp_damage = 0.1
 		#Rush Hp Damge
 		# Default: 0.05
 		# Range: 0.0 ~ 1.0
-		rush_hp_damage = 0.5
+		rush_hp_damage = 0.05
 		#Tail Swing Hp Damage
 		# Default: 0.06
 		# Range: 0.0 ~ 1.0
-		tail_swing_hp_damage = 0.6
+		tail_swing_hp_damage = 0.06
 		#Tentacle Hp Damage
 		# Default: 0.06
 		# Range: 0.0 ~ 1.0
-		tentacle_hp_damage = 0.6
+		tentacle_hp_damage = 0.06
 		#Dimensional Rift Damage
 		# Default: 10.0
 		# Range: 0.0 ~ 1000000.0
-		dimensional_rift_damage = 300.0
+		dimensional_rift_damage = 320.0
 		#Abyss Blast Damage
 		# Default: 10.0
 		# Range: 0.0 ~ 1000000.0
-		abyss_blast_damage = 300.0
+		abyss_blast_damage = 270.0
 		#Abyss Blast HP Damage
 		# Default: 0.1
 		# Range: 0.0 ~ 1.0
-		abyss_blast_hp_damage = 1.0
+		abyss_blast_hp_damage = 0.1
 		#Abyss Orb Damage
 		# Default: 4.0
 		# Range: 0.0 ~ 1000000.0
-		abyss_orb_damage = 120.0
+		abyss_orb_damage = 190.0
 		#Leviathan Immune Out of Water.
 		immune_out_of_water = true
 		#Enable separate music per boss phase
@@ -810,11 +810,11 @@
 			#Scale mob health by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			health_multiplier = 37.5
+			health_multiplier = 40.0
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 30.0
+			attack_multiplier = 22.5
 
 		[mobs.leviathan.cap_config]
 			#Damage Cap
@@ -844,43 +844,43 @@
 			#Scale mob health by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			health_multiplier = 62.5
+			health_multiplier = 20.0
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 56.3
+			attack_multiplier = 25.0
 
 	[mobs.ancient_remnant]
 		#Charge Hp Damage
 		# Default: 0.1
 		# Range: 0.0 ~ 1.0
-		charge_hp_damage = 1.0
+		charge_hp_damage = 0.1
 		#Hp Damage
 		# Default: 0.05
 		# Range: 0.0 ~ 1.0
-		hp_damage = 0.5
+		hp_damage = 0.05
 		#Stomp Hp Damage
 		# Default: 0.03
 		# Range: 0.0 ~ 1.0
-		stomp_hp_damage = 0.3
+		stomp_hp_damage = 0.03
 		#EarthQuake Damage
 		# Default: 11.0
 		# Range: 0.0 ~ 1000000.0
-		earthquake_damage = 132.0
+		earthquake_damage = 270.0
 		#Ancient Desert Stele Damage
 		# Default: 11.0
 		# Range: 0.0 ~ 1000000.0
-		ancient_desert_stele_damage = 132.0
+		ancient_desert_stele_damage = 270.0
 
 		[mobs.ancient_remnant.combat_config]
 			#Scale mob health by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			health_multiplier = 24.0
+			health_multiplier = 31.0
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 12.0
+			attack_multiplier = 11.5
 
 		[mobs.ancient_remnant.cap_config]
 			#Damage Cap
@@ -918,11 +918,11 @@
 			#Scale mob health by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			health_multiplier = 36.0
+			health_multiplier = 18.0
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 25.0
+			attack_multiplier = 18.0
 
 	[mobs.koboleton]
 		#CauseKoboletontoDropItemInHandPercent
@@ -934,11 +934,11 @@
 			#Scale mob health by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			health_multiplier = 30.0
+			health_multiplier = 41.0
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 10.7
+			attack_multiplier = 16.5
 
 		[mobs.kobolediator.ignore_mobgriefing_config]
 			#Ignore MobGriefing
@@ -948,61 +948,61 @@
 		#Sandstorm Damage
 		# Default: 6.0
 		# Range: 0.0 ~ 1000000.0
-		sandstorm_damage = 72.0
+		sandstorm_damage = 150.0
 		#Ancient Desert Stele Damage
 		# Default: 11.0
 		# Range: 0.0 ~ 1000000.0
-		ancient_desert_stele_damage = 132.0
+		ancient_desert_stele_damage = 230.0
 
 		[mobs.wadjet.combat_config]
 			#Scale mob health by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			health_multiplier = 34.0
+			health_multiplier = 49.0
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 12.0
+			attack_multiplier = 20.0
 
 	[mobs.maledictus]
 		#Phantom Halberd Damage
 		# Default: 11.0
 		# Range: 0.0 ~ 1000000.0
-		phantom_halberd_damage = 550.0
+		phantom_halberd_damage = 380.0
 		#Hp Damage
 		# Default: 0.05
 		# Range: 0.0 ~ 1.0
-		hp_damage = 0.5
+		hp_damage = 0.05
 		#Shock Wave Hp Damage
 		# Default: 0.03
 		# Range: 0.0 ~ 1.0
-		shock_wave_hp_damage = 0.3
+		shock_wave_hp_damage = 0.03
 		#AOE Hp Damage
 		# Default: 0.15
 		# Range: 0.0 ~ 1.0
-		aoe_hp_damage = 1.0
+		aoe_hp_damage = 0.15
 		#Flying Smash Hp Damage
 		# Default: 0.1
 		# Range: 0.0 ~ 1.0
-		flying_smash_hp_damage = 1.0
+		flying_smash_hp_damage = 0.1
 		#Smash Hp Damage
 		# Default: 0.08
 		# Range: 0.0 ~ 1.0
-		smash_hp_damage = 0.8
+		smash_hp_damage = 0.08
 		#Phantom Arrow Damage
 		# Default: 5.0
 		# Range: 0.0 ~ 1000000.0
-		phantom_arrow_damage = 250.0
+		phantom_arrow_damage = 240.0
 
 		[mobs.maledictus.combat_config]
 			#Scale mob health by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			health_multiplier = 40.0
+			health_multiplier = 43.0
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 50.0
+			attack_multiplier = 30.0
 
 		[mobs.maledictus.cap_config]
 			#Damage Cap
@@ -1026,7 +1026,7 @@
 			#Nature Heal
 			# Default: 25.0
 			# Range: 0.0 ~ 1000000.0
-			nature_heal = 100.0
+			nature_heal = 1000.0
 
 		[mobs.maledictus.ignore_mobgriefing_config]
 			#Ignore MobGriefing
@@ -1036,69 +1036,69 @@
 		#Axe Blade Damage
 		# Default: 8.0
 		# Range: 0.0 ~ 1000000.0
-		axe_blade_damage = 144.0
+		axe_blade_damage = 280.0
 
 		[mobs.aptrgangr.combat_config]
 			#Scale mob health by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			health_multiplier = 52.5
+			health_multiplier = 60.0
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 18.0
+			attack_multiplier = 16.5
 
 		[mobs.aptrgangr.nature_heal_config]
 			#Nature Heal
 			# Default: 25.0
 			# Range: 0.0 ~ 1000000.0
-			nature_heal = 100.0
+			nature_heal = 500.0
 
 	[mobs.scylla]
 		#Spear Damage
 		# Default: 14.0
 		# Range: 0.0 ~ 1000000.0
-		spear_damage = 420.0
+		spear_damage = 380.0
 		#Lightning Storm Damage
 		# Default: 10.0
 		# Range: 0.0 ~ 1000000.0
-		lightning_storm_damage = 300.0
+		lightning_storm_damage = 290.0
 		#Lightning Area Damage
 		# Default: 4.0
 		# Range: 0.0 ~ 1000000.0
-		lightning_area_damage = 120.0
+		lightning_area_damage = 160.0
 		#Snake Damage
 		# Default: 16.0
 		# Range: 0.0 ~ 1000000.0
-		snake_damage = 480.0
+		snake_damage = 400.0
 		#Anchor Damage
 		# Default: 16.0
 		# Range: 0.0 ~ 1000000.0
-		anchor_damage = 480.0
+		anchor_damage = 400.0
 		#Weather Change
 		weather_change = true
 		#Hp Damage
 		# Default: 0.05
 		# Range: 0.0 ~ 1.0
-		hp_damage = 0.5
+		hp_damage = 0.05
 		#Spin Hp Damage
 		# Default: 0.07
 		# Range: 0.0 ~ 1.0
-		spin_hp_damage = 0.7
+		spin_hp_damage = 0.07
 		#Lightning Storm Hp Damage
 		# Default: 0.04
 		# Range: 0.0 ~ 1.0
-		lightning_storm_hp_damage = 0.4
+		lightning_storm_hp_damage = 0.04
 
 		[mobs.scylla.combat_config]
 			#Scale mob health by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			health_multiplier = 40.0
+			health_multiplier = 41.0
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 30.0
+			attack_multiplier = 20.0
 
 		[mobs.scylla.cap_config]
 			#Damage Cap
@@ -1136,7 +1136,7 @@
 			#Scale mob health by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			health_multiplier = 35.0
+			health_multiplier = 38.0
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
@@ -1168,7 +1168,7 @@
 			#Nature Heal
 			# Default: 25.0
 			# Range: 0.0 ~ 1000000.0
-			nature_heal = 100.0
+			nature_heal = 500.0
 
 	[blocks.cursed_tombstone]
 		#Cursed Tombstone Cooldown

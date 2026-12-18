@@ -10,70 +10,10 @@
     "result": "deny"
   },
   {
-    "mob": "minecraft:ender_dragon",
-    "when": "onjoin",
-    "result": "allow",
-    "healthadd": 1800,
-    "damageadd": 100
-  },
-  {
     "mob": "minecraft:wither",
     "when": "onjoin",
     "result": "allow",
     "healthadd": 300,
     "damageadd": 60
-  },
-  {
-    "mob": "twilightforest:naga",
-    "when": "onjoin",
-    "result": "allow",
-    "healthset": 1000,
-    "damageset": 24
-  },
-  {
-    "mob": "twilightforest:lich",
-    "when": "onjoin",
-    "result": "allow",
-    "healthset": 1200,
-    "damageset": 24
-  },
-  {
-    "mob": "twilightforest:minoshroom",
-    "when": "onjoin",
-    "result": "allow",
-    "healthset": 800,
-    "damageset": 31
-  },
-  {
-    "mob": "twilightforest:hydra",
-    "when": "onjoin",
-    "result": "allow",
-    "healthset": 1800
-  },
-  {
-    "mob": "twilightforest:knight_phantom",
-    "when": "onjoin",
-    "result": "allow",
-    "healthset": 100
-  },
-  {
-    "mob": "twilightforest:ur_ghast",
-    "when": "onjoin",
-    "result": "allow",
-    "healthset": 1600
-  },
-  {
-    "mob": "twilightforest:alpha_yeti",
-    "when": "onjoin",
-    "result": "allow",
-    "healthset": 1000,
-    "damageset": 10
-  },
-  {
-    "mob": "twilightforest:snow_queen",
-    "when": "onjoin",
-    "result": "allow",
-    "healthset": 1700,
-    "damageset": 60
   }
 ]
