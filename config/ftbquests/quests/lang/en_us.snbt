@@ -50,6 +50,7 @@
 		"Officially clear 『BeLoong』"
 	]
 	chapter.508CCA54F0BC90CA.title: "Dragon Compendium"
+	chapter.528AB993E89B118B.title: "Relics of the Calamity"
 	chapter.55C8A3D60EBA8E20.chapter_subtitle: ["A Mustard Seed Holds the Universe"]
 	chapter.55C8A3D60EBA8E20.title: "Backpacks and Storage"
 	chapter.5659CE99755DE90F.chapter_subtitle: [
@@ -60,6 +61,7 @@
 	chapter.5659CE99755DE90F.title: "Multiplayer Recommendations"
 	chapter.5A87116CA9FE4E2F.chapter_subtitle: ["Hidden Quests"]
 	chapter.5A87116CA9FE4E2F.title: "〖Tundra Dragon〗Path of Growth"
+	chapter.5D6324B55C8EDE23.title: "⑥ Calamity"
 	chapter.6C87160D1AC7FE19.chapter_subtitle: [
 		"Side Story: Iron Magic"
 		"Iron's Spells and Spellbooks"
@@ -676,6 +678,12 @@
 	]
 	quest.11FC2E4D6E6B0D93.quest_subtitle: "★★★★★★"
 	quest.11FC2E4D6E6B0D93.title: "Iron's Spells: Dark Doppelganger"
+	quest.1221574EFE6F3EFB.quest_desc: [
+		"&6Defeat all eight lords and craft the Altar of Amethyst."
+		""
+		"Place the Amethyst Crab Meat from this quest reward on the altar. Wait for the blessing and retrieve the meat. Place it in the center of the crafting grid, surrounded by the materials from the eight lords."
+	]
+	quest.1221574EFE6F3EFB.title: "Altar of Amethyst"
 	quest.129D51D8293CDE87.quest_desc: ["&9Structure Compass: &b【YUNG】Jungle Temple&r"]
 	quest.129D51D8293CDE87.title: "Challenge: Jungle Temple"
 	quest.12A10457CBA9AF23.quest_desc: [
@@ -707,7 +715,7 @@
 		""
 		"The worm escaped through a rift and hid for ages. After Yinglong fell, it returned as the Devourer of Dragons. It hunted the strongest dragons to heal its wounds and drove the Queen mad. It fled the End to avoid Di, dismissing you as a mere hatchling."
 	]
-	quest.1357BC1537058D15.title: "Three Trophies"
+	quest.1357BC1537058D15.title: "Tree of Life"
 	quest.136ED357B1C436B8.quest_subtitle: "Smoked and Roasted~"
 	quest.13756DEBEDF71236.quest_desc: [
 		"&6To obtain &eFrozen Fresh Food and Frozen Charred Food&6,"
@@ -910,12 +918,16 @@
 		"&6Bottom-left: fuel such as &8Coal&6;"
 		"&6Bottom-right: coolant such as &bPermafrost Stone&6."
 	]
+	quest.1A80A4C81CAD4255.quest_desc: ["Defeat Ancient Remnant. The eight lords can be challenged in any order."]
+	quest.1A80A4C81CAD4255.title: "Ancient Remnant"
 	quest.1AA4E0CE318BA06A.quest_subtitle: "Grow to Ancient Dragon Stage"
 	quest.1AA4E0CE318BA06A.title: "Ancient Tundra Dragon"
 	quest.1AA55A95262C406C.quest_desc: ["&cUnlocked after completing the chapter 【The Undergarden】!"]
 	quest.1AA55A95262C406C.title: "Primordial Ark"
 	quest.1AF16021BB5DD12E.quest_subtitle: "Complete some Forest Dragon achievements"
 	quest.1AF16021BB5DD12E.title: "Forest Dragon Fun Challenge"
+	quest.1B0B122E34652FB1.quest_desc: ["Defeat Maledictus. The eight lords can be challenged in any order."]
+	quest.1B0B122E34652FB1.title: "Maledictus"
 	quest.1B240FEAC3D29C3B.quest_desc: [
 		"&aObjective: Obtain any dragon egg"
 		""
@@ -986,6 +998,8 @@
 	quest.1FCB1AD94F2996B2.quest_subtitle: "Can this really be eaten?"
 	quest.1FCB1AD94F2996B2.title: "Reisen"
 	quest.203D481DA0DFD214.title: "A Piece of... Art?"
+	quest.203DA3A3EA44F457.quest_desc: ["Defeat Geburah. Keep the trophy and core."]
+	quest.203DA3A3EA44F457.title: "Geburah"
 	quest.20418663EEBB6E73.quest_subtitle: "Tianquan is neither near nor far, cannot be disclosed"
 	quest.20418663EEBB6E73.title: "&2Tianquan"
 	quest.20D070B161E96410.quest_desc: [
@@ -993,6 +1007,8 @@
 	]
 	quest.20D070B161E96410.title: "Redeem Zenith"
 	quest.20FA399F30BF33A4.quest_subtitle: "Add a slice of lemon for me"
+	quest.21323E99CF41C966.quest_desc: ["Defeat Scylla. The eight lords can be challenged in any order."]
+	quest.21323E99CF41C966.title: "Scylla"
 	quest.217A025EF85E999C.quest_subtitle: "Kill 7 Horror Creatures"
 	quest.217A025EF85E999C.title: "Final Battle at Horrible Tomb"
 	quest.217D19EC778156E9.title: "Ring T1"
@@ -1102,6 +1118,8 @@
 	]
 	quest.25871E50A41EC3EA.quest_subtitle: "★★★"
 	quest.25871E50A41EC3EA.title: "Twilight Forest: Naga"
+	quest.25B16F5A70DCC3AA.quest_desc: ["Defeat Chesed. Keep the trophy and core."]
+	quest.25B16F5A70DCC3AA.title: "Chesed"
 	quest.267503A8DD306195.quest_subtitle: "Coffee Ice Cream~"
 	quest.282FECD2B1F669AD.quest_subtitle: "Everything You Want to Know Is Here"
 	quest.282FECD2B1F669AD.title: "Tea Ceremony Guide"
@@ -1178,12 +1196,14 @@
 	quest.29874A2088326B37.quest_subtitle: "When the Bird Welcomes, Cranes Soar in Glow"
 	quest.29874A2088326B37.title: "&eGlow"
 	quest.29A11B47BC9674C3.quest_desc: [
+		"Claim Zenith from the Devourer of Dragons quest, read the ending and check this box."
+		""
 		"The worm tore open a rift to escape, but its core shattered first. The Queen’s soul is free. She will never return."
 		""
 		"Mo whispers a final farewell. As you lift Zenith from the wreckage, a light flickers beyond the rift. The way forward remains closed."
 	]
 	quest.29A11B47BC9674C3.quest_subtitle: "End of Chapter VI"
-	quest.29A11B47BC9674C3.title: "Beyond the Rift"
+	quest.29A11B47BC9674C3.title: "Zenith"
 	quest.2A5E822D66F0BEA1.quest_desc: [
 		"&l&7Iron&5's &6Spells &5and &6Spellbooks&r&o&e (Iron Magic)"
 		""
@@ -1230,6 +1250,8 @@
 	quest.2C81337448F9655F.title: "Yeti"
 	quest.2CFCFA632C2D16F5.quest_desc: ["&9Structure Compass: &bBlack Pine Knight Fortress&r"]
 	quest.2CFCFA632C2D16F5.title: "Challenge: Black Pine Knight Fortress"
+	quest.2CFF0B3572B7EB9E.quest_desc: ["Defeat The Leviathan. The eight lords can be challenged in any order."]
+	quest.2CFF0B3572B7EB9E.title: "The Leviathan"
 	quest.2D088213B9CC2A49.quest_subtitle: "Drunken Dream Meets Peach Immortal"
 	quest.2D5E0500D9BDF3B8.quest_subtitle: "Dreamlike as Bubbles"
 	quest.2ECA4D4990D20697.quest_desc: ["&aObjective: Collect all Dragonsteel weapons and tools"]
@@ -1389,6 +1411,8 @@
 		"&bCinderlight Ingot + Ice Dragon Blood = Permafrost Ingot (Dragon Forge)"
 	]
 	quest.354B2616B210E3AB.quest_subtitle: "Can be smelted into Dragonsteel"
+	quest.354B2DABA8FB48EA.quest_desc: ["Craft Dawn Light. Challenge Chesed, Malkuth and Geburah in any order. Keep all three trophies and cores."]
+	quest.354B2DABA8FB48EA.title: "Dawn Light"
 	quest.3559B497DB99808C.quest_subtitle: "Level up all 4 Aether Dragon passive skills to max"
 	quest.3559B497DB99808C.title: "Mastery of Wind Essence"
 	quest.359B897165997027.quest_desc: [
@@ -1444,6 +1468,14 @@
 	quest.359B897165997027.title: "Acknowledgements List"
 	quest.366B99B5082468A6.quest_subtitle: "&5&l「Shadow」&r&eLegacy of the Draconic Ancestors"
 	quest.366B99B5082468A6.title: "Act 4: Dragon Heart"
+	quest.36AB6B47419CE439.quest_desc: [
+		"&6Find the Amethyst Nest underground and watch the Amethyst Crab in the pool for 3 seconds."
+		""
+		"The elder recalls the day a rift tore open a thousand years ago. Eight lords now rule the sky, while three weapons lie dormant below."
+		""
+		"Defeat all eight lords in any order to unlock the altar at the center."
+	]
+	quest.36AB6B47419CE439.title: "Amethyst Crab"
 	quest.36D18D859382FB7D.quest_subtitle: "Delicious and Sweet"
 	quest.3753EB478219DC26.quest_desc: ["&9Structure Compass: &b【Iron's Spells 'n Spellbooks】Ancient Battlefield&r"]
 	quest.3753EB478219DC26.title: "Challenge: Ancient Battlefield"
@@ -1622,6 +1654,8 @@
 	quest.3E5F53B92682C2E2.quest_subtitle: "Prepare and wear at least one piece of Thermal Springstone armor. Only fire can destroy the giant plants dwelling here."
 	quest.3E5F53B92682C2E2.title: "The Labyrinth Holding Lost Souls"
 	quest.3E9235C058186DC1.title: "Hand Ornament T0"
+	quest.3EDDBBC5AF621226.quest_desc: ["Defeat The Harbinger. The eight lords can be challenged in any order."]
+	quest.3EDDBBC5AF621226.title: "The Harbinger"
 	quest.3F053183F9C244AD.quest_desc: [
 		"&aObjective: Find the castle in the Nether"
 		""
@@ -2009,7 +2043,7 @@
 		""
 		"The worm has finally absorbed the Queen’s power. Use the Devourer Core under open sky in the Disaster dimension, away from ruins that prevent flight. No altar is needed. The item is reusable."
 	]
-	quest.50F16246C77FE283.title: "Following the Echo"
+	quest.50F16246C77FE283.title: "Devourer Core"
 	quest.51238BE8AF0EA852.title: "Check-in: Ancient City"
 	quest.5137133EEAA60C15.quest_subtitle: "Waiter! Bring out your most expensive dish!"
 	quest.513C98D0E44293EA.quest_desc: [
@@ -2191,6 +2225,8 @@
 	quest.58076DE30F3777F1.quest_subtitle: "Craft Your Magic Weapon"
 	quest.58340821BF7679E4.quest_subtitle: "Grow to the Young Dragon stage"
 	quest.58340821BF7679E4.title: "Young Tundra Dragon"
+	quest.584133F57D70B352.quest_desc: ["Defeat Netherite Monstrosity. The eight lords can be challenged in any order."]
+	quest.584133F57D70B352.title: "Netherite Monstrosity"
 	quest.593BB9B492CFB1D9.quest_subtitle: "The wildfire cannot be consumed"
 	quest.593BB9B492CFB1D9.title: "&6Blazing Conjuration"
 	quest.59524F0DEF703874.title: "Challenge: Citadel"
@@ -2315,6 +2351,8 @@
 		"&7【 &l&6Echo of Telos&e·&4The First Fire Receiver &7】"
 	]
 	quest.5CE2B692394FA5A2.quest_subtitle: "Listen, the Echo of the Origin"
+	quest.5CF366174F74DDA7.quest_desc: ["Defeat Malkuth. Keep the trophy and core."]
+	quest.5CF366174F74DDA7.title: "Malkuth"
 	quest.5D56B0917C5223A6.quest_desc: ["&6Combine a Ring of Affinity with a Spell Scroll on an Arcane Anvil to create a ring that increases the spell's level by one."]
 	quest.5D56B0917C5223A6.title: "Ring T0"
 	quest.5DB104CFE665CC09.quest_desc: [
@@ -2333,6 +2371,12 @@
 	quest.5DD97094AAD4DDA2.quest_subtitle: "\"The King of Value\""
 	quest.5EE6DC4771476CC8.quest_subtitle: "Alternate Whiskey"
 	quest.5F710FD97963CF8F.title: "Cleric Armor"
+	quest.60300CF89DE750C2.quest_desc: [
+		"&6Enter the Calamity dimension through the active portal."
+		""
+		"Ruins hang in the sky. Follow the sound of water underground to the Amethyst Nest. Look under Relics of the Calamity for optional exploration and collection quests."
+	]
+	quest.60300CF89DE750C2.title: "Calamity Portal"
 	quest.60B7FFFA63E2B4B2.title: "Frost Enforcer Armor"
 	quest.60E6ED7ED056ABDD.title: "Charm T2"
 	quest.61841B2C10B08D91.quest_desc: [
@@ -2836,6 +2880,8 @@
 	quest.7A9D8CB5ED4A6B1C.title: "Foot Ornament T2"
 	quest.7AB503D1D36B29D9.quest_subtitle: "Alcoholic Juice?"
 	quest.7AC2C9F419309308.title: "Permafrost Armor Set"
+	quest.7AC9CC444540D2F2.quest_desc: ["Defeat Ender Guardian. The eight lords can be challenged in any order."]
+	quest.7AC9CC444540D2F2.title: "Ender Guardian"
 	quest.7B8C08F5F32626E1.title: "Spell Book T2"
 	quest.7BA915DE214AD00A.quest_desc: [
 		"&aObjective: Obtain Manuscripts"
@@ -2855,6 +2901,8 @@
 	]
 	quest.7BB8A9EB27C99160.quest_subtitle: "Places Invisible Light Sources"
 	quest.7BBFEA3573C09A67.title: "Challenge: Cyclops Cove"
+	quest.7BD8AC615F70D4E2.quest_desc: ["Defeat Ignis. The eight lords can be challenged in any order."]
+	quest.7BD8AC615F70D4E2.title: "Ignis"
 	quest.7BEEE28B8865648E.quest_desc: [
 		"&aObjective: Obtain the Bestiary"
 		""

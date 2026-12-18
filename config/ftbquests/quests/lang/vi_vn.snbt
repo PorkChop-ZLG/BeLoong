@@ -53,6 +53,7 @@
 		"Xem là hoàn thành『Hóa Long』"
 	]
 	chapter.508CCA54F0BC90CA.title: "Đồ Thư Long Tộc"
+	chapter.528AB993E89B118B.title: "Di tích Thiên Tai"
 	chapter.55C8A3D60EBA8E20.chapter_subtitle: ["Tu Mi Tàng Cải Tử, Cải Tử Nạp Tu Mi"]
 	chapter.55C8A3D60EBA8E20.title: "Siêu Việt Chiều Không"
 	chapter.5659CE99755DE90F.chapter_subtitle: [
@@ -791,13 +792,12 @@
 	quest.11FC2E4D6E6B0D93.quest_subtitle: "★★★★★★"
 	quest.11FC2E4D6E6B0D93.title: "Sắt Ma Thuật: Song Sinh Hắc Ám"
 	quest.1221574EFE6F3EFB.quest_desc: [
-		"&6Nhiệm vụ: chế tạo Bàn Tế Tinh Thạch"
+		"&6Đánh bại cả tám lãnh chúa và chế tạo tế đàn thạch anh tím."
 		""
-		"&dBàn Tế Tinh Thạch&r là bảo vật quý báu mà tộc Tinh Thạch Cự Giáp thờ phụng qua nhiều đời."
-		""
-		"Truyền thuyết kể rằng bí mật chiến thắng thiên tai nằm trong đó."
+		"Nhận thịt cua từ phần thưởng và đặt lên tế đàn. Chờ một lát rồi lấy thịt cua được ban phước. Đặt nó ở ô giữa bàn chế tạo, bao quanh bằng nguyên liệu của tám lãnh chúa để tạo Ánh Bình Minh."
 	]
-	quest.1221574EFE6F3EFB.quest_subtitle: "Gần như không ai dùng thứ này"
+	quest.1221574EFE6F3EFB.quest_subtitle: "Lời chúc phúc của tộc cua"
+	quest.1221574EFE6F3EFB.title: "Tế đàn thạch anh tím"
 	quest.129D51D8293CDE87.quest_desc: ["&9La Bàn Cấu Trúc：&b【YUNG】Điện Lâm&r"]
 	quest.129D51D8293CDE87.title: "Thử thách: Điện Lâm"
 	quest.12A10457CBA9AF23.quest_desc: [
@@ -842,7 +842,7 @@
 		""
 		"Con giun khổng lồ trốn sang chiều không gian khác. Mãi sau khi Ứng Long ngã xuống, nó mới trở lại với tên Kẻ Nuốt Thần Long, âm thầm săn những con rồng mạnh nhất để chữa lành vết thương. Chính nó đã khiến Long Vương mất trí."
 	]
-	quest.1357BC1537058D15.title: "Ba chiếc cúp"
+	quest.1357BC1537058D15.title: "Cây Sự Sống"
 	quest.136ED357B1C436B8.quest_subtitle: "Ướp khói hun~"
 	quest.13756DEBEDF71236.quest_desc: [
 		"&6Muốn có&eThực Phẩm Băng Tươi và Băng Nướng&6，"
@@ -1547,12 +1547,14 @@
 	quest.29874A2088326B37.quest_subtitle: "Công Vẫn bay nghênh đón, đàn hạc tung tận huy quang"
 	quest.29874A2088326B37.title: "&eDao Quang"
 	quest.29A11B47BC9674C3.quest_desc: [
+		"Nhận Thiên Đỉnh Kiếm từ nhiệm vụ «Kẻ Nuốt Thần Long», đọc đoạn kết và đánh dấu hoàn thành."
+		""
 		"Lõi vỡ tan trước khi con giun khổng lồ kịp trốn qua khe nứt. Linh hồn Long Vương đã được giải thoát. Bà sẽ không hồi sinh nữa."
 		""
 		"Mạt chào từ biệt mẹ. Bên kia khe nứt vẫn còn ánh sáng. Lối đi ấy chưa mở."
 	]
 	quest.29A11B47BC9674C3.quest_subtitle: "Chương 6 · Hoàn tất"
-	quest.29A11B47BC9674C3.title: "Bên kia khe nứt"
+	quest.29A11B47BC9674C3.title: "Thiên Đỉnh Kiếm"
 	quest.2A221FA065AEECA3.quest_desc: [
 		"&6Nhiệm vụ: tìm Dư Tích Tháp Cao Cổ"
 		""
@@ -1830,7 +1832,6 @@
 	quest.32499F89EEAA2C31.title: "Bàn Chép Thuật Cuộn"
 	quest.326579A2CE8EBC43.quest_subtitle: "Một con khủng long nhỏ"
 	quest.326579A2CE8EBC43.title: "Hiện Thế Diệt Hồn"
-	quest.326610D581A2F754.title: "Tôi là chỗ trống"
 	quest.32F93BDD9F3692F9.title: "Hạ: Sâu Mộc Thôn"
 	quest.330CE4B915D1BB41.quest_subtitle: "Trưởng thành tới giai đoạn Long Cổ Đại"
 	quest.330CE4B915D1BB41.title: "Hải Long Cổ Đại"
@@ -1906,6 +1907,8 @@
 	]
 	quest.354B2616B210E3AB.quest_subtitle: "Có thể luyện thép Long"
 	quest.354B2DABA8FB48EA.quest_desc: [
+		"Sau khi chế tạo Ánh Bình Minh, hãy thách đấu Từ Bi, Vương Quốc và Nghiêm Khắc theo thứ tự tùy ý. Giữ lại ba chiếc cúp và ba lõi."
+		""
 		"&6Nhiệm vụ: chế tạo Lê Minh Lạc Hào"
 		""
 		"&zLê Minh Lạc Hào&r là bảo vật tuyệt thế do dân bản địa chiều Thiên Tai nghiên cứu ra để chống lại thiên tai."
@@ -1917,6 +1920,7 @@
 		"Những vũ khí tối hậu này, một số đặc tính đã đạt tới&ecảnh giới thứ bảy&r, gần như&emiễn nhiễm mọi sát thương&r. Hơn nữa công kích có thể&ebỏ qua mọi phòng thủ&r và gây&fsát thương thật&r trực tiếp. Chỉ có thể dựa vào điểm yếu thiết kế của chính nó mới có thể thắng."
 	]
 	quest.354B2DABA8FB48EA.quest_subtitle: "Như ánh mặt trời xuyên qua đêm đen"
+	quest.354B2DABA8FB48EA.title: "Ánh Bình Minh"
 	quest.3559B497DB99808C.quest_subtitle: "Nâng 4 kỹ năng bị động của Thái Hà Long lên tối đa"
 	quest.3559B497DB99808C.title: "Nắm Chân Nghĩa Của Phong"
 	quest.359B897165997027.quest_desc: [
@@ -1985,8 +1989,14 @@
 	quest.359B897165997027.title: "Danh Sách Cảm Tạ"
 	quest.366B99B5082468A6.quest_subtitle: "&5&l「Ảnh」&r&eDi sản của tiền hiệp long tộc"
 	quest.366B99B5082468A6.title: "Hồi 4: Long Tâm"
-	quest.36AB6B47419CE439.quest_desc: ["&7Giữa hồ nước ở một con cua khổng lồ, nó không tấn công ngươi. Tinh Thạch Cự Giáp là dân bản địa của thế giới này, từ miệng trưởng lão Tinh Thạch ngươi biết được nguồn cơn thiên tai…"]
-	quest.36AB6B47419CE439.quest_subtitle: "Coi như nửa dân bản địa"
+	quest.36AB6B47419CE439.quest_desc: [
+		"&6Tìm tổ thạch anh tím dưới lòng đất và nhìn Tinh Thạch Cự Giáp giữa hồ trong 3 giây."
+		""
+		"Trưởng lão kể rằng nghìn năm trước, một khe nứt đã đưa các cường giả đến đây. Tám vị lãnh chúa chiếm cứ bầu trời, còn ba thứ vũ khí vẫn ngủ yên dưới lòng đất."
+		""
+		"Khiêu chiến tám vị lãnh chúa theo thứ tự tùy ý. Sau khi thắng cả tám, hãy chế tạo tế đàn ở giữa."
+	]
+	quest.36AB6B47419CE439.quest_subtitle: "Trưởng lão giữa hồ"
 	quest.36AB6B47419CE439.title: "Tinh Thạch Cự Giáp"
 	quest.36D18D859382FB7D.quest_subtitle: "Thơm ngọt ngon lành"
 	quest.36DAF8F55B5D8891.quest_subtitle: "Kim tự tháp cũng bay được"
@@ -2430,16 +2440,6 @@
 	]
 	quest.42921D7314712236.quest_subtitle: "Thu đủ Đồ Thư Trang Sức là thông game"
 	quest.42921D7314712236.title: "&e&l【Thu Thập Toàn Bộ Trang Sức】"
-	quest.4315F6D6290944AA.quest_desc: [
-		"&6Nhiệm vụ: hiến thịt cua tinh thạch lên Bàn Tế Tinh Thạch"
-		""
-		"Tộc Tinh Thạch Cự Giáp thường xuyên hiến tế người cùng tộc, đặt thịt cua lên&dBàn Tế Tinh Thạch&r để đổi lấy&dThịt Cua Tinh Thạch Được Phúc&r."
-		""
-		"Ăn Thịt Cua Tinh Thạch Được Phúc có thể&emiễn nhiễm nhiều hiệu ứng tiêu cực&r. Ăn thường xuyên có thể trường thọ, sống lâu trăm tuổi."
-		""
-		"Nhưng ít ai biết, thứ này còn có thể chế tạo ra một bảo vật trong truyền thuyết."
-	]
-	quest.4315F6D6290944AA.quest_subtitle: "Nên tàn nhẫn tay không?"
 	quest.431A9BCA53DB263B.quest_desc: [
 		"&6Nhiệm vụ: nộp Giấy Tốt Nghiệp của Hải Long"
 		""
@@ -2965,7 +2965,7 @@
 		""
 		"Nhấp chuột phải ở nơi thoáng trời trong chiều Thiên Tai, tránh xa các di tích cấm bay. Không cần bàn thờ. Có thể dùng lại."
 	]
-	quest.50F16246C77FE283.title: "Theo tiếng vọng"
+	quest.50F16246C77FE283.title: "Lõi Thần Thôn"
 	quest.51238BE8AF0EA852.title: "Điểm Danh: Thành Cổ Đại"
 	quest.5130F25C6849C219.quest_desc: [
 		"&6Nhiệm vụ: nhận được Phúc Đức Mặt Trời, dùng kỹ năng Mặt Trời"
@@ -3553,16 +3553,12 @@
 	quest.5FAA8786ABA8BF94.quest_subtitle: "Tọa lạc tại Lôi Vực"
 	quest.5FAA8786ABA8BF94.title: "Phủ Môc Thần Điện"
 	quest.60300CF89DE750C2.quest_desc: [
-		"&6Nhiệm vụ: vào chiều Thiên Tai"
+		"&6Đi qua cổng đã kích hoạt để vào chiều không gian Thiên Tai."
 		""
-		"&cChiều Thiên Tai&r là chiều không gian&r độc quyền của gói tích hợp&e『&6Hóa Long&e』&r，tương đương vũ trụ song song của&2Thế Giới Chính&r，nhưng có chút khác biệt."
-		""
-		"Chiều Thiên Tai thừa hưởng&2các sinh quần của bản gốc&r，nhưng có thêm&2sinh quần của BWG&r, nhờ vậy địa hình thêm rực rỡ phong phú."
-		""
-		"&eMọi cấu trúc của mod Tai Biến&r đều đã chuyển sang chiều Thiên Tai và lơ lửng trên chín tầng trời. Thiên Tai, tức tai biến từ trời xuống！"
+		"Các di tích lơ lửng trên mây. Trước tiên, hãy tìm tổ thạch anh tím dưới lòng đất. Các nhiệm vụ khám phá và thu thập nằm trong mục phụ «Di tích Thiên Tai»."
 	]
 	quest.60300CF89DE750C2.quest_subtitle: "Ngày ấy, tai biến giáng xuống từ trời!"
-	quest.60300CF89DE750C2.title: "&c&lChương 6 Thiên Tai Diệt Thế"
+	quest.60300CF89DE750C2.title: "Cổng Thiên Tai"
 	quest.60304C9009AEC933.quest_desc: [
 		"&6Nhiệm vụ: nâng kỹ năng bị động Tinh Thần Tụ Khí lên tối đa"
 		""
@@ -4308,7 +4304,6 @@
 	quest.74AD0E230F7A62A1.quest_subtitle: "Nộp 7 loại cây non bản gốc và 10 loại cây non Rừng Hoàng Hôn"
 	quest.74AD0E230F7A62A1.title: "Nhà thực vật còn lý trí"
 	quest.74B48A026628E827.title: "Quan Sát: Xương Đồng"
-	quest.74CA0EE35AB3A96E.title: "Tôi là chỗ trống"
 	quest.752424B438B87389.quest_desc: [
 		"&6Một số phép thuật vì&c tồn tại BUG &6hoặc&4 quá mạnh&6 đã bị cấm！"
 		"&6Dưới đây là danh mục phép cấm:"
@@ -4348,17 +4343,6 @@
 	]
 	quest.75BFB4E20D3E76DC.quest_subtitle: "Thiết bị kết liễu cho tháp sinh quái"
 	quest.75BFB4E20D3E76DC.title: "Gai Nhứn"
-	quest.75C55E4F8204566A.quest_desc: [
-		"&6Nhiệm vụ: tìm hang tinh thạch dưới lòng đất"
-		""
-		"Vừa bước vào thế giới Thiên Tai, ngươi đã gặp một trận mưa thiên thạch khủng khiếp. Ngươi trú xuống lòng đất và phát hiện một hang đầy tinh thạch…"
-		""
-		"&9La Bàn Cấu Trúc：&b【Tai Biến】Hang Tinh Thạch&r"
-		""
-		"&8&oMưa thiên thạch chưa được thực hiện, mong đợi đã."
-	]
-	quest.75C55E4F8204566A.quest_subtitle: "Mưa sao băng còn chưa làm"
-	quest.75C55E4F8204566A.title: "Lánh Nạn Dưới Lòng Đất"
 	quest.75D8AB1B178F5860.title: "Tôi là chỗ trống"
 	quest.75F377E217613AEF.quest_subtitle: "Trưởng thành tới giai đoạn Long Thanh Niên"
 	quest.75F377E217613AEF.title: "Hải Long Thanh Niên"
@@ -4553,9 +4537,6 @@
 	quest.7BEEE28B8865648E.title: "&e&lNgoại truyện: Băng Hỏa Huyền Thoại"
 	quest.7C024F9AAFDA7F51.quest_subtitle: "Bước vào con đường trưởng thành của Hải Long"
 	quest.7C024F9AAFDA7F51.title: "Hải Long Ấu Nhi"
-	quest.7C2584EC1FC5EED8.quest_desc: ["&7Ngàn năm trước, một khe nứt thời gian không gian đưa vô số cao nhân tới nơi. Thế biến dịch chuyển, cuối cùng chỉ còn lại chín vị lĩnh chủ và ba vũ khí tối hậu. Chúng ở trong động thiên cao lơ lửng, thống trị cõi thế này."]
-	quest.7C2584EC1FC5EED8.quest_subtitle: "Mục tiêu: hiểu nguồn cơn thiên tai"
-	quest.7C2584EC1FC5EED8.title: "Tai Biến Giáng Từ Trời"
 	quest.7C41D5EB11A83677.title: "Dây Chuyền T2"
 	quest.7C8F8BB510056E30.quest_desc: ["&6Nhiệm vụ: nhận được Khiên Gai"]
 	quest.7C95E70F3183D31E.quest_subtitle: "Lemiya Scarlet"

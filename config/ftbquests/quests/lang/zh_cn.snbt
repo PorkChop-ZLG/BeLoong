@@ -53,6 +53,7 @@
 		"视为通关『化龍』"
 	]
 	chapter.508CCA54F0BC90CA.title: "龙族图鉴"
+	chapter.528AB993E89B118B.title: "天灾拾遗"
 	chapter.55C8A3D60EBA8E20.chapter_subtitle: ["须弥藏芥子，芥子纳须弥"]
 	chapter.55C8A3D60EBA8E20.title: "超越维度"
 	chapter.5659CE99755DE90F.chapter_subtitle: [
@@ -818,13 +819,14 @@
 	quest.11FC2E4D6E6B0D93.quest_subtitle: "★★★★★★"
 	quest.11FC2E4D6E6B0D93.title: "铁魔法：黑暗二重身"
 	quest.1221574EFE6F3EFB.quest_desc: [
-		"&6任务：合成紫水晶祭坛"
+		"&6击败八王，合成紫水晶祭坛。"
 		""
-		"&d紫水晶祭坛&r是紫水晶巨蟹一族世代供奉的珍贵宝物。"
+		"紫水晶巨蟹一族世代供奉着这座祭坛。领取本任务的奖励，将&d紫水晶蟹肉&r放在祭坛上，稍候片刻，取回&d受祝福的紫水晶蟹肉&r。"
 		""
-		"相传，战胜天灾的秘密，就藏在其中。"
+		"&e留好这份祭品。&r合成黎明曙光时，将它放在工作台正中央，周围摆上八王的材料。"
 	]
-	quest.1221574EFE6F3EFB.quest_subtitle: "几乎没人用过这玩意"
+	quest.1221574EFE6F3EFB.quest_subtitle: "巨蟹一族的祝福"
+	quest.1221574EFE6F3EFB.title: "紫水晶祭坛"
 	quest.129D51D8293CDE87.quest_desc: ["&9结构罗盘：&b【YUNG】丛林神庙&r"]
 	quest.129D51D8293CDE87.title: "挑战：丛林神庙"
 	quest.12A10457CBA9AF23.quest_desc: [
@@ -880,7 +882,7 @@
 		"&e合成神吞核心还需闪电、冰火、正义三枚核心。若已交给领主图鉴，请再次挑战三王收集。"
 	]
 	quest.1357BC1537058D15.quest_subtitle: "通往最后一战"
-	quest.1357BC1537058D15.title: "&6三座奖杯"
+	quest.1357BC1537058D15.title: "&6生命之树"
 	quest.136ED357B1C436B8.quest_subtitle: "烟熏火烤~"
 	quest.13756DEBEDF71236.quest_desc: [
 		"&6要想获得&e冰鲜食物和冰焦食物&6，"
@@ -1537,7 +1539,11 @@
 	]
 	quest.25871E50A41EC3EA.quest_subtitle: "★★★"
 	quest.25871E50A41EC3EA.title: "暮色森林：娜迦"
-	quest.25B16F5A70DCC3AA.quest_desc: ["{ \"text\": \"【点击跳转Boss攻略】\", \"underlined\": true, \"color\": green, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"03DA2F2992CDD7DA\" } }"]
+	quest.25B16F5A70DCC3AA.quest_desc: [
+		"&6击败慈悲，带回慈悲奖杯，保留闪电核心。"
+		""
+		"{ \"text\": \"【点击跳转Boss攻略】\", \"underlined\": true, \"color\": green, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"03DA2F2992CDD7DA\" } }"
+	]
 	quest.25B16F5A70DCC3AA.title: "慈悲"
 	quest.267503A8DD306195.quest_subtitle: "咖啡冰淇淋~"
 	quest.26C96833C1F6A28B.quest_desc: ["&6任务：击败烈焰人，获得烈焰棒"]
@@ -1622,6 +1628,8 @@
 	quest.29874A2088326B37.quest_subtitle: "孔鸟飞而迎兮，腾群鹤于摇光"
 	quest.29874A2088326B37.title: "&e摇光"
 	quest.29A11B47BC9674C3.quest_desc: [
+		"&6在「神龙吞噬者」任务中领取首通奖励天顶剑，阅读结局后勾选本任务。"
+		""
 		"神龙吞噬者再次撕开裂隙。上古时它曾这样从应龙爪下逃走。这一次，它的核心先碎了。"
 		""
 		"一缕熟悉的龙魂掠过末的掌心。她等了二十年才见到母亲，如今终于能好好道别。"
@@ -1636,7 +1644,7 @@
 		"&7本章至此结束。裂隙彼端暂未开放。"
 	]
 	quest.29A11B47BC9674C3.quest_subtitle: "【第六章　完】"
-	quest.29A11B47BC9674C3.title: "&6&l裂隙彼端"
+	quest.29A11B47BC9674C3.title: "&6&l天顶剑"
 	quest.2A221FA065AEECA3.quest_desc: [
 		"&6任务：找到古老高塔遗迹"
 		""
@@ -1939,7 +1947,6 @@
 	quest.32499F89EEAA2C31.title: "卷轴誊写桌"
 	quest.326579A2CE8EBC43.quest_subtitle: "一只小恐龙"
 	quest.326579A2CE8EBC43.title: "现世遗魂"
-	quest.326610D581A2F754.title: "我是占位的"
 	quest.32F93BDD9F3692F9.title: "击杀：塔木蛀虫"
 	quest.330CE4B915D1BB41.quest_subtitle: "成长到远古龙阶段"
 	quest.330CE4B915D1BB41.title: "远古海洋龙"
@@ -2015,6 +2022,8 @@
 	]
 	quest.354B2616B210E3AB.quest_subtitle: "可炼制龙钢"
 	quest.354B2DABA8FB48EA.quest_desc: [
+		"&e合成后，慈悲、王国与严厉可按任意顺序挑战。&r收好三座奖杯和三枚核心。"
+		""
 		"&6任务：合成黎明曙光"
 		""
 		"&z黎明曙光&r，是天灾维度的原住民，为了抵抗天灾，研究出来的至宝。"
@@ -2026,6 +2035,7 @@
 		"这些终极兵器，部分特性已经达到&e第七境界&r，几乎可以&e免疫一切伤害&r。而且攻击力可以&e无视任何防御&r，直接造成&f真实伤害&r。只有利用其本身的设计缺陷，才有战胜的可能。"
 	]
 	quest.354B2DABA8FB48EA.quest_subtitle: "就像阳光，穿过黑夜"
+	quest.354B2DABA8FB48EA.title: "黎明曙光"
 	quest.3559B497DB99808C.quest_subtitle: "升级以太龙4个被动技能到满级"
 	quest.3559B497DB99808C.title: "掌握风之奥义"
 	quest.359B897165997027.quest_desc: [
@@ -2094,8 +2104,18 @@
 	quest.359B897165997027.title: "鸣谢名单"
 	quest.366B99B5082468A6.quest_subtitle: "&5&l「影」&r&e龙族先辈的遗留"
 	quest.366B99B5082468A6.title: "第4幕：龙心"
-	quest.36AB6B47419CE439.quest_desc: ["&7水池中央，栖居着一只巨大的螃蟹，它并没有攻击你。紫水晶巨蟹是这个世界的原住民，你从紫水晶长老的口中，得知了天灾的起源……"]
-	quest.36AB6B47419CE439.quest_subtitle: "算是半个原住民"
+	quest.36AB6B47419CE439.quest_desc: [
+		"&6找到地下的紫水晶巢穴，注视水池中的紫水晶巨蟹 3 秒。"
+		""
+		"巨蟹收起双钳，背上的晶簇微微发亮。紫水晶长老向你讲起了天灾的往事。"
+		""
+		"&d长老：「千年前，天上裂开了一道口子。异界的强者从那里落下，我们只得退入地底。如今，八位领主盘踞云上，还有三件兵器沉睡在这片大地之下。」"
+		""
+		"「若想唤醒黎明曙光，就带着八王的遗物，来寻我族的祭坛。」"
+		""
+		"&e八王可按任意顺序挑战。&r击败全部八王后，完成中央的紫水晶祭坛任务。"
+	]
+	quest.36AB6B47419CE439.quest_subtitle: "水池中的长老"
 	quest.36AB6B47419CE439.title: "紫水晶巨蟹"
 	quest.36D18D859382FB7D.quest_subtitle: "美味甘甜"
 	quest.36DAF8F55B5D8891.quest_subtitle: "金字塔也能飞起来"
@@ -2564,16 +2584,6 @@
 	]
 	quest.42921D7314712236.quest_subtitle: "集齐饰品图鉴，即可通关"
 	quest.42921D7314712236.title: "&e&l【饰品全收集】"
-	quest.4315F6D6290944AA.quest_desc: [
-		"&6任务：向紫水晶祭坛献上紫水晶蟹肉"
-		""
-		"紫水晶巨蟹一族，经常献祭一些族人，将蟹肉放在&d紫水晶祭坛&r上，从而获得&d受祝福的紫水晶蟹肉&r。"
-		""
-		"食用受祝福的紫水晶蟹肉，可以&e免疫多种负面效果&r。常吃可以延年益寿，长命百岁。"
-		""
-		"但是鲜为龙知的是，这玩意还可以合成一件传说中的宝物。"
-	]
-	quest.4315F6D6290944AA.quest_subtitle: "要痛下杀手吗"
 	quest.431A9BCA53DB263B.quest_desc: [
 		"&6任务：提交海洋龙的毕业证"
 		""
@@ -3142,7 +3152,7 @@
 		"&6在天灾维度远离禁空遗迹的露天处右键使用。&r无需祭坛，神吞核心可重复使用。请等同伴到齐后再开始。"
 	]
 	quest.50F16246C77FE283.quest_subtitle: "三枚核心与一缕龙魂"
-	quest.50F16246C77FE283.title: "&d循声破界"
+	quest.50F16246C77FE283.title: "&d神吞核心"
 	quest.51238BE8AF0EA852.title: "打卡：远古城市"
 	quest.5130F25C6849C219.quest_desc: [
 		"&6任务：获得太阳祝福，使用太阳技能"
@@ -3426,7 +3436,7 @@
 	quest.58340821BF7679E4.title: "青年苔原龙"
 	quest.584133F57D70B352.quest_desc: ["{ \"text\": \"【点击跳转Boss攻略】\", \"underlined\": true, \"color\": green, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5997BC4982540330\" } }"]
 	quest.584133F57D70B352.quest_subtitle: "重做了依旧垃圾"
-	quest.584133F57D70B352.title: "下界合金巨兽"
+	quest.584133F57D70B352.title: "合金巨兽"
 	quest.58814D5BF5A8BD45.quest_desc: [
 		"&6任务：前往演武场，激活传送石碑"
 		""
@@ -3630,7 +3640,11 @@
 		"&7【 &l&6提洛斯回响&e·&4原初受火者 &7】"
 	]
 	quest.5CE2B692394FA5A2.quest_subtitle: "聆听，原初的回响"
-	quest.5CF366174F74DDA7.quest_desc: ["{ \"text\": \"【点击跳转Boss攻略】\", \"underlined\": true, \"color\": green, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"45865A0F5D63488F\" } }"]
+	quest.5CF366174F74DDA7.quest_desc: [
+		"&6击败王国，带回王国奖杯，保留冰火核心。"
+		""
+		"{ \"text\": \"【点击跳转Boss攻略】\", \"underlined\": true, \"color\": green, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"45865A0F5D63488F\" } }"
+	]
 	quest.5CF366174F74DDA7.title: "王国"
 	quest.5CFC7A1D79C8C423.quest_desc: [
 		"&6任务：击败虚空之花"
@@ -3740,16 +3754,16 @@
 	quest.5FAA8786ABA8BF94.quest_subtitle: "位于雷域"
 	quest.5FAA8786ABA8BF94.title: "覆苔神殿"
 	quest.60300CF89DE750C2.quest_desc: [
-		"&6任务：进入天灾维度"
+		"&6穿过点亮的传送门，进入天灾维度。"
 		""
-		"&c天灾维度&r是&e『&6化龍&e』&6整合包&r的原创维度，相当于&2主世界&r的平行宇宙，但是有些许区别。"
+		"这里的山川与主世界颇为相似。抬头望去，一座座洞天悬在云端。"
 		""
-		"天灾维度继承了&2原版的生物群系&r，但是额外拥有&2BWG的生物群系&r，这使得地形更加绚丽多彩。"
+		"&b末：「先别急着往天上飞。你听，地下有水声。」"
 		""
-		"&e灾变模组&r的所有结构都迁移到了天灾维度，并且悬浮于九天之上。天灾，即天上的灾变！"
+		"&e深入地底，寻找紫水晶巢穴。&r遗迹探索与材料收集任务可在「支线任务 · 天灾拾遗」中查看。"
 	]
 	quest.60300CF89DE750C2.quest_subtitle: "那一日，灾从天降！"
-	quest.60300CF89DE750C2.title: "&c&l第六章 天灾灭世"
+	quest.60300CF89DE750C2.title: "&c&l天灾传送门"
 	quest.60304C9009AEC933.quest_desc: [
 		"&6任务：升级被动技能凝神聚气到满级"
 		""
@@ -4522,7 +4536,6 @@
 	quest.74AD0E230F7A62A1.quest_subtitle: "提交原版的7种树苗和暮色森林的10种树苗"
 	quest.74AD0E230F7A62A1.title: "理智的树木学家"
 	quest.74B48A026628E827.title: "观察：仙人掌"
-	quest.74CA0EE35AB3A96E.title: "我是占位的"
 	quest.752424B438B87389.quest_desc: [
 		"&6部分法术因为&c存在BUG&6或&4过于强力&6，已被禁用！"
 		"&6以下是禁术目录："
@@ -4565,17 +4578,6 @@
 	]
 	quest.75BFB4E20D3E76DC.quest_subtitle: "刷怪塔处死装置"
 	quest.75BFB4E20D3E76DC.title: "尖刺"
-	quest.75C55E4F8204566A.quest_desc: [
-		"&6任务：找到地底的紫水晶巢穴"
-		""
-		"初入天灾世界，你就遭遇了恐怖的流星火雨。你躲进地底，却发现了一处长满紫水晶的洞穴……"
-		""
-		"&9结构罗盘：&b【灾变】紫水晶巢穴&r"
-		""
-		"&8&o流星火雨暂未实现，敬请期待。"
-	]
-	quest.75C55E4F8204566A.quest_subtitle: "流星雨还没做"
-	quest.75C55E4F8204566A.title: "地底避难"
 	quest.75D8AB1B178F5860.title: "我是占位的"
 	quest.75F377E217613AEF.quest_subtitle: "成长到青年龙阶段"
 	quest.75F377E217613AEF.title: "青年海洋龙"
@@ -4747,12 +4749,12 @@
 	quest.7BB8A9EB27C99160.quest_subtitle: "放置隐形光影"
 	quest.7BBFEA3573C09A67.title: "挑战：独眼巨人海湾"
 	quest.7BD8AC615F70D4E2.quest_desc: [
-		"&6任务：击败炎魔"
+		"&6任务：击败焰魔"
 		""
 		"{ \"text\": \"【点击跳转Boss攻略】\", \"underlined\": true, \"color\": green, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"6583633BEC31ECDF\" } }"
 	]
-	quest.7BD8AC615F70D4E2.quest_subtitle: "流水的整合包，铁打的炎魔"
-	quest.7BD8AC615F70D4E2.title: "炎魔"
+	quest.7BD8AC615F70D4E2.quest_subtitle: "流水的整合包，铁打的焰魔"
+	quest.7BD8AC615F70D4E2.title: "焰魔"
 	quest.7BEEE28B8865648E.quest_desc: [
 		"&6任务：获得异兽手记"
 		""
@@ -4770,9 +4772,6 @@
 	quest.7BEEE28B8865648E.title: "&e&l番外：冰火传说"
 	quest.7C024F9AAFDA7F51.quest_subtitle: "开启海洋龙的成长之路"
 	quest.7C024F9AAFDA7F51.title: "幼年海洋龙"
-	quest.7C2584EC1FC5EED8.quest_desc: ["&7千年前，一道时空裂隙，将无数强者传送至此。时过境迁，最终剩下了九位领主和三台终极兵器。它们居于高悬的洞天，统御此界。"]
-	quest.7C2584EC1FC5EED8.quest_subtitle: "目标：了解天灾的起源"
-	quest.7C2584EC1FC5EED8.title: "灾从天降"
 	quest.7C41D5EB11A83677.title: "项链T2"
 	quest.7C8F8BB510056E30.quest_desc: ["&6任务：获得尖刺之盾"]
 	quest.7C95E70F3183D31E.quest_subtitle: "蕾咪利亚·斯卡蕾特"
