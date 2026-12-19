@@ -52,42 +52,42 @@
     },
     {
       "block": "twilightforest:naga_trophy",
-      "value": 100.0,
+      "value": 300.0,
       "limit": 1
     },
     {
       "block": "twilightforest:lich_trophy",
-      "value": 120.0,
+      "value": 300.0,
       "limit": 1
     },
     {
       "block": "twilightforest:minoshroom_trophy",
-      "value": 50.0,
+      "value": 250.0,
       "limit": 1
     },
     {
       "block": "twilightforest:hydra_trophy",
-      "value": 200.0,
+      "value": 300.0,
       "limit": 1
     },
     {
       "block": "twilightforest:knight_phantom_trophy",
-      "value": 50.0,
+      "value": 250.0,
       "limit": 1
     },
     {
       "block": "twilightforest:ur_ghast_trophy",
-      "value": 200.0,
+      "value": 300.0,
       "limit": 1
     },
     {
       "block": "twilightforest:alpha_yeti_trophy",
-      "value": 50.0,
+      "value": 250.0,
       "limit": 1
     },
     {
       "block": "twilightforest:snow_queen_trophy",
-      "value": 200.0,
+      "value": 300.0,
       "limit": 1
     },
     {
@@ -97,17 +97,157 @@
     },
     {
       "block": "fdbosses:chesed_trophy",
-      "value": 1000.0,
+      "value": 700.0,
       "limit": 1
     },
     {
       "block": "fdbosses:malkuth_trophy",
-      "value": 1000.0,
+      "value": 700.0,
       "limit": 1
     },
     {
       "block": "fdbosses:geburah_trophy",
+      "value": 700.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:ender_dragon_trophy",
+      "value": 100.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:wither_trophy",
+      "value": 100.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:warden_trophy",
+      "value": 100.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:the_gatekeeper_trophy",
+      "value": 400.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:lunar_monstrosity_trophy",
+      "value": 400.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:starlight_golem_trophy",
+      "value": 400.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:netherite_monstrosity_trophy",
+      "value": 600.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:ender_guardian_trophy",
+      "value": 600.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:ignis_trophy",
+      "value": 600.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:the_harbinger_trophy",
+      "value": 600.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:the_leviathan_trophy",
+      "value": 600.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:ancient_remnant_trophy",
+      "value": 600.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:maledictus_trophy",
+      "value": 600.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:scylla_trophy",
+      "value": 600.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:gauntlet_trophy",
+      "value": 200.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:obsidilith_trophy",
+      "value": 200.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:night_lich_trophy",
+      "value": 200.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:void_blossom_trophy",
+      "value": 200.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:dead_king_trophy",
+      "value": 150.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:fire_boss_trophy",
+      "value": 200.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:dark_doppelganger_trophy",
       "value": 1000.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:ferrous_wroughtnaut_trophy",
+      "value": 50.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:frostmaw_trophy",
+      "value": 50.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:sculptor_trophy",
+      "value": 50.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:umvuthi_trophy",
+      "value": 50.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:cloud_golem_trophy",
+      "value": 500.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:posessed_paladin_trophy",
+      "value": 500.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:the_obliterator_trophy",
+      "value": 500.0,
       "limit": 1
     }
   ]
