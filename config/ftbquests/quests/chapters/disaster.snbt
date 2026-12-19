@@ -902,6 +902,14 @@
 					}
 					type: "item"
 				}
+				{
+					id: "1ECCB94429536CB1"
+					item: {
+						count: 1
+						id: "fdbosses:qliphothic_codex"
+					}
+					type: "item"
+				}
 			]
 			shape: "none"
 			size: 3.83333333d

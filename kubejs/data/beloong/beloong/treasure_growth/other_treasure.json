@@ -1,14 +1,14 @@
 {
   "other_treasure": [
     {
-      "block": "minecraft:copper_block",
+      "tag": "beloong:treasure/copper_blocks",
       "value": 2.0,
       "limit": 5
     },
     {
       "block": "minecraft:iron_block",
       "value": 5.0,
-      "limit": 5
+      "limit": 10
     },
     {
       "block": "minecraft:gold_block",
@@ -18,7 +18,7 @@
     {
       "block": "minecraft:emerald_block",
       "value": 20.0,
-      "limit": 5
+      "limit": 10
     },
     {
       "block": "minecraft:diamond_block",
@@ -27,8 +27,8 @@
     },
     {
       "block": "minecraft:netherite_block",
-      "value": 80.0,
-      "limit": 10
+      "value": 300.0,
+      "limit": 5
     },
     {
       "block": "iceandfire:silver_block",
@@ -37,217 +37,387 @@
     },
     {
       "block": "iceandfire:gold_pile",
-      "value": 4.0,
-      "limit": 100
+      "value": 1.5,
+      "limit": 20
     },
     {
       "block": "iceandfire:copper_pile",
-      "value": 1.0,
-      "limit": 100
+      "value": 0.5,
+      "limit": 20
     },
     {
       "block": "iceandfire:silver_pile",
-      "value": 3.0,
-      "limit": 100
+      "value": 1.0,
+      "limit": 20
     },
     {
       "block": "twilightforest:naga_trophy",
-      "value": 300.0,
+      "value": 1500.0,
       "limit": 1
     },
     {
       "block": "twilightforest:lich_trophy",
-      "value": 300.0,
+      "value": 1500.0,
       "limit": 1
     },
     {
       "block": "twilightforest:minoshroom_trophy",
-      "value": 250.0,
-      "limit": 1
-    },
-    {
-      "block": "twilightforest:hydra_trophy",
-      "value": 300.0,
-      "limit": 1
-    },
-    {
-      "block": "twilightforest:knight_phantom_trophy",
-      "value": 250.0,
-      "limit": 1
-    },
-    {
-      "block": "twilightforest:ur_ghast_trophy",
-      "value": 300.0,
-      "limit": 1
-    },
-    {
-      "block": "twilightforest:alpha_yeti_trophy",
-      "value": 250.0,
-      "limit": 1
-    },
-    {
-      "block": "twilightforest:snow_queen_trophy",
-      "value": 300.0,
-      "limit": 1
-    },
-    {
-      "block": "twilightforest:quest_ram_trophy",
-      "value": 50.0,
-      "limit": 1
-    },
-    {
-      "block": "fdbosses:chesed_trophy",
-      "value": 700.0,
-      "limit": 1
-    },
-    {
-      "block": "fdbosses:malkuth_trophy",
-      "value": 700.0,
-      "limit": 1
-    },
-    {
-      "block": "fdbosses:geburah_trophy",
-      "value": 700.0,
-      "limit": 1
-    },
-    {
-      "block": "beloong:ender_dragon_trophy",
-      "value": 100.0,
-      "limit": 1
-    },
-    {
-      "block": "beloong:wither_trophy",
-      "value": 100.0,
-      "limit": 1
-    },
-    {
-      "block": "beloong:warden_trophy",
-      "value": 100.0,
-      "limit": 1
-    },
-    {
-      "block": "beloong:the_gatekeeper_trophy",
-      "value": 400.0,
-      "limit": 1
-    },
-    {
-      "block": "beloong:lunar_monstrosity_trophy",
-      "value": 400.0,
-      "limit": 1
-    },
-    {
-      "block": "beloong:starlight_golem_trophy",
-      "value": 400.0,
-      "limit": 1
-    },
-    {
-      "block": "beloong:netherite_monstrosity_trophy",
-      "value": 600.0,
-      "limit": 1
-    },
-    {
-      "block": "beloong:ender_guardian_trophy",
-      "value": 600.0,
-      "limit": 1
-    },
-    {
-      "block": "beloong:ignis_trophy",
-      "value": 600.0,
-      "limit": 1
-    },
-    {
-      "block": "beloong:the_harbinger_trophy",
-      "value": 600.0,
-      "limit": 1
-    },
-    {
-      "block": "beloong:the_leviathan_trophy",
-      "value": 600.0,
-      "limit": 1
-    },
-    {
-      "block": "beloong:ancient_remnant_trophy",
-      "value": 600.0,
-      "limit": 1
-    },
-    {
-      "block": "beloong:maledictus_trophy",
-      "value": 600.0,
-      "limit": 1
-    },
-    {
-      "block": "beloong:scylla_trophy",
-      "value": 600.0,
-      "limit": 1
-    },
-    {
-      "block": "beloong:gauntlet_trophy",
-      "value": 200.0,
-      "limit": 1
-    },
-    {
-      "block": "beloong:obsidilith_trophy",
-      "value": 200.0,
-      "limit": 1
-    },
-    {
-      "block": "beloong:night_lich_trophy",
-      "value": 200.0,
-      "limit": 1
-    },
-    {
-      "block": "beloong:void_blossom_trophy",
-      "value": 200.0,
-      "limit": 1
-    },
-    {
-      "block": "beloong:dead_king_trophy",
-      "value": 150.0,
-      "limit": 1
-    },
-    {
-      "block": "beloong:fire_boss_trophy",
-      "value": 200.0,
-      "limit": 1
-    },
-    {
-      "block": "beloong:dark_doppelganger_trophy",
       "value": 1000.0,
       "limit": 1
     },
     {
+      "block": "twilightforest:hydra_trophy",
+      "value": 1500.0,
+      "limit": 1
+    },
+    {
+      "block": "twilightforest:knight_phantom_trophy",
+      "value": 1000.0,
+      "limit": 1
+    },
+    {
+      "block": "twilightforest:ur_ghast_trophy",
+      "value": 1500.0,
+      "limit": 1
+    },
+    {
+      "block": "twilightforest:alpha_yeti_trophy",
+      "value": 1000.0,
+      "limit": 1
+    },
+    {
+      "block": "twilightforest:snow_queen_trophy",
+      "value": 1500.0,
+      "limit": 1
+    },
+    {
+      "block": "twilightforest:quest_ram_trophy",
+      "value": 1000.0,
+      "limit": 1
+    },
+    {
+      "block": "fdbosses:chesed_trophy",
+      "value": 18000.0,
+      "limit": 1
+    },
+    {
+      "block": "fdbosses:malkuth_trophy",
+      "value": 18000.0,
+      "limit": 1
+    },
+    {
+      "block": "fdbosses:geburah_trophy",
+      "value": 18000.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:ender_dragon_trophy",
+      "value": 600.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:wither_trophy",
+      "value": 600.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:warden_trophy",
+      "value": 600.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:the_gatekeeper_trophy",
+      "value": 2500.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:lunar_monstrosity_trophy",
+      "value": 2500.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:starlight_golem_trophy",
+      "value": 2500.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:netherite_monstrosity_trophy",
+      "value": 8000.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:ender_guardian_trophy",
+      "value": 8000.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:ignis_trophy",
+      "value": 12000.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:the_harbinger_trophy",
+      "value": 8000.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:the_leviathan_trophy",
+      "value": 8000.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:ancient_remnant_trophy",
+      "value": 8000.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:maledictus_trophy",
+      "value": 12000.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:scylla_trophy",
+      "value": 8000.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:gauntlet_trophy",
+      "value": 1200.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:obsidilith_trophy",
+      "value": 1200.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:night_lich_trophy",
+      "value": 1200.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:void_blossom_trophy",
+      "value": 1200.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:dead_king_trophy",
+      "value": 2500.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:fire_boss_trophy",
+      "value": 2500.0,
+      "limit": 1
+    },
+    {
+      "block": "beloong:dark_doppelganger_trophy",
+      "value": 15000.0,
+      "limit": 1
+    },
+    {
       "block": "beloong:ferrous_wroughtnaut_trophy",
-      "value": 50.0,
+      "value": 300.0,
       "limit": 1
     },
     {
       "block": "beloong:frostmaw_trophy",
-      "value": 50.0,
+      "value": 300.0,
       "limit": 1
     },
     {
       "block": "beloong:sculptor_trophy",
-      "value": 50.0,
+      "value": 300.0,
       "limit": 1
     },
     {
       "block": "beloong:umvuthi_trophy",
-      "value": 50.0,
+      "value": 300.0,
       "limit": 1
     },
     {
       "block": "beloong:cloud_golem_trophy",
-      "value": 500.0,
+      "value": 4000.0,
       "limit": 1
     },
     {
       "block": "beloong:posessed_paladin_trophy",
-      "value": 500.0,
+      "value": 4000.0,
       "limit": 1
     },
     {
       "block": "beloong:the_obliterator_trophy",
+      "value": 4000.0,
+      "limit": 1
+    },
+    {
+      "block": "iceandfire:sapphire_block",
+      "value": 20.0,
+      "limit": 5
+    },
+    {
+      "block": "wyrmroost:blue_geode_block",
+      "value": 20.0,
+      "limit": 5
+    },
+    {
+      "block": "wyrmroost:red_geode_block",
+      "value": 20.0,
+      "limit": 5
+    },
+    {
+      "block": "wyrmroost:purple_geode_block",
+      "value": 20.0,
+      "limit": 5
+    },
+    {
+      "block": "wyrmroost:platinum_block",
+      "value": 30.0,
+      "limit": 5
+    },
+    {
+      "block": "iss_magicfromtheeast:jade_block",
+      "value": 5.0,
+      "limit": 5
+    },
+    {
+      "block": "iss_magicfromtheeast:refined_jade_block",
+      "value": 50.0,
+      "limit": 5
+    },
+    {
+      "block": "iceandfire:dragonsteel_fire_block",
+      "value": 1000.0,
+      "limit": 5
+    },
+    {
+      "block": "iceandfire:dragonsteel_ice_block",
+      "value": 1000.0,
+      "limit": 5
+    },
+    {
+      "block": "iceandfire:dragonsteel_lightning_block",
+      "value": 1000.0,
+      "limit": 5
+    },
+    {
+      "block": "twilightforest:ironwood_block",
+      "value": 40.0,
+      "limit": 5
+    },
+    {
+      "block": "twilightforest:steeleaf_block",
+      "value": 60.0,
+      "limit": 5
+    },
+    {
+      "block": "twilightforest:knightmetal_block",
+      "value": 80.0,
+      "limit": 5
+    },
+    {
+      "block": "twilightforest:carminite_block",
+      "value": 100.0,
+      "limit": 5
+    },
+    {
+      "block": "twilightforest:fiery_block",
+      "value": 150.0,
+      "limit": 5
+    },
+    {
+      "block": "eternal_starlight:thioquartz_block",
+      "value": 5.0,
+      "limit": 5
+    },
+    {
+      "block": "eternal_starlight:saltpeter_block",
+      "value": 10.0,
+      "limit": 5
+    },
+    {
+      "block": "eternal_starlight:red_starlight_crystal_block",
+      "value": 10.0,
+      "limit": 5
+    },
+    {
+      "block": "eternal_starlight:blue_starlight_crystal_block",
+      "value": 10.0,
+      "limit": 5
+    },
+    {
+      "tag": "beloong:treasure/starcore_blocks",
+      "value": 40.0,
+      "limit": 5
+    },
+    {
+      "block": "eternal_starlight:deepsilver_block",
+      "value": 40.0,
+      "limit": 5
+    },
+    {
+      "block": "eternal_starlight:malarite_block",
+      "value": 50.0,
+      "limit": 5
+    },
+    {
+      "block": "eternal_starlight:glacite_block",
+      "value": 80.0,
+      "limit": 5
+    },
+    {
+      "tag": "beloong:treasure/golem_steel_blocks",
+      "value": 80.0,
+      "limit": 5
+    },
+    {
+      "block": "eternal_starlight:starlit_diamond_block",
+      "value": 120.0,
+      "limit": 5
+    },
+    {
+      "block": "eternal_starlight:aethersent_block",
+      "value": 150.0,
+      "limit": 5
+    },
+    {
+      "block": "eternal_starlight:unrealium_block",
+      "value": 250.0,
+      "limit": 5
+    },
+    {
+      "block": "legendary_monsters:enderitium_block",
       "value": 500.0,
+      "limit": 3
+    },
+    {
+      "block": "cataclysm:black_steel_block",
+      "value": 80.0,
+      "limit": 5
+    },
+    {
+      "block": "cataclysm:ancient_metal_block",
+      "value": 100.0,
+      "limit": 5
+    },
+    {
+      "block": "cataclysm:witherite_block",
+      "value": 600.0,
+      "limit": 3
+    },
+    {
+      "block": "cataclysm:enderite_block",
+      "value": 600.0,
+      "limit": 3
+    },
+    {
+      "block": "cataclysm:ignitium_block",
+      "value": 5000.0,
+      "limit": 1
+    },
+    {
+      "block": "cataclysm:cursium_block",
+      "value": 5000.0,
       "limit": 1
     }
   ]

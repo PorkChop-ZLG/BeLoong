@@ -1,4 +1,7 @@
 {
+  "tag.block.beloong.treasure.copper_blocks": "铜块类",
+  "tag.block.beloong.treasure.starcore_blocks": "星核块类",
+  "tag.block.beloong.treasure.golem_steel_blocks": "傀儡钢块类",
   "beloong.advancement.beloong/adventure_begins": "冒险启航",
   "beloong.advancement.beloong/adventure_begins.desc": "从龙宫回到主世界，真正的冒险现在开始。",
   "beloong.advancement.beloong/air_strike_kill": "可爱星星飞天撞",

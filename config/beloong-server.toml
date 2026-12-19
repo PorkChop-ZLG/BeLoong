@@ -1,27 +1,3 @@
-[treasure_growth]
-	#是否启用财宝堆成长加速
-	enabled = true
-	#最大财宝价值上限，超出部分不再计入
-	# Default: 9800
-	# Range: > 1
-	maxTreasureValue = 25500
-	#每多少财宝价值提升 1 级效果等级
-	# Default: 100
-	# Range: 1 ~ 10000
-	amplifierStep = 100
-	#最大效果等级（0-255）
-	# Default: 255
-	# Range: 0 ~ 255
-	maxAmplifier = 255
-	#效果持续时间（ticks），需大于检查间隔确保不闪烁
-	# Default: 40
-	# Range: 20 ~ 6000
-	effectDurationTicks = 40
-	#财宝价值检查间隔（ticks），默认 20 = 每秒一次
-	# Default: 20
-	# Range: 1 ~ 1200
-	checkIntervalTicks = 20
-
 [dimension_transport]
 	#玩家 Y 坐标检查间隔（ticks），默认 20 = 每秒一次
 	# Default: 20
