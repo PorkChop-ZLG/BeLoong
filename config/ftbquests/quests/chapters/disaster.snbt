@@ -8,16 +8,51 @@
 		id: "beloong:dawn_light"
 	}
 	id: "5D6324B55C8EDE23"
-	images: [{
-		click_action: "none:"
-		height: 21.66666667d
-		id: "61DCC9291761E97C"
-		image: "beloong:textures/quests/disaster/constellation.png"
-		rotation: 0.0d
-		width: 56.66666667d
-		x: 0.0d
-		y: 0.0d
-	}]
+	images: [
+		{
+			click_action: "none:"
+			height: 21.66666667d
+			id: "61DCC9291761E97C"
+			image: "beloong:textures/quests/disaster/constellation.png"
+			rotation: 0.0d
+			width: 56.66666667d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.88888889d
+			id: "62D157DAD6BE3315"
+			image: "item:fdbosses:lightning_core"
+			order: 1
+			rotation: 0.0d
+			width: 0.88888889d
+			x: 6.23809524d
+			y: 3.0952381d
+		}
+		{
+			click_action: "none:"
+			height: 0.88888889d
+			id: "6A1CF64BA7A1DA36"
+			image: "item:fdbosses:fire_and_ice_core"
+			order: 1
+			rotation: 0.0d
+			width: 0.88888889d
+			x: 9.9047619d
+			y: 3.04761905d
+		}
+		{
+			click_action: "none:"
+			height: 0.88888889d
+			id: "728153A3D47F0689"
+			image: "item:fdbosses:justice_core"
+			order: 1
+			rotation: 0.0d
+			width: 0.88888889d
+			x: 8.0952381d
+			y: -0.95238095d
+		}
+	]
 	order_index: 5
 	quest_links: [ ]
 	quests: [
@@ -31,15 +66,15 @@
 				}
 				id: "ftbquests:custom_icon"
 			}
-			icon_scale: 1.57894737d
+			icon_scale: 1.77777778d
 			id: "60300CF89DE750C2"
 			rewards: [{
 				id: "4426C192B0F79227"
 				type: "xp"
-				xp: 6000
+				xp: 600
 			}]
 			shape: "none"
-			size: 6.33333333d
+			size: 4.5d
 			tasks: [{
 				dimension: "beloong:disaster"
 				icon: {
@@ -48,8 +83,8 @@
 				id: "107FECC7ACD2007B"
 				type: "dimension"
 			}]
-			x: -21.13095238d
-			y: 1.46428571d
+			x: -19.4047619d
+			y: -3.54761905d
 		}
 		{
 			dependencies: ["60300CF89DE750C2"]
@@ -61,7 +96,7 @@
 				}
 				id: "ftbquests:custom_icon"
 			}
-			icon_scale: 1.57894737d
+			icon_scale: 1.73076923d
 			id: "36AB6B47419CE439"
 			rewards: [
 				{
@@ -85,18 +120,9 @@
 					}
 					type: "item"
 				}
-				{
-					count: 10
-					id: "03E44AB9F6E3EDEA"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
-				}
 			]
 			shape: "none"
-			size: 6.33333333d
+			size: 4.33333333d
 			tasks: [
 				{
 					icon: {
@@ -118,11 +144,34 @@
 					type: "observation"
 				}
 			]
-			x: -15.55952381d
-			y: 1.46428571d
+			x: -19.4047619d
+			y: 1.04761905d
 		}
 		{
 			dependencies: ["36AB6B47419CE439"]
+			hide_dependency_lines: true
+			hide_lock_icon: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			icon_scale: 0.44d
+			id: "7C2584EC1FC5EED8"
+			rewards: [{
+				id: "3F9066D07CAAD27D"
+				type: "xp"
+				xp: 600
+			}]
+			shape: "none"
+			size: 4.16666667d
+			tasks: [{
+				id: "6D58EB64DC477CFC"
+				type: "checkmark"
+			}]
+			x: -14.64285714d
+			y: 0.78571429d
+		}
+		{
+			dependencies: ["7C2584EC1FC5EED8"]
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			icon: {
@@ -176,7 +225,7 @@
 			y: -1.52380952d
 		}
 		{
-			dependencies: ["36AB6B47419CE439"]
+			dependencies: ["7C2584EC1FC5EED8"]
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			icon: {
@@ -222,7 +271,7 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["36AB6B47419CE439"]
+			dependencies: ["7C2584EC1FC5EED8"]
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			icon: {
@@ -277,7 +326,7 @@
 			y: -4.26190476d
 		}
 		{
-			dependencies: ["36AB6B47419CE439"]
+			dependencies: ["7C2584EC1FC5EED8"]
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			icon: {
@@ -332,7 +381,7 @@
 			y: 6.0d
 		}
 		{
-			dependencies: ["36AB6B47419CE439"]
+			dependencies: ["7C2584EC1FC5EED8"]
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			icon: {
@@ -395,7 +444,7 @@
 			y: -4.26190476d
 		}
 		{
-			dependencies: ["36AB6B47419CE439"]
+			dependencies: ["7C2584EC1FC5EED8"]
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			icon: {
@@ -450,7 +499,7 @@
 			y: 6.0d
 		}
 		{
-			dependencies: ["36AB6B47419CE439"]
+			dependencies: ["7C2584EC1FC5EED8"]
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			icon: {
@@ -497,7 +546,7 @@
 			y: -1.52380952d
 		}
 		{
-			dependencies: ["36AB6B47419CE439"]
+			dependencies: ["7C2584EC1FC5EED8"]
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			icon: {
@@ -506,7 +555,7 @@
 				}
 				id: "ftbquests:custom_icon"
 			}
-			icon_scale: 1.84090909d
+			icon_scale: 1.97727273d
 			id: "1B0B122E34652FB1"
 			rewards: [
 				{
@@ -557,12 +606,9 @@
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			icon: {
-				components: {
-					"ftbquests:icon": "beloong:textures/quests/disaster/altar.png"
-				}
-				id: "ftbquests:custom_icon"
+				id: "cataclysm:altar_of_amethyst"
 			}
-			icon_scale: 1.77272727d
+			icon_scale: 0.91346154d
 			id: "1221574EFE6F3EFB"
 			rewards: [
 				{
@@ -589,26 +635,23 @@
 				}
 			]
 			shape: "none"
-			size: 3.66666667d
+			size: 4.33333333d
 			tasks: [{
 				id: "415E5EB3763FC678"
 				item: { count: 1, id: "cataclysm:altar_of_amethyst" }
 				type: "item"
 			}]
 			x: -5.95238095d
-			y: 0.83333333d
+			y: 0.47619048d
 		}
 		{
 			dependencies: ["1221574EFE6F3EFB"]
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			icon: {
-				components: {
-					"ftbquests:icon": "beloong:textures/quests/disaster/dawn.png"
-				}
-				id: "ftbquests:custom_icon"
+				id: "beloong:dawn_light"
 			}
-			icon_scale: 1.76086957d
+			icon_scale: 0.49d
 			id: "354B2DABA8FB48EA"
 			rewards: [
 				{
@@ -635,14 +678,14 @@
 				}
 			]
 			shape: "none"
-			size: 3.83333333d
+			size: 4.16666667d
 			tasks: [{
 				id: "23258363C3FEF91C"
 				item: { count: 1, id: "beloong:dawn_light" }
 				type: "item"
 			}]
 			x: 2.73809524d
-			y: 1.04761905d
+			y: 0.78571429d
 		}
 		{
 			dependencies: ["354B2DABA8FB48EA"]
@@ -824,12 +867,9 @@
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			icon: {
-				components: {
-					"ftbquests:icon": "beloong:textures/quests/disaster/tree.png"
-				}
-				id: "ftbquests:custom_icon"
+				id: "fdbosses:qliphothic_codex"
 			}
-			icon_scale: 1.65d
+			icon_scale: 0.60869565d
 			id: "1357BC1537058D15"
 			rewards: [
 				{
@@ -864,7 +904,7 @@
 				}
 			]
 			shape: "none"
-			size: 3.33333333d
+			size: 3.83333333d
 			tasks: [
 				{
 					consume_items: true
@@ -886,19 +926,16 @@
 				}
 			]
 			x: 8.0952381d
-			y: 1.04761905d
+			y: 0.78571429d
 		}
 		{
 			dependencies: ["1357BC1537058D15"]
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			icon: {
-				components: {
-					"ftbquests:icon": "beloong:textures/quests/disaster/core.png"
-				}
-				id: "ftbquests:custom_icon"
+				id: "dog:cosmic_worm"
 			}
-			icon_scale: 1.76086957d
+			icon_scale: 0.48d
 			id: "50F16246C77FE283"
 			rewards: [
 				{
@@ -932,7 +969,7 @@
 				}
 			]
 			shape: "none"
-			size: 3.83333333d
+			size: 4.16666667d
 			tasks: [{
 				consume_items: false
 				id: "386B9EC8AA029FA9"
@@ -940,7 +977,7 @@
 				type: "item"
 			}]
 			x: 14.21428571d
-			y: 1.04761905d
+			y: 0.78571429d
 		}
 		{
 			dependencies: ["50F16246C77FE283"]
@@ -991,12 +1028,9 @@
 			hide_details_until_startable: true
 			hide_lock_icon: true
 			icon: {
-				components: {
-					"ftbquests:icon": "beloong:textures/quests/disaster/zenith.png"
-				}
-				id: "ftbquests:custom_icon"
+				id: "zenith:zenith"
 			}
-			icon_scale: 1.78571429d
+			icon_scale: 0.7173913d
 			id: "29A11B47BC9674C3"
 			rewards: [{
 				id: "75F2D783DD41FE74"
@@ -1007,7 +1041,7 @@
 				type: "item"
 			}]
 			shape: "none"
-			size: 3.5d
+			size: 3.83333333d
 			tasks: [{
 				consume_items: true
 				count: 6L
@@ -1016,7 +1050,7 @@
 				type: "item"
 			}]
 			x: 19.4047619d
-			y: 5.3452381d
+			y: 5.11904762d
 		}
 	]
 }
