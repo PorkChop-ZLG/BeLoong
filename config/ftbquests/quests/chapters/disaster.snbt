@@ -676,6 +676,14 @@
 					}
 					type: "item"
 				}
+				{
+					id: "57B93170542DBE2E"
+					item: {
+						count: 1
+						id: "fdbosses:qliphothic_codex"
+					}
+					type: "item"
+				}
 			]
 			shape: "none"
 			size: 4.16666667d
@@ -899,14 +907,6 @@
 					item: {
 						count: 1
 						id: "dog:draconic_soul_fragment"
-					}
-					type: "item"
-				}
-				{
-					id: "1ECCB94429536CB1"
-					item: {
-						count: 1
-						id: "fdbosses:qliphothic_codex"
 					}
 					type: "item"
 				}
