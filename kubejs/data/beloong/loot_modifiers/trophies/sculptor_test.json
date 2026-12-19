@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "mowziesmobs:entities/sculptor_test"
+    }
+  ],
+  "table": "beloong:trophies/sculptor_trophy"
+}

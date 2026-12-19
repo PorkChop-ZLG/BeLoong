@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "bosses_of_mass_destruction:entities/lich"
+    }
+  ],
+  "table": "beloong:trophies/night_lich_trophy"
+}

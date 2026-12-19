@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "cataclysm:entities/netherite_monstrosity"
+    }
+  ],
+  "table": "beloong:trophies/netherite_monstrosity_trophy"
+}

@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "bosses_of_mass_destruction:chests/gauntlet"
+    }
+  ],
+  "table": "beloong:trophies/gauntlet_trophy"
+}
