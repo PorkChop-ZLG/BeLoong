@@ -152,26 +152,46 @@
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			icon: {
-				id: "minecraft:writable_book"
+				id: "kubejs:progenitor_dragon_power"
 			}
 			icon_scale: 0.44d
 			id: "7C2584EC1FC5EED8"
-			rewards: [{
-				id: "3F9066D07CAAD27D"
-				type: "xp"
-				xp: 600
-			}]
+			rewards: [
+				{
+					id: "3F9066D07CAAD27D"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "02E268B45F9E8849"
+					item: {
+						count: 1
+						id: "kubejs:progenitor_dragon_scale"
+					}
+					type: "item"
+				}
+				{
+					count: 10
+					id: "12F4EB73493349F6"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+			]
 			shape: "none"
 			size: 4.16666667d
 			tasks: [{
+				consume_items: false
 				id: "6D58EB64DC477CFC"
-				type: "checkmark"
+				item: { count: 1, id: "kubejs:progenitor_dragon_power" }
+				type: "item"
 			}]
 			x: -14.64285714d
 			y: 0.78571429d
 		}
 		{
-			dependencies: ["7C2584EC1FC5EED8"]
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			icon: {
@@ -225,7 +245,6 @@
 			y: -1.52380952d
 		}
 		{
-			dependencies: ["7C2584EC1FC5EED8"]
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			icon: {
@@ -271,7 +290,6 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["7C2584EC1FC5EED8"]
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			icon: {
@@ -326,7 +344,6 @@
 			y: -4.26190476d
 		}
 		{
-			dependencies: ["7C2584EC1FC5EED8"]
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			icon: {
@@ -381,7 +398,6 @@
 			y: 6.0d
 		}
 		{
-			dependencies: ["7C2584EC1FC5EED8"]
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			icon: {
@@ -444,7 +460,6 @@
 			y: -4.26190476d
 		}
 		{
-			dependencies: ["7C2584EC1FC5EED8"]
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			icon: {
@@ -499,7 +514,6 @@
 			y: 6.0d
 		}
 		{
-			dependencies: ["7C2584EC1FC5EED8"]
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			icon: {
@@ -546,7 +560,6 @@
 			y: -1.52380952d
 		}
 		{
-			dependencies: ["7C2584EC1FC5EED8"]
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			icon: {
@@ -594,6 +607,7 @@
 		}
 		{
 			dependencies: [
+				"7C2584EC1FC5EED8"
 				"584133F57D70B352"
 				"7AC9CC444540D2F2"
 				"3EDDBBC5AF621226"
@@ -660,6 +674,7 @@
 					xp: 1200
 				}
 				{
+					count: 2
 					id: "5B1413C22017572A"
 					item: {
 						count: 1
@@ -668,19 +683,19 @@
 					type: "item"
 				}
 				{
-					count: 10
-					id: "766154CB151C8777"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "57B93170542DBE2E"
 					item: {
 						count: 1
 						id: "fdbosses:qliphothic_codex"
+					}
+					type: "item"
+				}
+				{
+					count: 10
+					id: "5DC751B42D4310FF"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
 					}
 					type: "item"
 				}
@@ -696,7 +711,6 @@
 			y: 0.78571429d
 		}
 		{
-			dependencies: ["354B2DABA8FB48EA"]
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			icon: {
@@ -751,7 +765,6 @@
 			y: 4.98809524d
 		}
 		{
-			dependencies: ["354B2DABA8FB48EA"]
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			icon: {
@@ -812,7 +825,6 @@
 			y: 4.98809524d
 		}
 		{
-			dependencies: ["354B2DABA8FB48EA"]
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			icon: {
@@ -868,6 +880,7 @@
 		}
 		{
 			dependencies: [
+				"354B2DABA8FB48EA"
 				"25B16F5A70DCC3AA"
 				"5CF366174F74DDA7"
 				"203DA3A3EA44F457"
@@ -891,14 +904,6 @@
 					item: {
 						count: 1
 						id: "kubejs:progenitor_dragon_scale"
-					}
-					type: "item"
-				}
-				{
-					id: "5D779AC3D6990AC6"
-					item: {
-						count: 1
-						id: "kubejs:progenitor_dragon_power"
 					}
 					type: "item"
 				}
@@ -972,6 +977,15 @@
 					item: {
 						count: 1
 						id: "fdbosses:justice_core"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "16B0DD53A506FAFA"
+					item: {
+						count: 1
+						id: "kubejs:progenitor_dragon_scale"
 					}
 					type: "item"
 				}

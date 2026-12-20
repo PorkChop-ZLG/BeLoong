@@ -7046,9 +7046,17 @@
 	quest.7BEEE28B8865648E.title: "&e&l番外：冰火传说"
 	quest.7C024F9AAFDA7F51.quest_subtitle: "开启海洋龙的成长之路"
 	quest.7C024F9AAFDA7F51.title: "幼年海洋龙"
-	quest.7C2584EC1FC5EED8.quest_desc: ["我还没想好写啥，先空着吧"]
-	quest.7C2584EC1FC5EED8.quest_subtitle: "八王之乱"
-	quest.7C2584EC1FC5EED8.title: "天灾秘闻"
+	quest.7C2584EC1FC5EED8.quest_desc: [
+		"&6任务：获得始祖之力"
+		""
+		"合所有专属龙心为一，可得始祖龙心。"
+		""
+		"将始祖龙心与应龙留下的始祖龙鳞结合，则可获得蕴含应龙本源力量的始祖之力。"
+		""
+		"有了始祖之力，你对战后面的Boss会更有把握。"
+	]
+	quest.7C2584EC1FC5EED8.quest_subtitle: "应龙留下的传说"
+	quest.7C2584EC1FC5EED8.title: "始祖之力"
 	quest.7C41D5EB11A83677.title: "项链T2"
 	quest.7C527D2D584ABBB1.quest_desc: [
 		"&8━━━━━━━━━━━━━━"
