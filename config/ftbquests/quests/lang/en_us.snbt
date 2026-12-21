@@ -1939,14 +1939,6 @@
 	quest.4BE1FAC8EB16D548.title: "Ancient Aether Dragon"
 	quest.4C0622E828872961.quest_desc: ["In this modpack, &5Dragon Eggs &rcan also be used to activate the &5Twilight Forest Portal&r."]
 	quest.4C0E63B819DF92D1.title: "It seems to be absorbing nearby death energy."
-	quest.4CA71EFB328936E4.quest_desc: [
-		"&6If you can't find the summoned &5Dark Doppelganger&6,"
-		"&6but the boss health bar is still present,"
-		"&6you can use this command to teleport it back to you."
-		"&cNote: After pulling the Doppelganger back, it will attack you immediately!"
-	]
-	quest.4CA71EFB328936E4.quest_subtitle: "Teleport the Dark Doppelganger back to you"
-	quest.4CA71EFB328936E4.title: "Recall Doppelganger"
 	quest.4CCF2D595F763B55.quest_subtitle: "Premium Tea~"
 	quest.4D01D14ECFF753E3.quest_desc: [
 		"&aObjective: Obtain Dragon Meal and Dismal Dragon Meal"
