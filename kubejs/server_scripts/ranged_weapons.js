@@ -11,19 +11,22 @@
 //       weapon.getId()          <- ItemStackKJS#kjs$getId()（直接返回字符串物品 ID）
 //   - 已有原生 toml 伤害配置的武器（Mowzie 吹筒/冰霜结晶/地卜师法杖、传奇原子分裂器、灾变 6 把特殊远程）
 //     直接通过原生配置调值，不在本脚本重复倍增（cataclysm:phantom_arrow 显式放行 1.0x）。
-//   - 冰火龙骨长弓（iceandfire:dragonbone_bow）因上游 2.2.2 力量附魔双重加算 + 龙骨箭写死 10 伤 bug
-//     已上报等待上游修复，此处暂不修改。
+//   - 冰火 2.2.3 龙骨长弓（iceandfire:dragonbone_bow）定位为第二章远程毕业弓（普通箭 3.0x，满蓄约 18）；
+//     龙骨箭实体（iceandfire:dragon_arrow）显式放行 1.0x，完整保留其自身 10 点基伤不作修改。
 
 ;(() => {
 const $LivingIncomingDamageEvent = Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent')
 const $EventPriority = Java.loadClass('net.neoforged.bus.api.EventPriority')
 
 // 按直接投射物实体 ID 匹配的倍率（优先级高于 weaponItem）
-// 值为 1.0 表示显式放行（防止走下面的 weaponItem 表造成双重倍增）
+// 值为 1.0 表示显式放行（防止走下面的 weaponItem 表造成修改或双重倍增）
 const PROJECTILE_MULT = Object.create(null)
 
 // 第一章
 PROJECTILE_MULT['iceandfire:tide_trident'] = 1.3
+
+// 第二章
+PROJECTILE_MULT['iceandfire:dragon_arrow'] = 1.0 // 不修改龙骨箭，保留其自身 10 点固定基伤
 
 // 第三章
 PROJECTILE_MULT['twilightforest:wand_bolt'] = 3.2
@@ -46,12 +49,10 @@ PROJECTILE_MULT['cataclysm:coral_bardiche'] = 9.5
 // 按发射武器物品 ID（DamageSource.getWeaponItem().getId()）匹配的倍率
 const WEAPON_RANGED_MULT = Object.create(null)
 
-// 注：iceandfire:dragonbone_bow 龙骨长弓上游 2.2.2 存在力量附魔双重加算 + 龙骨箭写死 10 伤 bug，
-// 已上报等待上游修复，此处暂不纳入倍率表。
-
 // 第二章
 WEAPON_RANGED_MULT['irons_spellbooks:autoloader_crossbow'] = 2.0
 WEAPON_RANGED_MULT['iss_magicfromtheeast:repeating_crossbow'] = 1.6
+WEAPON_RANGED_MULT['iceandfire:dragonbone_bow'] = 3.0
 
 // 第三章
 WEAPON_RANGED_MULT['twilightforest:ender_bow'] = 3.2

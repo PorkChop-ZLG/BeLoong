@@ -37,3 +37,8 @@
 	#Reuse the glyph positions of a string between frames instead of walking the text
 	#again every frame. Turn off if text ever renders with stale styling.
 	textLayoutCache = true
+
+[rendering]
+	#Collect the draws of a UI frame and merge those that do not overlap into as few draw
+	#calls as possible. Turn off to draw everything immediately, the way it was before.
+	uiBatching = true

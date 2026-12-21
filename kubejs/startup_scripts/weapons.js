@@ -15,7 +15,7 @@
 //   4. 全部 Java 属性 Holder / EquipmentSlotGroup / AttributeModifier 在启动期预构建缓存，
 //      热路径零对象分配、零注册表锁查询；遵循 Rhino 规范不在循环内使用 const。
 //
-// 明确不改：原版全部武器、冰火铜/银/悚怖三剑、冰火龙骨长弓（上游 2.2.2 力量双重加算 bug 等待修复）、非主线模组武器。
+// 明确不改：原版全部武器、冰火铜/银/悚怖三剑、非主线模组武器。
 
 ;(() => {
 const $ItemAttributeModifierEvent = Java.loadClass('net.neoforged.neoforge.event.ItemAttributeModifierEvent')
@@ -80,7 +80,7 @@ addWeapon('xfws_swords:ark_of_the_cosmos',    50, 0,    0)
 
 // ==================== 第一章 · 幼年（标准剑 8–11 / 重兵 12–15 / 远程 8–13） ====================
 
-// 冰火传说（不含龙钢、铜/银、悚怖、龙骨弓）
+// 冰火传说（不含龙钢、龙骨弓、铜/银、悚怖）
 addWeapon('iceandfire:hippocampus_slapper',          8,    0.08, 0.06)
 addWeapon('iceandfire:stymphalian_bird_dagger',      7,    0.09, 0.07)
 addWeapon('iceandfire:amphithere_macuahuitl',        9,    0.10, 0.08)
@@ -96,8 +96,6 @@ addWeapon('iceandfire:tide_trident',                 13,   0.15, 0.12)
 })
 // 工具斧（不入图鉴）
 addWeapon('iceandfire:dragonbone_axe',               12.5, 0.12, 0.10)
-// 注：iceandfire:dragonbone_bow 龙骨长弓上游 2.2.2 存在力量附魔双重加算 + 龙骨箭写死 10 伤 bug，
-// 已上报等待上游修复，此处暂不修改。
 
 // 猛龙之居
 addWeapon('wyrmroost:platinum_sword',                8,    0.08, 0.06)
@@ -150,11 +148,12 @@ addWeapon('iss_magicfromtheeast:jade_guandao',        15.5, 0.22, 0.28)
 addWeapon('iss_magicfromtheeast:spirit_crusher',      22,   0.25, 0.32)
 addWeapon('iss_magicfromtheeast:repeating_crossbow',  null, 0.22, 0.28)
 
-// 冰火传说：龙钢三剑 + 龙钢三斧（工具斧不入图鉴）
+// 冰火传说：龙钢三剑 + 龙钢三斧（工具斧不入图鉴）+ 龙骨长弓（T2 远程毕业）
 ;['fire', 'ice', 'lightning'].forEach(el => {
   addWeapon(`iceandfire:dragonsteel_${el}_sword`,     16,   0.26, 0.20)
   addWeapon(`iceandfire:dragonsteel_${el}_axe`,       19.5, 0.26, 0.20)
 })
+addWeapon('iceandfire:dragonbone_bow',                null, 0.26, 0.20)
 
 // ==================== 第三章 · 成年（标准剑 18–24 / 重兵 26–33 / 远程 18–28） ====================
 

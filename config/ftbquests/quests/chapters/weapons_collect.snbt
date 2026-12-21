@@ -558,6 +558,22 @@
 			x: 15.7d
 			y: 1.55d
 		}
+			id: "17B7864C6459309F"
+			rewards: [{
+				id: "5815B501839DC414"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "6808F79214E69DDB"
+				item: { count: 1, id: "iceandfire:dragonbone_bow" }
+				type: "item"
+			}]
+			x: 16.2d
+			y: 1.55d
+		}
 		{
 			dependencies: [
 				"57A22EA4607E243A"
@@ -806,6 +822,10 @@
 			x: 13.0d
 			y: 3.9d
 		}
+		{
+			icon: {
+				id: "iceandfire:dragonbone_bow"
+			}
 		{
 			icon: {
 				id: "irons_spellbooks:magehunter"
@@ -1291,6 +1311,7 @@
 				"7C83B59F778E3ED0"
 				"16647B902BD84C59"
 				"11329DEFF989258A"
+				"17B7864C6459309F"
 			]
 			icon: {
 				id: "dragonsurvival:weak_dragon_heart"

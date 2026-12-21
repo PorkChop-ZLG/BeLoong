@@ -13,6 +13,7 @@ ItemEvents.modifyTooltips(event => {
     // 第二章 · 青年
     ['irons_spellbooks:autoloader_crossbow',   '远程伤害倍率 2.0×（满发约 13–18）'],
     ['iss_magicfromtheeast:repeating_crossbow','远程伤害倍率 1.6×（连发单箭约 10–14）'],
+    ['iceandfire:dragonbone_bow',              '远程伤害倍率 3.0×（普通箭满蓄约 18；龙骨箭保留原版 10 基伤）'],
 
     // 第三章 · 成年
     ['twilightforest:ender_bow',               '远程伤害倍率 3.2×（满蓄约 19–25）'],
