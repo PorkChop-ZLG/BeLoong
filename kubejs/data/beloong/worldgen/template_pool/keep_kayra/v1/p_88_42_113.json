@@ -1,0 +1,15 @@
+{
+  "name": "beloong:keep_kayra/v1/p_88_42_113",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "beloong:keep_kayra/v1/p_88_42_113",
+        "projection": "rigid",
+        "processors": "minecraft:empty"
+      }
+    }
+  ]
+}
