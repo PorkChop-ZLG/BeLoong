@@ -133,10 +133,10 @@
   "dragon_ability.dragonsurvival.progenitor_shroud.desc": "■只能通过道具§d“始祖之力”§r获得，始祖龙阶段才能解锁。\n\n■当你的生命值低于§2 30% §r时，你将受到应龙的庇护，§c免疫一切伤害！",
 
   "dragon_species.dragonsurvival.aether_dragon_human": "青龙",
-  "dragon_species.dragonsurvival.aether_dragon_human.alter.desc": "§7■§6青龙§r§7是以太龙化形后的人身§r§7。\n\n§2■特性：§f§r§7风属性魔法、高速飞行、水下呼吸增益、摔落免疫。\n§6■食谱：§f§r§7动物制品。§r",
+  "dragon_species.dragonsurvival.aether_dragon_human.altar.desc": "§7■§6青龙§r§7是以太龙化形后的人身§r§7。\n\n§2■特性：§f§r§7风属性魔法、高速飞行、水下呼吸增益、摔落免疫。\n§6■食谱：§f§r§7动物制品。§r",
   "dragon_species.dragonsurvival.aether_dragon_human.banner.desc": "§7■§6青龙§r§7是以太龙化形后的人身§r§7。\n\n§2■特性：§f§r§7风属性魔法、高速飞行、水下呼吸增益、摔落免疫。§r",
   "dragon_species.dragonsurvival.tundra_dragon_human": "莉贝尔",
-  "dragon_species.dragonsurvival.tundra_dragon_human.alter.desc": "§7■§6莉贝尔§r§7是苔原龙化形后的人身§r§7，凭借寒冰之力§f牵制§r§7与§f摧毁§r§7敌人。\n\n§2■特性:§r§7 锐利爪牙、冰系魔法、雪地移速增加。\n§6■食谱:§r %s",
+  "dragon_species.dragonsurvival.tundra_dragon_human.altar.desc": "§7■§6莉贝尔§r§7是苔原龙化形后的人身§r§7，凭借寒冰之力§f牵制§r§7与§f摧毁§r§7敌人。\n\n§2■特性:§r§7 锐利爪牙、冰系魔法、雪地移速增加。\n§6■食谱:§r %s",
   "dragon_species.dragonsurvival.tundra_dragon_human.banner.desc": "§7■§6莉贝尔§r§7是苔原龙化形后的人身§r§7，凭借寒冰之力§f牵制§r§7与§f摧毁§r§7敌人。\n\n§2■特性:§r§7 锐利爪牙、冰系魔法、雪地移速增加。§r",
 
   "dragon_body.dragonsurvival.aether_body_human": "青龙",
@@ -313,7 +313,7 @@
   "dragon_ability.dragonsurvival.be_star_human": "化形",
   "dragon_ability.dragonsurvival.be_star_human.desc": "■星辰龙成长值达到 §b100§r 后，可化为人形「末影龙娘」。\n\n■再次施放即可恢复龙形。",
   "dragon_species.dragonsurvival.star_dragon_human": "末影龙娘",
-  "dragon_species.dragonsurvival.star_dragon_human.alter.desc": "§7■ §6末影龙娘§r§7是星辰龙的化形。人形保留星辰龙的法术，不受星光耗尽的惩罚。§r\n\n§6■ 食性：§r%s",
+  "dragon_species.dragonsurvival.star_dragon_human.altar.desc": "§7■ §6末影龙娘§r§7是星辰龙的化形。人形保留星辰龙的法术，不受星光耗尽的惩罚。§r\n\n§6■ 食性：§r%s",
   "dragon_species.dragonsurvival.star_dragon_human.banner.desc": "§7■ §6末影龙娘§r§7是星辰龙的化形。人形保留星辰龙的法术，不受星光耗尽的惩罚。§r",
   "dragon_body.dragonsurvival.star_body_human": "末影龙娘",
   "dragon_body.dragonsurvival.star_body_human.desc": "§7■ §6末影龙娘§r§7是星辰龙的化形。人形保留星辰龙的法术，不受星光耗尽的惩罚。§r",

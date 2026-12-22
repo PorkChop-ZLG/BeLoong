@@ -5,7 +5,7 @@
       "type": "minecraft:matching_block_tag",
       "tag": "dragonsurvival:large_dragon_destructible"
     },
-    "crushing_damage_scalar": 0.05,
+    "crushing_damage_scalar": 0.04,
     "crushing_growth": 150.0,
     "entity_predicate": {}
   },

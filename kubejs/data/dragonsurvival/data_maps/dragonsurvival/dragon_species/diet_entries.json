@@ -4259,6 +4259,239 @@
     ],
     "dragonsurvival:star_dragon_human": [
       {
+        "items": "minecraft:chorus_fruit",
+        "properties": {
+          "eat_seconds": 1.2,
+          "nutrition": 4,
+          "saturation": 2.5
+        }
+      },
+      {
+        "items": "minecraft:glow_berries",
+        "properties": {
+          "eat_seconds": 0.8,
+          "nutrition": 2,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "minecraft:glowstone_dust",
+        "properties": {
+          "nutrition": 1,
+          "saturation": 0.5
+        }
+      },
+      {
+        "items": "minecraft:enchanted_golden_apple",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 20,
+          "saturation": 15.0
+        },
+        "retain_effects": true
+      },
+      {
+        "items": "minecraft:spectral_arrow",
+        "properties": {
+          "nutrition": 3,
+          "saturation": 3.0
+        }
+      },
+      {
+        "items": "minecraft:ghast_tear",
+        "properties": {
+          "nutrition": 5,
+          "saturation": 7.0
+        }
+      },
+      {
+        "items": "minecraft:golden_carrot",
+        "properties": {
+          "nutrition": 7,
+          "saturation": 18.0
+        }
+      },
+      {
+        "items": "minecraft:golden_apple",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 12.0
+        },
+        "retain_effects": true
+      },
+      {
+        "items": "star_dragon:stardust",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 2,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "star_dragon:star_apple",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 3.0
+        }
+      },
+      {
+        "items": "star_dragon:star_melon_slice",
+        "properties": {
+          "nutrition": 3,
+          "saturation": 2.0
+        }
+      },
+      {
+        "items": "star_dragon:star_sweetberries",
+        "properties": {
+          "nutrition": 3,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "star_dragon:star_carrot",
+        "properties": {
+          "nutrition": 5,
+          "saturation": 5.0
+        }
+      },
+      {
+        "items": "star_dragon:star_potato",
+        "properties": {
+          "nutrition": 5,
+          "saturation": 6.0
+        }
+      },
+      {
+        "items": "star_dragon:star_beetroot",
+        "properties": {
+          "nutrition": 2,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "star_dragon:star_beef",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 12.5
+        }
+      },
+      {
+        "items": "star_dragon:star_porkchop",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 12.5
+        }
+      },
+      {
+        "items": "star_dragon:star_mutton",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 9.0
+        }
+      },
+      {
+        "items": "star_dragon:star_chicken",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 7.0
+        }
+      },
+      {
+        "items": "star_dragon:star_rabbit",
+        "properties": {
+          "nutrition": 5,
+          "saturation": 6.0
+        }
+      },
+      {
+        "items": "star_dragon:star_cod",
+        "properties": {
+          "nutrition": 5,
+          "saturation": 6.0
+        }
+      },
+      {
+        "items": "star_dragon:star_salmon",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 9.0
+        }
+      },
+      {
+        "items": "star_dragon:star_tropical_fish",
+        "properties": {
+          "nutrition": 10,
+          "saturation": 12.0
+        }
+      },
+      {
+        "items": "star_dragon:star_meat_bowl",
+        "properties": {
+          "nutrition": 10,
+          "saturation": 14.0,
+          "can_always_eat": true,
+          "using_converts_to": {
+            "id": "minecraft:bowl"
+          },
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:strength",
+                "duration": 3600,
+                "amplifier": 2
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "star_dragon:star_salad",
+        "properties": {
+          "nutrition": 7,
+          "saturation": 6.0,
+          "can_always_eat": true,
+          "using_converts_to": {
+            "id": "minecraft:bowl"
+          },
+          "effects": [
+            {
+              "effect": {
+                "id": "star_dragon:starlight_replenish",
+                "duration": 12000
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "star_dragon:star_milk",
+        "properties": {
+          "nutrition": 3,
+          "saturation": 4.0,
+          "can_always_eat": true,
+          "using_converts_to": {
+            "id": "minecraft:bucket"
+          }
+        }
+      },
+      {
+        "items": "star_dragon:star_dragon_treat",
+        "properties": {
+          "nutrition": 4,
+          "saturation": 8.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "dragonsurvival:source_of_magic",
+                "duration": 1200
+              }
+            }
+          ]
+        }
+      },
+      {
         "items": "artifacts:everlasting_beef",
         "properties": {
           "nutrition": 3,
