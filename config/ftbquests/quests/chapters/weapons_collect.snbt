@@ -78,7 +78,7 @@
 			y: 26.8d
 		}
 	]
-	order_index: 3
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{
@@ -558,22 +558,6 @@
 			x: 15.7d
 			y: 1.55d
 		}
-			id: "17B7864C6459309F"
-			rewards: [{
-				id: "5815B501839DC414"
-				type: "xp"
-				xp: 100
-			}]
-			shape: "diamond"
-			size: 1.05d
-			tasks: [{
-				id: "6808F79214E69DDB"
-				item: { count: 1, id: "iceandfire:dragonbone_bow" }
-				type: "item"
-			}]
-			x: 16.2d
-			y: 1.55d
-		}
 		{
 			dependencies: [
 				"57A22EA4607E243A"
@@ -826,6 +810,22 @@
 			icon: {
 				id: "iceandfire:dragonbone_bow"
 			}
+			id: "17B7864C6459309F"
+			rewards: [{
+				id: "5815B501839DC414"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "6808F79214E69DDB"
+				item: { count: 1, id: "iceandfire:dragonbone_bow" }
+				type: "item"
+			}]
+			x: 14.35d
+			y: 3.9d
+		}
 		{
 			icon: {
 				id: "irons_spellbooks:magehunter"

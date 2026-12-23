@@ -5,6 +5,14 @@
       "actor": "beloong:mo",
       "start": "beloong:npc/root",
       "dimension": "beloong:loong_palace",
+      "environment": {
+        "time": {
+          "value": "midnight",
+          "moon_phase": "full",
+          "transition": 0,
+          "restore": "on_dimension_exit"
+        }
+      },
       "stages": [
         {
           "id": "opening",
