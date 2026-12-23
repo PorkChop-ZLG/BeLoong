@@ -238,7 +238,7 @@
 | `nova.json` | `star_human_3.json` 金丹 | 100–150 | `star_human_3.json` |
 | `stellar.json` | `star_human_4.json` 元婴 | 150–200 | `star_human_4.json` |
 | `void.json` | `star_human_5.json` 化神 | 200–250 | `star_human_5.json` |
-| `progenitor.json` | `star_human_6.json` 大乘 | 250–300 | `star_human_6.json` |
+| `progenitor.json` | `star_human_6.json` 合道 | 250–300 | `star_human_6.json` |
 
 1. 物种取原星辰龙的 `mana_handling / misc_resources`，能力仍为 `#star_dragon:star_dragon`。人形设 `always_hidden`，仅绑定 `star_body_human`。不加入选种顺序，不改原种教程解锁条件。新建人形空惩罚标签，`values` 为空数组。
 2. 六段沿用各自的成长区间、耗时、成长物品、自然成长开关与属性。复制原龙阶段时移除 `minecraft:generic.scale` 修饰符，其他属性保留。`is_default` 设为 false，去掉后期 `destruction_data`。体型先不加额外战斗属性，保留原种变大、变小能力。
