@@ -4226,6 +4226,15 @@
 		"{image:beloong:textures/quests/use_compass.png width:200 height:120 align:center}"
 	]
 	quest.495698FD506A217F.quest_subtitle: "最实用的工具"
+	quest.498B9D4C0E06B9D6.quest_desc: [
+		"当你化龙后，爪持&6鞍&r对你的女仆按&d【右键】&r，即可让女仆骑在你的龙背上！"
+		""
+		"当女仆骑上你之后，爪持&6鞍&r对空气再次右键，即可让女仆下来。"
+		""
+		"当女仆骑上你之后，爪持&6鞍&r对 &a&n马、骡、驴 &r等可骑乘生物时，可以换乘。"
+	]
+	quest.498B9D4C0E06B9D6.quest_subtitle: "让女仆骑在龙背上"
+	quest.498B9D4C0E06B9D6.title: "龙骑士女仆"
 	quest.49D95DF1811CAEF8.quest_desc: [
 		"&6&l恭喜集齐第六章灾变终极神装！"
 		"&8━━━━━━━━━━━━━━"

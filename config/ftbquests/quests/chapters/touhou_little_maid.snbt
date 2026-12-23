@@ -568,5 +568,22 @@
 			x: 3.0d
 			y: 2.0d
 		}
+		{
+			icon_scale: 1.5d
+			id: "498B9D4C0E06B9D6"
+			rewards: [{
+				id: "5FB29F33F853D0C3"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "7768E378DC3944F7"
+				item: { count: 1, id: "minecraft:saddle" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
 	]
 }
