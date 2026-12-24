@@ -3,28 +3,56 @@
     {
       "effect": "beloong:flight_ban",
       "amplifier": 3,
-      "duration": 100
+      "duration": 100,
+      "advancement": "eternal_starlight:kill_lunar_monstrosity"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "eternal_starlight:kill_lunar_monstrosity"
     }
   ],
   "eternal_starlight:golem_forge": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 3,
-      "duration": 100
+      "duration": 100,
+      "advancement": "eternal_starlight:kill_golem"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "eternal_starlight:kill_golem"
     }
   ],
   "block_factorys_bosses:sandworm_nest": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 3,
-      "duration": 100
+      "duration": 100,
+      "advancement": "block_factorys_bosses:kill_sandworm"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "block_factorys_bosses:kill_sandworm"
     }
   ],
   "block_factorys_bosses:yeti_hideout": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 3,
-      "duration": 100
+      "duration": 100,
+      "advancement": "block_factorys_bosses:kill_yeti"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "block_factorys_bosses:kill_yeti"
     }
   ]
 }

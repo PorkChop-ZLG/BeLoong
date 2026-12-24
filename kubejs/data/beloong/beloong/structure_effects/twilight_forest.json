@@ -3,63 +3,126 @@
     {
       "effect": "beloong:flight_ban",
       "amplifier": 2,
-      "duration": 100
+      "duration": 100,
+      "advancement": "twilightforest:progress_naga"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "twilightforest:progress_naga"
     }
   ],
   "twilightforest:lich_tower": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 2,
-      "duration": 100
+      "duration": 100,
+      "advancement": "twilightforest:progress_lich"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "twilightforest:progress_lich"
     }
   ],
   "twilightforest:labyrinth": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 2,
-      "duration": 100
+      "duration": 100,
+      "advancement": "twilightforest:progress_labyrinth"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "twilightforest:progress_labyrinth"
     }
   ],
   "twilightforest:hydra_lair": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 2,
-      "duration": 100
+      "duration": 100,
+      "advancement": "twilightforest:progress_hydra"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "twilightforest:progress_hydra"
     }
   ],
   "twilightforest:knight_stronghold": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 2,
-      "duration": 100
+      "duration": 100,
+      "advancement": "twilightforest:progress_knights"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "twilightforest:progress_knights"
     }
   ],
   "twilightforest:dark_tower": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 2,
-      "duration": 100
+      "duration": 100,
+      "advancement": "twilightforest:progress_ur_ghast"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "twilightforest:progress_ur_ghast"
     }
   ],
   "twilightforest:yeti_cave": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 2,
-      "duration": 100
+      "duration": 100,
+      "advancement": "twilightforest:progress_yeti"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "twilightforest:progress_yeti"
     }
   ],
   "twilightforest:aurora_palace": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 2,
-      "duration": 100
+      "duration": 100,
+      "advancement": "twilightforest:progress_glacier"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "twilightforest:progress_glacier"
     }
   ],
   "twilightforest:final_castle": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 3,
-      "duration": 100
+      "duration": 100,
+      "advancement": "eternal_starlight:challenge_gatekeeper"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "eternal_starlight:challenge_gatekeeper"
     }
   ]
 }

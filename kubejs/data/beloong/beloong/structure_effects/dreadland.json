@@ -3,91 +3,182 @@
     {
       "effect": "beloong:flight_ban",
       "amplifier": 4,
-      "duration": 100
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_the_ancient_guardian"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_the_ancient_guardian"
     }
   ],
   "legendary_monsters:ancient_tower_remains": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 4,
-      "duration": 100
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_endersent"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_endersent"
     }
   ],
   "legendary_monsters:frostbitten_temple": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 4,
-      "duration": 100
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_frostbitten_golem"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_frostbitten_golem"
     }
   ],
   "legendary_monsters:lava_eater_spawn": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 4,
-      "duration": 100
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_lava_eater"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_lava_eater"
     }
   ],
   "legendary_monsters:mossy_temple": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 4,
-      "duration": 100
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_overgrown_colossus"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_overgrown_colossus"
     }
   ],
   "legendary_monsters:ruined_pyramid": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 4,
-      "duration": 100
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_dune_sentinel"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_dune_sentinel"
     }
   ],
   "legendary_monsters:shulker_tower": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 4,
-      "duration": 100
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_shulker_mimic"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_shulker_mimic"
     }
   ],
   "legendary_monsters:skeletosaurus_nest": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 4,
-      "duration": 100
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_skeletosaurus"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_skeletosaurus"
     }
   ],
   "legendary_monsters:soul_fortress_remains": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 4,
-      "duration": 100
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_withered_abomination"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_withered_abomination"
     }
   ],
   "legendary_monsters:warped_fungussus_nest": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 4,
-      "duration": 100
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_warped_fungussus"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_warped_fungussus"
     }
   ],
   "legendary_monsters:cloudy_temple": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 5,
-      "duration": 100
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_cloud_golem"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_cloud_golem"
     }
   ],
   "legendary_monsters:collapsed_kingdom": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 5,
-      "duration": 100
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_posessed_paladin"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_posessed_paladin"
     }
   ],
   "legendary_monsters:space_station": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 5,
-      "duration": 100
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_the_obliterator"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "legendary_monsters:defeat_the_obliterator"
     }
   ]
 }

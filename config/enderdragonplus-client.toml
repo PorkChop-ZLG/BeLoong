@@ -10,3 +10,5 @@
 	# Default: 1.0
 	# Range: 0.0 ~ 5.0
 	cameraShake = 1.0
+	#启用光影包粒子通道降级兼容模式（默认关闭，直接运行 AFTER_LEVEL 原生着色器；仅当部分光影下特效异常时开启）
+	shaderCompatFallback = true
