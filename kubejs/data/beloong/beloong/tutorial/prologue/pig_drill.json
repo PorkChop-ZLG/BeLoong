@@ -1,0 +1,51 @@
+{
+  "guide": "pig_drill",
+  "mode": "guide",
+  "goal": {
+    "type": "arena_combat",
+    "entity": "minecraft:pig",
+    "ability": "dragonsurvival:wind_breath",
+    "advancement": "beloong:beloong/wind_breath",
+    "spawn": [
+      0.5,
+      65,
+      203.5
+    ],
+    "bounds": [
+      -21,
+      62,
+      178,
+      21,
+      90,
+      225
+    ],
+    "grace_ticks": 0,
+    "retry_scene": "beloong:prologue/pig_retry",
+    "nonlethal_explosion": false
+  },
+  "steps": [
+    {
+      "id": "pig_drill",
+      "target": "pig_drill",
+      "text": "beloong.tutorial.pig_drill",
+      "keys": []
+    },
+    {
+      "id": "breath_select",
+      "target": "breath_select",
+      "text": "beloong.tutorial.breath_select",
+      "keys": [
+        "dragonsurvival.keybind.next_ability"
+      ]
+    },
+    {
+      "id": "breath_cast",
+      "target": "breath_cast",
+      "text": "beloong.tutorial.breath_cast",
+      "keys": [
+        "dragonsurvival.keybind.use_ability"
+      ]
+    }
+  ],
+  "timeout": 0
+}

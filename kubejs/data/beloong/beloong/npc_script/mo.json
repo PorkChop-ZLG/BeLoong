@@ -13,6 +13,20 @@
           ],
           "choices": [
             {
+              "text": "beloong.prologue.n16.line06",
+              "story": "beloong:prologue",
+              "stage": "bed_talk",
+              "direct": true,
+              "next": "bed_talk"
+            },
+            {
+              "text": "beloong.prologue.n14.line01",
+              "story": "beloong:prologue",
+              "stage": "arena_hold",
+              "direct": true,
+              "next": "arena_hold"
+            },
+            {
               "text": "beloong.prologue.n02.line03",
               "story": "beloong:prologue",
               "stage": "meet",
@@ -418,6 +432,76 @@
               "story": "beloong:prologue",
               "stage": "glide_intro",
               "result": "demonstrate"
+            }
+          ]
+        },
+        "arena_hold": {
+          "pages": [
+            "beloong.prologue.n14.line01",
+            "beloong.prologue.n14.line02",
+            "beloong.prologue.n14.line03"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n14.line04",
+              "story": "beloong:prologue",
+              "stage": "arena_hold",
+              "result": "try_breath"
+            }
+          ]
+        },
+        "bed_talk": {
+          "pages": [
+            "beloong.prologue.n16.line06"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n16.line07",
+              "next": "bed_more"
+            },
+            {
+              "text": "beloong.prologue.n16.line08",
+              "next": "bed_more"
+            }
+          ]
+        },
+        "bed_more": {
+          "pages": [
+            "beloong.prologue.n16.line09",
+            "beloong.prologue.n16.line10"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n16.line11",
+              "next": "bed_last"
+            }
+          ]
+        },
+        "bed_last": {
+          "pages": [
+            "beloong.prologue.n16.line12",
+            "beloong.prologue.n16.line13",
+            "beloong.prologue.n16.line14",
+            "beloong.prologue.n16.line15"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n16.line16",
+              "next": "bed_end"
+            }
+          ]
+        },
+        "bed_end": {
+          "pages": [
+            "beloong.prologue.n16.line17"
+          ],
+          "choices": [
+            {
+              "text": "beloong.gal.mo.name",
+              "automatic": true,
+              "story": "beloong:prologue",
+              "stage": "bed_talk",
+              "result": "goodnight"
             }
           ]
         }

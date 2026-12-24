@@ -18,7 +18,7 @@ modpackMode = false
 [fpsDisplay]
   # FPS and system details overlay
   # Accepted values are: [OFF, SIMPLE, ADVANCED]
-  mode = "ADVANCED"
+  mode = "SIMPLE"
 
   # Accepted values are: [LEFT, CENTER, RIGHT]
   align = "LEFT"
@@ -183,7 +183,9 @@ modpackMode = false
 
   # Allows empty arrays
   # Array size must be greater 2147483647
-  monsterWhitelist = ["dog:devourer_head"]
+  monsterWhitelist = [
+    "dog:devourer_head"
+  ]
 
   # Allows empty arrays
   # Array size must be greater 2147483647

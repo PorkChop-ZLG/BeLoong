@@ -784,35 +784,6 @@
 			y: -0.35d
 		}
 		{
-			id: "1B5B7580815E49B0"
-			optional: true
-			rewards: [
-				{
-					id: "7D148FDF41D0CEC2"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-				{
-					id: "471A1BC65B94AA46"
-					item: {
-						count: 1
-						id: "twilightforest:peacock_feather_fan"
-					}
-					type: "item"
-				}
-			]
-			shape: "pentagon"
-			size: 2.0d
-			tasks: [{
-				advancement: "twilightforest:quest_ram"
-				criterion: ""
-				id: "1EDD1F8F0714B965"
-				type: "advancement"
-			}]
-			x: -4.0d
-			y: -3.5d
-		}
-		{
 			dependencies: ["3AF8293458FE7927"]
 			icon: {
 				components: {
@@ -910,45 +881,6 @@
 			}]
 			x: 12.0d
 			y: -1.5d
-		}
-		{
-			dependencies: ["1B5B7580815E49B0"]
-			hide_lock_icon: true
-			id: "254ACB3DBF934D44"
-			optional: true
-			rewards: [
-				{
-					id: "64D73F6CB9064E7F"
-					item: {
-						components: {
-							"minecraft:lore": ["{\"color\":\"gray\",\"translate\":\"item.twilightforest.glass_sword.desc\"}"]
-							"minecraft:unbreakable": { }
-							"twilightforest:infinite_glass_sword": { }
-						}
-						count: 1
-						id: "twilightforest:glass_sword"
-					}
-					type: "item"
-				}
-				{
-					id: "00D5B1A1423ECA86"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-			]
-			shape: "hexagon"
-			size: 2.0d
-			tasks: [{
-				advancement: "twilightforest:arborist"
-				criterion: ""
-				icon: {
-					id: "twilightforest:glass_sword"
-				}
-				id: "4EB3D1EE0DD385F4"
-				type: "advancement"
-			}]
-			x: -1.0d
-			y: -3.5d
 		}
 		{
 			can_repeat: true

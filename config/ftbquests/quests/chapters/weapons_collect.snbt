@@ -1518,6 +1518,26 @@
 		}
 		{
 			icon: {
+				id: "twilightforest:glass_sword"
+			}
+			id: "2F69518FA0992FAC"
+			rewards: [{
+				id: "0F8834C7FB7F3E46"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "3AE9864C42BED45C"
+				item: { count: 1, id: "twilightforest:glass_sword" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 8.95d
+		}
+		{
+			icon: {
 				id: "twilightforest:ender_bow"
 			}
 			id: "35339436937FFB78"
@@ -1626,6 +1646,7 @@
 				"0AB7907F605653FC"
 				"1888E0F6D57F0665"
 				"1871A4B5A4439248"
+				"2F69518FA0992FAC"
 				"35339436937FFB78"
 				"6EDCE185F98CFB67"
 				"230BB055F93E537A"

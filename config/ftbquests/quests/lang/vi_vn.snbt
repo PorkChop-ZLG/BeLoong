@@ -1159,9 +1159,6 @@
 	quest.1B336B03AEFB2C85.title: "Nhập Địa Ngục"
 	quest.1B49BF139BC95806.title: "Trang Sức T3"
 	quest.1B5966A6D00F42D9.title: "Thắt Lưng T0"
-	quest.1B5B7580815E49B0.quest_desc: [" Cầm len trong tay thì nó sẽ chủ động đi theo, chuột phải đưa len màu khác nhau cho nó, cũng có thể ném xuống đất bảo nó nhặt, mỗi khi có thêm một màu len thân nó dài ra, đồng thời toả ra hạt màu giống màu len được cho, trên người cũng có len cùng màu. Khi nó có đủ mười sáu màu len gốc, toàn thân sẽ toả ra hạt của tất cả màu len đã cho, và ném ra từng món Đề Bài Cừu, Sừng Giải Thể, Khối Sắt, Khối Vàng, Khối Lapis, Khối Kim Cương, Khối Ngọc Lục Bảo"]
-	quest.1B5B7580815E49B0.quest_subtitle: "Hình như nó muốn trao đổi với ta"
-	quest.1B5B7580815E49B0.title: "&5Con Cừu Kỳ Lạ"
 	quest.1BBEE3C325886113.quest_desc: [
 		"&6Nhiệm vụ: nhận được Hoả Vực Chi"
 		""
@@ -1424,17 +1421,6 @@
 	quest.2527E346B4D46960.title: "Tiềm Ảnh Tháp Cao"
 	quest.25304587B8DDF559.title: "Điểm Danh: Làng Trời"
 	quest.25492A56F5CD9CC3.title: "Hạ: Côn Trùng Phun Lửa"
-	quest.254ACB3DBF934D44.quest_desc: [
-		"&6Nhiệm vụ: thu thập mọi cây, cây non, lá cây và sản phẩm gỗ của Rừng Hoàng Hôn."
-		""
-		"&6Nhấn&d【L】&6 để xem tiến độ&aĐiên Nhân Thụ Thực&6，"
-		"&6nhấn&d【shift】&6 để xem&eID vật phẩm&6 cần thu thập，"
-		"&6rồi tìm ID vật phẩm trong&dEMI&6."
-		""
-		"&cNhiệm vụ này là tuỳ chọn, không cần hoàn thành！"
-	]
-	quest.254ACB3DBF934D44.quest_subtitle: "&6Thu gom đủ mọi thứ chứa năng lượng tự nhiên, sẽ thấy Thần Kiếm"
-	quest.254ACB3DBF934D44.title: "&6Thói Sưu Tầm"
 	quest.255264B786089E85.quest_subtitle: "Đặc Sản Bàn Tay Đen"
 	quest.25871E50A41EC3EA.quest_desc: [
 		"&l&d「Na Gà」"

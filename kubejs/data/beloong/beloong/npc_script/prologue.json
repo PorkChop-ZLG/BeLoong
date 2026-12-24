@@ -139,15 +139,33 @@
               "chatbox": "beloong:prologue/newborn",
               "required": true
             }
-          ]
+          ],
+          "environment": {
+            "time": {
+              "value": 22500,
+              "transition": 80
+            }
+          }
         },
         {
           "id": "flight_intro",
-          "result": "learn"
+          "result": "learn",
+          "environment": {
+            "time": {
+              "value": 1000,
+              "transition": 120
+            }
+          }
         },
         {
           "id": "flight",
-          "tutorial": "beloong:prologue/flight"
+          "tutorial": "beloong:prologue/flight",
+          "environment": {
+            "time": {
+              "value": 1000,
+              "transition": 120
+            }
+          }
         },
         {
           "id": "flight_success",
@@ -156,7 +174,13 @@
               "chatbox": "beloong:prologue/flight_success",
               "required": true
             }
-          ]
+          ],
+          "environment": {
+            "time": {
+              "value": 1000,
+              "transition": 120
+            }
+          }
         },
         {
           "id": "fly_floor",
@@ -169,16 +193,34 @@
             9,
             122,
             -135
-          ]
+          ],
+          "environment": {
+            "time": {
+              "value": 1000,
+              "transition": 120
+            }
+          }
         },
         {
           "id": "diet",
           "result": "eat",
-          "tutorial": "beloong:prologue/land"
+          "tutorial": "beloong:prologue/land",
+          "environment": {
+            "time": {
+              "value": 6000,
+              "transition": 160
+            }
+          }
         },
         {
           "id": "food",
-          "tutorial": "beloong:prologue/food"
+          "tutorial": "beloong:prologue/food",
+          "environment": {
+            "time": {
+              "value": 6000,
+              "transition": 160
+            }
+          }
         },
         {
           "id": "treasure_intro",
@@ -187,7 +229,13 @@
               "chatbox": "beloong:prologue/treasure",
               "required": true
             }
-          ]
+          ],
+          "environment": {
+            "time": {
+              "value": 6000,
+              "transition": 160
+            }
+          }
         },
         {
           "id": "walk_treasury",
@@ -200,7 +248,13 @@
             3,
             115,
             -83
-          ]
+          ],
+          "environment": {
+            "time": {
+              "value": 6000,
+              "transition": 160
+            }
+          }
         },
         {
           "id": "white_cg",
@@ -213,7 +267,13 @@
             -83
           ],
           "cutscene": "white_dragon_entrance",
-          "cutscene_actor": "beloong:white_dragon"
+          "cutscene_actor": "beloong:white_dragon",
+          "environment": {
+            "time": {
+              "value": 6000,
+              "transition": 160
+            }
+          }
         },
         {
           "id": "shop_dialogue",
@@ -232,7 +292,13 @@
                 }
               ]
             }
-          ]
+          ],
+          "environment": {
+            "time": {
+              "value": 6000,
+              "transition": 160
+            }
+          }
         },
         {
           "id": "shop_buy",
@@ -244,7 +310,13 @@
             7,
             116,
             -80
-          ]
+          ],
+          "environment": {
+            "time": {
+              "value": 6000,
+              "transition": 160
+            }
+          }
         },
         {
           "id": "craft_dialogue",
@@ -253,7 +325,13 @@
               "chatbox": "beloong:prologue/craft",
               "required": true
             }
-          ]
+          ],
+          "environment": {
+            "time": {
+              "value": 6000,
+              "transition": 160
+            }
+          }
         },
         {
           "id": "craft_shield",
@@ -262,12 +340,24 @@
               "chatbox": "beloong:prologue/recipe"
             }
           ],
-          "tutorial": "beloong:prologue/craft_shield"
+          "tutorial": "beloong:prologue/craft_shield",
+          "environment": {
+            "time": {
+              "value": 6000,
+              "transition": 160
+            }
+          }
         },
         {
           "id": "hold_shield",
           "result": "sell",
-          "tutorial": "beloong:prologue/hold_shield"
+          "tutorial": "beloong:prologue/hold_shield",
+          "environment": {
+            "time": {
+              "value": 6000,
+              "transition": 160
+            }
+          }
         },
         {
           "id": "shop_sell",
@@ -279,7 +369,13 @@
             7,
             116,
             -80
-          ]
+          ],
+          "environment": {
+            "time": {
+              "value": 6000,
+              "transition": 160
+            }
+          }
         },
         {
           "id": "sale_dialogues",
@@ -292,11 +388,23 @@
               "chatbox": "beloong:prologue/return",
               "required": true
             }
-          ]
+          ],
+          "environment": {
+            "time": {
+              "value": 9000,
+              "transition": 120
+            }
+          }
         },
         {
           "id": "glide_intro",
-          "result": "demonstrate"
+          "result": "demonstrate",
+          "environment": {
+            "time": {
+              "value": 9000,
+              "transition": 120
+            }
+          }
         },
         {
           "id": "arena",
@@ -316,11 +424,273 @@
             64,
             150
           ],
-          "tutorial": "beloong:prologue/glide"
+          "tutorial": "beloong:prologue/glide",
+          "environment": {
+            "time": {
+              "value": 9000,
+              "transition": 120
+            }
+          }
         },
         {
           "id": "arena_hold",
-          "hold": true
+          "result": "try_breath",
+          "environment": {
+            "time": {
+              "value": 10000,
+              "transition": 80
+            }
+          }
+        },
+        {
+          "id": "breath_cast",
+          "tutorial": "beloong:prologue/breath_cast",
+          "environment": {
+            "time": {
+              "value": 10000,
+              "transition": 80
+            }
+          }
+        },
+        {
+          "id": "breath_scene",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/breath_tease",
+              "required": true
+            }
+          ],
+          "environment": {
+            "time": {
+              "value": 10000,
+              "transition": 80
+            }
+          }
+        },
+        {
+          "id": "walk_ring",
+          "route": "beloong:mo_route_7",
+          "arrival": true,
+          "area": [
+            -17,
+            63,
+            178,
+            17,
+            90,
+            221
+          ],
+          "enter": [
+            {
+              "type": "effect",
+              "value": "minecraft:speed",
+              "duration": 150,
+              "amplifier": 1
+            }
+          ],
+          "environment": {
+            "time": {
+              "value": 10000,
+              "transition": 80
+            }
+          }
+        },
+        {
+          "id": "pig_drill",
+          "tutorial": "beloong:prologue/pig_drill",
+          "environment": {
+            "time": {
+              "value": 10000,
+              "transition": 80
+            }
+          }
+        },
+        {
+          "id": "sword_intro",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/sword_intro",
+              "required": true
+            }
+          ],
+          "environment": {
+            "time": {
+              "value": 11500,
+              "transition": 100
+            }
+          }
+        },
+        {
+          "id": "sword_slot",
+          "tutorial": "beloong:prologue/sword_slot",
+          "environment": {
+            "time": {
+              "value": 11500,
+              "transition": 100
+            }
+          }
+        },
+        {
+          "id": "iron_magic",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/iron_magic",
+              "required": true
+            }
+          ],
+          "environment": {
+            "time": {
+              "value": 11500,
+              "transition": 100
+            }
+          }
+        },
+        {
+          "id": "creeper_drill",
+          "tutorial": "beloong:prologue/creeper_drill",
+          "environment": {
+            "time": {
+              "value": 11500,
+              "transition": 100
+            }
+          }
+        },
+        {
+          "id": "dusk",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/dusk",
+              "required": true
+            }
+          ],
+          "environment": {
+            "time": {
+              "value": 13000,
+              "transition": 80
+            }
+          }
+        },
+        {
+          "id": "walk_bed",
+          "route": "beloong:mo_route_8",
+          "arrival": true,
+          "environment": {
+            "time": {
+              "value": 14500,
+              "transition": 120
+            }
+          }
+        },
+        {
+          "id": "bed_talk",
+          "result": "goodnight",
+          "environment": {
+            "time": {
+              "value": 14500,
+              "transition": 120
+            }
+          }
+        },
+        {
+          "id": "bed_rest",
+          "tutorial": "beloong:prologue/bed_rest",
+          "environment": {
+            "time": {
+              "value": 14500,
+              "transition": 120
+            }
+          }
+        },
+        {
+          "id": "sleep_cg",
+          "cutscene": "mo_treasure_rest",
+          "cutscene_actor": "beloong:mo",
+          "cg_time_cues": [
+            {
+              "cg": "mo_treasure_rest",
+              "tick": 60,
+              "time": {
+                "value": 18000,
+                "transition": 52
+              }
+            },
+            {
+              "cg": "mo_treasure_rest",
+              "tick": 180,
+              "time": {
+                "value": 22500,
+                "transition": 80
+              }
+            },
+            {
+              "cg": "mo_treasure_rest",
+              "tick": 260,
+              "time": {
+                "value": 1000,
+                "transition": 40
+              }
+            }
+          ],
+          "environment": {
+            "time": {
+              "value": 14500,
+              "transition": 0
+            }
+          }
+        },
+        {
+          "id": "wake",
+          "tutorial": "beloong:prologue/wake",
+          "environment": {
+            "time": {
+              "value": 1000,
+              "transition": 0
+            }
+          }
+        },
+        {
+          "id": "breakfast",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/breakfast",
+              "required": true,
+              "page_actions": [
+                {
+                  "group": "start",
+                  "index": 1,
+                  "actions": [
+                    {
+                      "type": "give_item",
+                      "value": "dragonsurvival:elder_dragon_bone",
+                      "count": 64,
+                      "once": "breakfast_elder_dragon_bone"
+                    },
+                    {
+                      "type": "give_item",
+                      "value": "dragonsurvival:heart_element",
+                      "count": 50,
+                      "once": "breakfast_heart_element"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "environment": {
+            "time": {
+              "value": 1000,
+              "transition": 0
+            }
+          }
+        },
+        {
+          "id": "morning_hold",
+          "hold": true,
+          "environment": {
+            "time": {
+              "value": 1000,
+              "transition": 0
+            }
+          }
         }
       ]
     }

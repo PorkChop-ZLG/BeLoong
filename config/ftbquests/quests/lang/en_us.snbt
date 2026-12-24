@@ -946,9 +946,6 @@
 	quest.1B336B03AEFB2C85.title: "First Steps in the Nether"
 	quest.1B49BF139BC95806.title: "Accessory T3"
 	quest.1B5966A6D00F42D9.title: "Belt T0"
-	quest.1B5B7580815E49B0.quest_desc: ["When holding wool, it will actively follow you. Right-click to give it wool of different colors or drop it on the ground to pick it up. Each color lengthens its body and emits particles matching the wool's color, with corresponding wool on its body. After collecting all sixteen vanilla wool colors, it emits particles of all given colors and drops a Puzzle Sheep loot, Horn of Dissolution, Iron Ingot, Gold Ingot, Lapis Lazuli, Diamond, and Emerald, one of each."]
-	quest.1B5B7580815E49B0.quest_subtitle: "It seems to want to trade with me"
-	quest.1B5B7580815E49B0.title: "&5Strange Sheep"
 	quest.1BCEED323665EDE1.quest_subtitle: "Grow to Primeval Dragon Stage"
 	quest.1BCEED323665EDE1.title: "Primeval Tundra Dragon"
 	quest.1C1277D37C9D79ED.quest_subtitle: "Nine Steams, Three Boils~"
@@ -1091,14 +1088,6 @@
 	quest.24FE16788AAD170E.title: "Belt T1"
 	quest.25304587B8DDF559.title: "Visit: Sky Village"
 	quest.25492A56F5CD9CC3.title: "Kill: Flame Beetle"
-	quest.254ACB3DBF934D44.quest_desc: [
-		"&6Collect all &3Twilight Forest&6 &2trees, saplings, leaves&6 and &2wood products&6."
-		"&6Press &d【L】&6 to view &aMad Arborist&6 progress,"
-		"&6Press &d【Shift】&6 to see required &eitem IDs&6,"
-		"&6Then search item IDs in &dEMI&6."
-	]
-	quest.254ACB3DBF934D44.quest_subtitle: "&6Collect all nature-infused items to find the Divine Sword"
-	quest.254ACB3DBF934D44.title: "&6Collector"
 	quest.255264B786089E85.quest_subtitle: "Mafia Exclusive"
 	quest.25871E50A41EC3EA.quest_desc: [
 		"&l&d『Naga』"

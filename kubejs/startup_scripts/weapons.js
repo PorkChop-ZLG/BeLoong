@@ -72,7 +72,6 @@ function addWeapon(id, panelDmg, mainAbility, offSpell, offStamina) {
 
 // ==================== 特例：彩蛋武器（保持现状，均在双 100 上限内） ====================
 
-addWeapon('twilightforest:glass_sword',      100, 1.00, 1.00)
 addWeapon('xfws_swords:sculk_katana',         20, 0,    0)
 addWeapon('xfws_swords:meowmere',             30, 0,    0)
 addWeapon('xfws_swords:star_wrath',           40, 0,    0)
@@ -165,6 +164,7 @@ addWeapon('twilightforest:ice_sword',                 22,   0.34, 0.36)
 addWeapon('twilightforest:fiery_sword',               24,   0.36, 0.40)
 addWeapon('twilightforest:diamond_minotaur_axe',      29,   0.38, 0.30)
 addWeapon('twilightforest:giant_sword',               33,   0.40, 0.32)
+addWeapon('twilightforest:glass_sword',               40,   0.40, 0.40)
 // 工具斧（不入图鉴）
 addWeapon('twilightforest:ironwood_axe',              22,   0.28, 0.22)
 addWeapon('twilightforest:steeleaf_axe',              24,   0.30, 0.24)
