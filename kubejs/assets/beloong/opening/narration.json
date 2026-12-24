@@ -1,0 +1,42 @@
+{
+  "prompt": "beloong.opening.continue",
+  "promptAt": 10500,
+  "captions": [
+    {
+      "key": "beloong.opening.cry",
+      "start": 600,
+      "fadeIn": 200,
+      "end": 2800,
+      "fadeOut": 420,
+      "row": 0,
+      "scale": 1.3
+    },
+    {
+      "key": "beloong.opening.dream",
+      "start": 3200,
+      "fadeIn": 800,
+      "end": 0,
+      "fadeOut": 0,
+      "row": -1,
+      "scale": 1
+    },
+    {
+      "key": "beloong.opening.nightmare",
+      "start": 3200,
+      "fadeIn": 800,
+      "end": 0,
+      "fadeOut": 0,
+      "row": 0,
+      "scale": 1
+    },
+    {
+      "key": "beloong.opening.echo",
+      "start": 7000,
+      "fadeIn": 1050,
+      "end": 0,
+      "fadeOut": 0,
+      "row": 2,
+      "scale": 1
+    }
+  ]
+}

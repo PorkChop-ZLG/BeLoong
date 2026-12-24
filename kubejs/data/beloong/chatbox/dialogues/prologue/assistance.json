@@ -14,23 +14,23 @@
             "translate": "beloong.gal.mo.name",
             "color": "#ffe1a1"
           },
-          "text": "beloong.gal.mo.assist.check"
+          "text": "beloong.prologue.n03.line10"
         },
         "portrait": [
           "backdrop",
-          "actor_worried"
+          "actor_curious"
         ],
         "options": [
           {
-            "text": "beloong.gal.mo.assist.find",
+            "text": "beloong.prologue.n03.line11",
             "next": "end_find"
           },
           {
-            "text": "beloong.gal.mo.assist.how",
+            "text": "beloong.prologue.n03.line14",
             "next": "end_use"
           },
           {
-            "text": "beloong.gal.mo.assist.look",
+            "text": "beloong.prologue.n03.line17",
             "next": "end_look"
           }
         ]
@@ -43,7 +43,7 @@
             "translate": "beloong.gal.mo.name",
             "color": "#ffe1a1"
           },
-          "text": "beloong.gal.mo.assist.point"
+          "text": "beloong.prologue.n03.line12"
         },
         "portrait": [
           "backdrop",
@@ -57,11 +57,11 @@
             "translate": "beloong.gal.mo.name",
             "color": "#ffe1a1"
           },
-          "text": "beloong.gal.mo.assist.wait"
+          "text": "beloong.prologue.n03.line13"
         },
         "portrait": [
           "backdrop",
-          "actor_invite",
+          "actor_point",
           "next"
         ]
       }
@@ -73,11 +73,11 @@
             "translate": "beloong.gal.mo.name",
             "color": "#ffe1a1"
           },
-          "text": "beloong.gal.mo.assist.tip"
+          "text": "beloong.prologue.n03.line15"
         },
         "portrait": [
           "backdrop",
-          "actor_serious",
+          "actor_explain",
           "next"
         ]
       },
@@ -88,7 +88,7 @@
             "color": "#ffe1a1"
           },
           "text": {
-            "translate": "beloong.gal.mo.assist.press",
+            "translate": "beloong.prologue.n03.line16",
             "with": [
               {
                 "keybind": "key.use"
@@ -110,11 +110,11 @@
             "translate": "beloong.gal.mo.name",
             "color": "#ffe1a1"
           },
-          "text": "beloong.gal.mo.assist.relax"
+          "text": "beloong.prologue.n03.line18"
         },
         "portrait": [
           "backdrop",
-          "actor_relieved",
+          "actor_gentle",
           "next"
         ]
       },
@@ -124,11 +124,11 @@
             "translate": "beloong.gal.mo.name",
             "color": "#ffe1a1"
           },
-          "text": "beloong.gal.mo.assist.later"
+          "text": "beloong.prologue.n03.line19"
         },
         "portrait": [
           "backdrop",
-          "actor_happy",
+          "actor_gentle",
           "next"
         ]
       }

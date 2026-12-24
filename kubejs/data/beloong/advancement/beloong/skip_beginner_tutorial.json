@@ -24,7 +24,8 @@
     ]
   ],
   "rewards": {
-    "experience": 0
+    "experience": 0,
+    "function": "beloong:prologue/unlock_shop"
   },
   "sends_telemetry_event": false
 }

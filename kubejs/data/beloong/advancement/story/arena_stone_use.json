@@ -1,0 +1,70 @@
+{
+  "criteria": {
+    "default_block_use": {
+      "trigger": "minecraft:default_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "waystones:waystone"
+              },
+              "dimension": "beloong:loong_palace",
+              "position": {
+                "x": {
+                  "min": 0,
+                  "max": 1
+                },
+                "y": {
+                  "min": 64,
+                  "max": 65
+                },
+                "z": {
+                  "min": 150,
+                  "max": 151
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "any_block_use": {
+      "trigger": "minecraft:any_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "waystones:waystone"
+              },
+              "dimension": "beloong:loong_palace",
+              "position": {
+                "x": {
+                  "min": 0,
+                  "max": 1
+                },
+                "y": {
+                  "min": 64,
+                  "max": 65
+                },
+                "z": {
+                  "min": 150,
+                  "max": 151
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "default_block_use",
+      "any_block_use"
+    ]
+  ]
+}

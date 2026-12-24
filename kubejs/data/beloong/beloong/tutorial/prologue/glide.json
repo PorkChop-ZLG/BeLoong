@@ -1,0 +1,35 @@
+{
+  "guide": "glide",
+  "mode": "guide",
+  "goal": {
+    "type": "dragon_gliding"
+  },
+  "steps": [
+    {
+      "id": "flight",
+      "target": "flight",
+      "text": "beloong.tutorial.flight",
+      "keys": [
+        "dragonsurvival.keybind.toggle_flight"
+      ]
+    },
+    {
+      "id": "glide",
+      "target": "glide",
+      "text": "beloong.tutorial.glide",
+      "keys": [
+        "key.sprint",
+        "key.forward"
+      ]
+    },
+    {
+      "id": "arena_stone",
+      "target": "arena_stone",
+      "text": "beloong.tutorial.arena_stone",
+      "keys": [
+        "key.use"
+      ]
+    }
+  ],
+  "timeout": 0
+}

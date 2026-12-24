@@ -1,0 +1,18 @@
+{
+  "guide": "land",
+  "mode": "hint",
+  "goal": {
+    "type": "land"
+  },
+  "steps": [
+    {
+      "id": "land",
+      "target": "land",
+      "text": "beloong.tutorial.land",
+      "keys": [
+        "dragonsurvival.keybind.toggle_flight"
+      ]
+    }
+  ],
+  "timeout": 0
+}

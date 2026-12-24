@@ -1,0 +1,1 @@
+viscript_shop stage add beloong_prologue_complete

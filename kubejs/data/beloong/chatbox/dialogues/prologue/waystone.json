@@ -14,86 +14,28 @@
             "translate": "beloong.gal.mo.name",
             "color": "#ffe1a1"
           },
-          "text": "beloong.gal.mo.stone.see"
+          "text": "beloong.prologue.n03.line03"
         },
         "portrait": [
           "backdrop",
-          "actor_point",
-          "next"
-        ]
-      },
-      {
-        "dialogBox": {
-          "name": {
-            "translate": "beloong.gal.mo.name",
-            "color": "#ffe1a1"
-          },
-          "text": "beloong.gal.mo.stone.trace"
-        },
-        "portrait": [
-          "backdrop",
-          "actor_serious"
+          "actor_point"
         ],
         "options": [
           {
-            "text": "beloong.gal.mo.stone.how",
-            "next": "use"
-          },
-          {
-            "text": "beloong.gal.mo.stone.what",
-            "next": "travel"
-          },
-          {
-            "text": "beloong.gal.mo.stone.ok",
-            "next": "end_finish"
+            "text": "beloong.prologue.n03.line04",
+            "next": "explain"
           }
         ]
       }
     ],
-    "menu": [
+    "explain": [
       {
         "dialogBox": {
           "name": {
             "translate": "beloong.gal.mo.name",
             "color": "#ffe1a1"
           },
-          "text": "beloong.gal.mo.stone.ask"
-        },
-        "portrait": [
-          "backdrop",
-          "actor_curious"
-        ],
-        "options": [
-          {
-            "text": "beloong.gal.mo.stone.how",
-            "next": "use"
-          },
-          {
-            "text": "beloong.gal.mo.stone.what",
-            "next": "travel"
-          },
-          {
-            "text": "beloong.gal.mo.stone.ok",
-            "next": "end_finish"
-          }
-        ]
-      }
-    ],
-    "use": [
-      {
-        "dialogBox": {
-          "name": {
-            "translate": "beloong.gal.mo.name",
-            "color": "#ffe1a1"
-          },
-          "text": {
-            "translate": "beloong.gal.mo.stone.touch",
-            "with": [
-              {
-                "keybind": "key.use"
-              }
-            ]
-          }
+          "text": "beloong.prologue.n03.line05"
         },
         "portrait": [
           "backdrop",
@@ -107,76 +49,21 @@
             "translate": "beloong.gal.mo.name",
             "color": "#ffe1a1"
           },
-          "text": "beloong.gal.mo.stone.stand"
+          "text": "beloong.prologue.n03.line06"
         },
         "portrait": [
           "backdrop",
-          "actor_tease"
+          "actor_explain"
         ],
         "options": [
           {
-            "text": "beloong.gal.mo.stone.again",
-            "next": "menu"
+            "text": "beloong.prologue.n03.line07",
+            "next": "finish"
           },
           {
-            "text": "beloong.gal.mo.stone.ok",
-            "next": "end_finish"
+            "text": "beloong.prologue.n03.line08",
+            "next": "finish"
           }
-        ]
-      }
-    ],
-    "travel": [
-      {
-        "dialogBox": {
-          "name": {
-            "translate": "beloong.gal.mo.name",
-            "color": "#ffe1a1"
-          },
-          "text": "beloong.gal.mo.stone.travel"
-        },
-        "portrait": [
-          "backdrop",
-          "actor_calm",
-          "next"
-        ]
-      },
-      {
-        "dialogBox": {
-          "name": {
-            "translate": "beloong.gal.mo.name",
-            "color": "#ffe1a1"
-          },
-          "text": "beloong.gal.mo.stone.home"
-        },
-        "portrait": [
-          "backdrop",
-          "actor_happy"
-        ],
-        "options": [
-          {
-            "text": "beloong.gal.mo.stone.again",
-            "next": "menu"
-          },
-          {
-            "text": "beloong.gal.mo.stone.ok",
-            "next": "end_finish"
-          }
-        ]
-      }
-    ],
-    "end_finish": [
-      {
-        "dialogBox": {
-          "name": {
-            "translate": "beloong.gal.mo.name",
-            "color": "#ffe1a1"
-          },
-          "text": "beloong.gal.mo.stone.finish"
-        },
-        "portrait": [
-          "backdrop",
-          "actor_smile",
-          "next"
         ]
       }
     ]

@@ -14,55 +14,65 @@
           ],
           "choices": [
             {
-              "text": "beloong.dialogue.dihuang_loong.reply1",
+              "text": "beloong.prologue.n04.line02",
               "story": "beloong:prologue",
               "stage": "audience",
-              "icon": "story",
-              "next": "audience_start_0"
+              "direct": true,
+              "next": "audience"
             }
           ]
         },
-        "audience_start_0": {
+        "audience": {
           "pages": [
-            "beloong.chatbox.dihuang_loong.p1",
-            "beloong.chatbox.dihuang_loong.p2",
-            "beloong.chatbox.dihuang_loong.p3"
+            "beloong.prologue.n04.line02",
+            "beloong.prologue.n04.line03"
           ],
           "choices": [
             {
-              "text": "beloong.chatbox.dihuang_loong.opt_awaken",
-              "story": "beloong:prologue",
-              "stage": "audience",
-              "next": "audience_awaken_0"
+              "text": "beloong.prologue.n04.line04",
+              "next": "prophecy"
+            }
+          ]
+        },
+        "prophecy": {
+          "pages": [
+            "beloong.prologue.n04.line05",
+            "beloong.prologue.n04.line06",
+            "beloong.prologue.n04.line07"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n04.line08",
+              "next": "awaken"
             },
             {
-              "text": "beloong.chatbox.dihuang_loong.opt_save",
-              "story": "beloong:prologue",
-              "stage": "audience",
-              "next": "audience_save_0"
+              "text": "beloong.prologue.n04.line10",
+              "next": "save"
             }
           ]
         },
-        "audience_awaken_0": {
+        "awaken": {
           "pages": [
-            "beloong.chatbox.dihuang_loong.aw1"
+            "beloong.prologue.n04.line09"
           ],
           "choices": [
             {
-              "text": "beloong.chatbox.dihuang_loong.option_ok",
+              "text": "beloong.prologue.n04.line12",
+              "automatic": false,
               "story": "beloong:prologue",
               "stage": "audience",
               "result": "accept"
             }
           ]
         },
-        "audience_save_0": {
+        "save": {
           "pages": [
-            "beloong.chatbox.dihuang_loong.sv1"
+            "beloong.prologue.n04.line11"
           ],
           "choices": [
             {
-              "text": "beloong.chatbox.dihuang_loong.option_ok",
+              "text": "beloong.prologue.n04.line12",
+              "automatic": false,
               "story": "beloong:prologue",
               "stage": "audience",
               "result": "accept"

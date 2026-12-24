@@ -10,172 +10,11 @@
     "start": [
       {
         "dialogBox": {
-          "name": "",
-          "text": "beloong.gal.mo.awake.water"
-        },
-        "portrait": [
-          "backdrop",
-          "next"
-        ]
-      },
-      {
-        "dialogBox": {
-          "name": "",
-          "text": "beloong.gal.mo.awake.echo"
-        },
-        "portrait": [
-          "backdrop",
-          "next"
-        ]
-      },
-      {
-        "dialogBox": {
           "name": {
             "translate": "beloong.gal.mo.unknown",
             "color": "#ffe1a1"
           },
-          "text": "beloong.gal.mo.awake.call"
-        },
-        "portrait": [
-          "backdrop",
-          "actor_gentle",
-          "next"
-        ]
-      },
-      {
-        "dialogBox": {
-          "name": {
-            "translate": "beloong.gal.mo.unknown",
-            "color": "#ffe1a1"
-          },
-          "text": "beloong.gal.mo.awake.listen"
-        },
-        "portrait": [
-          "backdrop",
-          "actor_curious"
-        ],
-        "options": [
-          {
-            "text": "beloong.gal.mo.awake.who",
-            "next": "end_identity"
-          },
-          {
-            "text": "beloong.gal.mo.awake.where",
-            "next": "end_place"
-          },
-          {
-            "text": "beloong.gal.mo.awake.quiet",
-            "next": "end_silence"
-          }
-        ]
-      }
-    ],
-    "end_identity": [
-      {
-        "dialogBox": {
-          "name": {
-            "translate": "beloong.gal.mo.unknown",
-            "color": "#ffe1a1"
-          },
-          "text": "beloong.gal.mo.awake.answer_who"
-        },
-        "portrait": [
-          "backdrop",
-          "actor_tease",
-          "next"
-        ]
-      },
-      {
-        "dialogBox": {
-          "name": {
-            "translate": "beloong.gal.mo.unknown",
-            "color": "#ffe1a1"
-          },
-          "text": "beloong.gal.mo.awake.answer_who2"
-        },
-        "portrait": [
-          "backdrop",
-          "actor_smile",
-          "next"
-        ]
-      },
-      {
-        "dialogBox": {
-          "name": {
-            "translate": "beloong.gal.mo.unknown",
-            "color": "#ffe1a1"
-          },
-          "text": "beloong.gal.mo.awake.invite"
-        },
-        "portrait": [
-          "backdrop",
-          "actor_invite",
-          "next"
-        ]
-      }
-    ],
-    "end_place": [
-      {
-        "dialogBox": {
-          "name": {
-            "translate": "beloong.gal.mo.unknown",
-            "color": "#ffe1a1"
-          },
-          "text": "beloong.gal.mo.awake.answer_where"
-        },
-        "portrait": [
-          "backdrop",
-          "actor_point",
-          "next"
-        ]
-      },
-      {
-        "dialogBox": {
-          "name": {
-            "translate": "beloong.gal.mo.unknown",
-            "color": "#ffe1a1"
-          },
-          "text": "beloong.gal.mo.awake.answer_where2"
-        },
-        "portrait": [
-          "backdrop",
-          "actor_gentle",
-          "next"
-        ]
-      },
-      {
-        "dialogBox": {
-          "name": {
-            "translate": "beloong.gal.mo.unknown",
-            "color": "#ffe1a1"
-          },
-          "text": "beloong.gal.mo.awake.invite"
-        },
-        "portrait": [
-          "backdrop",
-          "actor_invite",
-          "next"
-        ]
-      }
-    ],
-    "end_silence": [
-      {
-        "dialogBox": {
-          "name": "",
-          "text": "beloong.gal.mo.awake.wait"
-        },
-        "portrait": [
-          "backdrop",
-          "next"
-        ]
-      },
-      {
-        "dialogBox": {
-          "name": {
-            "translate": "beloong.gal.mo.unknown",
-            "color": "#ffe1a1"
-          },
-          "text": "beloong.gal.mo.awake.answer_quiet"
+          "text": "beloong.prologue.n01.line03"
         },
         "portrait": [
           "backdrop",
@@ -189,7 +28,104 @@
             "translate": "beloong.gal.mo.unknown",
             "color": "#ffe1a1"
           },
-          "text": "beloong.gal.mo.awake.invite"
+          "text": "beloong.prologue.n01.line04"
+        },
+        "portrait": [
+          "backdrop",
+          "actor_serious",
+          "next"
+        ]
+      },
+      {
+        "dialogBox": {
+          "name": {
+            "translate": "beloong.gal.mo.unknown",
+            "color": "#ffe1a1"
+          },
+          "text": "beloong.prologue.n01.line05"
+        },
+        "portrait": [
+          "backdrop",
+          "actor_serious",
+          "next"
+        ]
+      },
+      {
+        "dialogBox": {
+          "name": {
+            "translate": "beloong.gal.mo.unknown",
+            "color": "#ffe1a1"
+          },
+          "text": "beloong.prologue.n01.line06"
+        },
+        "portrait": [
+          "backdrop",
+          "actor_gentle"
+        ],
+        "options": [
+          {
+            "text": "beloong.prologue.n01.line07",
+            "next": "end_identity"
+          },
+          {
+            "text": "beloong.prologue.n01.line09",
+            "next": "end_place"
+          }
+        ]
+      }
+    ],
+    "end_identity": [
+      {
+        "dialogBox": {
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          },
+          "text": "beloong.prologue.n01.line08"
+        },
+        "portrait": [
+          "backdrop",
+          "actor_calm",
+          "next"
+        ]
+      },
+      {
+        "dialogBox": {
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          },
+          "text": "beloong.prologue.n01.line11"
+        },
+        "portrait": [
+          "backdrop",
+          "actor_invite",
+          "next"
+        ]
+      }
+    ],
+    "end_place": [
+      {
+        "dialogBox": {
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          },
+          "text": "beloong.prologue.n01.line10"
+        },
+        "portrait": [
+          "backdrop",
+          "actor_calm",
+          "next"
+        ]
+      },
+      {
+        "dialogBox": {
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          },
+          "text": "beloong.prologue.n01.line11"
         },
         "portrait": [
           "backdrop",

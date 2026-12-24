@@ -1,0 +1,57 @@
+{
+  "guide": "craft_shield",
+  "mode": "guide",
+  "goal": {
+    "type": "craft",
+    "items": [
+      "minecraft:shield"
+    ]
+  },
+  "steps": [
+    {
+      "id": "craft_shield",
+      "target": "craft_shield",
+      "text": "beloong.tutorial.craft_shield",
+      "keys": [
+        "key.inventory"
+      ]
+    },
+    {
+      "id": "search",
+      "target": "search",
+      "text": "beloong.tutorial.search",
+      "keys": []
+    },
+    {
+      "id": "recipe",
+      "target": "recipe",
+      "text": "beloong.tutorial.recipe",
+      "keys": []
+    },
+    {
+      "id": "transfer",
+      "target": "transfer",
+      "text": "beloong.tutorial.transfer",
+      "keys": []
+    },
+    {
+      "id": "take",
+      "target": "take",
+      "text": "beloong.tutorial.take",
+      "keys": []
+    },
+    {
+      "id": "recipe_back",
+      "target": "recipe_back",
+      "text": "beloong.tutorial.recipe_back",
+      "keys": []
+    },
+    {
+      "id": "craft_manual",
+      "target": "craft_manual",
+      "text": "beloong.tutorial.craft_manual",
+      "keys": []
+    }
+  ],
+  "timeout": 2400
+}

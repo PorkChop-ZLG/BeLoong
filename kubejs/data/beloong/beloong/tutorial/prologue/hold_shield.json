@@ -1,0 +1,33 @@
+{
+  "guide": "hold_shield",
+  "mode": "hint",
+  "goal": {
+    "type": "rejection",
+    "items": [
+      "minecraft:shield"
+    ]
+  },
+  "steps": [
+    {
+      "id": "hold_shield",
+      "target": "hold_shield",
+      "text": "beloong.tutorial.hold_shield",
+      "keys": []
+    },
+    {
+      "id": "pickup_shield",
+      "target": "pickup_shield",
+      "text": "beloong.tutorial.pickup_shield",
+      "keys": []
+    },
+    {
+      "id": "talk_mo",
+      "target": "talk_mo",
+      "text": "beloong.tutorial.talk_mo",
+      "keys": [
+        "key.beloong.npc.talk"
+      ]
+    }
+  ],
+  "timeout": 0
+}

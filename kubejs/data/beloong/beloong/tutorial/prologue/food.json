@@ -1,0 +1,22 @@
+{
+  "guide": "food",
+  "mode": "hint",
+  "goal": {
+    "type": "consume",
+    "items": [
+      "ds_aether_addon:dim_sum",
+      "ds_aether_addon:morning_tea"
+    ]
+  },
+  "steps": [
+    {
+      "id": "food",
+      "target": "food",
+      "text": "beloong.tutorial.food",
+      "keys": [
+        "key.use"
+      ]
+    }
+  ],
+  "timeout": 0
+}

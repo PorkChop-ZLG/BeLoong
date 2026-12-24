@@ -27,7 +27,10 @@
               "chatbox": "beloong:prologue/awakening",
               "required": true,
               "delay": 0,
-              "endings": ["identity", "place", "silence"]
+              "endings": [
+                "identity",
+                "place"
+              ]
             }
           ]
         },
@@ -35,7 +38,11 @@
           "id": "stone",
           "route": "beloong:mo_route_1",
           "event": "beloong:story/stone_use",
-          "waystone": [0, 78, -57],
+          "waystone": [
+            0,
+            78,
+            -57
+          ],
           "mirror": "beloong:npc/2_0",
           "hints": [
             {
@@ -48,7 +55,11 @@
               "arrival": true,
               "delay": 600,
               "radius": 12,
-              "endings": ["find", "use", "look"]
+              "endings": [
+                "find",
+                "use",
+                "look"
+              ]
             }
           ]
         },
@@ -109,26 +120,207 @@
         },
         {
           "id": "pool",
-          "result": "ready"
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/pool",
+              "required": true
+            }
+          ]
         },
         {
           "id": "transform",
-          "dragon": true
+          "tutorial": "beloong:prologue/transform"
         },
         {
-          "id": "farewell",
-          "result": "goodbye",
-          "mirror": "beloong:npc/5_1",
-          "finish": [
+          "id": "newborn",
+          "delay": 20,
+          "hints": [
             {
-              "type": "teleport",
-              "position": [
-                0,
-                64,
-                -8
+              "chatbox": "beloong:prologue/newborn",
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "flight_intro",
+          "result": "learn"
+        },
+        {
+          "id": "flight",
+          "tutorial": "beloong:prologue/flight"
+        },
+        {
+          "id": "flight_success",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/flight_success",
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "fly_floor",
+          "route": "beloong:mo_route_4",
+          "arrival": true,
+          "area": [
+            -9,
+            110,
+            -158,
+            9,
+            122,
+            -135
+          ]
+        },
+        {
+          "id": "diet",
+          "result": "eat",
+          "tutorial": "beloong:prologue/land"
+        },
+        {
+          "id": "food",
+          "tutorial": "beloong:prologue/food"
+        },
+        {
+          "id": "treasure_intro",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/treasure",
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "walk_treasury",
+          "route": "beloong:mo_route_5",
+          "arrival": true,
+          "area": [
+            -3,
+            112,
+            -87,
+            3,
+            115,
+            -83
+          ]
+        },
+        {
+          "id": "white_cg",
+          "area": [
+            -3,
+            112,
+            -87,
+            3,
+            115,
+            -83
+          ],
+          "cutscene": "white_dragon_entrance",
+          "cutscene_actor": "beloong:white_dragon"
+        },
+        {
+          "id": "shop_dialogue",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/white_intro",
+              "required": true
+            },
+            {
+              "chatbox": "beloong:prologue/coins",
+              "required": true,
+              "enter": [
+                {
+                  "type": "coins",
+                  "once": "coins"
+                }
               ]
             }
           ]
+        },
+        {
+          "id": "shop_buy",
+          "tutorial": "beloong:prologue/shop_buy",
+          "area": [
+            -7,
+            111,
+            -90,
+            7,
+            116,
+            -80
+          ]
+        },
+        {
+          "id": "craft_dialogue",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/craft",
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "craft_shield",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/recipe"
+            }
+          ],
+          "tutorial": "beloong:prologue/craft_shield"
+        },
+        {
+          "id": "hold_shield",
+          "result": "sell",
+          "tutorial": "beloong:prologue/hold_shield"
+        },
+        {
+          "id": "shop_sell",
+          "tutorial": "beloong:prologue/shop_sell",
+          "area": [
+            -7,
+            111,
+            -90,
+            7,
+            116,
+            -80
+          ]
+        },
+        {
+          "id": "sale_dialogues",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/white_sale",
+              "required": true
+            },
+            {
+              "chatbox": "beloong:prologue/return",
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "glide_intro",
+          "result": "demonstrate"
+        },
+        {
+          "id": "arena",
+          "route": "beloong:mo_route_6",
+          "arrival": true,
+          "area": [
+            -12,
+            62,
+            137,
+            12,
+            76,
+            163
+          ],
+          "event": "beloong:story/arena_stone_use",
+          "waystone": [
+            0,
+            64,
+            150
+          ],
+          "tutorial": "beloong:prologue/glide"
+        },
+        {
+          "id": "arena_hold",
+          "hold": true
         }
       ]
     }
