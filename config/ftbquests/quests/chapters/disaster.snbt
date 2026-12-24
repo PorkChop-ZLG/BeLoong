@@ -120,30 +120,26 @@
 					}
 					type: "item"
 				}
+				{
+					id: "4A3B7F232378E980"
+					item: {
+						count: 1
+						id: "kubejs:progenitor_dragon_scale"
+					}
+					type: "item"
+				}
 			]
 			shape: "none"
 			size: 4.33333333d
-			tasks: [
-				{
-					icon: {
-						id: "minecraft:budding_amethyst"
-					}
-					id: "1D255EE8078C6805"
-					structure: "cataclysm:amethyst_nest"
-					type: "structure"
+			tasks: [{
+				advancement: "beloong:beloong/disaster_lore"
+				criterion: ""
+				icon: {
+					id: "cataclysm:amethyst_crab_shell"
 				}
-				{
-					icon: {
-						id: "cataclysm:amethyst_crab_shell"
-					}
-					id: "62D555316276A5BC"
-					observation_type: "entity_type"
-					observe_type: 5
-					timer: 60L
-					to_observe: "cataclysm:amethyst_crab"
-					type: "observation"
-				}
-			]
+				id: "4B661C8079FE242A"
+				type: "advancement"
+			}]
 			x: -19.4047619d
 			y: 1.04761905d
 		}
@@ -163,19 +159,19 @@
 					xp: 600
 				}
 				{
-					id: "02E268B45F9E8849"
-					item: {
-						count: 1
-						id: "kubejs:progenitor_dragon_scale"
-					}
-					type: "item"
-				}
-				{
 					count: 10
 					id: "12F4EB73493349F6"
 					item: {
 						count: 1
 						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "67FE4DE044886422"
+					item: {
+						count: 1
+						id: "kubejs:progenitor_dragon_heart"
 					}
 					type: "item"
 				}
@@ -650,11 +646,22 @@
 			]
 			shape: "none"
 			size: 4.33333333d
-			tasks: [{
-				id: "415E5EB3763FC678"
-				item: { count: 1, id: "cataclysm:altar_of_amethyst" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					advancement: "beloong:beloong/land_of_dawn"
+					criterion: ""
+					icon: {
+						id: "beloong:dawn_light"
+					}
+					id: "49C5FBCE7D248233"
+					type: "advancement"
+				}
+				{
+					id: "415E5EB3763FC678"
+					item: { count: 1, id: "cataclysm:altar_of_amethyst" }
+					type: "item"
+				}
+			]
 			x: -5.95238095d
 			y: 0.47619048d
 		}

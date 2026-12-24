@@ -1,0 +1,36 @@
+{
+  "parent": "beloong:beloong/root",
+  "criteria": {
+    "enter_disaster": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "beloong:disaster"
+      }
+    }
+  },
+  "display": {
+    "title": {
+      "translate": "beloong.advancement.beloong/disaster"
+    },
+    "description": {
+      "translate": "beloong.advancement.beloong/disaster.desc"
+    },
+    "frame": "task",
+    "icon": {
+      "count": 1,
+      "id": "beloong:disaster_portal_block"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "requirements": [
+    [
+      "enter_disaster"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  },
+  "sends_telemetry_event": true
+}

@@ -676,9 +676,11 @@
 	quest.11FC2E4D6E6B0D93.quest_subtitle: "★★★★★★"
 	quest.11FC2E4D6E6B0D93.title: "Iron's Spells: Dark Doppelganger"
 	quest.1221574EFE6F3EFB.quest_desc: [
-		"&6Defeat all eight lords and craft the Altar of Amethyst."
+		"&6After defeating all eight lords, return to the underground Amethyst Nest and speak with the &dAmethyst Crab&6 once more."
 		""
-		"Place the Amethyst Crab Meat from this quest reward on the altar. Wait for the blessing and retrieve the meat. Place it in the center of the crafting grid, surrounded by the materials from the eight lords."
+		"Earn the \"&bLand of Dawn&r\" advancement and craft an &dAltar of Amethyst&r."
+		""
+		"&eTip:&r Place &dAmethyst Crab Meat&r on the altar and wait briefly to receive &dBlessed Amethyst Crab Meat&r for crafting &6Dawn Light&r."
 	]
 	quest.1221574EFE6F3EFB.title: "Altar of Amethyst"
 	quest.129D51D8293CDE87.quest_desc: ["&9Structure Compass: &b【YUNG】Jungle Temple&r"]
@@ -1451,11 +1453,11 @@
 	quest.366B99B5082468A6.quest_subtitle: "&5&l「Shadow」&r&eLegacy of the Draconic Ancestors"
 	quest.366B99B5082468A6.title: "Act 4: Dragon Heart"
 	quest.36AB6B47419CE439.quest_desc: [
-		"&6Find the Amethyst Nest underground and watch the Amethyst Crab in the pool for 3 seconds."
+		"&6Venture underground in the Disaster dimension and locate an Amethyst Nest."
 		""
-		"The elder recalls the day a rift tore open a thousand years ago. Eight lords now rule the sky, while three weapons lie dormant below."
+		"Find the &dAmethyst Crab&r resting in the pool (&edo not attack it&r), then press the talk key or right-click to speak with it."
 		""
-		"Defeat all eight lords in any order to unlock the altar at the center."
+		"&eComplete the conversation and earn the \"Secrets of the Disaster\" advancement to finish this quest.&r"
 	]
 	quest.36AB6B47419CE439.title: "Amethyst Crab"
 	quest.36D18D859382FB7D.quest_subtitle: "Delicious and Sweet"

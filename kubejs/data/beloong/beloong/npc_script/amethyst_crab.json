@@ -1,0 +1,360 @@
+{
+  "_comment": "天灾维度紫水晶巨蟹（紫水晶长老）两段式 NPC 剧情与对话：进入天灾维度后开启第一段（天灾来历 + 赠予始祖龙鳞 + 授予天灾秘闻进度）；获得灾变行者（cataclysm:kill_all_bosses）后自动推进至第二段（逆卡巴拉与黎明曙光 + 赠予普通紫水晶蟹肉 + 授予黎明之地进度）。",
+  "stories": {
+    "beloong:disaster_elder": {
+      "start": "beloong:beloong/disaster",
+      "stages": [
+        {
+          "id": "first_talk",
+          "result": "lore_done",
+          "finish": [
+            {
+              "type": "give_item",
+              "value": "kubejs:progenitor_dragon_scale",
+              "count": 1,
+              "once": "amethyst_crab_progenitor_scale"
+            }
+          ],
+          "mirror": "beloong:beloong/disaster_lore"
+        },
+        {
+          "id": "wait_eight_kings",
+          "history": "cataclysm:kill_all_bosses"
+        },
+        {
+          "id": "second_talk",
+          "result": "dawn_done",
+          "finish": [
+            {
+              "type": "give_item",
+              "value": "cataclysm:amethyst_crab_meat",
+              "count": 1,
+              "once": "amethyst_crab_meat"
+            }
+          ],
+          "mirror": "beloong:beloong/land_of_dawn"
+        },
+        {
+          "id": "epilogue",
+          "hold": true
+        }
+      ]
+    }
+  },
+  "roles": [
+    {
+      "entity": "cataclysm:amethyst_crab",
+      "name": "beloong.dialogue.amethyst_crab.name",
+      "right": "any",
+      "key": true,
+      "range": 8,
+      "require_topic": false,
+      "nodes": {
+        "start": {
+          "pages": [
+            "beloong.amethyst_crab.default.p1"
+          ],
+          "choices": [
+            {
+              "text": "beloong.amethyst_crab.direct.first",
+              "story": "beloong:disaster_elder",
+              "stage": "first_talk",
+              "direct": true,
+              "next": "p1_intro"
+            },
+            {
+              "text": "beloong.amethyst_crab.direct.wait",
+              "story": "beloong:disaster_elder",
+              "stage": "wait_eight_kings",
+              "direct": true,
+              "next": "repeat_p1"
+            },
+            {
+              "text": "beloong.amethyst_crab.direct.second",
+              "story": "beloong:disaster_elder",
+              "stage": "second_talk",
+              "direct": true,
+              "next": "p2_intro"
+            },
+            {
+              "text": "beloong.amethyst_crab.direct.epilogue",
+              "story": "beloong:disaster_elder",
+              "stage": "epilogue",
+              "direct": true,
+              "next": "repeat_p2"
+            }
+          ]
+        },
+        "p1_intro": {
+          "pages": [
+            "beloong.amethyst_crab.p1.intro.1",
+            "beloong.amethyst_crab.p1.intro.2",
+            "beloong.amethyst_crab.p1.intro.3"
+          ],
+          "choices": [
+            {
+              "text": "beloong.amethyst_crab.p1.opt_who",
+              "next": "p1_who"
+            },
+            {
+              "text": "beloong.amethyst_crab.p1.opt_yinglong",
+              "next": "p1_yinglong"
+            }
+          ]
+        },
+        "p1_who": {
+          "pages": [
+            "beloong.amethyst_crab.p1.who.1",
+            "beloong.amethyst_crab.p1.who.2"
+          ],
+          "choices": [
+            {
+              "text": "beloong.amethyst_crab.p1.opt_listen_origin",
+              "next": "p1_origin"
+            }
+          ]
+        },
+        "p1_yinglong": {
+          "pages": [
+            "beloong.amethyst_crab.p1.yinglong.1",
+            "beloong.amethyst_crab.p1.yinglong.2",
+            "beloong.amethyst_crab.p1.yinglong.3"
+          ],
+          "choices": [
+            {
+              "text": "beloong.amethyst_crab.p1.opt_listen_origin",
+              "next": "p1_origin"
+            }
+          ]
+        },
+        "p1_origin": {
+          "pages": [
+            "beloong.amethyst_crab.p1.origin.1",
+            "beloong.amethyst_crab.p1.origin.2",
+            "beloong.amethyst_crab.p1.origin.3",
+            "beloong.amethyst_crab.p1.origin.4"
+          ],
+          "choices": [
+            {
+              "text": "beloong.amethyst_crab.p1.opt_what_happened",
+              "next": "p1_fall"
+            }
+          ]
+        },
+        "p1_fall": {
+          "pages": [
+            "beloong.amethyst_crab.p1.fall.1",
+            "beloong.amethyst_crab.p1.fall.2",
+            "beloong.amethyst_crab.p1.fall.3",
+            "beloong.amethyst_crab.p1.fall.4",
+            "beloong.amethyst_crab.p1.fall.5",
+            "beloong.amethyst_crab.p1.fall.6"
+          ],
+          "choices": [
+            {
+              "text": "beloong.amethyst_crab.p1.opt_then",
+              "next": "p1_eight_kings"
+            }
+          ]
+        },
+        "p1_eight_kings": {
+          "pages": [
+            "beloong.amethyst_crab.p1.kings.1",
+            "beloong.amethyst_crab.p1.kings.2",
+            "beloong.amethyst_crab.p1.kings.3",
+            "beloong.amethyst_crab.p1.kings.4",
+            "beloong.amethyst_crab.p1.kings.5",
+            "beloong.amethyst_crab.p1.kings.6",
+            "beloong.amethyst_crab.p1.kings.7"
+          ],
+          "choices": [
+            {
+              "text": "beloong.amethyst_crab.p1.opt_how_defeat",
+              "story": "beloong:disaster_elder",
+              "stage": "first_talk",
+              "next": "p1_scale"
+            },
+            {
+              "text": "beloong.amethyst_crab.opt_back",
+              "icon": "back",
+              "story": "beloong:disaster_elder",
+              "stage": "wait_eight_kings",
+              "next": "repeat_p1"
+            },
+            {
+              "text": "beloong.amethyst_crab.opt_back",
+              "icon": "back",
+              "story": "beloong:disaster_elder",
+              "stage": "epilogue",
+              "next": "repeat_p2"
+            }
+          ]
+        },
+        "p1_scale": {
+          "pages": [
+            "beloong.amethyst_crab.p1.scale.1",
+            "beloong.amethyst_crab.p1.scale.2",
+            "beloong.amethyst_crab.p1.scale.3",
+            "beloong.amethyst_crab.p1.scale.4",
+            "beloong.amethyst_crab.p1.scale.5",
+            "beloong.amethyst_crab.p1.scale.6",
+            "beloong.amethyst_crab.p1.scale.7",
+            "beloong.amethyst_crab.p1.scale.8"
+          ],
+          "choices": [
+            {
+              "text": "beloong.amethyst_crab.p1.opt_finish",
+              "icon": "story",
+              "story": "beloong:disaster_elder",
+              "stage": "first_talk",
+              "result": "lore_done"
+            }
+          ]
+        },
+        "repeat_p1": {
+          "pages": [
+            "beloong.amethyst_crab.repeat1.greet"
+          ],
+          "choices": [
+            {
+              "text": "beloong.amethyst_crab.repeat1.opt_lore",
+              "next": "p1_origin"
+            },
+            {
+              "text": "beloong.amethyst_crab.repeat1.opt_scale",
+              "next": "repeat_p1_scale"
+            },
+            {
+              "text": "beloong.amethyst_crab.repeat1.opt_leave",
+              "icon": "leave"
+            }
+          ]
+        },
+        "repeat_p1_scale": {
+          "pages": [
+            "beloong.amethyst_crab.repeat1.scale_tip"
+          ],
+          "choices": [
+            {
+              "text": "beloong.amethyst_crab.opt_back",
+              "icon": "back",
+              "next": "repeat_p1"
+            }
+          ]
+        },
+        "p2_intro": {
+          "pages": [
+            "beloong.amethyst_crab.p2.intro.1",
+            "beloong.amethyst_crab.p2.intro.2",
+            "beloong.amethyst_crab.p2.intro.3"
+          ],
+          "choices": [
+            {
+              "text": "beloong.amethyst_crab.p2.opt_higher_palaces",
+              "next": "p2_qliphoth"
+            }
+          ]
+        },
+        "p2_qliphoth": {
+          "pages": [
+            "beloong.amethyst_crab.p2.qliphoth.1",
+            "beloong.amethyst_crab.p2.qliphoth.2",
+            "beloong.amethyst_crab.p2.qliphoth.3"
+          ],
+          "choices": [
+            {
+              "text": "beloong.amethyst_crab.p2.opt_how_strong",
+              "next": "p2_realms"
+            }
+          ]
+        },
+        "p2_realms": {
+          "pages": [
+            "beloong.amethyst_crab.p2.realms.1",
+            "beloong.amethyst_crab.p2.realms.2",
+            "beloong.amethyst_crab.p2.realms.3",
+            "beloong.amethyst_crab.p2.realms.4",
+            "beloong.amethyst_crab.p2.realms.5",
+            "beloong.amethyst_crab.p2.realms.6",
+            "beloong.amethyst_crab.p2.realms.7",
+            "beloong.amethyst_crab.p2.realms.8"
+          ],
+          "choices": [
+            {
+              "text": "beloong.amethyst_crab.p2.opt_how_break",
+              "story": "beloong:disaster_elder",
+              "stage": "second_talk",
+              "next": "p2_dawn_light"
+            },
+            {
+              "text": "beloong.amethyst_crab.opt_back",
+              "icon": "back",
+              "story": "beloong:disaster_elder",
+              "stage": "epilogue",
+              "next": "repeat_p2"
+            }
+          ]
+        },
+        "p2_dawn_light": {
+          "pages": [
+            "beloong.amethyst_crab.p2.dawn.1",
+            "beloong.amethyst_crab.p2.dawn.2",
+            "beloong.amethyst_crab.p2.dawn.3",
+            "beloong.amethyst_crab.p2.dawn.4",
+            "beloong.amethyst_crab.p2.dawn.5",
+            "beloong.amethyst_crab.p2.dawn.6",
+            "beloong.amethyst_crab.p2.dawn.7",
+            "beloong.amethyst_crab.p2.dawn.8",
+            "beloong.amethyst_crab.p2.dawn.9",
+            "beloong.amethyst_crab.p2.dawn.10",
+            "beloong.amethyst_crab.p2.dawn.11"
+          ],
+          "choices": [
+            {
+              "text": "beloong.amethyst_crab.p2.opt_finish",
+              "icon": "story",
+              "story": "beloong:disaster_elder",
+              "stage": "second_talk",
+              "result": "dawn_done"
+            }
+          ]
+        },
+        "repeat_p2": {
+          "pages": [
+            "beloong.amethyst_crab.repeat2.greet"
+          ],
+          "choices": [
+            {
+              "text": "beloong.amethyst_crab.repeat2.opt_qliphoth",
+              "next": "p2_qliphoth"
+            },
+            {
+              "text": "beloong.amethyst_crab.repeat2.opt_dawn",
+              "next": "repeat_p2_dawn"
+            },
+            {
+              "text": "beloong.amethyst_crab.repeat2.opt_lore",
+              "next": "p1_origin"
+            },
+            {
+              "text": "beloong.amethyst_crab.repeat2.opt_leave",
+              "icon": "leave"
+            }
+          ]
+        },
+        "repeat_p2_dawn": {
+          "pages": [
+            "beloong.amethyst_crab.repeat2.dawn_tip"
+          ],
+          "choices": [
+            {
+              "text": "beloong.amethyst_crab.opt_back",
+              "icon": "back",
+              "next": "repeat_p2"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -783,9 +783,11 @@
 	quest.11FC2E4D6E6B0D93.quest_subtitle: "★★★★★★"
 	quest.11FC2E4D6E6B0D93.title: "Sắt Ma Thuật: Song Sinh Hắc Ám"
 	quest.1221574EFE6F3EFB.quest_desc: [
-		"&6Đánh bại cả tám lãnh chúa và chế tạo tế đàn thạch anh tím."
+		"&6Sau khi đánh bại cả tám lãnh chúa, hãy quay lại Tổ Thạch Anh Tím dưới lòng đất và trò chuyện lại với &dTinh Thạch Cự Giáp&6."
 		""
-		"Nhận thịt cua từ phần thưởng và đặt lên tế đàn. Chờ một lát rồi lấy thịt cua được ban phước. Đặt nó ở ô giữa bàn chế tạo, bao quanh bằng nguyên liệu của tám lãnh chúa để tạo Ánh Bình Minh."
+		"Đạt thành tựu \"&bVùng Đất Bình Minh&r\" và chế tạo &dTế Đàn Thạch Anh Tím&r."
+		""
+		"&eMẹo:&r Đặt &dThịt Cua Thạch Anh Tím&r lên tế đàn, chờ một lát để nhận &dThịt Cua Được Ban Phước&r dùng chế tạo &6Ánh Bình Minh&r."
 	]
 	quest.1221574EFE6F3EFB.quest_subtitle: "Lời chúc phúc của tộc cua"
 	quest.1221574EFE6F3EFB.title: "Tế đàn thạch anh tím"
@@ -1947,11 +1949,11 @@
 	quest.366B99B5082468A6.quest_subtitle: "&5&l「Ảnh」&r&eDi sản của tiền hiệp long tộc"
 	quest.366B99B5082468A6.title: "Hồi 4: Long Tâm"
 	quest.36AB6B47419CE439.quest_desc: [
-		"&6Tìm tổ thạch anh tím dưới lòng đất và nhìn Tinh Thạch Cự Giáp giữa hồ trong 3 giây."
+		"&6Đi sâu xuống lòng đất trong chiều không gian Thiên Tai và tìm Tổ Thạch Anh Tím."
 		""
-		"Trưởng lão kể rằng nghìn năm trước, một khe nứt đã đưa các cường giả đến đây. Tám vị lãnh chúa chiếm cứ bầu trời, còn ba thứ vũ khí vẫn ngủ yên dưới lòng đất."
+		"Tìm &dTinh Thạch Cự Giáp&r đang ẩn mình trong hồ (&eđừng tấn công nó&r), rồi nhấn phím trò chuyện hoặc chuột phải để đối thoại."
 		""
-		"Khiêu chiến tám vị lãnh chúa theo thứ tự tùy ý. Sau khi thắng cả tám, hãy chế tạo tế đàn ở giữa."
+		"&eHoàn thành cuộc trò chuyện và đạt thành tựu \"Bí Sử Thiên Tai\" để hoàn tất nhiệm vụ.&r"
 	]
 	quest.36AB6B47419CE439.quest_subtitle: "Trưởng lão giữa hồ"
 	quest.36AB6B47419CE439.title: "Tinh Thạch Cự Giáp"
