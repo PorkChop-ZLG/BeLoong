@@ -42,7 +42,9 @@
       "id": "sell_done",
       "target": "sell_done",
       "text": "beloong.tutorial.sell_done",
-      "keys": []
+      "keys": [
+        "key.keyboard.escape"
+      ]
     },
     {
       "id": "pickup_shield",

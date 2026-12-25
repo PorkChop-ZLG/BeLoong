@@ -3,10 +3,7 @@
   "mode": "guide",
   "goal": {
     "type": "growth",
-    "items": [
-      "dragonsurvival:elder_dragon_bone",
-      "dragonsurvival:heart_element"
-    ]
+    "advancement": "beloong:beloong/young_dragon"
   },
   "steps": [
     {
@@ -16,20 +13,6 @@
       "keys": [
         "key.use"
       ]
-    },
-    {
-      "id": "growth_heart",
-      "target": "growth_heart",
-      "text": "beloong.tutorial.growth_heart",
-      "keys": [
-        "key.use"
-      ]
-    },
-    {
-      "id": "growth_pickup",
-      "target": "growth_pickup",
-      "text": "beloong.tutorial.growth_pickup",
-      "keys": []
     },
     {
       "id": "growth_rest",

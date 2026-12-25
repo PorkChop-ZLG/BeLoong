@@ -65,7 +65,9 @@
       "id": "shop_done",
       "target": "shop_done",
       "text": "beloong.tutorial.shop_done",
-      "keys": []
+      "keys": [
+        "key.keyboard.escape"
+      ]
     }
   ],
   "timeout": 0

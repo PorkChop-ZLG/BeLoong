@@ -1,42 +1,52 @@
 {
   "prompt": "",
-  "promptAt": 7200,
+  "promptAt": 12500,
   "captions": [
     {
       "key": "beloong.prologue.n22.line14",
       "start": 250,
       "fadeIn": 700,
-      "end": 0,
-      "fadeOut": 0,
-      "row": -3,
+      "end": 4000,
+      "fadeOut": 550,
+      "row": 0,
       "scale": 1
     },
     {
       "key": "beloong.prologue.n22.line15",
-      "start": 2050,
+      "start": 4050,
       "fadeIn": 700,
-      "end": 0,
-      "fadeOut": 0,
-      "row": -1,
+      "end": 7000,
+      "fadeOut": 550,
+      "row": 0,
       "scale": 1
     },
     {
       "key": "beloong.prologue.n22.line16",
-      "start": 3850,
+      "start": 7050,
       "fadeIn": 700,
-      "end": 0,
-      "fadeOut": 0,
-      "row": 1,
+      "end": 10500,
+      "fadeOut": 550,
+      "row": 0,
       "scale": 1
     },
     {
       "key": "beloong.prologue.n22.line17",
-      "start": 5650,
+      "start": 10550,
       "fadeIn": 700,
       "end": 0,
       "fadeOut": 0,
-      "row": 3,
+      "row": 0,
       "scale": 1
+    },
+    {
+      "key": "beloong.prologue.n22.line18",
+      "start": 11800,
+      "fadeIn": 700,
+      "end": 0,
+      "fadeOut": 0,
+      "row": 0,
+      "scale": 0.85,
+      "centerY": 0.72
     }
   ]
 }

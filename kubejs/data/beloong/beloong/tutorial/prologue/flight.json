@@ -12,6 +12,14 @@
       "keys": [
         "dragonsurvival.keybind.toggle_flight"
       ]
+    },
+    {
+      "id": "takeoff",
+      "target": "takeoff",
+      "text": "beloong.tutorial.takeoff",
+      "keys": [
+        "key.jump"
+      ]
     }
   ],
   "timeout": 0

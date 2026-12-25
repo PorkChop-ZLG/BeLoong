@@ -14,6 +14,14 @@
       ]
     },
     {
+      "id": "takeoff",
+      "target": "takeoff",
+      "text": "beloong.tutorial.takeoff",
+      "keys": [
+        "key.jump"
+      ]
+    },
+    {
       "id": "glide",
       "target": "glide",
       "text": "beloong.tutorial.glide",
