@@ -1,0 +1,184 @@
+{
+  "theme": "beloong:gal/mo",
+  "isScreen": true,
+  "isEsc": false,
+  "isPause": false,
+  "hideGui": true,
+  "isHistoricalSkip": false,
+  "autoPlayTick": 32,
+  "dialogues": {
+    "start": [
+      {
+        "dialogBox": {
+          "text": "beloong.prologue.n20.line01",
+          "name": {
+            "translate": "beloong.prologue.you",
+            "color": "#ffe1a1"
+          }
+        },
+        "portrait": [
+          "backdrop"
+        ]
+      },
+      {
+        "dialogBox": {
+          "text": "beloong.prologue.n20.line02",
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          }
+        },
+        "portrait": [
+          "backdrop",
+          "actor_explain"
+        ]
+      },
+      {
+        "dialogBox": {
+          "text": "beloong.prologue.n20.line03",
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          }
+        },
+        "portrait": [
+          "backdrop",
+          "actor_serious"
+        ],
+        "options": [
+          {
+            "text": "beloong.prologue.n20.line04",
+            "next": ""
+          }
+        ]
+      },
+      {
+        "dialogBox": {
+          "text": "beloong.prologue.n20.line05",
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          }
+        },
+        "portrait": [
+          "backdrop",
+          "actor_smile"
+        ],
+        "options": [
+          {
+            "text": "beloong.prologue.n20.line06",
+            "next": ""
+          }
+        ]
+      },
+      {
+        "dialogBox": {
+          "text": "beloong.prologue.n20.line07",
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          }
+        },
+        "portrait": [
+          "backdrop",
+          "actor_explain"
+        ],
+        "options": [
+          {
+            "text": "beloong.prologue.n20.line08",
+            "next": ""
+          }
+        ]
+      },
+      {
+        "dialogBox": {
+          "text": "beloong.prologue.n20.line09",
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          }
+        },
+        "portrait": [
+          "backdrop",
+          "actor_tease"
+        ],
+        "options": [
+          {
+            "text": "beloong.prologue.n20.line10",
+            "next": ""
+          }
+        ]
+      },
+      {
+        "dialogBox": {
+          "text": "",
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          }
+        },
+        "portrait": [
+          "backdrop",
+          "actor_tease"
+        ],
+        "options": [
+          {
+            "text": "beloong.prologue.n20.line11",
+            "next": ""
+          }
+        ]
+      },
+      {
+        "dialogBox": {
+          "text": "",
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          }
+        },
+        "portrait": [
+          "backdrop",
+          "actor_tease"
+        ],
+        "options": [
+          {
+            "text": "beloong.prologue.n20.line12",
+            "next": ""
+          }
+        ]
+      },
+      {
+        "dialogBox": {
+          "text": "beloong.prologue.n20.line13",
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          }
+        },
+        "portrait": [
+          "backdrop",
+          "actor_smile"
+        ]
+      },
+      {
+        "dialogBox": {
+          "text": "beloong.prologue.n20.line14",
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          }
+        },
+        "portrait": [
+          "backdrop",
+          "actor_serious"
+        ],
+        "options": [
+          {
+            "text": "beloong.prologue.n20.line15",
+            "next": "finish"
+          }
+        ]
+      }
+    ]
+  }
+}

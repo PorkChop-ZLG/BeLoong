@@ -727,15 +727,6 @@
 					}
 					type: "item"
 				}
-				{
-					auto: "invisible"
-					command: "/execute in beloong:loong_palace run data merge block 0 65 203 {cooldown_ends_at:0L}"
-					id: "27E39DE988D34A56"
-					permission_level: 2
-					silent: true
-					team_reward: true
-					type: "command"
-				}
 			]
 			tasks: [{
 				advancement: "beloong:beloong/dragon_curse"
@@ -753,21 +744,11 @@
 			}
 			icon_scale: 2.0d
 			id: "3D74C6BF68CB4A92"
-			rewards: [
-				{
-					id: "7B7783819D4FE20E"
-					type: "xp"
-					xp: 100
-				}
-				{
-					id: "03E5068875A3B85C"
-					item: {
-						count: 1
-						id: "dragonsurvival:dragon_soul"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "7B7783819D4FE20E"
+				type: "xp"
+				xp: 100
+			}]
 			tasks: [{
 				advancement: "beloong:beloong/combat_training"
 				criterion: ""
@@ -801,13 +782,6 @@
 						id: "beloong:eternal_porkchop"
 					}
 					type: "item"
-				}
-				{
-					advancement: "beloong:beloong/finish_beginner_tutorial"
-					auto: "invisible"
-					criterion: ""
-					id: "29DF8A62E564F2EE"
-					type: "advancement"
 				}
 			]
 			shape: "diamond"
@@ -942,18 +916,13 @@
 			id: "7F6793C865F7784D"
 			invisible: true
 			optional: true
-			rewards: [{
-				advancement: "beloong:beloong/skip_beginner_tutorial"
-				criterion: ""
-				id: "345C4E204B91CACF"
-				type: "advancement"
-			}]
 			shape: "none"
 			tasks: [{
-				dimension: "minecraft:overworld"
+				advancement: "beloong:beloong/skip_beginner_tutorial"
+				criterion: ""
 				disable_toast: true
 				id: "51C247484A3AF4FF"
-				type: "dimension"
+				type: "advancement"
 			}]
 			x: -28.0d
 			y: -5.0d

@@ -1,0 +1,113 @@
+{
+  "theme": "beloong:gal/mo",
+  "isScreen": true,
+  "isEsc": false,
+  "isPause": false,
+  "hideGui": true,
+  "isHistoricalSkip": false,
+  "autoPlayTick": 32,
+  "dialogues": {
+    "start": [
+      {
+        "dialogBox": {
+          "text": "beloong.prologue.n22.line04",
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          }
+        },
+        "portrait": [
+          "backdrop",
+          "actor_worried"
+        ]
+      },
+      {
+        "dialogBox": {
+          "text": "beloong.prologue.n22.line05",
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          }
+        },
+        "portrait": [
+          "backdrop",
+          "actor_serious"
+        ],
+        "options": [
+          {
+            "text": "beloong.prologue.n22.line06",
+            "next": ""
+          }
+        ]
+      },
+      {
+        "dialogBox": {
+          "text": "beloong.prologue.n22.line07",
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          }
+        },
+        "portrait": [
+          "backdrop",
+          "actor_point"
+        ],
+        "options": [
+          {
+            "text": "beloong.prologue.n22.line08",
+            "next": ""
+          },
+          {
+            "text": "beloong.prologue.n22.line09",
+            "next": ""
+          }
+        ]
+      },
+      {
+        "dialogBox": {
+          "text": "beloong.prologue.n22.line10",
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          }
+        },
+        "portrait": [
+          "backdrop",
+          "actor_gentle"
+        ]
+      },
+      {
+        "dialogBox": {
+          "text": "beloong.prologue.n22.line11",
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          }
+        },
+        "portrait": [
+          "backdrop",
+          "actor_worried"
+        ]
+      },
+      {
+        "dialogBox": {
+          "text": "beloong.prologue.n22.line12",
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          }
+        },
+        "portrait": [
+          "backdrop",
+          "actor_serious"
+        ],
+        "options": [
+          {
+            "text": "beloong.prologue.n22.line13",
+            "next": "finish"
+          }
+        ]
+      }
+    ]
+  }
+}

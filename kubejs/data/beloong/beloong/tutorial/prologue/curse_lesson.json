@@ -1,0 +1,62 @@
+{
+  "guide": "curse_lesson",
+  "mode": "guide",
+  "goal": {
+    "type": "curse",
+    "ability": "dragonsurvival:qi_concentration",
+    "advancement": "beloong:beloong/dragon_curse"
+  },
+  "steps": [
+    {
+      "id": "curse_lesson",
+      "target": "curse_lesson",
+      "text": "beloong.tutorial.curse_lesson",
+      "keys": [
+        "key.inventory"
+      ]
+    },
+    {
+      "id": "curse_return",
+      "target": "curse_return",
+      "text": "beloong.tutorial.curse_return",
+      "keys": []
+    },
+    {
+      "id": "curse_species",
+      "target": "curse_species",
+      "text": "beloong.tutorial.curse_species",
+      "keys": []
+    },
+    {
+      "id": "curse_read",
+      "target": "curse_read",
+      "text": "beloong.tutorial.curse_read",
+      "keys": []
+    },
+    {
+      "id": "curse_magic",
+      "target": "curse_magic",
+      "text": "beloong.tutorial.curse_magic",
+      "keys": []
+    },
+    {
+      "id": "curse_scroll",
+      "target": "curse_scroll",
+      "text": "beloong.tutorial.curse_scroll",
+      "keys": []
+    },
+    {
+      "id": "curse_level",
+      "target": "curse_level",
+      "text": "beloong.tutorial.curse_level",
+      "keys": []
+    },
+    {
+      "id": "curse_close",
+      "target": "curse_close",
+      "text": "beloong.tutorial.curse_close",
+      "keys": []
+    }
+  ],
+  "timeout": 0
+}

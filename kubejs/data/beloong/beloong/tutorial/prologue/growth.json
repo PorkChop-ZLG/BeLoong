@@ -1,0 +1,42 @@
+{
+  "guide": "growth",
+  "mode": "guide",
+  "goal": {
+    "type": "growth",
+    "items": [
+      "dragonsurvival:elder_dragon_bone",
+      "dragonsurvival:heart_element"
+    ]
+  },
+  "steps": [
+    {
+      "id": "growth",
+      "target": "growth",
+      "text": "beloong.tutorial.growth",
+      "keys": [
+        "key.use"
+      ]
+    },
+    {
+      "id": "growth_heart",
+      "target": "growth_heart",
+      "text": "beloong.tutorial.growth_heart",
+      "keys": [
+        "key.use"
+      ]
+    },
+    {
+      "id": "growth_pickup",
+      "target": "growth_pickup",
+      "text": "beloong.tutorial.growth_pickup",
+      "keys": []
+    },
+    {
+      "id": "growth_rest",
+      "target": "growth_rest",
+      "text": "beloong.tutorial.growth_rest",
+      "keys": []
+    }
+  ],
+  "timeout": 3600
+}

@@ -1,0 +1,33 @@
+{
+  "prompt": "",
+  "promptAt": 4050,
+  "captions": [
+    {
+      "key": "beloong.prologue.n22.line01",
+      "start": 250,
+      "fadeIn": 700,
+      "end": 0,
+      "fadeOut": 0,
+      "row": -2,
+      "scale": 1
+    },
+    {
+      "key": "beloong.prologue.n22.line02",
+      "start": 1600,
+      "fadeIn": 700,
+      "end": 0,
+      "fadeOut": 0,
+      "row": 0,
+      "scale": 1
+    },
+    {
+      "key": "beloong.prologue.n22.line03",
+      "start": 2950,
+      "fadeIn": 700,
+      "end": 0,
+      "fadeOut": 0,
+      "row": 2,
+      "scale": 1
+    }
+  ]
+}

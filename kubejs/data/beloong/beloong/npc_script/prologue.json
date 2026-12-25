@@ -684,7 +684,178 @@
         },
         {
           "id": "morning_hold",
-          "hold": true,
+          "tutorial": "beloong:prologue/growth",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/growth_rest"
+            }
+          ],
+          "environment": {
+            "time": {
+              "value": 1000,
+              "transition": 0
+            }
+          }
+        },
+        {
+          "id": "curse_talk",
+          "result": "learn_curse",
+          "environment": {
+            "time": {
+              "value": 1000,
+              "transition": 0
+            }
+          }
+        },
+        {
+          "id": "curse_lesson",
+          "tutorial": "beloong:prologue/curse_lesson",
+          "enter": [
+            {
+              "type": "command",
+              "value": "experience add @s 30 levels",
+              "once": "prologue_curse_levels"
+            }
+          ],
+          "environment": {
+            "time": {
+              "value": 1000,
+              "transition": 0
+            }
+          }
+        },
+        {
+          "id": "trial_intro",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/trial_intro",
+              "required": true
+            }
+          ],
+          "environment": {
+            "time": {
+              "value": 1000,
+              "transition": 0
+            }
+          }
+        },
+        {
+          "id": "walk_trial",
+          "route": "beloong:mo_route_9",
+          "arrival": true,
+          "area": [
+            -21,
+            62,
+            178,
+            21,
+            90,
+            225
+          ],
+          "environment": {
+            "time": {
+              "value": 1000,
+              "transition": 0
+            }
+          }
+        },
+        {
+          "id": "golem_trial",
+          "result": "retry_trial",
+          "trial": {
+            "entity": "minecraft:iron_golem",
+            "advancement": "beloong:beloong/combat_training",
+            "spawn": [
+              0.5,
+              65,
+              203.5
+            ],
+            "bounds": [
+              -21,
+              62,
+              178,
+              21,
+              90,
+              225
+            ],
+            "watch": [
+              -9.5,
+              80,
+              202.5
+            ],
+            "landing": [
+              -4.5,
+              65,
+              203.5
+            ],
+            "ticks": 2400
+          },
+          "environment": {
+            "time": {
+              "value": 1000,
+              "transition": 0
+            }
+          }
+        },
+        {
+          "id": "soul_gift",
+          "result": "try_soul",
+          "environment": {
+            "time": {
+              "value": 1000,
+              "transition": 0
+            }
+          }
+        },
+        {
+          "id": "soul_use",
+          "soul_use": true,
+          "environment": {
+            "time": {
+              "value": 1000,
+              "transition": 0
+            }
+          }
+        },
+        {
+          "id": "soul_change",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/soul_change",
+              "required": true
+            }
+          ],
+          "environment": {
+            "time": {
+              "value": 1000,
+              "transition": 0
+            }
+          }
+        },
+        {
+          "id": "alarm",
+          "narration": true,
+          "enter": [
+            {
+              "type": "sound",
+              "value": "minecraft:item.goat_horn.sound.0"
+            }
+          ],
+          "environment": {
+            "time": {
+              "value": 1000,
+              "transition": 0
+            }
+          }
+        },
+        {
+          "id": "evacuation",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/evacuation",
+              "required": true
+            }
+          ],
+          "evacuate": true,
           "environment": {
             "time": {
               "value": 1000,

@@ -1513,7 +1513,7 @@
 		""
 		"Ngươi có thể nhấn&d【Shift+chuột phải】&r để&ađặt Long Hồn xuống đất&r ngắm dáng vẻ của mình；cũng có thể&dnhấn giữ chuột phải&r lần nữa để&aphục hồi trạng thái cũ&r."
 		""
-		"&c&lĐến đây, hướng dẫn tân thủ đã hoàn toàn kết thúc!&r Ngươi có thể trải nghiệm các loài long khác, tới&2Thế Giới Chính&r để bắt đầu phiêu lưu thật sự."
+		"Giữ lấy Long Hồn và lắng nghe &dMạt&r nói tiếp."
 	]
 	quest.294DCB1F2F69927E.quest_subtitle: "Bấm để xem chi tiết"
 	quest.294DCB1F2F69927E.title: "&a&lLong Hồn Truyền Thừa"
@@ -2204,13 +2204,13 @@
 	quest.3D40BFE799CE54AD.quest_subtitle: "Bấm để hiểu Địa Hoàng Long"
 	quest.3D40BFE799CE54AD.title: "Địa Hoàng Long"
 	quest.3D74C6BF68CB4A92.quest_desc: [
-		"&6Nhiệm vụ: uống Bình Bất Cát, triệu hồi Thiết Cương Giả và hạ gục"
+		"&6Nhiệm vụ: hạ gục Thiết Cương Giả do Mạt triệu hồi"
 		""
 		"Ngươi đã gần như hiểu được những đặc sắc và lối chơi chính của gói tích hợp&e『&6Hóa Long&e』&r. Đã tới lúc kiểm tra thành quả học tập."
 		""
-		"Ngươi cần uống&5Bình Bất Cát&r nhận được từ nhiệm vụ trước, rồi tới gần&eLồng Sinh Thử Thách&6 giữa Diễn Vũ Đài, lúc đó sẽ tự động sinh một&fThiết Cương Giả&r. Ngươi có thể dùng&cbất kỳ cách nào&r, chỉ cần&cgiết được Thiết Cương Giả&r là qua."
+		"Theo &dMạt&r đến giữa Diễn Vũ Đài. Hãy tận dụng lợi thế bay và tự mình hạ gục &fThiết Cương Giả&r."
 		""
-		"Chú ý: kỹ năng&b“Luồng Khí Thang”&r của Thái Hà Long không được tính là giết. Nếu bí, nhận&fThỏi Sắt&r cũng hoàn thành được nhiệm vụ này."
+		"Nếu Mạt ra tay kết thúc trận đấu, hãy đợi nàng đáp xuống rồi nhấn &ephím tương tác&r để thử lại."
 	]
 	quest.3D74C6BF68CB4A92.quest_subtitle: "Bấm để xem chi tiết"
 	quest.3D74C6BF68CB4A92.title: "Tập Huấn Thực Chiến"
