@@ -1,0 +1,36 @@
+{
+  "guide": "breath_cast",
+  "mode": "guide",
+  "goal": {
+    "type": "ability_cast",
+    "ability": "dragonsurvival:wind_breath",
+    "fallback_slot": 0
+  },
+  "steps": [
+    {
+      "id": "breath_cast",
+      "target": "breath_cast",
+      "text": "beloong.tutorial.breath_cast",
+      "keys": [
+        "dragonsurvival.keybind.use_ability"
+      ]
+    },
+    {
+      "id": "breath_release",
+      "target": "breath_release",
+      "text": "beloong.tutorial.breath_release",
+      "keys": [
+        "dragonsurvival.keybind.use_ability"
+      ]
+    },
+    {
+      "id": "breath_select",
+      "target": "breath_select",
+      "text": "beloong.tutorial.breath_select",
+      "keys": [
+        "dragonsurvival.keybind.next_ability"
+      ]
+    }
+  ],
+  "timeout": 0
+}

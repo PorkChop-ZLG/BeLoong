@@ -10,8 +10,7 @@
               "type_specific": {
                 "type": "dragonsurvival:dragon_predicate",
                 "dragon_species": [
-                  "dragonsurvival:aether_dragon",
-                  "dragonsurvival:beginner_aether_dragon"
+                  "dragonsurvival:aether_dragon"
                 ]
               }
             }

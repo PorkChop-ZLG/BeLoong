@@ -1,0 +1,6 @@
+#Bring the owner's following maids (on foot or on their horse) along when the owner changes dimension.
+#Touhou Little Maid only lets them follow within a dimension. Maids seated on a dragon always come along.
+followAcrossDimensions = true
+#Log what the mod does with seated and riding maids (seating, teleports, dimension changes, blocked dismounts, saddle transfers).
+#Logged at INFO level, so it shows in latest.log. For troubleshooting; can be noisy.
+verboseLogging = false

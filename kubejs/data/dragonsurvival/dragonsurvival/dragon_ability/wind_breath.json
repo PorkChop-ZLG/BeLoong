@@ -59,11 +59,11 @@
                   "per_level_above_first": 1.0
                 },
                 "values": [
-                  2.0,
+                  2.5,
                   5.0,
                   10.0,
-                  20.0,
-                  50.0,
+                  30.0,
+                  60.0,
                   100.0
                 ]
               },
@@ -130,7 +130,7 @@
               "secondary_particle": {
                 "type": "minecraft:white_smoke"
               },
-              "speed_per_growth": 0.01,
+              "speed_per_growth": 0.0145,
               "spread": 0.03
             }
           ],

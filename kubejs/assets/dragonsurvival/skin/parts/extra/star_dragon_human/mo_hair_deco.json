@@ -1,0 +1,11 @@
+{
+  "key": "mo_hair_deco",
+  "texture": "dragonsurvival:textures/dragon/custom/mo_hair_deco.png",
+  "average_hue": 0.749163179916318,
+  "applicable_species": [
+    "dragonsurvival:star_dragon_human"
+  ],
+  "applicable_bodies": [
+    "dragonsurvival:star_body_human"
+  ]
+}

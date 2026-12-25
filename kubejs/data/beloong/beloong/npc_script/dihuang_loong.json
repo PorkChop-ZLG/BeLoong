@@ -1,0 +1,85 @@
+{
+  "roles": [
+    {
+      "entity": "beloong:dihuang_loong",
+      "name": "beloong.dialogue.dihuang_loong.name",
+      "right": "any",
+      "key": true,
+      "range": 8,
+      "nodes": {
+        "start": {
+          "pages": [
+            "beloong.dialogue.dihuang_loong.p1",
+            "beloong.dialogue.dihuang_loong.p2"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n04.line02",
+              "story": "beloong:prologue",
+              "stage": "audience",
+              "direct": true,
+              "next": "audience"
+            }
+          ]
+        },
+        "audience": {
+          "pages": [
+            "beloong.prologue.n04.line02",
+            "beloong.prologue.n04.line03"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n04.line04",
+              "next": "prophecy"
+            }
+          ]
+        },
+        "prophecy": {
+          "pages": [
+            "beloong.prologue.n04.line05",
+            "beloong.prologue.n04.line06",
+            "beloong.prologue.n04.line07"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n04.line08",
+              "next": "awaken"
+            },
+            {
+              "text": "beloong.prologue.n04.line10",
+              "next": "save"
+            }
+          ]
+        },
+        "awaken": {
+          "pages": [
+            "beloong.prologue.n04.line09"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n04.line12",
+              "automatic": false,
+              "story": "beloong:prologue",
+              "stage": "audience",
+              "result": "accept"
+            }
+          ]
+        },
+        "save": {
+          "pages": [
+            "beloong.prologue.n04.line11"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n04.line12",
+              "automatic": false,
+              "story": "beloong:prologue",
+              "stage": "audience",
+              "result": "accept"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

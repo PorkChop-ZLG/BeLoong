@@ -16,7 +16,7 @@ menu_background {
   image_path = [source:local]/config/fancymenu/assets/loading_3.png
   slide = false
   repeat_texture = false
-  fallback_path = [source:local]/config/fancymenu/assets/bg1.png
+  fallback_path = [source:local]/config/fancymenu/assets/bg_jiangnan_qinglong_fallback.png
   parallax = false
   parallax_intensity = 0.02
   invert_parallax = false

@@ -1,0 +1,25 @@
+{
+  "guide": "growth",
+  "mode": "guide",
+  "goal": {
+    "type": "growth",
+    "advancement": "beloong:beloong/young_dragon"
+  },
+  "steps": [
+    {
+      "id": "growth",
+      "target": "growth",
+      "text": "beloong.tutorial.growth",
+      "keys": [
+        "key.use"
+      ]
+    },
+    {
+      "id": "growth_rest",
+      "target": "growth_rest",
+      "text": "beloong.tutorial.growth_rest",
+      "keys": []
+    }
+  ],
+  "timeout": 3600
+}

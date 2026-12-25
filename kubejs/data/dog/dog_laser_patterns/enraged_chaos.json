@@ -1,0 +1,33 @@
+{
+  "spawn": "target",
+  "phases": [
+    2
+  ],
+  "max_health": 0.29999998,
+  "emitters": [
+    {
+      "type": "dog:ring",
+      "count": 4,
+      "radius_blocks": 8,
+      "height": 1,
+      "aim": "down",
+      "length": 140,
+      "radius": 2,
+      "random_phase": true
+    },
+    {
+      "type": "dog:shell",
+      "count": 100,
+      "shell_radius": 100,
+      "scatter": 35,
+      "length": 220
+    },
+    {
+      "type": "dog:converge",
+      "count": 24,
+      "shell_radius": 70,
+      "focus": "target_eyes",
+      "length": 160
+    }
+  ]
+}

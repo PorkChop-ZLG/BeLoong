@@ -149,4 +149,6 @@ ServerEvents.recipes(event => {
             'irons_spellbooks:arcane_essence'
         ]
     )
+    // 移除末影龙增强的终焉水晶合成配方（已设置 requireSpecialSummon = false，避免误导玩家）
+    event.remove({ output: 'enderdragonplus:ending_crystal' })
 })

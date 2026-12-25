@@ -1,5 +1,5 @@
 {
-  "_comment": "变龙之后在化龙池边与末的收尾对话。四页末的台词，最后一页挂玩家选项 opt_wait「§e等一下，你别走啊」，next:-1 结束对话，click 执行两条命令：①发放结束进度 beloong:npc/5_1；②把末传送回龙宫维度 (0,64,-8)。⚠️ 传送目标必须写 @n[type=beloong:mo]：本命令由 ComponentEvent.executeCommands 以玩家身份执行（ComponentEvent.java:142-153），@s 是玩家；ChatBox 的 <target> 占位符解析出的是显示名（MVELUtil.java:170-173,225-230），不是选择器。用 in+positioned 指定绝对维度和坐标（不写 ~ 相对量），这样与以谁为执行者无关。",
+  "_comment": "变龙之后在化龙池边与末的收尾对话。四页末的台词后，选项跳到收尾过渡页（index 4）以页面级 command 执行传送与授予 5_1，并由 ON_START JUMP -1 自动关闭对话框（避开 ChatBox 1.1.5.1+ next=-1 与 click.command 竞态）。",
   "theme": "beloong:minimal",
   "isPause": false,
   "isScreen": true,
@@ -31,11 +31,21 @@
         "options": [
           {
             "text": "beloong.chatbox.dragon_talk.opt_wait",
-            "next": "-1",
-            "click": {
-              "type": "command",
-              "value": "execute as @s run advancement grant @s only beloong:npc/5_1; execute in beloong:loong_palace positioned 0 64 -8 run tp @n[type=beloong:mo] 0 64 -8"
-            }
+            "next": "4"
+          }
+        ]
+      },
+      {
+        "dialogBox": {
+          "name": "",
+          "text": ""
+        },
+        "command": "beloong mynpc beloong:mo tp 0 64 -8; execute as @s run advancement grant @s only beloong:npc/5_1",
+        "renderEvents": [
+          {
+            "trigger": "ON_START",
+            "type": "JUMP",
+            "value": "-1"
           }
         ]
       }

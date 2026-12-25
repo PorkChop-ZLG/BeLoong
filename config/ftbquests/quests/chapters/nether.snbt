@@ -1540,6 +1540,10 @@
 		}
 		{
 			dependencies: ["1C637B2176DD1B81"]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "dragonsurvival:ice_dragon_altar"
+			}
 			id: "2F65D8FD77A5EE2B"
 			rewards: [
 				{
@@ -1565,14 +1569,29 @@
 					type: "item"
 				}
 			]
-			tasks: [{
-				icon: {
-					id: "dragonsurvival:ice_dragon_altar"
+			tasks: [
+				{
+					advancement: "dungeons_arise:find_heavenly_rider"
+					criterion: ""
+					id: "39815FAB4213FF18"
+					optional_task: true
+					type: "advancement"
 				}
-				id: "7A4E1467D9DDAFCF"
-				structure: "bosses_of_mass_destruction:lich_tower"
-				type: "structure"
-			}]
+				{
+					advancement: "dungeons_arise:find_heavenly_conqueror"
+					criterion: ""
+					id: "687EAD305D0718D1"
+					optional_task: true
+					type: "advancement"
+				}
+				{
+					advancement: "dungeons_arise:find_heavenly_challenger"
+					criterion: ""
+					id: "3AEA37CE19C15199"
+					optional_task: true
+					type: "advancement"
+				}
+			]
 			x: 0.0d
 			y: -46.0d
 		}
@@ -1816,6 +1835,25 @@
 			}]
 			x: 0.0d
 			y: 62.0d
+		}
+		{
+			dependencies: ["72885815B807121A"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "dog:draconic_soul_fragment"
+			}
+			id: "4D6F1D920CF89E2B"
+			optional: true
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "59D44E79D01C2B20"
+				item: { count: 1, id: "dog:draconic_soul_fragment" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -58.0d
 		}
 		{
 			dependencies: ["72885815B807121A"]

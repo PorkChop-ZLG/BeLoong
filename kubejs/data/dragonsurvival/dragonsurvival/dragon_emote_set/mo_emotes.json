@@ -1,0 +1,103 @@
+{
+  "emotes": [
+    {
+      "animation_key": "mo_dance",
+      "speed": 1.0,
+      "duration": -1,
+      "loops": true,
+      "blend": false,
+      "locks_head": false,
+      "locks_tail": false,
+      "third_person": true,
+      "can_move": false
+    },
+    {
+      "animation_key": "mo_hypnosis",
+      "speed": 1.0,
+      "duration": -1,
+      "loops": true,
+      "blend": false,
+      "locks_head": false,
+      "locks_tail": false,
+      "third_person": true,
+      "can_move": false
+    },
+    {
+      "animation_key": "mo_orange_justice",
+      "speed": 1.0,
+      "duration": -1,
+      "loops": true,
+      "blend": false,
+      "locks_head": false,
+      "locks_tail": false,
+      "third_person": true,
+      "can_move": false
+    },
+    {
+      "animation_key": "mo_lethal_company",
+      "speed": 1.0,
+      "duration": -1,
+      "loops": true,
+      "blend": false,
+      "locks_head": false,
+      "locks_tail": false,
+      "third_person": true,
+      "can_move": false
+    },
+    {
+      "animation_key": "mo_sway",
+      "speed": 1.0,
+      "duration": -1,
+      "loops": true,
+      "blend": false,
+      "locks_head": false,
+      "locks_tail": false,
+      "third_person": true,
+      "can_move": false
+    },
+    {
+      "animation_key": "mo_mouse_dance",
+      "speed": 1.0,
+      "duration": -1,
+      "loops": true,
+      "blend": false,
+      "locks_head": false,
+      "locks_tail": false,
+      "third_person": true,
+      "can_move": false
+    },
+    {
+      "animation_key": "mo_jumping_jacks",
+      "speed": 1.0,
+      "duration": -1,
+      "loops": true,
+      "blend": false,
+      "locks_head": false,
+      "locks_tail": false,
+      "third_person": true,
+      "can_move": false
+    },
+    {
+      "animation_key": "mo_alice_dance",
+      "speed": 1.0,
+      "duration": -1,
+      "loops": true,
+      "blend": false,
+      "locks_head": false,
+      "locks_tail": false,
+      "third_person": true,
+      "can_move": false
+    },
+    {
+      "animation_key": "mo_deer_dance",
+      "speed": 1.0,
+      "duration": -1,
+      "loops": true,
+      "blend": false,
+      "locks_head": false,
+      "locks_tail": false,
+      "third_person": true,
+      "can_move": false
+    }
+  ]
+}

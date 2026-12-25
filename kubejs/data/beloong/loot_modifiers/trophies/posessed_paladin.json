@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "legendary_monsters:entities/posessed_paladin"
+    }
+  ],
+  "table": "beloong:trophies/posessed_paladin_trophy"
+}

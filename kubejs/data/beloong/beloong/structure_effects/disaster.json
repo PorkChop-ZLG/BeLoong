@@ -3,77 +3,154 @@
     {
       "effect": "beloong:flight_ban",
       "amplifier": 5,
-      "duration": 100
+      "duration": 100,
+      "advancement": "cataclysm:kill_scylla"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "cataclysm:kill_scylla"
     }
   ],
   "cataclysm:ancient_factory": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 5,
-      "duration": 100
+      "duration": 100,
+      "advancement": "cataclysm:kill_harbinger"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "cataclysm:kill_harbinger"
     }
   ],
   "cataclysm:burning_arena": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 5,
-      "duration": 100
+      "duration": 100,
+      "advancement": "cataclysm:kill_ignis"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "cataclysm:kill_ignis"
     }
   ],
   "cataclysm:cursed_pyramid": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 5,
-      "duration": 100
+      "duration": 100,
+      "advancement": "cataclysm:kill_remnant"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "cataclysm:kill_remnant"
     }
   ],
   "cataclysm:frosted_prison": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 5,
-      "duration": 100
+      "duration": 100,
+      "advancement": "cataclysm:kill_maledictus"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "cataclysm:kill_maledictus"
     }
   ],
   "cataclysm:ruined_citadel": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 5,
-      "duration": 100
+      "duration": 100,
+      "advancement": "cataclysm:kill_ender_guardian"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "cataclysm:kill_ender_guardian"
     }
   ],
   "cataclysm:soul_black_smith": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 5,
-      "duration": 100
+      "duration": 100,
+      "advancement": "cataclysm:kill_monstrosity"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "cataclysm:kill_monstrosity"
     }
   ],
   "cataclysm:sunken_city": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 5,
-      "duration": 100
+      "duration": 100,
+      "advancement": "cataclysm:kill_leviathan"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "cataclysm:kill_leviathan"
     }
   ],
   "fdbosses:chesed_arena": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 6,
-      "duration": 100
+      "duration": 100,
+      "advancement": "fdbosses:qliphoth_awakening/chesed"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "fdbosses:qliphoth_awakening/chesed"
     }
   ],
   "fdbosses:geburah_arena": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 6,
-      "duration": 100
+      "duration": 100,
+      "advancement": "fdbosses:qliphoth_awakening/geburah"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "fdbosses:qliphoth_awakening/geburah"
     }
   ],
   "fdbosses:malkuth_arena": [
     {
       "effect": "beloong:flight_ban",
       "amplifier": 6,
-      "duration": 100
+      "duration": 100,
+      "advancement": "fdbosses:qliphoth_awakening/malkuth"
+    },
+    {
+      "effect": "minecraft:mining_fatigue",
+      "amplifier": 2,
+      "duration": 100,
+      "advancement": "fdbosses:qliphoth_awakening/malkuth"
     }
   ]
 }

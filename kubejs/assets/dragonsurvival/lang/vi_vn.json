@@ -1,9 +1,10 @@
 {
+  "dragonsurvival.gui.help.passive_active_abilities": "§f■ §6Kỹ năng chủ động§r§f được dùng trong chiến đấu hoặc để áp dụng hiệu ứng có lợi.\n§f- §9Sức mạnh kỹ năng§r§8 tăng theo cấp độ kinh nghiệm hiện tại của bạn.\n§f- §9Kinh nghiệm hoặc năng lượng§r§8 được dùng để thi triển phép thuật.\n\n§f■ §aKỹ năng bị động§r§f được nâng cấp bằng cách tiêu hao cấp độ kinh nghiệm hoặc cung cấp lợi ích bổ sung.\n§f- §9Giữ Ctrl và nhấp chuột trái§r§8 để vô hiệu hóa kỹ năng.\n§f- §9Thông tin thêm§r§8 có trên trang mod CurseForge hoặc Wiki GitHub.",
   "attribute.dragonsurvival.penalty_resistance_time": "Thời Gian Kháng Lời Nguyền",
   "attribute.dragonsurvival.penalty_resistance_time.desc": "Tăng thời gian trước khi hiệu ứng lời nguyền được áp dụng",
 
   "dragon_penalty.dragonsurvival.item_blacklist": "Danh Sách Đen Vật Phẩm",
-  "dragon_penalty.dragonsurvival.item_blacklist.desc": "■ Rồng §dkhông thể dùng§r§7 hoặc trang bị khiên, elytra và đinh ba. Chúng sẽ không trang bị và §crơi§r khỏi thanh vật phẩm, nhưng bạn vẫn có thể chế tạo vật phẩm với chúng.",
+  "dragon_penalty.dragonsurvival.item_blacklist.desc": "■ Rồng §dkhông thể dùng§r§7 hoặc trang bị khiên và elytra. Chúng sẽ không trang bị và §crơi§r khỏi thanh vật phẩm, nhưng bạn vẫn có thể chế tạo vật phẩm với chúng.",
 
   "dragon_species.dragonsurvival.cave_dragon": "Long Hang Động",
   "dragon_species.dragonsurvival.cave_dragon.locked": "§7■ §6Long Hang Động§7 là con cháu của §flửa§7. Chúng ít điểm chung với sinh vật sống. Khung xương bằng §fhắc kim thạch§7, máu là §fdung nham§7, da là §fđá§7.\n\n§2■ Đặc điểm:§7 miễn lửa, móng cuốc, phép dung nham, di chuyển nhanh hơn trên đá và khối nóng.\n§4■ Lời nguyền:§7 nước.\n\n§3■ Điều kiện mở khóa: §7\n1. Hoàn thành§6 Hướng dẫn Tân Thủ§7.§r",
@@ -236,5 +237,8 @@
   "astral_dragon.advancement.astral/dimensional_explorer": "Nhà Thám Hiểm Chiều",
   "astral_dragon.advancement.astral/dimensional_explorer.desc": "Ghé Overworld, The Nether và The End với vai trò Astral Dragon.",
   "projectile.dragonsurvival.singularity": "Điểm Kỳ Dị",
-  "stat.astral_dragon.same_dimension_teleports": "Số Lần Dịch Chuyển (Cùng Chiều)"
+  "stat.astral_dragon.same_dimension_teleports": "Số Lần Dịch Chuyển (Cùng Chiều)",
+  "dragonsurvival.description.dragon_hunter_sword": "■§7 Thanh kiếm của những thợ săn rồng. Chậm, nhưng mạnh mẽ. Có thể tìm thấy trong kho báu của thợ săn.§c \n■ Rồng sẽ bị nguyền rủa khi sử dụng vật phẩm này!",
+  "dragonsurvival.description.hunter_partisan_diamond": "■§7 Một vũ khí cán dài được thiết kế để hạ gục kẻ địch từ xa. Đặc biệt hiệu quả chống lại những con rồng đang bay.§c \n■ Rồng sẽ bị nguyền rủa khi sử dụng vật phẩm này!",
+  "dragonsurvival.description.hunter_partisan_netherite": "■§7 Một vũ khí cán dài được thiết kế để hạ gục kẻ địch từ xa. Đặc biệt hiệu quả chống lại những con rồng đang bay.§c \n■ Rồng sẽ bị nguyền rủa khi sử dụng vật phẩm này!"
 }

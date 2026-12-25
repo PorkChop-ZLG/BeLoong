@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "darkdoppelganger:entities/dark_doppelganger"
+    }
+  ],
+  "table": "beloong:trophies/dark_doppelganger_trophy"
+}

@@ -1,0 +1,63 @@
+{
+  "guide": "creeper_drill",
+  "mode": "guide",
+  "goal": {
+    "type": "arena_combat",
+    "entity": "minecraft:creeper",
+    "ability": "dragonsurvival:iss_jade3",
+    "advancement": "beloong:beloong/wind_sword",
+    "spawn": [
+      0.5,
+      65,
+      203.5
+    ],
+    "bounds": [
+      -21,
+      62,
+      178,
+      21,
+      90,
+      225
+    ],
+    "grace_ticks": 40,
+    "retry_scene": "beloong:prologue/creeper_retry",
+    "nonlethal_explosion": true
+  },
+  "steps": [
+    {
+      "id": "creeper_drill",
+      "target": "creeper_drill",
+      "text": "beloong.tutorial.creeper_drill",
+      "keys": []
+    },
+    {
+      "id": "sword_select",
+      "target": "sword_select",
+      "text": "beloong.tutorial.sword_select",
+      "keys": [
+        "dragonsurvival.keybind.next_ability"
+      ]
+    },
+    {
+      "id": "sword_cast",
+      "target": "sword_cast",
+      "text": "beloong.tutorial.sword_cast",
+      "keys": [
+        "dragonsurvival.keybind.use_ability"
+      ]
+    },
+    {
+      "id": "sword_mana",
+      "target": "sword_mana",
+      "text": "beloong.tutorial.sword_mana",
+      "keys": []
+    },
+    {
+      "id": "sword_cooldown",
+      "target": "sword_cooldown",
+      "text": "beloong.tutorial.sword_cooldown",
+      "keys": []
+    }
+  ],
+  "timeout": 0
+}

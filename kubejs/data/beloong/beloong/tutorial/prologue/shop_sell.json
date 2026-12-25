@@ -1,0 +1,63 @@
+{
+  "guide": "shop_sell",
+  "mode": "guide",
+  "goal": {
+    "type": "sell",
+    "trades": [
+      {
+        "category": "loong_palace_sell",
+        "merchant": "9378804c-e4e4-4e43-a47f-8e56e2321314",
+        "count": 1
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "shop_sell",
+      "target": "shop_sell",
+      "text": "beloong.tutorial.shop_sell",
+      "keys": [
+        "key.beloong.npc.talk"
+      ]
+    },
+    {
+      "id": "select_sell",
+      "target": "select_sell",
+      "text": "beloong.tutorial.select_sell",
+      "keys": []
+    },
+    {
+      "id": "choose_shield",
+      "target": "choose_shield",
+      "text": "beloong.tutorial.choose_shield",
+      "keys": []
+    },
+    {
+      "id": "checkout",
+      "target": "checkout",
+      "text": "beloong.tutorial.checkout",
+      "keys": []
+    },
+    {
+      "id": "sell_done",
+      "target": "sell_done",
+      "text": "beloong.tutorial.sell_done",
+      "keys": [
+        "key.keyboard.escape"
+      ]
+    },
+    {
+      "id": "pickup_shield",
+      "target": "pickup_shield",
+      "text": "beloong.tutorial.pickup_shield",
+      "keys": []
+    },
+    {
+      "id": "scroll_sell",
+      "target": "scroll_sell",
+      "text": "beloong.tutorial.scroll_sell",
+      "keys": []
+    }
+  ],
+  "timeout": 0
+}

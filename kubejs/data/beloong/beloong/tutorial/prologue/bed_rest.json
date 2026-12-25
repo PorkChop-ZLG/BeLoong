@@ -1,0 +1,32 @@
+{
+  "guide": "bed_rest",
+  "mode": "guide",
+  "goal": {
+    "type": "treasure_rest",
+    "bounds": [
+      25,
+      64,
+      228,
+      38,
+      68,
+      241
+    ]
+  },
+  "steps": [
+    {
+      "id": "bed_rest",
+      "target": "bed_rest",
+      "text": "beloong.tutorial.bed_rest",
+      "keys": []
+    },
+    {
+      "id": "bed_use",
+      "target": "bed_use",
+      "text": "beloong.tutorial.bed_use",
+      "keys": [
+        "key.use"
+      ]
+    }
+  ],
+  "timeout": 0
+}

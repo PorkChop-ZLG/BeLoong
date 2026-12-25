@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "cataclysm:entities/ancient_remnant"
+    }
+  ],
+  "table": "beloong:trophies/ancient_remnant_trophy"
+}

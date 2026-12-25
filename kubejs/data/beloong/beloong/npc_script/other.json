@@ -1,0 +1,57 @@
+{
+  "roles": [
+    {
+      "entity": "beloong:white_dragon",
+      "name": "beloong.dialogue.white_dragon.name",
+      "right": "any",
+      "icon": "shop",
+      "nodes": {
+        "start": {
+          "pages": [
+            "beloong.dialogue.white_dragon.p1"
+          ],
+          "choices": [
+            {
+              "text": "beloong.dialogue.white_dragon.shop",
+              "icon": "shop",
+              "actions": [
+                {
+                  "type": "shop",
+                  "value": "beloong"
+                }
+              ],
+              "story": "beloong:prologue",
+              "stage": "shop_sell",
+              "direct": true
+            },
+            {
+              "text": "beloong.dialogue.white_dragon.shop",
+              "icon": "shop",
+              "actions": [
+                {
+                  "type": "shop",
+                  "value": "beloong"
+                }
+              ],
+              "story": "beloong:prologue",
+              "stage": "shop_buy",
+              "direct": true
+            },
+            {
+              "text": "beloong.dialogue.white_dragon.shop",
+              "icon": "shop",
+              "actions": [
+                {
+                  "type": "shop",
+                  "value": "beloong"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "key": true,
+      "range": 7
+    }
+  ]
+}

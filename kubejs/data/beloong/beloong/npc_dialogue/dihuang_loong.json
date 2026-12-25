@@ -10,13 +10,6 @@
       "text": "beloong.dialogue.dihuang_loong.p2"
     }
   ],
-  "replies": [
-    {
-      "text": "beloong.dialogue.dihuang_loong.reply1",
-      "chatbox": "beloong:dihuang_loong",
-      "group": "start",
-      "start_advancement": "beloong:npc/3_0",
-      "end_advancement": "beloong:npc/3_1"
-    }
-  ]
+  "replies": [],
+  "_comment": "交谈由 beloong/npc_script/dihuang_loong.json 接管。旧入口不再执行 ChatBox 命令。"
 }

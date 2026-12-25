@@ -1,0 +1,29 @@
+{
+  "species": "dragonsurvival:neo_crystcursed_dragon",
+  "ranges": [
+    {
+      "growth": 10,
+      "radius": 3
+    },
+    {
+      "growth": 50,
+      "radius": 5
+    },
+    {
+      "growth": 100,
+      "radius": 7
+    },
+    {
+      "growth": 150,
+      "radius": 9
+    },
+    {
+      "growth": 200,
+      "radius": 12
+    },
+    {
+      "growth": 250,
+      "radius": 15
+    }
+  ]
+}

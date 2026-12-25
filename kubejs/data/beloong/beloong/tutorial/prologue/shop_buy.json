@@ -1,0 +1,74 @@
+{
+  "guide": "shop_buy",
+  "mode": "strict",
+  "goal": {
+    "type": "purchase",
+    "trades": [
+      {
+        "category": "loong_palace_bug",
+        "merchant": "bb47748e-c28d-46a0-8e75-2d288ed9e6fa",
+        "count": 6
+      },
+      {
+        "category": "loong_palace_bug",
+        "merchant": "9c75fdef-955d-423b-a285-11b291fc52f9",
+        "count": 1
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "shop_buy",
+      "target": "shop_buy",
+      "text": "beloong.tutorial.shop_buy",
+      "keys": [
+        "key.beloong.npc.talk"
+      ]
+    },
+    {
+      "id": "select_buy",
+      "target": "select_buy",
+      "text": "beloong.tutorial.select_buy",
+      "keys": []
+    },
+    {
+      "id": "choose_amount",
+      "target": "choose_amount",
+      "text": "beloong.tutorial.choose_amount",
+      "keys": []
+    },
+    {
+      "id": "scroll_buy",
+      "target": "scroll_buy",
+      "text": "beloong.tutorial.scroll_buy",
+      "keys": []
+    },
+    {
+      "id": "counts",
+      "target": "counts",
+      "text": "beloong.tutorial.counts",
+      "keys": []
+    },
+    {
+      "id": "excess",
+      "target": "excess",
+      "text": "beloong.tutorial.excess",
+      "keys": []
+    },
+    {
+      "id": "checkout",
+      "target": "checkout",
+      "text": "beloong.tutorial.checkout",
+      "keys": []
+    },
+    {
+      "id": "shop_done",
+      "target": "shop_done",
+      "text": "beloong.tutorial.shop_done",
+      "keys": [
+        "key.keyboard.escape"
+      ]
+    }
+  ],
+  "timeout": 0
+}

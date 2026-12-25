@@ -99,3 +99,13 @@ background:                         ftbquests:textures/gui/bg_galaxy.png
 [6EC27D3BF2313600]
 background:                         ftbquests:textures/gui/bg_galaxy.png
 
+# Chapter VI: the eight spokes are live FTB dependencies, above the sky and below the portraits.
+[5D6324B55C8EDE23]
+background:                         beloong:textures/quests/disaster/starfield.png
+quest_spacing:                      1.0
+dependency_line_thickness:          0.09
+dependency_line_unavailable_color:  #A9967E73
+dependency_line_uncompleted_color:  #D8CEAD79
+dependency_line_completed_color:    #FFDB8D
+dependency_line_requires_color:     #E7BEFF
+dependency_line_required_for_color: #FFEDB3

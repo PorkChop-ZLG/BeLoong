@@ -30,7 +30,7 @@ menu_background {
   background_type = image
   show_background = true
   image_path = [source:local]/config/fancymenu/assets/loading_1.png
-  fallback_path = [source:local]/config/fancymenu/assets/bg1.png
+  fallback_path = [source:local]/config/fancymenu/assets/bg_jiangnan_qinglong_fallback.png
   slide = false
   repeat_texture = false
   parallax = false

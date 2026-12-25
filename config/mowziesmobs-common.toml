@@ -67,7 +67,7 @@
 		#Multiply all damage done with the ice crystal by this amount.
 		# Default: 1.0
 		# Range: 0.0 ~ 1.7976931348623157E308
-		attack_multiplier = 1.0
+		attack_multiplier = 1.6
 		#Set to true for the ice crystal to have limited durability.
 		#Prevents regeneration in inventory.
 		breakable = false
@@ -138,13 +138,13 @@
 		#Multiply all damage done with the blowgun/darts by this amount.
 		# Default: 1.0
 		# Range: 0.0 ~ 1.7976931348623157E308
-		attack_damage = 1.0
+		attack_damage = 2.5
 
 	[tools_and_abilities.earthrend_gauntlet]
 		#Multiply all damage done with the Earthrend Gauntlet by this amount.
 		# Default: 1.0
 		# Range: 0.0 ~ 1.7976931348623157E308
-		attack_multiplier = 1.0
+		attack_multiplier = 1.5
 		#Set to true for the Earthrend Gauntlet to have limited durability.
 		#Prevents regeneration in inventory.
 		breakable = false
@@ -169,7 +169,7 @@
 		#Multiply all damage done with the Sculptor Staff by this amount.
 		# Default: 1.0
 		# Range: 0.0 ~ 1.7976931348623157E308
-		attack_multiplier = 1.0
+		attack_multiplier = 1.5
 
 		[tools_and_abilities.sculptor_staff.tool_config]
 			#Tool attack damage
@@ -402,7 +402,7 @@
 		# Range: 0 ~ 64
 		trade_how_many = 1
 		#Set to true for the Sculptor to disappear after a player beats the test and claims the reward.
-		disappear_after_reward = true
+		disappear_after_reward = false
 
 		[mobs.sculptor.biome_config]
 			#Mowzie's Mobs bosses cannot generate in modded or non-overworld biomes unless the biome is added to the 'has_structure/has_mowzie_structure' tag via a datapack!

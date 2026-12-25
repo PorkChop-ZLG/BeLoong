@@ -1,0 +1,43 @@
+{
+  "parent": "star_dragon:star/be_old_dragon",
+  "criteria": {
+    "be_human": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "dragonsurvival:dragon_predicate",
+                "dragon_species": "dragonsurvival:star_dragon_human"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "dragonsurvival:be_dragon"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "star_dragon.advancement.star/be_human.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "star_dragon:star_full_icon"
+    },
+    "title": {
+      "translate": "star_dragon.advancement.star/be_human"
+    }
+  },
+  "requirements": [
+    [
+      "be_human"
+    ]
+  ],
+  "rewards": {
+    "experience": 120
+  },
+  "sends_telemetry_event": true
+}

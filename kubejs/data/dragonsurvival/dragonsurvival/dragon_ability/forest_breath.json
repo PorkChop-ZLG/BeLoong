@@ -16,8 +16,8 @@
                   4.0,
                   8.0,
                   16.0,
-                  40.0,
-                  80.0,
+                  48.0,
+                  96.0,
                   160.0
                 ]
               },
@@ -71,7 +71,7 @@
                 "duration": 37.0,
                 "swirls": false
               },
-              "speed_per_growth": 0.02,
+              "speed_per_growth": 0.0083,
               "spread": 0.04
             }
           ],

@@ -1,0 +1,4 @@
+#Unstoppable Speed Effect Settings
+[unstoppable_speed]
+	#Whether afterimages from the Unstoppable Speed effect are visible in first person view. If enabled, the afterimage trail starts slightly behind the player so it does not block the view.
+	firstPersonAfterimages = true

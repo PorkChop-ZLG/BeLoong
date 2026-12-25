@@ -13,12 +13,12 @@ function crystcursed_dragon:lib/level_based_value/main { \
                 "per_level_above_first": 15.0 \
             }, \
             "values": [ \
-                15.0, \
-                15.0, \
-                20.0, \
-                30.0, \
+                12.0, \
+                12.0, \
+                17.0, \
+                38.0, \
                 60.0, \
-                120.0 \
+                100.0 \
             ] \
     } \
 }

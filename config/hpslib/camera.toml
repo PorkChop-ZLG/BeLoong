@@ -1,0 +1,18 @@
+# HPSlib 全局镜头震动配置 / HPSlib global camera shake configuration
+# 修改保存后约 0.5 秒自动生效，无需重启游戏 / Changes apply automatically within ~0.5s without restarting
+
+# 是否启用屏幕震动总开关（设为 false 可一键关闭所有接入 HPSlib 模组的镜头晃动）
+# Master toggle for camera shake (set to false to disable shake from all HPSlib-powered mods)
+enabled=true
+
+# 全局屏震强度倍率（范围 0.0 ~ 2.0，默认 1.0；晕 3D 玩家可调低或设为 0.0）
+# Global camera shake intensity multiplier (range 0.0 ~ 2.0, default 1.0)
+intensity=1.0
+
+# 单次偏移的偏航/俯仰/翻滚最大角度上限（角度值，防止多个 Boss 同屏触发震动时叠加失控）
+# Maximum yaw / pitch / roll offset caps in degrees (prevents excessive stacking when multiple bosses act together)
+max_yaw_degrees=2.4
+max_pitch_degrees=1.8
+# 将 max_roll_degrees 设为 0.0 可单独关闭容易导致晕眩的画面倾斜晃动
+# Set max_roll_degrees to 0.0 to disable screen tilt/roll while keeping subtle yaw/pitch recoil
+max_roll_degrees=1.5

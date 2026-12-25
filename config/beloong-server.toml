@@ -1,27 +1,3 @@
-[treasure_growth]
-	#是否启用财宝堆成长加速
-	enabled = true
-	#最大财宝价值上限，超出部分不再计入
-	# Default: 9800
-	# Range: > 1
-	maxTreasureValue = 25500
-	#每多少财宝价值提升 1 级效果等级
-	# Default: 100
-	# Range: 1 ~ 10000
-	amplifierStep = 100
-	#最大效果等级（0-255）
-	# Default: 255
-	# Range: 0 ~ 255
-	maxAmplifier = 255
-	#效果持续时间（ticks），需大于检查间隔确保不闪烁
-	# Default: 40
-	# Range: 20 ~ 6000
-	effectDurationTicks = 40
-	#财宝价值检查间隔（ticks），默认 20 = 每秒一次
-	# Default: 20
-	# Range: 1 ~ 1200
-	checkIntervalTicks = 20
-
 [dimension_transport]
 	#玩家 Y 坐标检查间隔（ticks），默认 20 = 每秒一次
 	# Default: 20
@@ -145,3 +121,50 @@
 	#Enable the simple NPC dialogue screen
 	#启用简易 NPC 对话界面
 	enabled = true
+
+[npc_story]
+	#Master switch for NPC story doubles (spawn / reconcile / cleanup)
+	#NPC 剧情分身的对账与清理总开关；关掉后已存在的分身原样留着
+	enabled = true
+	#How often (in ticks) the reconciler sweeps online players; default 100 = 5s
+	#对账器巡检间隔（tick），默认 100 = 5 秒
+	# Default: 100
+	# Range: 1 ~ 72000
+	reconcileIntervalTicks = 100
+	#Warn the player this many ticks before a double expires; 0 disables the warning
+	#分身到期前多久提示玩家（tick），默认 600 = 30 秒；0 = 不提示
+	# Default: 600
+	# Range: 0 ~ 72000
+	expiryWarningTicks = 600
+	#Seconds to wait after a player joins before the prologue grants beloong:npc/root
+	#开场等待秒数：玩家进入游戏后等这么久，序章才授予 root（默认 3 秒）
+	# Default: 3
+	# Range: 0 ~ 3600
+	prologueDelaySeconds = 3
+	#Fallback grace (seconds) when the client never reports "ready"
+	#客户端始终没上报「已就绪」时的兜底宽限（秒）：老客户端/模组冲突/被改的客户端
+	#可能永远不报 —— 没有兜底玩家就永远没有剧情；到点照旧开场并留一条 WARN
+	# Default: 60
+	# Range: 1 ~ 3600
+	readyFallbackGraceSeconds = 60
+
+[shop]
+	#Enable periodic restocking of ViScriptShop merchants (server only)
+	#启用 ViScriptShop 商店的周期补货（仅服务端生效）
+	autoRefreshEnabled = true
+	#Restocking interval in hours; 0 disables periodic restocking
+	#补货周期（小时）；0 = 不补货
+	#The first sighting of a shop/player only records the starting point; shared stock settles on fixed windows, personal stock after each player's full period.
+	#首次见到某商店/玩家只记录起点；共享库存按固定窗口结算，个人库存按各自完整周期结算。
+	# Default: 24.0
+	# Range: 0.0 ~ 8760.0
+	refreshHours = 24.0
+	#Reload the listed shops from their .shop files once when a world starts
+	#进入存档时从 .shop 文件重读列出的商店一次
+	autoReloadOnWorldLoad = true
+	#Shop ids to reload on world start (empty disables; no .shop suffix)
+	#启动时重载的商店 ID 列表（留空则关闭；不带 .shop 后缀）
+	reloadShops = ["beloong"]
+	#When reloading on world start, also reset merchant stock (reloadOpenShop semantics)
+	#启动重载时同时重置库存（等价于 reloadOpenShop）
+	resetStocksOnReload = false

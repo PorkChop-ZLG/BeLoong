@@ -1,0 +1,33 @@
+{
+  "parent": "beloong:beloong/disaster_lore",
+  "criteria": {
+    "heard_dawn": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "title": {
+      "translate": "beloong.advancement.beloong/land_of_dawn"
+    },
+    "description": {
+      "translate": "beloong.advancement.beloong/land_of_dawn.desc"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "beloong:dawn_light"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "requirements": [
+    [
+      "heard_dawn"
+    ]
+  ],
+  "rewards": {
+    "experience": 200
+  },
+  "sends_telemetry_event": true
+}

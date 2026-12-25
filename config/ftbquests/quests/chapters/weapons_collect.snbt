@@ -1,0 +1,3988 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "weapons_collect"
+	group: "6B7CC0230CA6913F"
+	icon: {
+		id: "cataclysm:ceraunus"
+	}
+	id: "25F891C2B0070E6E"
+	images: [
+		{
+			height: 5.4d
+			id: "7894D254C9EFA0BB"
+			image: "kubejs:textures/task/weapons_catalog_banner.png"
+			rotation: 0.0d
+			width: 9.6d
+			x: 9.0d
+			y: -4.2d
+		}
+		{
+			height: 3.85d
+			id: "7191923BB6BB5827"
+			image: "kubejs:textures/task/weapon_panel_t1.png"
+			order: -1
+			rotation: 0.0d
+			width: 20.6d
+			x: 9.0d
+			y: 0.88d
+		}
+		{
+			height: 5.2d
+			id: "3CADCD3A2D74C9EF"
+			image: "kubejs:textures/task/weapon_panel_t2.png"
+			order: -1
+			rotation: 0.0d
+			width: 20.6d
+			x: 9.0d
+			y: 5.25d
+		}
+		{
+			height: 3.85d
+			id: "27DDA328710D9810"
+			image: "kubejs:textures/task/weapon_panel_t3.png"
+			order: -1
+			rotation: 0.0d
+			width: 20.6d
+			x: 9.0d
+			y: 9.62d
+		}
+		{
+			height: 7.9d
+			id: "42A6DC62843AC38A"
+			image: "kubejs:textures/task/weapon_panel_t4.png"
+			order: -1
+			rotation: 0.0d
+			width: 20.6d
+			x: 9.0d
+			y: 15.35d
+		}
+		{
+			height: 5.2d
+			id: "649753A236ADA53A"
+			image: "kubejs:textures/task/weapon_panel_t5.png"
+			order: -1
+			rotation: 0.0d
+			width: 20.6d
+			x: 9.0d
+			y: 21.75d
+		}
+		{
+			height: 5.2d
+			id: "0232E67DA6BFFDEC"
+			image: "kubejs:textures/task/weapon_panel_t6.png"
+			order: -1
+			rotation: 0.0d
+			width: 20.6d
+			x: 9.0d
+			y: 26.8d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:anvil"
+			}
+			id: "2B728C36E7AB8232"
+			rewards: [{
+				id: "1D02817FE66745D0"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.45d
+			tasks: [{
+				id: "41D583849F362215"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -4.2d
+		}
+		{
+			icon: {
+				id: "mowziesmobs:wrought_axe"
+			}
+			id: "1080E0B67956896B"
+			shape: "hexagon"
+			size: 1.45d
+			tasks: [{
+				id: "7CA0DC64CA752780"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.88d
+		}
+		{
+			icon: {
+				id: "iceandfire:hippocampus_slapper"
+			}
+			id: "57A22EA4607E243A"
+			rewards: [{
+				id: "15A91A86598CC434"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "67EE85E67FE997DF"
+				item: { count: 1, id: "iceandfire:hippocampus_slapper" }
+				type: "item"
+			}]
+			x: 2.2d
+			y: 0.2d
+		}
+		{
+			icon: {
+				id: "wyrmroost:platinum_sword"
+			}
+			id: "1393FC98E84F7261"
+			rewards: [{
+				id: "3E557CEEBD48B8B8"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "3A0501F831613271"
+				item: { count: 1, id: "wyrmroost:platinum_sword" }
+				type: "item"
+			}]
+			x: 3.55d
+			y: 0.2d
+		}
+		{
+			icon: {
+				id: "mowziesmobs:naga_fang_dagger"
+			}
+			id: "0C77EC50408ACCAC"
+			rewards: [{
+				id: "7A46ECB90718C5A5"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "50B38FDC6A6976EB"
+				item: { count: 1, id: "mowziesmobs:naga_fang_dagger" }
+				type: "item"
+			}]
+			x: 4.9d
+			y: 0.2d
+		}
+		{
+			icon: {
+				id: "iceandfire:stymphalian_bird_dagger"
+			}
+			id: "79334BBBA9C2E204"
+			rewards: [{
+				id: "76AAFF0A1D63EB95"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "56620FC75E38A230"
+				item: { count: 1, id: "iceandfire:stymphalian_bird_dagger" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 0.2d
+		}
+		{
+			icon: {
+				id: "mowziesmobs:spear"
+			}
+			id: "6E021678EC900170"
+			rewards: [{
+				id: "501C53917188B7CE"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "5C168CACEFFC8B12"
+				item: { count: 1, id: "mowziesmobs:spear" }
+				type: "item"
+			}]
+			x: 7.6d
+			y: 0.2d
+		}
+		{
+			icon: {
+				id: "wyrmroost:blue_geode_sword"
+			}
+			id: "2829D685EC7AD80B"
+			rewards: [{
+				id: "616B6847B38AB01C"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "0BBBDB2E7B79F29C"
+				item: { count: 1, id: "wyrmroost:blue_geode_sword" }
+				type: "item"
+			}]
+			x: 8.95d
+			y: 0.2d
+		}
+		{
+			icon: {
+				id: "iceandfire:amphithere_macuahuitl"
+			}
+			id: "2C4A7EAADA40CA07"
+			rewards: [{
+				id: "46A789F4C54C4379"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "02DC38F50EBC2A69"
+				item: { count: 1, id: "iceandfire:amphithere_macuahuitl" }
+				type: "item"
+			}]
+			x: 10.3d
+			y: 0.2d
+		}
+		{
+			icon: {
+				id: "iceandfire:hippogryph_sword"
+			}
+			id: "0E868A9BC10629CB"
+			rewards: [{
+				id: "5EE6346837FBA245"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "00C5E30FCF9E10F8"
+				item: { count: 1, id: "iceandfire:hippogryph_sword" }
+				type: "item"
+			}]
+			x: 11.65d
+			y: 0.2d
+		}
+		{
+			icon: {
+				id: "wyrmroost:red_geode_sword"
+			}
+			id: "2E26557B3482E85F"
+			rewards: [{
+				id: "7EA24137ABBB409D"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "582A00E461EAFF38"
+				item: { count: 1, id: "wyrmroost:red_geode_sword" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 0.2d
+		}
+		{
+			icon: {
+				id: "mowziesmobs:earthrend_gauntlet"
+			}
+			id: "042CCBEE698F7D79"
+			rewards: [{
+				id: "3D5647874F04A3AE"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "2E363EEE981A82B2"
+				item: { count: 1, id: "mowziesmobs:earthrend_gauntlet" }
+				type: "item"
+			}]
+			x: 14.35d
+			y: 0.2d
+		}
+		{
+			icon: {
+				id: "iceandfire:dragonbone_sword"
+			}
+			id: "4F4CF4B4B87D15EB"
+			rewards: [{
+				id: "00C06786E208C465"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "7BB9A9E3D00C0FD4"
+				item: { count: 1, id: "iceandfire:dragonbone_sword" }
+				type: "item"
+			}]
+			x: 15.7d
+			y: 0.2d
+		}
+		{
+			icon: {
+				id: "iceandfire:troll_weapon_axe"
+			}
+			id: "008718DDD6152AAE"
+			rewards: [{
+				id: "10618BD7CF5630FC"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				advancement: "beloong:weapons_collect/iaf_troll_weapons"
+				criterion: "troll_weapon"
+				icon: {
+					id: "iceandfire:troll_weapon_axe"
+				}
+				id: "04C0185018CE1BC6"
+				type: "advancement"
+			}]
+			x: 2.2d
+			y: 1.55d
+		}
+		{
+			icon: {
+				id: "wyrmroost:purple_geode_sword"
+			}
+			id: "627749958AF2FDC9"
+			rewards: [{
+				id: "0E9196F25058251B"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "23AF6CF266FA944D"
+				item: { count: 1, id: "wyrmroost:purple_geode_sword" }
+				type: "item"
+			}]
+			x: 3.55d
+			y: 1.55d
+		}
+		{
+			icon: {
+				id: "iceandfire:dragonbone_sword_fire"
+			}
+			id: "3A783F27808E34F2"
+			rewards: [{
+				id: "3A254E24947861D7"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "6507A2E35F960173"
+				item: { count: 1, id: "iceandfire:dragonbone_sword_fire" }
+				type: "item"
+			}]
+			x: 4.9d
+			y: 1.55d
+		}
+		{
+			icon: {
+				id: "iceandfire:dragonbone_sword_ice"
+			}
+			id: "12B1176E9EFD34C4"
+			rewards: [{
+				id: "5BB40DFB8D13F464"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "1E4AECBE548176AA"
+				item: { count: 1, id: "iceandfire:dragonbone_sword_ice" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 1.55d
+		}
+		{
+			icon: {
+				id: "iceandfire:dragonbone_sword_lightning"
+			}
+			id: "218EFCCAB4EB19F9"
+			rewards: [{
+				id: "5F72FF6550CF079D"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "520EE61554C9D65C"
+				item: { count: 1, id: "iceandfire:dragonbone_sword_lightning" }
+				type: "item"
+			}]
+			x: 7.6d
+			y: 1.55d
+		}
+		{
+			icon: {
+				id: "mowziesmobs:wrought_axe"
+			}
+			id: "47E82D94B692A5E9"
+			rewards: [{
+				id: "695E3555627DBC87"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "386E5AD5B443F3B0"
+				item: { count: 1, id: "mowziesmobs:wrought_axe" }
+				type: "item"
+			}]
+			x: 8.95d
+			y: 1.55d
+		}
+		{
+			icon: {
+				id: "iceandfire:ghost_sword"
+			}
+			id: "4C3E403549A9802F"
+			rewards: [{
+				id: "1558FEB4586E288A"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "31F47EBB45B14BA3"
+				item: { count: 1, id: "iceandfire:ghost_sword" }
+				type: "item"
+			}]
+			x: 10.3d
+			y: 1.55d
+		}
+		{
+			icon: {
+				id: "iceandfire:tide_trident"
+			}
+			id: "331A939CFBC63E1B"
+			rewards: [{
+				id: "747A61E2F6ADB80F"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "3963347A5023D4B8"
+				item: { count: 1, id: "iceandfire:tide_trident" }
+				type: "item"
+			}]
+			x: 11.65d
+			y: 1.55d
+		}
+		{
+			icon: {
+				id: "mowziesmobs:blowgun"
+			}
+			id: "48DE999F9D463EA8"
+			rewards: [{
+				id: "6EF85F9855D2A723"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "31A4704024BE9BB6"
+				item: { count: 1, id: "mowziesmobs:blowgun" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 1.55d
+		}
+		{
+			icon: {
+				id: "mowziesmobs:ice_crystal"
+			}
+			id: "24FB7B328984D20F"
+			rewards: [{
+				id: "52B2519F9F4D8435"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "526008652CE0AC81"
+				item: { count: 1, id: "mowziesmobs:ice_crystal" }
+				type: "item"
+			}]
+			x: 14.35d
+			y: 1.55d
+		}
+		{
+			icon: {
+				id: "mowziesmobs:sculptor_staff"
+			}
+			id: "6030E83342C1B52C"
+			rewards: [{
+				id: "72F7FFF87D8DCC11"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "712CC67EECFF66A2"
+				item: { count: 1, id: "mowziesmobs:sculptor_staff" }
+				type: "item"
+			}]
+			x: 15.7d
+			y: 1.55d
+		}
+		{
+			dependencies: [
+				"57A22EA4607E243A"
+				"1393FC98E84F7261"
+				"0C77EC50408ACCAC"
+				"79334BBBA9C2E204"
+				"6E021678EC900170"
+				"2829D685EC7AD80B"
+				"2C4A7EAADA40CA07"
+				"0E868A9BC10629CB"
+				"2E26557B3482E85F"
+				"042CCBEE698F7D79"
+				"4F4CF4B4B87D15EB"
+				"008718DDD6152AAE"
+				"627749958AF2FDC9"
+				"3A783F27808E34F2"
+				"12B1176E9EFD34C4"
+				"218EFCCAB4EB19F9"
+				"47E82D94B692A5E9"
+				"4C3E403549A9802F"
+				"331A939CFBC63E1B"
+				"48DE999F9D463EA8"
+				"24FB7B328984D20F"
+				"6030E83342C1B52C"
+			]
+			icon: {
+				id: "dragonsurvival:heart_element"
+			}
+			id: "758E891F2BC029CD"
+			rewards: [
+				{
+					count: 10
+					id: "64A315478CC9D620"
+					item: {
+						count: 1
+						id: "dragonsurvival:heart_element"
+					}
+					type: "item"
+				}
+				{
+					id: "0C8B3C4B3C22FC44"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "35D1F79E602F7246"
+				type: "checkmark"
+			}]
+			x: 18.0d
+			y: 0.88d
+		}
+		{
+			icon: {
+				id: "iceandfire:dragonsteel_fire_sword"
+			}
+			id: "72D59E0966DD23DF"
+			shape: "hexagon"
+			size: 1.45d
+			tasks: [{
+				id: "62ADBA6027865273"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 5.25d
+		}
+		{
+			icon: {
+				id: "dragonsurvival:hunter_partisan"
+			}
+			id: "01FCF4D92585EA9E"
+			rewards: [{
+				id: "294AB4D8C8E75324"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "79A934356BA29057"
+				item: { count: 1, id: "dragonsurvival:hunter_partisan" }
+				type: "item"
+			}]
+			x: 2.2d
+			y: 3.9d
+		}
+		{
+			icon: {
+				id: "dragonsurvival:hunter_partisan_diamond"
+			}
+			id: "7273B90D037AC100"
+			rewards: [{
+				id: "01894FEBBAB55052"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "5519DF28D0474D6D"
+				item: { count: 1, id: "dragonsurvival:hunter_partisan_diamond" }
+				type: "item"
+			}]
+			x: 3.55d
+			y: 3.9d
+		}
+		{
+			icon: {
+				id: "dragonsurvival:hunter_partisan_netherite"
+			}
+			id: "740CB2A2EDC356E7"
+			rewards: [{
+				id: "265531AD3F294614"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "1D1A5281C2563325"
+				item: { count: 1, id: "dragonsurvival:hunter_partisan_netherite" }
+				type: "item"
+			}]
+			x: 4.9d
+			y: 3.9d
+		}
+		{
+			icon: {
+				id: "dragonsurvival:dragon_hunter_sword"
+			}
+			id: "0F25E0A69F285EA4"
+			rewards: [{
+				id: "45900E5212DE3612"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "52978F9D3EB1D9CB"
+				item: { count: 1, id: "dragonsurvival:dragon_hunter_sword" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 3.9d
+		}
+		{
+			icon: {
+				id: "iceandfire:dragonsteel_fire_sword"
+			}
+			id: "71C45CF2A1C17729"
+			rewards: [{
+				id: "3D8E2A4A23C018C7"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "0B79ED564E8F4E3A"
+				item: { count: 1, id: "iceandfire:dragonsteel_fire_sword" }
+				type: "item"
+			}]
+			x: 7.6d
+			y: 3.9d
+		}
+		{
+			icon: {
+				id: "iceandfire:dragonsteel_ice_sword"
+			}
+			id: "781438406D2B6676"
+			rewards: [{
+				id: "55603B37E9C76467"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "705DFB1E8BE5F078"
+				item: { count: 1, id: "iceandfire:dragonsteel_ice_sword" }
+				type: "item"
+			}]
+			x: 8.95d
+			y: 3.9d
+		}
+		{
+			icon: {
+				id: "iceandfire:dragonsteel_lightning_sword"
+			}
+			id: "44F1308EF1D4EBDD"
+			rewards: [{
+				id: "62445771A10EECFF"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "1D56F8BC344DE1EF"
+				item: { count: 1, id: "iceandfire:dragonsteel_lightning_sword" }
+				type: "item"
+			}]
+			x: 10.3d
+			y: 3.9d
+		}
+		{
+			icon: {
+				id: "irons_spellbooks:autoloader_crossbow"
+			}
+			id: "142FE957DB9F94E4"
+			rewards: [{
+				id: "1AF2A10BE7C6DF86"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "00DDF479B05F2405"
+				item: { count: 1, id: "irons_spellbooks:autoloader_crossbow" }
+				type: "item"
+			}]
+			x: 11.65d
+			y: 3.9d
+		}
+		{
+			icon: {
+				id: "iss_magicfromtheeast:repeating_crossbow"
+			}
+			id: "233F9851A6DFDECB"
+			rewards: [{
+				id: "4E55AEB08FFFD081"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "79131AA6BDD31901"
+				item: { count: 1, id: "iss_magicfromtheeast:repeating_crossbow" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 3.9d
+		}
+		{
+			icon: {
+				id: "iceandfire:dragonbone_bow"
+			}
+			id: "17B7864C6459309F"
+			rewards: [{
+				id: "5815B501839DC414"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "6808F79214E69DDB"
+				item: { count: 1, id: "iceandfire:dragonbone_bow" }
+				type: "item"
+			}]
+			x: 14.35d
+			y: 3.9d
+		}
+		{
+			icon: {
+				id: "irons_spellbooks:magehunter"
+			}
+			id: "6398A8FBB0B82DF5"
+			rewards: [{
+				id: "64983998BAB89CFF"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "58507EA7AD8C27C5"
+				item: { count: 1, id: "irons_spellbooks:magehunter" }
+				type: "item"
+			}]
+			x: 2.2d
+			y: 5.25d
+		}
+		{
+			icon: {
+				components: {
+					"irons_spellbooks:spell_container": {
+						data: [{
+							id: "irons_spellbooks:echoing_strikes"
+							index: 0
+							level: 5
+							locked: 1b
+						}]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 1b
+					}
+				}
+				id: "irons_spellbooks:amethyst_rapier"
+			}
+			id: "10E5E8387249F4E4"
+			rewards: [{
+				id: "0FDFE8E73D38274B"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "71841BC52C3D679E"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:echoing_strikes", index: 0, level: 5, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:amethyst_rapier" }
+				type: "item"
+			}]
+			x: 3.55d
+			y: 5.25d
+		}
+		{
+			icon: {
+				components: {
+					"irons_spellbooks:spell_container": {
+						data: [{
+							id: "irons_spellbooks:wither_skull"
+							index: 0
+							level: 8
+							locked: 1b
+						}]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 1b
+					}
+				}
+				id: "irons_spellbooks:misery"
+			}
+			id: "485469E09DD556C7"
+			rewards: [{
+				id: "79E0775FA1F71EA6"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "3440A4EF4C20F9E9"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:wither_skull", index: 0, level: 8, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:misery" }
+				type: "item"
+			}]
+			x: 4.9d
+			y: 5.25d
+		}
+		{
+			icon: {
+				components: {
+					"irons_spellbooks:spell_container": {
+						data: [{
+							id: "irons_spellbooks:counterspell"
+							index: 0
+							level: 1
+							locked: 1b
+						}]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 1b
+					}
+				}
+				id: "irons_spellbooks:spellbreaker"
+			}
+			id: "2A97DAF25D74BB48"
+			rewards: [{
+				id: "114CF4F7D5A4D312"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "4855332882D9B3EF"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:counterspell", index: 0, level: 1, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:spellbreaker" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 5.25d
+		}
+		{
+			icon: {
+				id: "irons_spellbooks:claymore"
+			}
+			id: "6F0602B16E9F5BE9"
+			rewards: [{
+				id: "192CCF8818D689C0"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "3EBA1B245B30FC3A"
+				item: { count: 1, id: "irons_spellbooks:claymore" }
+				type: "item"
+			}]
+			x: 7.6d
+			y: 5.25d
+		}
+		{
+			icon: {
+				id: "irons_spellbooks:keeper_flamberge"
+			}
+			id: "07B0CFC6B28EAB14"
+			rewards: [{
+				id: "4AC50366B883531C"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "4CC1DA476CC3117A"
+				item: { count: 1, id: "irons_spellbooks:keeper_flamberge" }
+				type: "item"
+			}]
+			x: 8.95d
+			y: 5.25d
+		}
+		{
+			icon: {
+				id: "irons_spellbooks:legionnaire_flamberge"
+			}
+			id: "2BD44020B002E2D2"
+			rewards: [{
+				id: "6F44665758FCB07B"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "293AB1C7668BFE3D"
+				item: { count: 1, id: "irons_spellbooks:legionnaire_flamberge" }
+				type: "item"
+			}]
+			x: 10.3d
+			y: 5.25d
+		}
+		{
+			icon: {
+				id: "irons_spellbooks:decrepit_scythe"
+			}
+			id: "34697EF4B0234BD6"
+			rewards: [{
+				id: "27F272A1EA4941BD"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "56E8B534B70486C0"
+				item: { count: 1, id: "irons_spellbooks:decrepit_scythe" }
+				type: "item"
+			}]
+			x: 11.65d
+			y: 5.25d
+		}
+		{
+			icon: {
+				components: {
+					"irons_spellbooks:spell_container": {
+						data: [{
+							id: "irons_spellbooks:raise_hell"
+							index: 0
+							level: 3
+							locked: 1b
+						}]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 1b
+					}
+				}
+				id: "irons_spellbooks:hellrazor"
+			}
+			id: "680F7B9AF60B9048"
+			rewards: [{
+				id: "0A6023E8B7EC4A72"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "67F2CAC1ADC4BBC6"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:raise_hell", index: 0, level: 3, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:hellrazor" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 5.25d
+		}
+		{
+			icon: {
+				components: {
+					"irons_spellbooks:spell_container": {
+						data: [{
+							id: "irons_spellbooks:volt_strike"
+							index: 0
+							level: 5
+							locked: 1b
+						}]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 1b
+					}
+				}
+				id: "irons_spellbooks:twilight_gale"
+			}
+			id: "4B031C3627172C19"
+			rewards: [{
+				id: "3EE9FA70318C666F"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "26FB7A60C93DCAA4"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:volt_strike", index: 0, level: 5, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:twilight_gale" }
+				type: "item"
+			}]
+			x: 14.35d
+			y: 5.25d
+		}
+		{
+			icon: {
+				components: {
+					"irons_spellbooks:spell_container": {
+						data: [{
+							id: "irons_spellbooks:frostbite"
+							index: 0
+							level: 3
+							locked: 1b
+						}]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 1b
+					}
+				}
+				id: "irons_spellbooks:boreal_blade"
+			}
+			id: "5700A0CE6B487AD0"
+			rewards: [{
+				id: "13EF3878342161BC"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "4D663C8A67AD678B"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:frostbite", index: 0, level: 3, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:boreal_blade" }
+				type: "item"
+			}]
+			x: 15.7d
+			y: 5.25d
+		}
+		{
+			icon: {
+				id: "iss_magicfromtheeast:taiji_sword"
+			}
+			id: "03F680F901E00A4C"
+			rewards: [{
+				id: "704FDDE64E4C4749"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "088638CA08E4DA89"
+				item: { count: 1, id: "iss_magicfromtheeast:taiji_sword" }
+				type: "item"
+			}]
+			x: 2.2d
+			y: 6.6d
+		}
+		{
+			icon: {
+				id: "iss_magicfromtheeast:soul_breaker"
+			}
+			id: "19602D4C96C98B95"
+			rewards: [{
+				id: "76D2841916947078"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "03AC296F0FDB94C3"
+				item: { count: 1, id: "iss_magicfromtheeast:soul_breaker" }
+				type: "item"
+			}]
+			x: 3.55d
+			y: 6.6d
+		}
+		{
+			icon: {
+				components: {
+					"irons_spellbooks:spell_container": {
+						data: [{
+							id: "iss_magicfromtheeast:calamity_cut"
+							index: 0
+							level: 5
+							locked: 1b
+						}]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 1b
+					}
+				}
+				id: "iss_magicfromtheeast:soul_katana"
+			}
+			id: "6F53954CE69C4727"
+			rewards: [{
+				id: "1A5D2034C8B0AD6F"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "47E53AC0231D480C"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "iss_magicfromtheeast:calamity_cut", index: 0, level: 5, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 1b } }, count: 1, id: "iss_magicfromtheeast:soul_katana" }
+				type: "item"
+			}]
+			x: 4.9d
+			y: 6.6d
+		}
+		{
+			icon: {
+				components: {
+					"irons_spellbooks:spell_container": {
+						data: [{
+							id: "irons_spellbooks:blood_slash"
+							index: 0
+							level: 5
+							locked: 1b
+						}]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 1b
+					}
+				}
+				id: "iss_magicfromtheeast:muramasa"
+			}
+			id: "7C83B59F778E3ED0"
+			rewards: [{
+				id: "761EA6461E72F101"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "05A858E1543FAE3D"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:blood_slash", index: 0, level: 5, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 1b } }, count: 1, id: "iss_magicfromtheeast:muramasa" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 6.6d
+		}
+		{
+			icon: {
+				components: {
+					"irons_spellbooks:spell_container": {
+						data: [{
+							id: "iss_magicfromtheeast:nephrite_slash"
+							index: 0
+							level: 5
+							locked: 1b
+						}]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 1b
+					}
+				}
+				id: "iss_magicfromtheeast:jade_guandao"
+			}
+			id: "16647B902BD84C59"
+			rewards: [{
+				id: "65BFB8D7F7F63073"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "607FA9AF6FA59513"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "iss_magicfromtheeast:nephrite_slash", index: 0, level: 5, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 1b } }, count: 1, id: "iss_magicfromtheeast:jade_guandao" }
+				type: "item"
+			}]
+			x: 7.6d
+			y: 6.6d
+		}
+		{
+			icon: {
+				id: "iss_magicfromtheeast:spirit_crusher"
+			}
+			id: "11329DEFF989258A"
+			rewards: [{
+				id: "0F42A8980D321254"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "7CD7CC6A848687EE"
+				item: { count: 1, id: "iss_magicfromtheeast:spirit_crusher" }
+				type: "item"
+			}]
+			x: 8.95d
+			y: 6.6d
+		}
+		{
+			dependencies: [
+				"01FCF4D92585EA9E"
+				"7273B90D037AC100"
+				"740CB2A2EDC356E7"
+				"0F25E0A69F285EA4"
+				"71C45CF2A1C17729"
+				"781438406D2B6676"
+				"44F1308EF1D4EBDD"
+				"142FE957DB9F94E4"
+				"233F9851A6DFDECB"
+				"6398A8FBB0B82DF5"
+				"10E5E8387249F4E4"
+				"485469E09DD556C7"
+				"2A97DAF25D74BB48"
+				"6F0602B16E9F5BE9"
+				"07B0CFC6B28EAB14"
+				"2BD44020B002E2D2"
+				"34697EF4B0234BD6"
+				"680F7B9AF60B9048"
+				"4B031C3627172C19"
+				"5700A0CE6B487AD0"
+				"03F680F901E00A4C"
+				"19602D4C96C98B95"
+				"6F53954CE69C4727"
+				"7C83B59F778E3ED0"
+				"16647B902BD84C59"
+				"11329DEFF989258A"
+				"17B7864C6459309F"
+			]
+			icon: {
+				id: "dragonsurvival:weak_dragon_heart"
+			}
+			id: "4529A560C855CDA8"
+			rewards: [
+				{
+					count: 10
+					id: "2D882CBFB630497B"
+					item: {
+						count: 1
+						id: "dragonsurvival:weak_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "031CF53516735856"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "0B53ACBF34F31BFE"
+				type: "checkmark"
+			}]
+			x: 18.0d
+			y: 5.25d
+		}
+		{
+			icon: {
+				id: "twilightforest:giant_sword"
+			}
+			id: "6F6576D2EE85FBBE"
+			shape: "hexagon"
+			size: 1.45d
+			tasks: [{
+				id: "5582FA8663A6978C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 9.62d
+		}
+		{
+			icon: {
+				id: "twilightforest:ironwood_sword"
+			}
+			id: "4C0068E359B3F7E2"
+			rewards: [{
+				id: "7141F03681FA9852"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "5A4C191101868209"
+				item: { count: 1, id: "twilightforest:ironwood_sword" }
+				type: "item"
+			}]
+			x: 2.2d
+			y: 8.95d
+		}
+		{
+			icon: {
+				id: "twilightforest:steeleaf_sword"
+			}
+			id: "7722E3178EF93F18"
+			rewards: [{
+				id: "16C94BA81F4B4886"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "7E6C3F2A2B6DC712"
+				item: { count: 1, id: "twilightforest:steeleaf_sword" }
+				type: "item"
+			}]
+			x: 3.55d
+			y: 8.95d
+		}
+		{
+			icon: {
+				id: "twilightforest:knightmetal_sword"
+			}
+			id: "5DAB128A5CF77789"
+			rewards: [{
+				id: "32044351D0829A1B"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "49D8E125CA8A9B28"
+				item: { count: 1, id: "twilightforest:knightmetal_sword" }
+				type: "item"
+			}]
+			x: 4.9d
+			y: 8.95d
+		}
+		{
+			icon: {
+				id: "twilightforest:gold_minotaur_axe"
+			}
+			id: "2E4B44E0E0A20382"
+			rewards: [{
+				id: "6EFC624BA51F5602"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "2E413977D717081E"
+				item: { count: 1, id: "twilightforest:gold_minotaur_axe" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 8.95d
+		}
+		{
+			icon: {
+				id: "twilightforest:ice_sword"
+			}
+			id: "15B537D57D72589A"
+			rewards: [{
+				id: "794AC66F9F8A8528"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "2364C74728223FB9"
+				item: { count: 1, id: "twilightforest:ice_sword" }
+				type: "item"
+			}]
+			x: 7.6d
+			y: 8.95d
+		}
+		{
+			icon: {
+				id: "twilightforest:fiery_sword"
+			}
+			id: "0AB7907F605653FC"
+			rewards: [{
+				id: "4C7740427C804D4B"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "1F9FB8A41A9AD166"
+				item: { count: 1, id: "twilightforest:fiery_sword" }
+				type: "item"
+			}]
+			x: 8.95d
+			y: 8.95d
+		}
+		{
+			icon: {
+				id: "twilightforest:diamond_minotaur_axe"
+			}
+			id: "1888E0F6D57F0665"
+			rewards: [{
+				id: "07F102CE718CE48E"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "7CC99C36F3EC395F"
+				item: { count: 1, id: "twilightforest:diamond_minotaur_axe" }
+				type: "item"
+			}]
+			x: 10.3d
+			y: 8.95d
+		}
+		{
+			icon: {
+				id: "twilightforest:giant_sword"
+			}
+			id: "1871A4B5A4439248"
+			rewards: [{
+				id: "0C790D61F29349AD"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "4EB5FF66A3ED0B7F"
+				item: { count: 1, id: "twilightforest:giant_sword" }
+				type: "item"
+			}]
+			x: 11.65d
+			y: 8.95d
+		}
+		{
+			icon: {
+				id: "twilightforest:glass_sword"
+			}
+			id: "2F69518FA0992FAC"
+			rewards: [{
+				id: "0F8834C7FB7F3E46"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "3AE9864C42BED45C"
+				item: { count: 1, id: "twilightforest:glass_sword" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 8.95d
+		}
+		{
+			icon: {
+				id: "twilightforest:ender_bow"
+			}
+			id: "35339436937FFB78"
+			rewards: [{
+				id: "5306D95370A85720"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "0C11E0585CAE2C1D"
+				item: { count: 1, id: "twilightforest:ender_bow" }
+				type: "item"
+			}]
+			x: 2.2d
+			y: 10.3d
+		}
+		{
+			icon: {
+				id: "twilightforest:seeker_bow"
+			}
+			id: "6EDCE185F98CFB67"
+			rewards: [{
+				id: "452167D8504491D3"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "444A25300AA4A728"
+				item: { count: 1, id: "twilightforest:seeker_bow" }
+				type: "item"
+			}]
+			x: 3.55d
+			y: 10.3d
+		}
+		{
+			icon: {
+				id: "twilightforest:ice_bow"
+			}
+			id: "230BB055F93E537A"
+			rewards: [{
+				id: "1691457639E3AA3C"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "0C8D8AEF8F9B8647"
+				item: { count: 1, id: "twilightforest:ice_bow" }
+				type: "item"
+			}]
+			x: 4.9d
+			y: 10.3d
+		}
+		{
+			icon: {
+				id: "twilightforest:triple_bow"
+			}
+			id: "656624CCF2D42406"
+			rewards: [{
+				id: "21DCC4F9B2E93426"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "177694CF5F02A736"
+				item: { count: 1, id: "twilightforest:triple_bow" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 10.3d
+		}
+		{
+			icon: {
+				id: "twilightforest:twilight_scepter"
+			}
+			id: "16D854148C76A0E4"
+			rewards: [{
+				id: "22BF378CBFCC1257"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "36A24B5D260C2287"
+				item: { count: 1, id: "twilightforest:twilight_scepter" }
+				type: "item"
+			}]
+			x: 7.6d
+			y: 10.3d
+		}
+		{
+			dependencies: [
+				"4C0068E359B3F7E2"
+				"7722E3178EF93F18"
+				"5DAB128A5CF77789"
+				"2E4B44E0E0A20382"
+				"15B537D57D72589A"
+				"0AB7907F605653FC"
+				"1888E0F6D57F0665"
+				"1871A4B5A4439248"
+				"2F69518FA0992FAC"
+				"35339436937FFB78"
+				"6EDCE185F98CFB67"
+				"230BB055F93E537A"
+				"656624CCF2D42406"
+				"16D854148C76A0E4"
+			]
+			icon: {
+				id: "dragonsurvival:elder_dragon_heart"
+			}
+			id: "05CD8EBDE590BEB9"
+			rewards: [
+				{
+					count: 10
+					id: "2107DBF96E07C147"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "59E403A6FAA4A238"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "58A1A030438CBE81"
+				type: "checkmark"
+			}]
+			x: 18.0d
+			y: 9.62d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:moonring_greatsword"
+			}
+			id: "6554AEBEC55A3210"
+			shape: "hexagon"
+			size: 1.45d
+			tasks: [{
+				id: "15D78061908BA5A6"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 15.35d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:rage_of_stars"
+			}
+			id: "2A1B5427515AC83F"
+			rewards: [{
+				id: "449C919F653B59FB"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "052248AE0EA3E1B5"
+				item: { count: 1, id: "eternal_starlight:rage_of_stars" }
+				type: "item"
+			}]
+			x: 2.2d
+			y: 12.65d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:amaramber_sword"
+			}
+			id: "3AACFD5F80EEFF80"
+			rewards: [{
+				id: "337DA579BF82B2B6"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "0E9588F96120642D"
+				item: { count: 1, id: "eternal_starlight:amaramber_sword" }
+				type: "item"
+			}]
+			x: 3.55d
+			y: 12.65d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:deepsilver_sword"
+			}
+			id: "3A5FEFA3046B1724"
+			rewards: [{
+				id: "2A6C19D47548D820"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "3701EC4B0851DBE8"
+				item: { count: 1, id: "eternal_starlight:deepsilver_sword" }
+				type: "item"
+			}]
+			x: 4.9d
+			y: 12.65d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:malarite_sword"
+			}
+			id: "03E919F3C5B0E03E"
+			rewards: [{
+				id: "6BD8C436B22B2D35"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "7F155C14C8EC1C07"
+				item: { count: 1, id: "eternal_starlight:malarite_sword" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 12.65d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:thermal_springstone_sword"
+			}
+			id: "05F6B44AE3089BC6"
+			rewards: [{
+				id: "0B2BEA1FCA09697F"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "7D572ECFADC055D6"
+				item: { count: 1, id: "eternal_starlight:thermal_springstone_sword" }
+				type: "item"
+			}]
+			x: 7.6d
+			y: 12.65d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:shattered_sword"
+			}
+			id: "3F724DCABBDEB7F8"
+			rewards: [{
+				id: "3EB1B45CD8D5A064"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "3E4B28433C5A084A"
+				item: { count: 1, id: "eternal_starlight:shattered_sword" }
+				type: "item"
+			}]
+			x: 8.95d
+			y: 12.65d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:glistering_sword"
+			}
+			id: "201787C70212D752"
+			rewards: [{
+				id: "611DA634CB9D95E6"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "3F8FDDD0D135D260"
+				item: { count: 1, id: "eternal_starlight:glistering_sword" }
+				type: "item"
+			}]
+			x: 10.3d
+			y: 12.65d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:glacite_sword"
+			}
+			id: "7376751D6077C0BF"
+			rewards: [{
+				id: "3E854422D07FC35B"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "436398CD95320249"
+				item: { count: 1, id: "eternal_starlight:glacite_sword" }
+				type: "item"
+			}]
+			x: 11.65d
+			y: 12.65d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:starfire_sword"
+			}
+			id: "11B68EB18AD493A2"
+			rewards: [{
+				id: "7E5E8D8F80911EC4"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "3965726CC1D439DA"
+				item: { count: 1, id: "eternal_starlight:starfire_sword" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 12.65d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:flowglaze_sword"
+			}
+			id: "7AF882F64D0E8325"
+			rewards: [{
+				id: "2D159E98D0A9D080"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "64A7D60D02FFFFC0"
+				item: { count: 1, id: "eternal_starlight:flowglaze_sword" }
+				type: "item"
+			}]
+			x: 14.35d
+			y: 12.65d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:dagger_of_hunger"
+			}
+			id: "5087424A23E96C98"
+			rewards: [{
+				id: "696A9A333CC935BE"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "1DF28477320CE85A"
+				item: { count: 1, id: "eternal_starlight:dagger_of_hunger" }
+				type: "item"
+			}]
+			x: 15.7d
+			y: 12.65d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:energy_sword"
+			}
+			id: "6D3E917A3B79DA4A"
+			rewards: [{
+				id: "7C8FBDC0CA8C013E"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "19D2D53F0CD50926"
+				item: { count: 1, id: "eternal_starlight:energy_sword" }
+				type: "item"
+			}]
+			x: 2.2d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:doomeden_rapier"
+			}
+			id: "4BA14F42317AC465"
+			rewards: [{
+				id: "0D16A7F0429F48CD"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "4C328D78CC94E047"
+				item: { count: 1, id: "eternal_starlight:doomeden_rapier" }
+				type: "item"
+			}]
+			x: 3.55d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:starlit_diamond_sword"
+			}
+			id: "2B84CD22810F4D6F"
+			rewards: [{
+				id: "7BA602B775332D5E"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "02331666FC6CA468"
+				item: { count: 1, id: "eternal_starlight:starlit_diamond_sword" }
+				type: "item"
+			}]
+			x: 4.9d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:unrealium_sword"
+			}
+			id: "0E9411D8CDA39788"
+			rewards: [{
+				id: "0A3DBC9B50ABAF39"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "32ECDE8DA4424E0E"
+				item: { count: 1, id: "eternal_starlight:unrealium_sword" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:glistering_greatsword"
+			}
+			id: "2430133255BD1D96"
+			rewards: [{
+				id: "013E3F5EC904119C"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "173E68DCE8D5BE83"
+				item: { count: 1, id: "eternal_starlight:glistering_greatsword" }
+				type: "item"
+			}]
+			x: 7.6d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:crystal_greatsword"
+			}
+			id: "3E350A2902911BBD"
+			rewards: [{
+				id: "535BF69FE42960A3"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "16423567671BB671"
+				item: { count: 1, id: "eternal_starlight:crystal_greatsword" }
+				type: "item"
+			}]
+			x: 8.95d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:bonemore"
+			}
+			id: "1B31B4F1CEA8176F"
+			rewards: [{
+				id: "7152F188780E84B6"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "51F7521D4E677486"
+				item: { count: 1, id: "eternal_starlight:bonemore" }
+				type: "item"
+			}]
+			x: 10.3d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:golem_steel_greatsword"
+			}
+			id: "6D8CB904F97211C3"
+			rewards: [{
+				id: "58866D3D645A07B2"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "486488B018A77473"
+				item: { count: 1, id: "eternal_starlight:golem_steel_greatsword" }
+				type: "item"
+			}]
+			x: 11.65d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:moonring_greatsword"
+			}
+			id: "1CEFD75B1558EC9F"
+			rewards: [{
+				id: "292F2D4167943B11"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "5D993B7F4EDE46DD"
+				item: { count: 1, id: "eternal_starlight:moonring_greatsword" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:flesh_grinder"
+			}
+			id: "4F4C296C8F53982D"
+			rewards: [{
+				id: "032B73517FADFDD4"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "407A2B160897148C"
+				item: { count: 1, id: "eternal_starlight:flesh_grinder" }
+				type: "item"
+			}]
+			x: 14.35d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:thermal_springstone_scythe"
+			}
+			id: "42B8F829043DA3EC"
+			rewards: [{
+				id: "1D27D427A3214ABE"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "23063E7AD0E4A9F5"
+				item: { count: 1, id: "eternal_starlight:thermal_springstone_scythe" }
+				type: "item"
+			}]
+			x: 2.2d
+			y: 15.35d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:glacite_scythe"
+			}
+			id: "5BF1BFD383AB3530"
+			rewards: [{
+				id: "2FF575302205DB82"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "1D824B92A6BD47BF"
+				item: { count: 1, id: "eternal_starlight:glacite_scythe" }
+				type: "item"
+			}]
+			x: 3.55d
+			y: 15.35d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:starfire_scythe"
+			}
+			id: "2D92B50B19FC8A92"
+			rewards: [{
+				id: "4BBAAD5E78B2605F"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "21DC5B93941A177F"
+				item: { count: 1, id: "eternal_starlight:starfire_scythe" }
+				type: "item"
+			}]
+			x: 4.9d
+			y: 15.35d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:flowglaze_scythe"
+			}
+			id: "0F7F7DACB10EC7E0"
+			rewards: [{
+				id: "5814E8354FFBBDC8"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "29D3D0B3F00806F9"
+				item: { count: 1, id: "eternal_starlight:flowglaze_scythe" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 15.35d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:petal_scythe"
+			}
+			id: "6C2626D8A8E66739"
+			rewards: [{
+				id: "01B8617CFEDBD9AE"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "315E32C256551AC8"
+				item: { count: 1, id: "eternal_starlight:petal_scythe" }
+				type: "item"
+			}]
+			x: 7.6d
+			y: 15.35d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:thermal_springstone_hammer"
+			}
+			id: "5264056498C354F9"
+			rewards: [{
+				id: "53F154E6F4814E80"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "2BEC14322A637694"
+				item: { count: 1, id: "eternal_starlight:thermal_springstone_hammer" }
+				type: "item"
+			}]
+			x: 8.95d
+			y: 15.35d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:glistering_morning_star"
+			}
+			id: "3C5A3A2BB8D78A40"
+			rewards: [{
+				id: "771979BF295E48B2"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "178F11B1CB691FF8"
+				item: { count: 1, id: "eternal_starlight:glistering_morning_star" }
+				type: "item"
+			}]
+			x: 10.3d
+			y: 15.35d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:starfire_hammer"
+			}
+			id: "78C0EEA64FD2D3B7"
+			rewards: [{
+				id: "6E78FC4E832128C8"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "6ABDE40DC7F73D53"
+				item: { count: 1, id: "eternal_starlight:starfire_hammer" }
+				type: "item"
+			}]
+			x: 11.65d
+			y: 15.35d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:malarite_spear"
+			}
+			id: "61EE240D26179722"
+			rewards: [{
+				id: "4D27A717F502C796"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "226B633AC91EF16D"
+				item: { count: 1, id: "eternal_starlight:malarite_spear" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 15.35d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:pungency_fruit_spear"
+			}
+			id: "216139F836DBC4B0"
+			rewards: [{
+				id: "0ED7A6136A74E2FF"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "60295195BC8B2D04"
+				item: { count: 1, id: "eternal_starlight:pungency_fruit_spear" }
+				type: "item"
+			}]
+			x: 14.35d
+			y: 15.35d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:crescent_spear"
+			}
+			id: "3A391D761E2D5B39"
+			rewards: [{
+				id: "14DC69FF94B51B58"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "2EAA5DA1B982E92E"
+				item: { count: 1, id: "eternal_starlight:crescent_spear" }
+				type: "item"
+			}]
+			x: 15.7d
+			y: 15.35d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:aurora_deer_antler"
+			}
+			id: "74A27BFF2A196FC9"
+			rewards: [{
+				id: "0F7C490733DD769C"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "61FA7FBB0646643D"
+				item: { count: 1, id: "eternal_starlight:aurora_deer_antler" }
+				type: "item"
+			}]
+			x: 2.2d
+			y: 16.7d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:amaramber_sickle"
+			}
+			id: "774910104EB1DE8B"
+			rewards: [{
+				id: "5F630A7F29F0D74C"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "4D9F468A5954441B"
+				item: { count: 1, id: "eternal_starlight:amaramber_sickle" }
+				type: "item"
+			}]
+			x: 3.55d
+			y: 16.7d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:deepsilver_sickle"
+			}
+			id: "51E8099948FB88EE"
+			rewards: [{
+				id: "5F51289008192CD7"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "5D8ACAE68F1089B9"
+				item: { count: 1, id: "eternal_starlight:deepsilver_sickle" }
+				type: "item"
+			}]
+			x: 4.9d
+			y: 16.7d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:malarite_sickle"
+			}
+			id: "0BE117B3CE2A91D1"
+			rewards: [{
+				id: "4B6CF84A299566BA"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "77989925B73C13A0"
+				item: { count: 1, id: "eternal_starlight:malarite_sickle" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 16.7d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:unrealium_sickle"
+			}
+			id: "0443AA18B164877F"
+			rewards: [{
+				id: "75338D12447F6506"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "03017FD1E96460A4"
+				item: { count: 1, id: "eternal_starlight:unrealium_sickle" }
+				type: "item"
+			}]
+			x: 7.6d
+			y: 16.7d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:tentacle_spike"
+			}
+			id: "2326C8464C07A099"
+			rewards: [{
+				id: "48FD0AEDF80B9DB1"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "5BE534D00D2ECEBD"
+				item: { count: 1, id: "eternal_starlight:tentacle_spike" }
+				type: "item"
+			}]
+			x: 8.95d
+			y: 16.7d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:candlash"
+			}
+			id: "76AB33709E0D01B7"
+			rewards: [{
+				id: "04B20B8CACC5F8DC"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "36CD4A2A9398B882"
+				item: { count: 1, id: "eternal_starlight:candlash" }
+				type: "item"
+			}]
+			x: 10.3d
+			y: 16.7d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:coldsnap"
+			}
+			id: "42C607186FCC2711"
+			rewards: [{
+				id: "56C29A450FC14820"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "1722B8F2C5C08589"
+				item: { count: 1, id: "eternal_starlight:coldsnap" }
+				type: "item"
+			}]
+			x: 11.65d
+			y: 16.7d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:energy_boomerang"
+			}
+			id: "0B65FDCC593355B4"
+			rewards: [{
+				id: "01FD246935E375D9"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "467B858673665545"
+				item: { count: 1, id: "eternal_starlight:energy_boomerang" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 16.7d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:bow_of_blood"
+			}
+			id: "53E5B698B9F77F9F"
+			rewards: [{
+				id: "5FC8404D03B7A01C"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "7C8DE049B335C1A0"
+				item: { count: 1, id: "eternal_starlight:bow_of_blood" }
+				type: "item"
+			}]
+			x: 2.2d
+			y: 18.05d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:glistering_bow"
+			}
+			id: "6293523A41905D68"
+			rewards: [{
+				id: "22F2E17B8D081166"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "703CE24DB7F64297"
+				item: { count: 1, id: "eternal_starlight:glistering_bow" }
+				type: "item"
+			}]
+			x: 3.55d
+			y: 18.05d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:flowglaze_bow"
+			}
+			id: "197926F681387EB2"
+			rewards: [{
+				id: "4481A17FB2A79CE2"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "415154B63A6DB376"
+				item: { count: 1, id: "eternal_starlight:flowglaze_bow" }
+				type: "item"
+			}]
+			x: 4.9d
+			y: 18.05d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:starfall_longbow"
+			}
+			id: "3E1351C83D28AF72"
+			rewards: [{
+				id: "1545FAB0F2393035"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "047B6BC94D777E02"
+				item: { count: 1, id: "eternal_starlight:starfall_longbow" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 18.05d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:moonring_bow"
+			}
+			id: "2C90F8196B8CC615"
+			rewards: [{
+				id: "127639638E34E4AF"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "4F830EC309937C46"
+				item: { count: 1, id: "eternal_starlight:moonring_bow" }
+				type: "item"
+			}]
+			x: 7.6d
+			y: 18.05d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:starfire_crossbow"
+			}
+			id: "3667E73B414EE62C"
+			rewards: [{
+				id: "467426838ABB441A"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "6AD86F127BF1F4B9"
+				item: { count: 1, id: "eternal_starlight:starfire_crossbow" }
+				type: "item"
+			}]
+			x: 8.95d
+			y: 18.05d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:crystal_crossbow"
+			}
+			id: "1F685DFBB3F1ECA3"
+			rewards: [{
+				id: "0D82A701314645B7"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "46A2CCF9931B8EC6"
+				item: { count: 1, id: "eternal_starlight:crystal_crossbow" }
+				type: "item"
+			}]
+			x: 10.3d
+			y: 18.05d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:mechanical_crossbow"
+			}
+			id: "0836433B321696E8"
+			rewards: [{
+				id: "6A5BE99A6D4009AF"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "33413C3E19BED302"
+				item: { count: 1, id: "eternal_starlight:mechanical_crossbow" }
+				type: "item"
+			}]
+			x: 11.65d
+			y: 18.05d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:unrealium_crossbow"
+			}
+			id: "731F17AFF8AC8094"
+			rewards: [{
+				id: "5286E6242FF429CA"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "11AD02F9C34FD130"
+				item: { count: 1, id: "eternal_starlight:unrealium_crossbow" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 18.05d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:wilted_crossbow"
+			}
+			id: "17E89AA040086391"
+			rewards: [{
+				id: "0E80FCA462174821"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "712EA77B2946B2F8"
+				item: { count: 1, id: "eternal_starlight:wilted_crossbow" }
+				type: "item"
+			}]
+			x: 14.35d
+			y: 18.05d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:seeds_launcher"
+			}
+			id: "7E397ED1CCA12A35"
+			rewards: [{
+				id: "127310E650594055"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "685ECD88146D3334"
+				item: { count: 1, id: "eternal_starlight:seeds_launcher" }
+				type: "item"
+			}]
+			x: 15.7d
+			y: 18.05d
+		}
+		{
+			dependencies: [
+				"2A1B5427515AC83F"
+				"3AACFD5F80EEFF80"
+				"3A5FEFA3046B1724"
+				"03E919F3C5B0E03E"
+				"05F6B44AE3089BC6"
+				"3F724DCABBDEB7F8"
+				"201787C70212D752"
+				"7376751D6077C0BF"
+				"11B68EB18AD493A2"
+				"7AF882F64D0E8325"
+				"5087424A23E96C98"
+				"6D3E917A3B79DA4A"
+				"4BA14F42317AC465"
+				"2B84CD22810F4D6F"
+				"0E9411D8CDA39788"
+				"2430133255BD1D96"
+				"3E350A2902911BBD"
+				"1B31B4F1CEA8176F"
+				"6D8CB904F97211C3"
+				"1CEFD75B1558EC9F"
+				"4F4C296C8F53982D"
+				"42B8F829043DA3EC"
+				"5BF1BFD383AB3530"
+				"2D92B50B19FC8A92"
+				"0F7F7DACB10EC7E0"
+				"6C2626D8A8E66739"
+				"5264056498C354F9"
+				"3C5A3A2BB8D78A40"
+				"78C0EEA64FD2D3B7"
+				"61EE240D26179722"
+				"216139F836DBC4B0"
+				"3A391D761E2D5B39"
+				"74A27BFF2A196FC9"
+				"774910104EB1DE8B"
+				"51E8099948FB88EE"
+				"0BE117B3CE2A91D1"
+				"0443AA18B164877F"
+				"2326C8464C07A099"
+				"76AB33709E0D01B7"
+				"42C607186FCC2711"
+				"0B65FDCC593355B4"
+				"53E5B698B9F77F9F"
+				"6293523A41905D68"
+				"197926F681387EB2"
+				"3E1351C83D28AF72"
+				"2C90F8196B8CC615"
+				"3667E73B414EE62C"
+				"1F685DFBB3F1ECA3"
+				"0836433B321696E8"
+				"731F17AFF8AC8094"
+				"17E89AA040086391"
+				"7E397ED1CCA12A35"
+			]
+			icon: {
+				id: "beloong:fire_essence"
+			}
+			id: "56D39B0355051A01"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1D5A457A780BD5C3"
+					table_id: 8070764012153153743L
+					type: "choice"
+				}
+				{
+					id: "64F92540CB790C95"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6863282B5F0C430B"
+				type: "checkmark"
+			}]
+			x: 18.0d
+			y: 15.35d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:the_tesseract"
+			}
+			id: "3B98F572566A40AF"
+			shape: "hexagon"
+			size: 1.45d
+			tasks: [{
+				id: "3FBEADDA7B989889"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 21.75d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:knights_sword"
+			}
+			id: "32A33343B7743B85"
+			rewards: [{
+				id: "3370678AE02B8917"
+				type: "xp"
+				xp: 750
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "7CF39A23D9B76AB6"
+				item: { count: 1, id: "legendary_monsters:knights_sword" }
+				type: "item"
+			}]
+			x: 2.2d
+			y: 20.4d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:anchor_handle"
+			}
+			id: "76CC2F9BEE1DD0A1"
+			rewards: [{
+				id: "6F9CDB3FE994E228"
+				type: "xp"
+				xp: 750
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "6D3954EDEAE76E77"
+				item: { count: 1, id: "legendary_monsters:anchor_handle" }
+				type: "item"
+			}]
+			x: 3.55d
+			y: 20.4d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:fiery_jaw"
+			}
+			id: "61B66CF1A7F020E7"
+			rewards: [{
+				id: "0C782DEE50462B9F"
+				type: "xp"
+				xp: 750
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "028BB877042B8882"
+				item: { count: 1, id: "legendary_monsters:fiery_jaw" }
+				type: "item"
+			}]
+			x: 4.9d
+			y: 20.4d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:golden_halbert"
+			}
+			id: "756E014DBA9C8D40"
+			rewards: [{
+				id: "5CCAC5A205264AE6"
+				type: "xp"
+				xp: 750
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "7E23A161DDEB1BCC"
+				item: { count: 1, id: "legendary_monsters:golden_halbert" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 20.4d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:the_great_frost"
+			}
+			id: "3EE51700E91FF5DB"
+			rewards: [{
+				id: "3FA8A1C19DE1E4ED"
+				type: "xp"
+				xp: 750
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "4F31EF1725138FEE"
+				item: { count: 1, id: "legendary_monsters:the_great_frost" }
+				type: "item"
+			}]
+			x: 7.6d
+			y: 20.4d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:sharp_battle_axe"
+			}
+			id: "0E5410084EFB6BB6"
+			rewards: [{
+				id: "14B1B332650F50EF"
+				type: "xp"
+				xp: 750
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "7B6AC6CDC50BB6DD"
+				item: { count: 1, id: "legendary_monsters:sharp_battle_axe" }
+				type: "item"
+			}]
+			x: 8.95d
+			y: 20.4d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:somber_key"
+			}
+			id: "4B885395885CB54B"
+			rewards: [{
+				id: "106DBBDA0ACC5857"
+				type: "xp"
+				xp: 750
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "54F82C4A4D62F9E5"
+				item: { count: 1, id: "legendary_monsters:somber_key" }
+				type: "item"
+			}]
+			x: 10.3d
+			y: 20.4d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:enderitium_sword"
+			}
+			id: "490035FF61AF1671"
+			rewards: [{
+				id: "066C6E31F49BC139"
+				type: "xp"
+				xp: 750
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "66C0E33FE3C94FBB"
+				item: { count: 1, id: "legendary_monsters:enderitium_sword" }
+				type: "item"
+			}]
+			x: 11.65d
+			y: 20.4d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:chorus_blade"
+			}
+			id: "37CEAA04DAD818FD"
+			rewards: [{
+				id: "3637FD4C28A2E540"
+				type: "xp"
+				xp: 750
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "416685265B201D20"
+				item: { count: 1, id: "legendary_monsters:chorus_blade" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 20.4d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:dinosaur_bone_club"
+			}
+			id: "52260E171EEF1655"
+			rewards: [{
+				id: "7C63E051C02D6E20"
+				type: "xp"
+				xp: 750
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "6A781B44822DA7F9"
+				item: { count: 1, id: "legendary_monsters:dinosaur_bone_club" }
+				type: "item"
+			}]
+			x: 14.35d
+			y: 20.4d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:mossy_hammer"
+			}
+			id: "695A9BA8CF31B3C5"
+			rewards: [{
+				id: "1A01C4BFCB16E44D"
+				type: "xp"
+				xp: 750
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "5168BCA061DB8783"
+				item: { count: 1, id: "legendary_monsters:mossy_hammer" }
+				type: "item"
+			}]
+			x: 2.2d
+			y: 21.75d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:void_sword"
+			}
+			id: "0D7E162F4D673E15"
+			rewards: [{
+				id: "6825802AC91F7F28"
+				type: "xp"
+				xp: 750
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "68557181AE940079"
+				item: { count: 1, id: "legendary_monsters:void_sword" }
+				type: "item"
+			}]
+			x: 3.55d
+			y: 21.75d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:withered_scythe"
+			}
+			id: "398B10902491F39F"
+			rewards: [{
+				id: "440D24270CCE1399"
+				type: "xp"
+				xp: 750
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "154681DEEE1C0FA0"
+				item: { count: 1, id: "legendary_monsters:withered_scythe" }
+				type: "item"
+			}]
+			x: 4.9d
+			y: 21.75d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:resurrected_javelin"
+			}
+			id: "52ECD2BDECE0EA36"
+			rewards: [{
+				id: "2556548AF9F4A636"
+				type: "xp"
+				xp: 750
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "4573A9433B911EE5"
+				item: { count: 1, id: "legendary_monsters:resurrected_javelin" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 21.75d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:wand_of_clouds"
+			}
+			id: "1019589B1C72AE8F"
+			rewards: [{
+				id: "4496189EFFEA3554"
+				type: "xp"
+				xp: 750
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "0CBEE1CF1317D234"
+				item: { count: 1, id: "legendary_monsters:wand_of_clouds" }
+				type: "item"
+			}]
+			x: 7.6d
+			y: 21.75d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:shattered_greatsword"
+			}
+			id: "0D54018B7010018C"
+			rewards: [{
+				id: "5AD2D877855ABD51"
+				type: "xp"
+				xp: 750
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "4838A5C3E80E561B"
+				item: { count: 1, id: "legendary_monsters:shattered_greatsword" }
+				type: "item"
+			}]
+			x: 8.95d
+			y: 21.75d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:axe_of_lightning"
+			}
+			id: "2916189B64E8B422"
+			rewards: [{
+				id: "55D8DDF2089CA294"
+				type: "xp"
+				xp: 750
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "6DA45553658FFA30"
+				item: { count: 1, id: "legendary_monsters:axe_of_lightning" }
+				type: "item"
+			}]
+			x: 10.3d
+			y: 21.75d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:monstrous_anchor"
+			}
+			id: "37AB2F707A547339"
+			rewards: [{
+				id: "12458E6B1369CBC5"
+				type: "xp"
+				xp: 750
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "4D1DA1B0F5D79C34"
+				item: { count: 1, id: "legendary_monsters:monstrous_anchor" }
+				type: "item"
+			}]
+			x: 11.65d
+			y: 21.75d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:soul_great_sword"
+			}
+			id: "69C8975D95A44BEC"
+			rewards: [{
+				id: "58CE3F8C6312BF15"
+				type: "xp"
+				xp: 750
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "293FE9E9F103BCCF"
+				item: { count: 1, id: "legendary_monsters:soul_great_sword" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 21.75d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:the_tesseract"
+			}
+			id: "723CDC612CA43E62"
+			rewards: [{
+				id: "1805DDF78EA908A6"
+				type: "xp"
+				xp: 750
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "5B7AE76A6F80C7F6"
+				item: { count: 1, id: "legendary_monsters:the_tesseract" }
+				type: "item"
+			}]
+			x: 14.35d
+			y: 21.75d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:sand_cannon"
+			}
+			id: "2AB0D386433F81FE"
+			rewards: [{
+				id: "3F38021306FABDBA"
+				type: "xp"
+				xp: 750
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "5245869D0B2080F5"
+				item: { count: 1, id: "legendary_monsters:sand_cannon" }
+				type: "item"
+			}]
+			x: 2.2d
+			y: 23.1d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:chorus_cannon"
+			}
+			id: "5302E146DD934A70"
+			rewards: [{
+				id: "3EB54C2BEBA6222E"
+				type: "xp"
+				xp: 750
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "39FAB76DDFC5622B"
+				item: { count: 1, id: "legendary_monsters:chorus_cannon" }
+				type: "item"
+			}]
+			x: 3.55d
+			y: 23.1d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:atom_splitter"
+			}
+			id: "669DEF1019FE1686"
+			rewards: [{
+				id: "2049C15741040E7B"
+				type: "xp"
+				xp: 750
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "0EDA8CC60A90C108"
+				item: { count: 1, id: "legendary_monsters:atom_splitter" }
+				type: "item"
+			}]
+			x: 4.9d
+			y: 23.1d
+		}
+		{
+			dependencies: [
+				"32A33343B7743B85"
+				"76CC2F9BEE1DD0A1"
+				"61B66CF1A7F020E7"
+				"756E014DBA9C8D40"
+				"3EE51700E91FF5DB"
+				"0E5410084EFB6BB6"
+				"4B885395885CB54B"
+				"490035FF61AF1671"
+				"37CEAA04DAD818FD"
+				"52260E171EEF1655"
+				"695A9BA8CF31B3C5"
+				"0D7E162F4D673E15"
+				"398B10902491F39F"
+				"52ECD2BDECE0EA36"
+				"1019589B1C72AE8F"
+				"0D54018B7010018C"
+				"2916189B64E8B422"
+				"37AB2F707A547339"
+				"69C8975D95A44BEC"
+				"723CDC612CA43E62"
+				"2AB0D386433F81FE"
+				"5302E146DD934A70"
+				"669DEF1019FE1686"
+			]
+			icon: {
+				id: "kubejs:cave_dragon_heart"
+			}
+			id: "61DF4D18017647E2"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "16D74CF2819BA90B"
+					table_id: 3051377288529587659L
+					type: "choice"
+				}
+				{
+					id: "6241845F856CBE99"
+					type: "xp"
+					xp: 3000
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "0C796CA03AF802BB"
+				type: "checkmark"
+			}]
+			x: 18.0d
+			y: 21.75d
+		}
+		{
+			icon: {
+				id: "cataclysm:ceraunus"
+			}
+			id: "03363F70A6340AA6"
+			shape: "hexagon"
+			size: 1.45d
+			tasks: [{
+				id: "1437A15979DC77DE"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 26.8d
+		}
+		{
+			icon: {
+				id: "cataclysm:athame"
+			}
+			id: "57E20FEED3D6D8DF"
+			rewards: [{
+				id: "7EB7259293852E09"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "78348D64BFFBEFAB"
+				item: { count: 1, id: "cataclysm:athame" }
+				type: "item"
+			}]
+			x: 2.2d
+			y: 25.45d
+		}
+		{
+			icon: {
+				id: "cataclysm:black_steel_sword"
+			}
+			id: "77575C8C0A291515"
+			rewards: [{
+				id: "7C18D38CBC298B3D"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "18C3FF7479637CE3"
+				item: { count: 1, id: "cataclysm:black_steel_sword" }
+				type: "item"
+			}]
+			x: 3.55d
+			y: 25.45d
+		}
+		{
+			icon: {
+				id: "cataclysm:khopesh"
+			}
+			id: "5CA8E67ECE183C75"
+			rewards: [{
+				id: "254F57BE7EAA7B83"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "11EED5DABB882AB5"
+				item: { count: 1, id: "cataclysm:khopesh" }
+				type: "item"
+			}]
+			x: 4.9d
+			y: 25.45d
+		}
+		{
+			icon: {
+				id: "cataclysm:coral_spear"
+			}
+			id: "7A433E059D697521"
+			rewards: [{
+				id: "6AD46BA5B6C5524E"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "59660FDED0248F44"
+				item: { count: 1, id: "cataclysm:coral_spear" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 25.45d
+		}
+		{
+			icon: {
+				id: "cataclysm:tidal_claws"
+			}
+			id: "05D6CCD83175B18D"
+			rewards: [{
+				id: "1E322057AAD62FBC"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "75BC7FD469D6B215"
+				item: { count: 1, id: "cataclysm:tidal_claws" }
+				type: "item"
+			}]
+			x: 7.6d
+			y: 25.45d
+		}
+		{
+			icon: {
+				id: "cataclysm:the_annihilator"
+			}
+			id: "143FAB114CD4A166"
+			rewards: [{
+				id: "5A26A10A07052F99"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "0A218E7715A573B5"
+				item: { count: 1, id: "cataclysm:the_annihilator" }
+				type: "item"
+			}]
+			x: 8.95d
+			y: 25.45d
+		}
+		{
+			icon: {
+				id: "cataclysm:the_immolator"
+			}
+			id: "7E0F1A3119B62FB4"
+			rewards: [{
+				id: "72E3BA76CDF6BD4D"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "743CC7C4D4563B24"
+				item: { count: 1, id: "cataclysm:the_immolator" }
+				type: "item"
+			}]
+			x: 10.3d
+			y: 25.45d
+		}
+		{
+			icon: {
+				id: "cataclysm:meat_shredder"
+			}
+			id: "1C565284BC1D6C36"
+			rewards: [{
+				id: "50656111F1A0A487"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "131EACC94D773290"
+				item: { count: 1, id: "cataclysm:meat_shredder" }
+				type: "item"
+			}]
+			x: 11.65d
+			y: 25.45d
+		}
+		{
+			icon: {
+				id: "cataclysm:ancient_spear"
+			}
+			id: "1AEB135777C51B37"
+			rewards: [{
+				id: "5EAA31B6657CB4FD"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "78371CC2EEF45971"
+				item: { count: 1, id: "cataclysm:ancient_spear" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 25.45d
+		}
+		{
+			icon: {
+				id: "cataclysm:coral_bardiche"
+			}
+			id: "1552815B7A4DE55D"
+			rewards: [{
+				id: "08B267C5E2BD886F"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "6E93C27CECD7EAFC"
+				item: { count: 1, id: "cataclysm:coral_bardiche" }
+				type: "item"
+			}]
+			x: 14.35d
+			y: 25.45d
+		}
+		{
+			icon: {
+				id: "cataclysm:astrape"
+			}
+			id: "073F7E10AE02A22F"
+			rewards: [{
+				id: "72E3F43FE4AFF8EE"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "7E734FC9F7A467EB"
+				item: { count: 1, id: "cataclysm:astrape" }
+				type: "item"
+			}]
+			x: 2.2d
+			y: 26.8d
+		}
+		{
+			icon: {
+				id: "cataclysm:gauntlet_of_guard"
+			}
+			id: "228B1B11D8E07836"
+			rewards: [{
+				id: "2E28A094043A81FA"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "135FB283251E8291"
+				item: { count: 1, id: "cataclysm:gauntlet_of_guard" }
+				type: "item"
+			}]
+			x: 3.55d
+			y: 26.8d
+		}
+		{
+			icon: {
+				id: "cataclysm:gauntlet_of_bulwark"
+			}
+			id: "7F97C7F90001BA42"
+			rewards: [{
+				id: "75EA73478A97E8FB"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "2A8108694BBEE7B7"
+				item: { count: 1, id: "cataclysm:gauntlet_of_bulwark" }
+				type: "item"
+			}]
+			x: 4.9d
+			y: 26.8d
+		}
+		{
+			icon: {
+				id: "cataclysm:gauntlet_of_maelstrom"
+			}
+			id: "6AC4CCFF969409DF"
+			rewards: [{
+				id: "1D0C22FCDF9B2999"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "1CA0502D38A64830"
+				item: { count: 1, id: "cataclysm:gauntlet_of_maelstrom" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 26.8d
+		}
+		{
+			icon: {
+				id: "cataclysm:infernal_forge"
+			}
+			id: "5909C21001479356"
+			rewards: [{
+				id: "293337FF6A2C1106"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "1070FFF715A6FE7F"
+				item: { count: 1, id: "cataclysm:infernal_forge" }
+				type: "item"
+			}]
+			x: 7.6d
+			y: 26.8d
+		}
+		{
+			icon: {
+				id: "cataclysm:void_forge"
+			}
+			id: "35749B24410412CF"
+			rewards: [{
+				id: "3A062E6C2EAFB745"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "2C437F8CD07E1866"
+				item: { count: 1, id: "cataclysm:void_forge" }
+				type: "item"
+			}]
+			x: 8.95d
+			y: 26.8d
+		}
+		{
+			icon: {
+				id: "cataclysm:brontes"
+			}
+			id: "312409AF4F2B951A"
+			rewards: [{
+				id: "4AC1155F141A90DE"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "25B195F15F4FF792"
+				item: { count: 1, id: "cataclysm:brontes" }
+				type: "item"
+			}]
+			x: 10.3d
+			y: 26.8d
+		}
+		{
+			icon: {
+				id: "cataclysm:the_incinerator"
+			}
+			id: "2330070D35DCF42E"
+			rewards: [{
+				id: "64AA952618BDAF02"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "608BB5906A4F0D43"
+				item: { count: 1, id: "cataclysm:the_incinerator" }
+				type: "item"
+			}]
+			x: 11.65d
+			y: 26.8d
+		}
+		{
+			icon: {
+				id: "cataclysm:soul_render"
+			}
+			id: "48A8913A6701BC2D"
+			rewards: [{
+				id: "2F3917BD29B0518C"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "30505845FBEE745C"
+				item: { count: 1, id: "cataclysm:soul_render" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 26.8d
+		}
+		{
+			icon: {
+				id: "cataclysm:ceraunus"
+			}
+			id: "62E25C20B8DCA542"
+			rewards: [{
+				id: "136882BD85FD5277"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "rsquare"
+			size: 1.05d
+			tasks: [{
+				id: "0CDED20342D743F8"
+				item: { count: 1, id: "cataclysm:ceraunus" }
+				type: "item"
+			}]
+			x: 14.35d
+			y: 26.8d
+		}
+		{
+			icon: {
+				id: "cataclysm:cursed_bow"
+			}
+			id: "6A545FC8F6F1F90E"
+			rewards: [{
+				id: "40583B8EC54A4FE2"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "774B91D81688AF18"
+				item: { count: 1, id: "cataclysm:cursed_bow" }
+				type: "item"
+			}]
+			x: 2.2d
+			y: 28.15d
+		}
+		{
+			icon: {
+				id: "cataclysm:wrath_of_the_desert"
+			}
+			id: "0386B275CFAAEC1C"
+			rewards: [{
+				id: "4D56E09FD60BC72A"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "013BCB0AC5A30026"
+				item: { count: 1, id: "cataclysm:wrath_of_the_desert" }
+				type: "item"
+			}]
+			x: 3.55d
+			y: 28.15d
+		}
+		{
+			icon: {
+				id: "cataclysm:laser_gatling"
+			}
+			id: "453694E3BB20067A"
+			rewards: [{
+				id: "02C3A0EDDC742D23"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "0731170CDE5A8F41"
+				item: { count: 1, id: "cataclysm:laser_gatling" }
+				type: "item"
+			}]
+			x: 4.9d
+			y: 28.15d
+		}
+		{
+			icon: {
+				id: "cataclysm:wither_assault_shoulder_weapon"
+			}
+			id: "0EADEB8C6CB68CEB"
+			rewards: [{
+				id: "7609E2905D0F9AFC"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "25B93B252CFC5ADF"
+				item: { count: 1, id: "cataclysm:wither_assault_shoulder_weapon" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 28.15d
+		}
+		{
+			icon: {
+				id: "cataclysm:void_assault_shoulder_weapon"
+			}
+			id: "63EB110317854147"
+			rewards: [{
+				id: "3969159904E18D68"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "73DCAD30E9D37976"
+				item: { count: 1, id: "cataclysm:void_assault_shoulder_weapon" }
+				type: "item"
+			}]
+			x: 7.6d
+			y: 28.15d
+		}
+		{
+			icon: {
+				id: "cataclysm:void_core"
+			}
+			id: "2907A3FC93576572"
+			rewards: [{
+				id: "5355E86DF8DAEB8C"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "diamond"
+			size: 1.05d
+			tasks: [{
+				id: "747FDFCCB6079329"
+				item: { count: 1, id: "cataclysm:void_core" }
+				type: "item"
+			}]
+			x: 8.95d
+			y: 28.15d
+		}
+		{
+			dependencies: [
+				"57E20FEED3D6D8DF"
+				"77575C8C0A291515"
+				"5CA8E67ECE183C75"
+				"7A433E059D697521"
+				"05D6CCD83175B18D"
+				"143FAB114CD4A166"
+				"7E0F1A3119B62FB4"
+				"1C565284BC1D6C36"
+				"1AEB135777C51B37"
+				"1552815B7A4DE55D"
+				"073F7E10AE02A22F"
+				"228B1B11D8E07836"
+				"7F97C7F90001BA42"
+				"6AC4CCFF969409DF"
+				"5909C21001479356"
+				"35749B24410412CF"
+				"312409AF4F2B951A"
+				"2330070D35DCF42E"
+				"48A8913A6701BC2D"
+				"62E25C20B8DCA542"
+				"6A545FC8F6F1F90E"
+				"0386B275CFAAEC1C"
+				"453694E3BB20067A"
+				"0EADEB8C6CB68CEB"
+				"63EB110317854147"
+				"2907A3FC93576572"
+			]
+			icon: {
+				id: "kubejs:progenitor_dragon_heart"
+			}
+			id: "6E3BD17D3F1E7F8A"
+			rewards: [
+				{
+					count: 10
+					id: "720916DE25BD936A"
+					item: {
+						count: 1
+						id: "kubejs:progenitor_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "58C2DE83DEEB1F49"
+					type: "xp"
+					xp: 4000
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "131289719DF0A382"
+				type: "checkmark"
+			}]
+			x: 18.0d
+			y: 26.8d
+		}
+		{
+			dependencies: [
+				"758E891F2BC029CD"
+				"4529A560C855CDA8"
+				"05CD8EBDE590BEB9"
+				"56D39B0355051A01"
+				"61DF4D18017647E2"
+				"6E3BD17D3F1E7F8A"
+			]
+			icon: {
+				id: "kubejs:progenitor_dragon_scale"
+			}
+			id: "38B2D2A19B3A1B7A"
+			rewards: [
+				{
+					id: "0A5DD15E3588FBFF"
+					item: {
+						count: 1
+						id: "kubejs:progenitor_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "32AE002B850098D0"
+					table_id: 8070764012153153743L
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3759079C34BD4D08"
+					table_id: 3051377288529587659L
+					type: "choice"
+				}
+				{
+					id: "143507C99F5F4B8F"
+					type: "xp"
+					xp: 5000
+				}
+			]
+			shape: "octagon"
+			size: 1.65d
+			tasks: [{
+				id: "09A3DCA27FC0C038"
+				type: "checkmark"
+			}]
+			x: 18.0d
+			y: -4.2d
+		}
+	]
+}

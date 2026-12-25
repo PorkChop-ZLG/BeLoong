@@ -1,0 +1,26 @@
+{
+  "guide": "flight",
+  "mode": "guide",
+  "goal": {
+    "type": "dragon_flying"
+  },
+  "steps": [
+    {
+      "id": "flight",
+      "target": "flight",
+      "text": "beloong.tutorial.flight",
+      "keys": [
+        "dragonsurvival.keybind.toggle_flight"
+      ]
+    },
+    {
+      "id": "takeoff",
+      "target": "takeoff",
+      "text": "beloong.tutorial.takeoff",
+      "keys": [
+        "key.jump"
+      ]
+    }
+  ],
+  "timeout": 0
+}

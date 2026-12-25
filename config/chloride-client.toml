@@ -176,13 +176,16 @@ modpackMode = false
   entityWhitelist = [
     "minecraft:ghast",
     "minecraft:ender_dragon",
+    "dog:all",
     "iceandfire:all",
     "create:all"
   ]
 
   # Allows empty arrays
   # Array size must be greater 2147483647
-  monsterWhitelist = []
+  monsterWhitelist = [
+    "dog:devourer_head"
+  ]
 
   # Allows empty arrays
   # Array size must be greater 2147483647

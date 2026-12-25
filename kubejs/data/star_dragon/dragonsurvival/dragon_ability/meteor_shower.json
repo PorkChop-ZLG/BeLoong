@@ -1,0 +1,135 @@
+{
+  "activation": {
+    "activation_type": "dragonsurvival:simple",
+    "cooldown": 2400,
+    "initial_mana_cost": {
+      "type": "minecraft:linear",
+      "base": 55.0,
+      "per_level_above_first": 20.0
+    },
+    "cast_time": 30,
+    "can_move_while_casting": true
+  },
+  "upgrade": {
+    "upgrade_type": "dragonsurvival:dragon_growth",
+    "maximum_level": 2,
+    "growth_requirement": {
+      "type": "minecraft:lookup",
+      "fallback": {
+        "type": "minecraft:linear",
+        "base": 250.0,
+        "per_level_above_first": 50.0
+      },
+      "values": [
+        200.0,
+        250.0
+      ]
+    }
+  },
+  "actions": [
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:looking_at",
+        "applied_effects": {
+          "block_effect": [
+            {
+              "effect_type": "star_dragon:meteor_shower",
+              "harm": {
+                "type": "minecraft:lookup",
+                "fallback": {
+                  "type": "minecraft:linear",
+                  "base": 36.0,
+                  "per_level_above_first": 24.0
+                },
+                "values": [
+                  36,
+                  60
+                ]
+              },
+              "radius": {
+                "type": "minecraft:lookup",
+                "fallback": {
+                  "type": "minecraft:linear",
+                  "base": 55.0,
+                  "per_level_above_first": 5.0
+                },
+                "values": [
+                  55,
+                  60
+                ]
+              },
+              "count": {
+                "type": "minecraft:lookup",
+                "fallback": {
+                  "type": "minecraft:linear",
+                  "base": 1500.0,
+                  "per_level_above_first": 500.0
+                },
+                "values": [
+                  1500,
+                  2000
+                ]
+              },
+              "duration": {
+                "type": "minecraft:lookup",
+                "fallback": {
+                  "type": "minecraft:linear",
+                  "base": 300.0,
+                  "per_level_above_first": 40.0
+                },
+                "values": [
+                  300,
+                  340
+                ]
+              },
+              "blast_radius": {
+                "type": "minecraft:lookup",
+                "fallback": {
+                  "type": "minecraft:linear",
+                  "base": 18.0,
+                  "per_level_above_first": 2.0
+                },
+                "values": [
+                  18,
+                  20
+                ]
+              },
+              "damage_type": "star_dragon:meteor_magic",
+              "use_claw": false
+            }
+          ]
+        },
+        "range": 1000
+      },
+      "trigger_rate": 0
+    }
+  ],
+  "icon": {
+    "texture_entries": [
+      {
+        "texture_resource": "star_dragon:abilities/star/meteor_shower/meteor_shower_0",
+        "from_level": 0
+      },
+      {
+        "texture_resource": "star_dragon:abilities/star/meteor_shower/meteor_shower_1",
+        "from_level": 1
+      },
+      {
+        "texture_resource": "star_dragon:abilities/star/meteor_shower/meteor_shower_2",
+        "from_level": 2
+      },
+      {
+        "texture_resource": "star_dragon:abilities/star/meteor_shower/meteor_shower_3",
+        "from_level": 3
+      },
+      {
+        "texture_resource": "star_dragon:abilities/star/meteor_shower/meteor_shower_4",
+        "from_level": 4
+      },
+      {
+        "texture_resource": "star_dragon:abilities/star/meteor_shower/meteor_shower_5",
+        "from_level": 5
+      }
+    ]
+  }
+}

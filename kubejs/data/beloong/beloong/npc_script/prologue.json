@@ -1,0 +1,1021 @@
+{
+  "stories": {
+    "beloong:prologue": {
+      "prologue": true,
+      "actor": "beloong:mo",
+      "start": "beloong:npc/root",
+      "dimension": "beloong:loong_palace",
+      "environment": {
+        "time": {
+          "value": "midnight",
+          "moon_phase": "full",
+          "transition": 0,
+          "restore": "on_dimension_exit"
+        }
+      },
+      "stages": [
+        {
+          "id": "opening",
+          "history": "beloong:npc/1_0",
+          "environment": {
+            "time": {
+              "start": 18000,
+              "value": 18000,
+              "day": 0,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "meet",
+          "result": "follow",
+          "mirror": "beloong:npc/1_1",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/awakening",
+              "required": true,
+              "delay": 0,
+              "endings": [
+                "identity",
+                "place"
+              ]
+            }
+          ],
+          "environment": {
+            "time": {
+              "start": 18000,
+              "value": 18000,
+              "day": 0,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "stone",
+          "route": "beloong:mo_route_1",
+          "event": "beloong:story/stone_use",
+          "waystone": [
+            0,
+            78,
+            -57
+          ],
+          "mirror": "beloong:npc/2_0",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/waystone",
+              "arrival": true,
+              "radius": 9
+            },
+            {
+              "chatbox": "beloong:prologue/assistance",
+              "arrival": true,
+              "delay": 600,
+              "radius": 12,
+              "endings": [
+                "find",
+                "use",
+                "look"
+              ]
+            }
+          ],
+          "environment": {
+            "time": {
+              "start": 18000,
+              "value": 20000,
+              "day": 0,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "teach",
+          "result": "continue",
+          "mirror": "beloong:npc/2_1",
+          "environment": {
+            "time": {
+              "start": 18000,
+              "value": 20000,
+              "day": 0,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "walk_throne",
+          "route": "beloong:mo_route_2",
+          "arrival": true,
+          "area": [
+            -5,
+            73,
+            -117,
+            5,
+            83,
+            -107
+          ],
+          "mirror": "beloong:npc/3_0",
+          "environment": {
+            "time": {
+              "start": 18000,
+              "value": 20000,
+              "day": 0,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "audience",
+          "result": "accept",
+          "mirror": "beloong:npc/3_1",
+          "finish": [
+            {
+              "type": "stop_emote"
+            }
+          ],
+          "environment": {
+            "time": {
+              "start": 20000,
+              "value": 21000,
+              "day": 0,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "ask",
+          "result": "lead",
+          "environment": {
+            "time": {
+              "start": 20000,
+              "value": 21000,
+              "day": 0,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "walk_pool",
+          "route": "beloong:mo_route_3",
+          "arrival": true,
+          "area": [
+            -12,
+            68,
+            -281,
+            8,
+            88,
+            -261
+          ],
+          "mirror": "beloong:npc/4_1",
+          "enter": [
+            {
+              "type": "effect",
+              "value": "minecraft:speed",
+              "duration": 600,
+              "amplifier": 1
+            }
+          ],
+          "environment": {
+            "time": {
+              "start": 21000,
+              "value": 23000,
+              "day": 0,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "pool",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/pool",
+              "required": true
+            }
+          ],
+          "environment": {
+            "time": {
+              "start": 23000,
+              "value": 23900,
+              "day": 0,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "transform",
+          "tutorial": "beloong:prologue/transform",
+          "environment": {
+            "time": {
+              "start": 23000,
+              "value": 23900,
+              "day": 0,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "newborn",
+          "delay": 20,
+          "tutorial": "beloong:prologue/newborn",
+          "result": "meet_after_transform",
+          "environment": {
+            "time": {
+              "start": 0,
+              "value": 500,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "flight_intro",
+          "result": "learn",
+          "environment": {
+            "time": {
+              "start": 500,
+              "value": 1500,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "flight",
+          "tutorial": "beloong:prologue/flight",
+          "environment": {
+            "time": {
+              "start": 500,
+              "value": 1500,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "flight_success",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/flight_success",
+              "required": true
+            }
+          ],
+          "environment": {
+            "time": {
+              "start": 500,
+              "value": 1500,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "fly_floor",
+          "route": "beloong:mo_route_4",
+          "arrival": true,
+          "area": [
+            -9,
+            110,
+            -158,
+            9,
+            122,
+            -135
+          ],
+          "environment": {
+            "time": {
+              "start": 1500,
+              "value": 2000,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "diet",
+          "result": "eat",
+          "tutorial": "beloong:prologue/land",
+          "environment": {
+            "time": {
+              "start": 2000,
+              "value": 3000,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "food",
+          "tutorial": "beloong:prologue/food",
+          "environment": {
+            "time": {
+              "start": 2000,
+              "value": 3000,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "treasure_intro",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/treasure",
+              "required": true
+            }
+          ],
+          "environment": {
+            "time": {
+              "start": 2000,
+              "value": 3000,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "walk_treasury",
+          "route": "beloong:mo_route_5",
+          "arrival": true,
+          "area": [
+            -3,
+            112,
+            -87,
+            3,
+            115,
+            -83
+          ],
+          "environment": {
+            "time": {
+              "start": 3000,
+              "value": 4000,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "white_cg",
+          "area": [
+            -3,
+            112,
+            -87,
+            3,
+            115,
+            -83
+          ],
+          "cutscene": "white_dragon_entrance",
+          "cutscene_actor": "beloong:white_dragon",
+          "environment": {
+            "time": {
+              "start": 4000,
+              "value": 6000,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "shop_dialogue",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/white_intro",
+              "required": true
+            },
+            {
+              "chatbox": "beloong:prologue/coins",
+              "required": true,
+              "enter": [
+                {
+                  "type": "coins",
+                  "once": "coins"
+                }
+              ]
+            }
+          ],
+          "environment": {
+            "time": {
+              "start": 6000,
+              "value": 7000,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "shop_buy",
+          "tutorial": "beloong:prologue/shop_buy",
+          "area": [
+            -7,
+            111,
+            -90,
+            7,
+            116,
+            -80
+          ],
+          "environment": {
+            "time": {
+              "start": 6000,
+              "value": 7000,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "craft_dialogue",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/craft",
+              "required": true
+            }
+          ],
+          "environment": {
+            "time": {
+              "start": 7000,
+              "value": 8000,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "craft_shield",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/recipe"
+            }
+          ],
+          "tutorial": "beloong:prologue/craft_shield",
+          "environment": {
+            "time": {
+              "start": 7000,
+              "value": 8000,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "hold_shield",
+          "result": "sell",
+          "tutorial": "beloong:prologue/hold_shield",
+          "environment": {
+            "time": {
+              "start": 8000,
+              "value": 9000,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "shop_sell",
+          "tutorial": "beloong:prologue/shop_sell",
+          "area": [
+            -7,
+            111,
+            -90,
+            7,
+            116,
+            -80
+          ],
+          "environment": {
+            "time": {
+              "start": 8000,
+              "value": 9000,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "sale_dialogues",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/white_sale",
+              "required": true
+            },
+            {
+              "chatbox": "beloong:prologue/return",
+              "required": true
+            }
+          ],
+          "environment": {
+            "time": {
+              "start": 8000,
+              "value": 9000,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "glide_intro",
+          "result": "demonstrate",
+          "environment": {
+            "time": {
+              "start": 9000,
+              "value": 9500,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "arena",
+          "route": "beloong:mo_route_6",
+          "arrival": true,
+          "area": [
+            -12,
+            62,
+            137,
+            12,
+            76,
+            163
+          ],
+          "event": "beloong:story/arena_stone_use",
+          "waystone": [
+            0,
+            64,
+            150
+          ],
+          "tutorial": "beloong:prologue/glide",
+          "environment": {
+            "time": {
+              "start": 9500,
+              "value": 10500,
+              "day": 1,
+              "rate": 4
+            }
+          },
+          "route_after_flight": true
+        },
+        {
+          "id": "arena_hold",
+          "result": "try_breath",
+          "environment": {
+            "time": {
+              "start": 10500,
+              "value": 11700,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "breath_cast",
+          "tutorial": "beloong:prologue/breath_cast",
+          "environment": {
+            "time": {
+              "start": 10500,
+              "value": 11700,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "breath_scene",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/breath_tease",
+              "required": true
+            }
+          ],
+          "environment": {
+            "time": {
+              "start": 11700,
+              "value": 12300,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "walk_ring",
+          "route": "beloong:mo_route_7",
+          "arrival": true,
+          "area": [
+            -17,
+            63,
+            178,
+            17,
+            90,
+            221
+          ],
+          "enter": [
+            {
+              "type": "effect",
+              "value": "minecraft:speed",
+              "duration": 150,
+              "amplifier": 1
+            }
+          ],
+          "environment": {
+            "time": {
+              "start": 11700,
+              "value": 12300,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "pig_drill",
+          "tutorial": "beloong:prologue/pig_drill",
+          "environment": {
+            "time": {
+              "start": 11700,
+              "value": 12300,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "sword_intro",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/sword_intro",
+              "required": true
+            }
+          ],
+          "environment": {
+            "time": {
+              "start": 12300,
+              "value": 12800,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "sword_slot",
+          "tutorial": "beloong:prologue/sword_slot",
+          "environment": {
+            "time": {
+              "start": 12300,
+              "value": 12800,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "iron_magic",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/iron_magic",
+              "required": true
+            }
+          ],
+          "environment": {
+            "time": {
+              "start": 12300,
+              "value": 12800,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "creeper_drill",
+          "tutorial": "beloong:prologue/creeper_drill",
+          "environment": {
+            "time": {
+              "start": 12800,
+              "value": 13500,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "dusk",
+          "environment": {
+            "time": {
+              "start": 13500,
+              "value": 13500,
+              "day": 1,
+              "rate": 4
+            }
+          },
+          "result": "rest_after_battle"
+        },
+        {
+          "id": "walk_bed",
+          "route": "beloong:mo_route_8",
+          "arrival": true,
+          "environment": {
+            "time": {
+              "start": 13500,
+              "value": 15000,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "bed_talk",
+          "result": "goodnight",
+          "environment": {
+            "time": {
+              "start": 15000,
+              "value": 15000,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "bed_rest",
+          "tutorial": "beloong:prologue/bed_rest",
+          "environment": {
+            "time": {
+              "start": 15000,
+              "value": 15000,
+              "day": 1,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "sleep_cg",
+          "cutscene": "mo_treasure_rest",
+          "cutscene_actor": "beloong:mo",
+          "cg_time_cues": [
+            {
+              "cg": "mo_treasure_rest",
+              "tick": 60,
+              "time": {
+                "value": 18000,
+                "transition": 52
+              }
+            },
+            {
+              "cg": "mo_treasure_rest",
+              "tick": 180,
+              "time": {
+                "value": 22500,
+                "transition": 80
+              }
+            },
+            {
+              "cg": "mo_treasure_rest",
+              "tick": 260,
+              "time": {
+                "value": 1000,
+                "transition": 40
+              }
+            }
+          ]
+        },
+        {
+          "id": "wake",
+          "tutorial": "beloong:prologue/wake",
+          "environment": {
+            "time": {
+              "start": 1000,
+              "value": 1500,
+              "day": 2,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "breakfast",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/breakfast",
+              "required": true,
+              "page_actions": [
+                {
+                  "group": "start",
+                  "index": 1,
+                  "actions": [
+                    {
+                      "type": "give_item",
+                      "value": "dragonsurvival:elder_dragon_bone",
+                      "count": 64,
+                      "once": "breakfast_elder_dragon_bone"
+                    },
+                    {
+                      "type": "give_item",
+                      "value": "dragonsurvival:heart_element",
+                      "count": 50,
+                      "once": "breakfast_heart_element"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "environment": {
+            "time": {
+              "start": 1000,
+              "value": 1500,
+              "day": 2,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "morning_hold",
+          "tutorial": "beloong:prologue/growth",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/growth_rest"
+            }
+          ],
+          "environment": {
+            "time": {
+              "start": 1500,
+              "value": 2500,
+              "day": 2,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "curse_talk",
+          "result": "learn_curse",
+          "environment": {
+            "time": {
+              "start": 2500,
+              "value": 3500,
+              "day": 2,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "curse_lesson",
+          "tutorial": "beloong:prologue/curse_lesson",
+          "enter": [
+            {
+              "type": "command",
+              "value": "experience add @s 30 levels",
+              "once": "prologue_curse_levels"
+            }
+          ],
+          "environment": {
+            "time": {
+              "start": 2500,
+              "value": 3500,
+              "day": 2,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "trial_intro",
+          "environment": {
+            "time": {
+              "start": 3500,
+              "value": 4500,
+              "day": 2,
+              "rate": 4
+            }
+          },
+          "result": "walk_to_trial"
+        },
+        {
+          "id": "walk_trial",
+          "route": "beloong:mo_route_9",
+          "arrival": true,
+          "area": [
+            -21,
+            62,
+            178,
+            21,
+            90,
+            225
+          ],
+          "environment": {
+            "time": {
+              "start": 3500,
+              "value": 4500,
+              "day": 2,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "golem_trial",
+          "result": "retry_trial",
+          "trial": {
+            "entity": "minecraft:iron_golem",
+            "advancement": "beloong:beloong/combat_training",
+            "spawn": [
+              0.5,
+              65,
+              203.5
+            ],
+            "bounds": [
+              -21,
+              62,
+              178,
+              21,
+              90,
+              225
+            ],
+            "watch": [
+              -9.5,
+              80,
+              202.5
+            ],
+            "landing": [
+              -4.5,
+              65,
+              203.5
+            ],
+            "ticks": 2400,
+            "ready_result": "ready_trial"
+          },
+          "environment": {
+            "time": {
+              "start": 4500,
+              "value": 5000,
+              "day": 2,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "soul_gift",
+          "result": "try_soul",
+          "environment": {
+            "time": {
+              "start": 5000,
+              "value": 5500,
+              "day": 2,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "soul_use",
+          "soul_use": true,
+          "environment": {
+            "time": {
+              "start": 5000,
+              "value": 5500,
+              "day": 2,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "soul_change",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/soul_change",
+              "required": true
+            }
+          ],
+          "environment": {
+            "time": {
+              "start": 5000,
+              "value": 5500,
+              "day": 2,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "alarm",
+          "narration": true,
+          "enter": [
+            {
+              "type": "sound",
+              "value": "minecraft:item.goat_horn.sound.0"
+            }
+          ],
+          "environment": {
+            "time": {
+              "start": 5500,
+              "value": 5500,
+              "day": 2,
+              "rate": 4
+            }
+          }
+        },
+        {
+          "id": "evacuation",
+          "hints": [
+            {
+              "chatbox": "beloong:prologue/evacuation",
+              "required": true
+            }
+          ],
+          "evacuate": true,
+          "environment": {
+            "time": {
+              "start": 5500,
+              "value": 5500,
+              "day": 2,
+              "rate": 4
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -63,81 +63,87 @@
       "attribute": "minecraft:generic.scale",
       "operation": "add_value",
       "amount": {
-        "precise_base": -0.1,
-        "precise_amount": 0.0
+        "precise_base": 3.5,
+        "precise_amount": -0.072
       }
     },
     {
       "attribute": "minecraft:generic.max_health",
       "operation": "add_value",
       "amount": {
-        "precise_base": 980.0,
-        "precise_amount": 0.0
+        "precise_base": 580.0,
+        "precise_amount": 8.0
       }
     },
     {
       "attribute": "minecraft:generic.attack_damage",
       "operation": "add_value",
       "amount": {
-        "precise_base": 99.0,
-        "precise_amount": 0.0
+        "precise_base": 59.0,
+        "precise_amount": 0.8
       }
     },
     {
       "attribute": "minecraft:generic.armor_toughness",
       "operation": "add_value",
-      "amount": 6.0
+      "amount": 10.0
     },
     {
       "attribute": "minecraft:generic.movement_speed",
       "operation": "add_value",
-      "amount": 0.06
+      "amount": {
+        "precise_base": 0.09,
+        "precise_amount": 0.0
+      }
     },
     {
       "attribute": "minecraft:generic.jump_strength",
       "operation": "add_value",
-      "amount": 0.6
+      "amount": {
+        "precise_base": 0.54,
+        "precise_amount": 0.0
+      }
     },
     {
       "attribute": "minecraft:generic.step_height",
       "operation": "add_value",
-      "amount": 4.4
+      "amount": 2.4
     },
     {
       "attribute": "minecraft:generic.safe_fall_distance",
       "operation": "add_value",
-      "amount": 57.0
+      "amount": 12.0
     },
     {
       "attribute": "minecraft:player.block_interaction_range",
       "operation": "add_value",
-      "amount": 10.0
+      "amount": 12.0
     },
     {
       "attribute": "minecraft:player.entity_interaction_range",
       "operation": "add_value",
-      "amount": 10.0
+      "amount": 12.0
     },
     {
       "attribute": "dragonsurvival:dragon_breath_range",
       "operation": "add_value",
-      "amount": {
-        "precise_base": 13.0,
-        "precise_amount": 0.0
-      }
+      "amount": 29.0
     },
     {
       "attribute": "dragonsurvival:mana",
       "operation": "add_value",
       "amount": {
-        "precise_base": 49.0,
-        "precise_amount": 0.0
+        "precise_base": 29.0,
+        "precise_amount": 0.4
       }
     },
     {
       "attribute": "dragonsurvival:mana_regeneration",
       "operation": "add_value",
-      "amount": 0.01
+      "amount": {
+        "precise_base": 0.15,
+        "precise_amount": 0.002
+      }
     }
   ],
   "ticks_until_grown": 622080000

@@ -56,14 +56,7 @@
       ],
       "structure": "dragonsurvival:end_spawn_platforms/aether_end_spawn_platform"
     },
-    "dragonsurvival:beginner_aether_dragon": {
-      "spawn_position": [
-        150,
-        50,
-        150
-      ],
-      "structure": "dragonsurvival:end_spawn_platforms/aether_end_spawn_platform"
-    },
+
     "dragonsurvival:astral_dragon": {
       "spawn_position": [
         -150,
@@ -127,6 +120,14 @@
 				-200
 			],
 			"structure": "dragonsurvival:end_spawn_platforms/cave_end_spawn_platform"
-		}
+		},
+    "dragonsurvival:star_dragon_human": {
+      "spawn_position": [
+        -200,
+        50,
+        200
+      ],
+      "structure": "star_dragon:end_spawn_platforms/star_end_spawn_platform"
+    }
   }
 }

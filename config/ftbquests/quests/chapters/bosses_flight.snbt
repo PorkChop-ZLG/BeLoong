@@ -10,11 +10,9 @@
 	quests: [
 		{
 			icon: {
-				components: {
-					"ftbquests:icon": "minecraft:item/ender_dragon_spawn_egg"
-				}
-				id: "ftbquests:custom_icon"
+				id: "beloong:ender_dragon_trophy"
 			}
+			icon_scale: 1.5d
 			id: "37DD5B8A42ABC578"
 			rewards: [
 				{
@@ -23,13 +21,10 @@
 					xp_levels: 5
 				}
 				{
-					count: 3
+					exclude_from_claim_all: true
 					id: "6B4CD9355A62E583"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					count: 3
@@ -42,21 +37,19 @@
 				}
 			]
 			tasks: [{
-				entity: "minecraft:ender_dragon"
+				consume_items: true
 				id: "67AD4BAC0014BBD4"
-				type: "kill"
-				value: 3L
+				item: { count: 1, id: "beloong:ender_dragon_trophy" }
+				type: "item"
 			}]
 			x: 2.0d
 			y: 0.0d
 		}
 		{
 			icon: {
-				components: {
-					"ftbquests:icon": "minecraft:item/wither_spawn_egg"
-				}
-				id: "ftbquests:custom_icon"
+				id: "beloong:wither_trophy"
 			}
+			icon_scale: 1.5d
 			id: "1E7A718688067EC6"
 			rewards: [
 				{
@@ -65,13 +58,10 @@
 					xp_levels: 5
 				}
 				{
-					count: 3
+					exclude_from_claim_all: true
 					id: "3601667E0B33E9A6"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					count: 3
@@ -84,15 +74,19 @@
 				}
 			]
 			tasks: [{
-				entity: "minecraft:wither"
+				consume_items: true
 				id: "5335D7A3215B7B46"
-				type: "kill"
-				value: 3L
+				item: { count: 1, id: "beloong:wither_trophy" }
+				type: "item"
 			}]
 			x: 1.0d
 			y: 0.0d
 		}
 		{
+			icon: {
+				id: "beloong:warden_trophy"
+			}
+			icon_scale: 1.5d
 			id: "0B1F2B46DAF0D8AC"
 			rewards: [
 				{
@@ -101,13 +95,10 @@
 					xp_levels: 5
 				}
 				{
-					count: 3
+					exclude_from_claim_all: true
 					id: "1323D70CA75D3279"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					count: 3
@@ -120,10 +111,10 @@
 				}
 			]
 			tasks: [{
-				entity: "minecraft:warden"
+				consume_items: true
 				id: "42234F46F5FBC54E"
-				type: "kill"
-				value: 3L
+				item: { count: 1, id: "beloong:warden_trophy" }
+				type: "item"
 			}]
 			x: 0.0d
 			y: 0.0d
@@ -137,18 +128,14 @@
 					xp_levels: 5
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "34D0A0E5F02681B8"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
 				consume_items: true
-				count: 3L
 				id: "030ED0A90BC35D30"
 				item: { count: 1, id: "twilightforest:naga_trophy" }
 				type: "item"
@@ -165,18 +152,14 @@
 					xp_levels: 5
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "1723BCE7432D265F"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
 				consume_items: true
-				count: 3L
 				id: "55DD2C8F4B8DE41C"
 				item: { count: 1, id: "twilightforest:lich_trophy" }
 				type: "item"
@@ -193,18 +176,14 @@
 					xp_levels: 3
 				}
 				{
-					count: 3
+					exclude_from_claim_all: true
 					id: "10125A509CE4DD13"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
 				consume_items: true
-				count: 3L
 				id: "3F0F02E065EF6AC3"
 				item: { count: 1, id: "twilightforest:minoshroom_trophy" }
 				type: "item"
@@ -221,18 +200,14 @@
 					xp_levels: 5
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "176152BCDBFE9F0F"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
 				consume_items: true
-				count: 3L
 				id: "371E183245FE12FB"
 				item: { count: 1, id: "twilightforest:hydra_trophy" }
 				type: "item"
@@ -249,18 +224,14 @@
 					xp_levels: 3
 				}
 				{
-					count: 3
+					exclude_from_claim_all: true
 					id: "3F69E28DA016717C"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
 				consume_items: true
-				count: 3L
 				id: "22163A93579A1E17"
 				item: { count: 1, id: "twilightforest:knight_phantom_trophy" }
 				type: "item"
@@ -277,18 +248,14 @@
 					xp_levels: 5
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "76919DB47979A543"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
 				consume_items: true
-				count: 3L
 				id: "0F6994C3F6EDA743"
 				item: { count: 1, id: "twilightforest:ur_ghast_trophy" }
 				type: "item"
@@ -305,18 +272,14 @@
 					xp_levels: 3
 				}
 				{
-					count: 3
+					exclude_from_claim_all: true
 					id: "6BD97378323C390F"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
 				consume_items: true
-				count: 3L
 				id: "0B54C96BE6DDD2FA"
 				item: { count: 1, id: "twilightforest:alpha_yeti_trophy" }
 				type: "item"
@@ -333,18 +296,14 @@
 					xp_levels: 5
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "6CD591B677C02C48"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
 				consume_items: true
-				count: 3L
 				id: "56393F6F352AFCF7"
 				item: { count: 1, id: "twilightforest:snow_queen_trophy" }
 				type: "item"
@@ -354,8 +313,9 @@
 		}
 		{
 			icon: {
-				id: "eternal_starlight:the_gatekeeper_spawn_egg"
+				id: "beloong:the_gatekeeper_trophy"
 			}
+			icon_scale: 1.5d
 			id: "28625E49F473135B"
 			rewards: [
 				{
@@ -364,13 +324,10 @@
 					xp_levels: 5
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "5B1A8F525B6F4677"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					count: 5
@@ -390,33 +347,20 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					consume_items: true
-					id: "07DDF0C1B4EDEED6"
-					item: { count: 1, id: "eternal_starlight:book" }
-					type: "item"
-				}
-				{
-					consume_items: true
-					id: "17461F2800731473"
-					item: { count: 1, id: "eternal_starlight:orb_of_prophecy" }
-					type: "item"
-				}
-				{
-					advancement: "eternal_starlight:challenge_gatekeeper"
-					criterion: ""
-					id: "475D1310EE117203"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				id: "07DDF0C1B4EDEED6"
+				item: { count: 1, id: "beloong:the_gatekeeper_trophy" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 3.0d
 		}
 		{
 			icon: {
-				id: "eternal_starlight:lunar_monstrosity_spawn_egg"
+				id: "beloong:lunar_monstrosity_trophy"
 			}
+			icon_scale: 1.5d
 			id: "17A9978D7AFEA210"
 			rewards: [
 				{
@@ -425,13 +369,10 @@
 					xp_levels: 10
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "1E9B20D2E012AB73"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					count: 10
@@ -452,18 +393,19 @@
 				}
 			]
 			tasks: [{
-				entity: "eternal_starlight:lunar_monstrosity"
+				consume_items: true
 				id: "64157E141E34634B"
-				type: "kill"
-				value: 3L
+				item: { count: 1, id: "beloong:lunar_monstrosity_trophy" }
+				type: "item"
 			}]
 			x: 2.0d
 			y: 3.0d
 		}
 		{
 			icon: {
-				id: "eternal_starlight:starlight_golem_spawn_egg"
+				id: "beloong:starlight_golem_trophy"
 			}
+			icon_scale: 1.5d
 			id: "6E02B2425A8EAB67"
 			rewards: [
 				{
@@ -472,13 +414,10 @@
 					xp_levels: 10
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "57D63DAE38DF173F"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					count: 10
@@ -499,15 +438,19 @@
 				}
 			]
 			tasks: [{
-				entity: "eternal_starlight:starlight_golem"
+				consume_items: true
 				id: "4D06B000AA7C7637"
-				type: "kill"
-				value: 3L
+				item: { count: 1, id: "beloong:starlight_golem_trophy" }
+				type: "item"
 			}]
 			x: 1.0d
 			y: 3.0d
 		}
 		{
+			icon: {
+				id: "beloong:netherite_monstrosity_trophy"
+			}
+			icon_scale: 1.5d
 			id: "5997BC4982540330"
 			rewards: [
 				{
@@ -516,13 +459,10 @@
 					xp_levels: 10
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "249A3720C64505A8"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					id: "6CDAFE20FBBC0BA4"
@@ -534,15 +474,19 @@
 				}
 			]
 			tasks: [{
-				entity: "cataclysm:netherite_monstrosity"
+				consume_items: true
 				id: "76A855EAE782CDBC"
-				type: "kill"
-				value: 3L
+				item: { count: 1, id: "beloong:netherite_monstrosity_trophy" }
+				type: "item"
 			}]
 			x: 0.0d
 			y: 5.0d
 		}
 		{
+			icon: {
+				id: "beloong:ender_guardian_trophy"
+			}
+			icon_scale: 1.5d
 			id: "0088F3221CD99A3D"
 			rewards: [
 				{
@@ -551,13 +495,10 @@
 					xp_levels: 10
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "1C5E2B02ECE2CD57"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					id: "57F24341ABA88F5D"
@@ -569,15 +510,19 @@
 				}
 			]
 			tasks: [{
-				entity: "cataclysm:ender_guardian"
+				consume_items: true
 				id: "2D2785566053B822"
-				type: "kill"
-				value: 3L
+				item: { count: 1, id: "beloong:ender_guardian_trophy" }
+				type: "item"
 			}]
 			x: 1.0d
 			y: 5.0d
 		}
 		{
+			icon: {
+				id: "beloong:ignis_trophy"
+			}
+			icon_scale: 1.5d
 			id: "6583633BEC31ECDF"
 			rewards: [
 				{
@@ -586,13 +531,10 @@
 					xp_levels: 10
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "527B8443835332F8"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					id: "0A3AD45C5BFBBA0F"
@@ -604,15 +546,19 @@
 				}
 			]
 			tasks: [{
-				entity: "cataclysm:ignis"
+				consume_items: true
 				id: "5B9136755E201ACE"
-				type: "kill"
-				value: 3L
+				item: { count: 1, id: "beloong:ignis_trophy" }
+				type: "item"
 			}]
 			x: 2.0d
 			y: 5.0d
 		}
 		{
+			icon: {
+				id: "beloong:the_harbinger_trophy"
+			}
+			icon_scale: 1.5d
 			id: "5C0284F1758BA896"
 			rewards: [
 				{
@@ -621,13 +567,10 @@
 					xp_levels: 10
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "259EDA941B788947"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					id: "7AA052131FC0F6DD"
@@ -639,15 +582,19 @@
 				}
 			]
 			tasks: [{
-				entity: "cataclysm:the_harbinger"
+				consume_items: true
 				id: "6AFD81A1B1CDD198"
-				type: "kill"
-				value: 3L
+				item: { count: 1, id: "beloong:the_harbinger_trophy" }
+				type: "item"
 			}]
 			x: 3.0d
 			y: 5.0d
 		}
 		{
+			icon: {
+				id: "beloong:the_leviathan_trophy"
+			}
+			icon_scale: 1.5d
 			id: "073A531B004C31E3"
 			rewards: [
 				{
@@ -656,13 +603,10 @@
 					xp_levels: 10
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "4C92BF86D0AB6118"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					id: "482AF4783CF032F9"
@@ -674,15 +618,19 @@
 				}
 			]
 			tasks: [{
-				entity: "cataclysm:the_leviathan"
+				consume_items: true
 				id: "27B99C2D7AD0DA4C"
-				type: "kill"
-				value: 3L
+				item: { count: 1, id: "beloong:the_leviathan_trophy" }
+				type: "item"
 			}]
 			x: 4.0d
 			y: 5.0d
 		}
 		{
+			icon: {
+				id: "beloong:ancient_remnant_trophy"
+			}
+			icon_scale: 1.5d
 			id: "300B6A5EADD11286"
 			rewards: [
 				{
@@ -691,13 +639,10 @@
 					xp_levels: 10
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "322797154BF4B7CF"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					id: "45BE9BD9FDF5738C"
@@ -709,15 +654,19 @@
 				}
 			]
 			tasks: [{
-				entity: "cataclysm:ancient_remnant"
+				consume_items: true
 				id: "6A723BE2E0EFE799"
-				type: "kill"
-				value: 3L
+				item: { count: 1, id: "beloong:ancient_remnant_trophy" }
+				type: "item"
 			}]
 			x: 5.0d
 			y: 5.0d
 		}
 		{
+			icon: {
+				id: "beloong:maledictus_trophy"
+			}
+			icon_scale: 1.5d
 			id: "055D72E0BC34E041"
 			rewards: [
 				{
@@ -726,13 +675,10 @@
 					xp_levels: 10
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "67F1FFE655108A1A"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					id: "18AEA33078F138E4"
@@ -744,18 +690,19 @@
 				}
 			]
 			tasks: [{
-				entity: "cataclysm:maledictus"
+				consume_items: true
 				id: "7A6367E1E15BFC62"
-				type: "kill"
-				value: 3L
+				item: { count: 1, id: "beloong:maledictus_trophy" }
+				type: "item"
 			}]
 			x: 6.0d
 			y: 5.0d
 		}
 		{
 			icon: {
-				id: "bosses_of_mass_destruction:blazing_eye"
+				id: "beloong:gauntlet_trophy"
 			}
+			icon_scale: 1.5d
 			id: "37E22E2A0F31B536"
 			rewards: [
 				{
@@ -764,13 +711,10 @@
 					xp_levels: 10
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "299A3328E714C295"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					count: 3
@@ -783,18 +727,19 @@
 				}
 			]
 			tasks: [{
-				entity: "bosses_of_mass_destruction:gauntlet"
+				consume_items: true
 				id: "1E6392A3FA3CBF30"
-				type: "kill"
-				value: 3L
+				item: { count: 1, id: "beloong:gauntlet_trophy" }
+				type: "item"
 			}]
 			x: 0.0d
 			y: 2.0d
 		}
 		{
 			icon: {
-				id: "bosses_of_mass_destruction:obsidian_heart"
+				id: "beloong:obsidilith_trophy"
 			}
+			icon_scale: 1.5d
 			id: "196959C6E061913D"
 			rewards: [
 				{
@@ -803,13 +748,10 @@
 					xp_levels: 10
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "44038B6E832A887F"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					count: 3
@@ -822,18 +764,19 @@
 				}
 			]
 			tasks: [{
-				entity: "bosses_of_mass_destruction:obsidilith"
+				consume_items: true
 				id: "7979FDBF1371F076"
-				type: "kill"
-				value: 3L
+				item: { count: 1, id: "beloong:obsidilith_trophy" }
+				type: "item"
 			}]
 			x: 1.0d
 			y: 2.0d
 		}
 		{
 			icon: {
-				id: "bosses_of_mass_destruction:ancient_anima"
+				id: "beloong:night_lich_trophy"
 			}
+			icon_scale: 1.5d
 			id: "48BAABC889E9DC5F"
 			rewards: [
 				{
@@ -842,13 +785,10 @@
 					xp_levels: 10
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "11AE9E6B525617D8"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					count: 3
@@ -861,18 +801,19 @@
 				}
 			]
 			tasks: [{
-				entity: "bosses_of_mass_destruction:lich"
+				consume_items: true
 				id: "74D85E72CC6BD6D4"
-				type: "kill"
-				value: 3L
+				item: { count: 1, id: "beloong:night_lich_trophy" }
+				type: "item"
 			}]
 			x: 2.0d
 			y: 2.0d
 		}
 		{
 			icon: {
-				id: "bosses_of_mass_destruction:crystal_fruit"
+				id: "beloong:void_blossom_trophy"
 			}
+			icon_scale: 1.5d
 			id: "3B02DF458924B95C"
 			rewards: [
 				{
@@ -881,13 +822,10 @@
 					xp_levels: 10
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "28D9E5377C7FB13F"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					count: 3
@@ -900,10 +838,10 @@
 				}
 			]
 			tasks: [{
-				entity: "bosses_of_mass_destruction:void_blossom"
+				consume_items: true
 				id: "1847184F9A86629F"
-				type: "kill"
-				value: 3L
+				item: { count: 1, id: "beloong:void_blossom_trophy" }
+				type: "item"
 			}]
 			x: 3.0d
 			y: 2.0d
@@ -920,44 +858,28 @@
 					xp_levels: 20
 				}
 				{
-					count: 20
+					exclude_from_claim_all: true
 					id: "6C98F4A1944E2E13"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			shape: "octagon"
 			size: 3.0d
-			tasks: [
-				{
-					consume_items: true
-					id: "45D2B9C9CF423E27"
-					item: { count: 1, id: "fdbosses:chesed_trophy" }
-					type: "item"
-				}
-				{
-					consume_items: true
-					id: "38C9C74ADE3B66A8"
-					item: { count: 1, id: "fdbosses:lightning_core" }
-					type: "item"
-				}
-				{
-					consume_items: true
-					id: "25BDB871491B0D30"
-					item: { count: 1, id: "fdbosses:phase_sphere" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				id: "45D2B9C9CF423E27"
+				item: { count: 1, id: "fdbosses:chesed_trophy" }
+				type: "item"
+			}]
 			x: -5.0d
 			y: 4.0d
 		}
 		{
 			icon: {
-				id: "irons_spellbooks:blood_staff"
+				id: "beloong:dead_king_trophy"
 			}
+			icon_scale: 1.5d
 			id: "21D5091A376C0F26"
 			rewards: [
 				{
@@ -966,13 +888,10 @@
 					xp_levels: 10
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "251D53592926DA6A"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					count: 10
@@ -986,27 +905,20 @@
 			]
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [
-				{
-					consume_items: true
-					id: "72C6340EC12C515D"
-					item: { count: 1, id: "irons_spellbooks:blood_staff" }
-					type: "item"
-				}
-				{
-					consume_items: true
-					id: "332379D0ACF2C3E3"
-					item: { components: { "irons_spellbooks:affinity_data": { bonuses: { "irons_spellbooks:raise_dead": 2 } }, "irons_spellbooks:spell_container": { data: [ { id: "irons_spellbooks:blood_slash", index: 0, level: 5, locked: 1b }, { id: "irons_spellbooks:blood_step", index: 1, level: 5, locked: 1b }, { id: "irons_spellbooks:ray_of_siphoning", index: 2, level: 5, locked: 1b }, { id: "irons_spellbooks:blaze_storm", index: 3, level: 5, locked: 1b } ], maxSpells: 10, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:necronomicon_spell_book" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				id: "72C6340EC12C515D"
+				item: { count: 1, id: "beloong:dead_king_trophy" }
+				type: "item"
+			}]
 			x: -1.5d
 			y: 6.5d
 		}
 		{
 			icon: {
-				id: "irons_spellbooks:decrepit_scythe"
+				id: "beloong:fire_boss_trophy"
 			}
+			icon_scale: 1.5d
 			id: "6BA6E3779F1D4FC3"
 			rewards: [
 				{
@@ -1015,13 +927,10 @@
 					xp_levels: 10
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "577FEB35FF71601D"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					count: 10
@@ -1035,33 +944,20 @@
 			]
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [
-				{
-					consume_items: true
-					id: "5D95D959B837AFC3"
-					item: { count: 1, id: "irons_spellbooks:divine_soulshard" }
-					type: "item"
-				}
-				{
-					consume_items: true
-					id: "659A6B64E0E63697"
-					item: { count: 1, id: "irons_spellbooks:decrepit_scythe" }
-					type: "item"
-				}
-				{
-					consume_items: true
-					id: "5DDF8FE49AA768B3"
-					item: { count: 1, id: "irons_spellbooks:betrayer_signet" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				id: "5D95D959B837AFC3"
+				item: { count: 1, id: "beloong:fire_boss_trophy" }
+				type: "item"
+			}]
 			x: -5.5d
 			y: 6.5d
 		}
 		{
 			icon: {
-				id: "darkdoppelganger:summon_scroll"
+				id: "beloong:dark_doppelganger_trophy"
 			}
+			icon_scale: 1.5d
 			id: "11FC2E4D6E6B0D93"
 			rewards: [
 				{
@@ -1070,13 +966,10 @@
 					xp_levels: 10
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "2E0789AB21E36691"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					count: 10
@@ -1090,29 +983,20 @@
 			]
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [
-				{
-					advancement: "darkdoppelganger:kill"
-					criterion: ""
-					id: "14A05E95F1121AAA"
-					type: "advancement"
-				}
-				{
-					id: "6BFD3DECCD1E447C"
-					item: { count: 1, id: "darkdoppelganger:shadow_orb" }
-					type: "item"
-				}
-				{
-					consume_items: true
-					id: "3EE4F1CB9A0DE3B9"
-					item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "darkdoppelganger:doppel_portal", index: 0, level: 1, locked: 1b }], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "darkdoppelganger:doppelganger_ring" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				id: "14A05E95F1121AAA"
+				item: { count: 1, id: "beloong:dark_doppelganger_trophy" }
+				type: "item"
+			}]
 			x: -3.5d
 			y: 6.5d
 		}
 		{
+			icon: {
+				id: "beloong:scylla_trophy"
+			}
+			icon_scale: 1.5d
 			id: "15CE2F1DA319C4B4"
 			rewards: [
 				{
@@ -1121,13 +1005,10 @@
 					xp_levels: 10
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "1BC3914FD9A3C056"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					id: "4B1E4DF48CB6AAFB"
@@ -1139,10 +1020,10 @@
 				}
 			]
 			tasks: [{
-				entity: "cataclysm:scylla"
+				consume_items: true
 				id: "3D0224BE5AE7DF82"
-				type: "kill"
-				value: 3L
+				item: { count: 1, id: "beloong:scylla_trophy" }
+				type: "item"
 			}]
 			x: 7.0d
 			y: 5.0d
@@ -1159,37 +1040,20 @@
 					xp_levels: 20
 				}
 				{
-					count: 20
+					exclude_from_claim_all: true
 					id: "5BE95BA842A556D3"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			shape: "octagon"
 			size: 3.0d
-			tasks: [
-				{
-					consume_items: true
-					id: "477F6FA66312424A"
-					item: { count: 1, id: "fdbosses:malkuth_trophy" }
-					type: "item"
-				}
-				{
-					consume_items: true
-					id: "6A4E4B6821EA5A5F"
-					item: { count: 1, id: "fdbosses:fire_and_ice_core" }
-					type: "item"
-				}
-				{
-					consume_items: true
-					id: "6232DF62A30DF789"
-					item: { components: { "fdbosses:malkuth_fist": { canSkipCooldown: 0b, entityHookCooldown: 0 } }, count: 1, id: "fdbosses:malkuth_fist" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				id: "477F6FA66312424A"
+				item: { count: 1, id: "fdbosses:malkuth_trophy" }
+				type: "item"
+			}]
 			x: -2.0d
 			y: 4.0d
 		}
@@ -1208,13 +1072,10 @@
 					xp_levels: 5
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "5C368B67BC0F63DF"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					count: 5
@@ -1251,13 +1112,10 @@
 					xp_levels: 10
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "6439F01AC37B6B48"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					count: 10
@@ -1294,13 +1152,10 @@
 					xp_levels: 10
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "39A925A588634AC1"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					count: 10
@@ -1337,13 +1192,10 @@
 					xp_levels: 10
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "760F5E8F27FC8055"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					count: 10
@@ -1367,8 +1219,9 @@
 		}
 		{
 			icon: {
-				id: "mowziesmobs:wrought_helmet"
+				id: "beloong:ferrous_wroughtnaut_trophy"
 			}
+			icon_scale: 1.5d
 			id: "228A2960FA4D62F7"
 			rewards: [
 				{
@@ -1377,13 +1230,10 @@
 					xp_levels: 3
 				}
 				{
-					count: 3
+					exclude_from_claim_all: true
 					id: "729D8F3FED72F951"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					count: 3
@@ -1396,18 +1246,19 @@
 				}
 			]
 			tasks: [{
-				entity: "mowziesmobs:ferrous_wroughtnaut"
+				consume_items: true
 				id: "4226C26F54206A83"
-				type: "kill"
-				value: 3L
+				item: { count: 1, id: "beloong:ferrous_wroughtnaut_trophy" }
+				type: "item"
 			}]
 			x: 0.0d
 			y: 1.0d
 		}
 		{
 			icon: {
-				id: "mowziesmobs:ice_crystal"
+				id: "beloong:frostmaw_trophy"
 			}
+			icon_scale: 1.5d
 			id: "6A1268143ED70C45"
 			rewards: [
 				{
@@ -1416,13 +1267,10 @@
 					xp_levels: 3
 				}
 				{
-					count: 3
+					exclude_from_claim_all: true
 					id: "784F09737A6ACEA7"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					count: 3
@@ -1435,18 +1283,19 @@
 				}
 			]
 			tasks: [{
-				entity: "mowziesmobs:frostmaw"
+				consume_items: true
 				id: "74190067177C0076"
-				type: "kill"
-				value: 3L
+				item: { count: 1, id: "beloong:frostmaw_trophy" }
+				type: "item"
 			}]
 			x: 1.0d
 			y: 1.0d
 		}
 		{
 			icon: {
-				id: "mowziesmobs:geomancer_beads"
+				id: "beloong:sculptor_trophy"
 			}
+			icon_scale: 1.5d
 			id: "6D88CFA0D4618ECB"
 			rewards: [
 				{
@@ -1455,13 +1304,10 @@
 					xp_levels: 3
 				}
 				{
-					count: 3
+					exclude_from_claim_all: true
 					id: "030CB30A816B1878"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					count: 3
@@ -1474,18 +1320,19 @@
 				}
 			]
 			tasks: [{
-				entity: "mowziesmobs:sculptor"
+				consume_items: true
 				id: "6AB287182DF96F2B"
-				type: "kill"
-				value: 3L
+				item: { count: 1, id: "beloong:sculptor_trophy" }
+				type: "item"
 			}]
 			x: 3.0d
 			y: 1.0d
 		}
 		{
 			icon: {
-				id: "mowziesmobs:sol_visage"
+				id: "beloong:umvuthi_trophy"
 			}
+			icon_scale: 1.5d
 			id: "7552748C8250227C"
 			rewards: [
 				{
@@ -1494,13 +1341,10 @@
 					xp_levels: 3
 				}
 				{
-					count: 3
+					exclude_from_claim_all: true
 					id: "7675E0AD7C404348"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					count: 3
@@ -1513,10 +1357,10 @@
 				}
 			]
 			tasks: [{
-				entity: "mowziesmobs:umvuthi"
+				consume_items: true
 				id: "1879399A2819B0EE"
-				type: "kill"
-				value: 3L
+				item: { count: 1, id: "beloong:umvuthi_trophy" }
+				type: "item"
 			}]
 			x: 2.0d
 			y: 1.0d
@@ -1533,37 +1377,20 @@
 					xp_levels: 20
 				}
 				{
-					count: 20
+					exclude_from_claim_all: true
 					id: "59A2765E28CA9C4B"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			shape: "octagon"
 			size: 3.0d
-			tasks: [
-				{
-					consume_items: true
-					id: "574121925C807AA7"
-					item: { count: 1, id: "fdbosses:geburah_trophy" }
-					type: "item"
-				}
-				{
-					consume_items: true
-					id: "78273499477C386C"
-					item: { count: 1, id: "fdbosses:justice_core" }
-					type: "item"
-				}
-				{
-					consume_items: true
-					id: "58A4DBB94974B28B"
-					item: { count: 1, id: "fdbosses:divine_gear" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				id: "574121925C807AA7"
+				item: { count: 1, id: "fdbosses:geburah_trophy" }
+				type: "item"
+			}]
 			x: -3.5d
 			y: 1.0d
 		}
@@ -1606,6 +1433,15 @@
 					}
 					type: "item"
 				}
+				{
+					count: 5
+					id: "4759E4823ABE7331"
+					item: {
+						count: 1
+						id: "kubejs:progenitor_dragon_heart"
+					}
+					type: "item"
+				}
 			]
 			shape: "none"
 			size: 3.0d
@@ -1630,11 +1466,11 @@
 				{
 					id: "6D81665DC2D2EE85"
 					type: "xp"
-					xp: 1000
+					xp: 500
 				}
 				{
-					count: 30
-					id: "69AF157D95F691A7"
+					count: 10
+					id: "3A6BD7FD0790172E"
 					item: {
 						count: 1
 						id: "dragonsurvival:elder_dragon_heart"
@@ -1667,18 +1503,33 @@
 			id: "30071E3FF4CC9D23"
 			rewards: [
 				{
-					count: 4
-					id: "65524916FF563C19"
-					item: {
-						count: 1
-						id: "kubejs:progenitor_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "1A1052C7F7A71D18"
 					type: "xp"
-					xp: 1000
+					xp: 4000
+				}
+				{
+					exclude_from_claim_all: true
+					id: "67B8B7FEFE1A4CA0"
+					table_id: 3051377288529587659L
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "03A34FE8D15511C9"
+					table_id: 3051377288529587659L
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7530CC7ED714EB40"
+					table_id: 3051377288529587659L
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5AC1D912A5287413"
+					table_id: 3051377288529587659L
+					type: "choice"
 				}
 			]
 			shape: "hexagon"
@@ -1702,17 +1553,15 @@
 			id: "01FF89454D454C6A"
 			rewards: [
 				{
-					id: "387C64F8DE09052E"
-					item: {
-						count: 1
-						id: "kubejs:progenitor_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "49C3B5292D2F2BC2"
 					type: "xp"
 					xp: 1000
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7F2C3D52C0493BDD"
+					table_id: 3051377288529587659L
+					type: "choice"
 				}
 			]
 			shape: "hexagon"
@@ -1736,18 +1585,21 @@
 			id: "626520C2BF68EC5F"
 			rewards: [
 				{
-					count: 2
-					id: "091CD12D390E09E6"
-					item: {
-						count: 1
-						id: "kubejs:progenitor_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "5200E63DE6BD2DBE"
 					type: "xp"
-					xp: 1000
+					xp: 2000
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3039EE2E306B0B30"
+					table_id: 3051377288529587659L
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0194D792C0305C23"
+					table_id: 3051377288529587659L
+					type: "choice"
 				}
 			]
 			shape: "hexagon"
@@ -1775,18 +1627,27 @@
 			id: "643A2342CCAA0252"
 			rewards: [
 				{
-					count: 3
-					id: "5273DCBDF5A2A179"
-					item: {
-						count: 1
-						id: "kubejs:progenitor_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "3504B4FE05B03548"
 					type: "xp"
-					xp: 1000
+					xp: 3000
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3EC63013F1EB24E9"
+					table_id: 3051377288529587659L
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4A988CC929972896"
+					table_id: 3051377288529587659L
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "25053E6EFF8FEAA0"
+					table_id: 3051377288529587659L
+					type: "choice"
 				}
 			]
 			shape: "hexagon"
@@ -1814,18 +1675,9 @@
 			id: "36F664568D6F7A92"
 			rewards: [
 				{
-					count: 6
-					id: "444CF387E7D8A88E"
-					item: {
-						count: 1
-						id: "kubejs:progenitor_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "0BC0982C24ED326E"
 					type: "xp"
-					xp: 1000
+					xp: 6000
 				}
 				{
 					id: "1EECF3361F58136E"
@@ -1834,6 +1686,36 @@
 						id: "cataclysm:music_disc_the_cataclysmfarer"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3296EA6F8F54166C"
+					table_id: 3051377288529587659L
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "03614193D638DEE3"
+					table_id: 3051377288529587659L
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "57DFAAE331BFDE40"
+					table_id: 3051377288529587659L
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "35B1B958687C6922"
+					table_id: 3051377288529587659L
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "43E52009216FBBE8"
+					table_id: 3051377288529587659L
+					type: "choice"
 				}
 			]
 			shape: "hexagon"
@@ -1859,13 +1741,10 @@
 					xp_levels: 3
 				}
 				{
-					count: 3
+					exclude_from_claim_all: true
 					id: "59B81A2ADC0F5745"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 				{
 					count: 3
@@ -1888,6 +1767,10 @@
 			y: 3.0d
 		}
 		{
+			icon: {
+				id: "beloong:cloud_golem_trophy"
+			}
+			icon_scale: 1.5d
 			id: "5D37685BFBAB83E4"
 			rewards: [
 				{
@@ -1896,25 +1779,26 @@
 					xp_levels: 5
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "207D7E8046486CA2"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
-				entity: "legendary_monsters:cloud_golem"
+				consume_items: true
 				id: "60D2865F071D89A5"
-				type: "kill"
-				value: 3L
+				item: { count: 1, id: "beloong:cloud_golem_trophy" }
+				type: "item"
 			}]
 			x: 0.0d
 			y: 6.0d
 		}
 		{
+			icon: {
+				id: "beloong:posessed_paladin_trophy"
+			}
+			icon_scale: 1.5d
 			id: "1ACB04A36A9C62B9"
 			rewards: [
 				{
@@ -1923,25 +1807,26 @@
 					xp_levels: 5
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "5ABCAB7C15B4DAC9"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
-				entity: "legendary_monsters:posessed_paladin"
+				consume_items: true
 				id: "222A434DE3E652E0"
-				type: "kill"
-				value: 3L
+				item: { count: 1, id: "beloong:posessed_paladin_trophy" }
+				type: "item"
 			}]
 			x: 1.0d
 			y: 6.0d
 		}
 		{
+			icon: {
+				id: "beloong:the_obliterator_trophy"
+			}
+			icon_scale: 1.5d
 			id: "036BAD83C2057F52"
 			rewards: [
 				{
@@ -1950,20 +1835,17 @@
 					xp_levels: 5
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "2B689344707CADE1"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
-				entity: "legendary_monsters:the_obliterator"
+				consume_items: true
 				id: "42D9D7611F714D10"
-				type: "kill"
-				value: 3L
+				item: { count: 1, id: "beloong:the_obliterator_trophy" }
+				type: "item"
 			}]
 			x: 2.0d
 			y: 6.0d
@@ -1980,18 +1862,33 @@
 			id: "15B0C5F57872F7E2"
 			rewards: [
 				{
-					count: 5
-					id: "53D99A9053D48A0D"
-					item: {
-						count: 1
-						id: "kubejs:progenitor_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "0BB07FF0078AA342"
 					type: "xp"
-					xp: 1000
+					xp: 5000
+				}
+				{
+					exclude_from_claim_all: true
+					id: "714AC6A77B442B6D"
+					table_id: 3051377288529587659L
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7E64197A2226361E"
+					table_id: 3051377288529587659L
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "26D1DB6CB1FD5125"
+					table_id: 3051377288529587659L
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7F67A0EE243CEC03"
+					table_id: 3051377288529587659L
+					type: "choice"
 				}
 			]
 			shape: "hexagon"
@@ -2001,29 +1898,6 @@
 			}]
 			x: 3.0d
 			y: 6.0d
-		}
-		{
-			can_repeat: true
-			icon: {
-				id: "darkdoppelganger:shadow_orb"
-			}
-			id: "4CA71EFB328936E4"
-			optional: true
-			rewards: [{
-				command: "/tp @e[type=darkdoppelganger:dark_doppelganger] @s"
-				id: "1B91B56997E9023F"
-				permission_level: 2
-				silent: true
-				team_reward: true
-				type: "command"
-			}]
-			shape: "circle"
-			tasks: [{
-				id: "11E872728B6E7AE8"
-				type: "checkmark"
-			}]
-			x: -3.5d
-			y: 5.0d
 		}
 	]
 }

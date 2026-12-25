@@ -60,80 +60,101 @@
       "operation": "add_value",
       "amount": {
         "precise_base": 2.6,
-        "precise_amount": -0.054
+        "precise_amount": 0.018
       }
     },
     {
       "attribute": "minecraft:generic.max_health",
       "operation": "add_value",
       "amount": {
-        "precise_base": 480.0,
-        "precise_amount": 10.0
+        "precise_base": 280.0,
+        "precise_amount": 6.0
       }
     },
     {
       "attribute": "minecraft:generic.attack_damage",
       "operation": "add_value",
       "amount": {
-        "precise_base": 49.0,
-        "precise_amount": 1.0
+        "precise_base": 29.0,
+        "precise_amount": 0.6
       }
     },
     {
       "attribute": "minecraft:generic.armor_toughness",
       "operation": "add_value",
-      "amount": 5.0
+      "amount": 8.0
     },
     {
       "attribute": "minecraft:generic.movement_speed",
       "operation": "add_value",
-      "amount": 0.05
+      "amount": {
+        "precise_base": 0.07,
+        "precise_amount": 0.0004
+      }
     },
     {
       "attribute": "minecraft:generic.jump_strength",
       "operation": "add_value",
-      "amount": 0.5
+      "amount": {
+        "precise_base": 0.42,
+        "precise_amount": 0.0024
+      }
     },
     {
       "attribute": "minecraft:generic.step_height",
       "operation": "add_value",
-      "amount": 3.4
+      "amount": {
+        "precise_base": 1.8,
+        "precise_amount": 0.012
+      }
     },
     {
       "attribute": "minecraft:generic.safe_fall_distance",
       "operation": "add_value",
-      "amount": 47.0
+      "amount": {
+        "precise_base": 9.0,
+        "precise_amount": 0.06
+      }
     },
     {
       "attribute": "minecraft:player.block_interaction_range",
       "operation": "add_value",
-      "amount": 8.0
+      "amount": {
+        "precise_base": 9.0,
+        "precise_amount": 0.06
+      }
     },
     {
       "attribute": "minecraft:player.entity_interaction_range",
       "operation": "add_value",
-      "amount": 8.0
+      "amount": {
+        "precise_base": 9.0,
+        "precise_amount": 0.06
+      }
     },
     {
       "attribute": "dragonsurvival:dragon_breath_range",
       "operation": "add_value",
       "amount": {
-        "precise_base": 9.0,
-        "precise_amount": 0.08
+        "precise_base": 23.0,
+        "precise_amount": 0.12
       }
     },
     {
       "attribute": "dragonsurvival:mana",
       "operation": "add_value",
       "amount": {
-        "precise_base": 19.0,
-        "precise_amount": 0.6
+        "precise_base": 14.0,
+        "precise_amount": 0.3
       }
     },
     {
       "attribute": "dragonsurvival:mana_regeneration",
       "operation": "add_value",
-      "amount": 0.01
+      "amount": {
+        "precise_base": 0.075,
+        "precise_amount": 0.0015
+      }
     }
   ],
   "ticks_until_grown": 155520000

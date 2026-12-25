@@ -1,0 +1,59 @@
+{
+  "criteria": {
+    "head": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#beloong:iaf_dragonsteel_dragonarmor_head"
+          }
+        ]
+      }
+    },
+    "neck": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#beloong:iaf_dragonsteel_dragonarmor_neck"
+          }
+        ]
+      }
+    },
+    "body": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#beloong:iaf_dragonsteel_dragonarmor_body"
+          }
+        ]
+      }
+    },
+    "tail": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#beloong:iaf_dragonsteel_dragonarmor_tail"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "head"
+    ],
+    [
+      "neck"
+    ],
+    [
+      "body"
+    ],
+    [
+      "tail"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

@@ -1,0 +1,56 @@
+{
+  "guide": "sword_slot",
+  "mode": "guide",
+  "goal": {
+    "type": "ability_slot",
+    "ability": "dragonsurvival:iss_jade3",
+    "slot": 1
+  },
+  "steps": [
+    {
+      "id": "sword_slot",
+      "target": "sword_slot",
+      "text": "beloong.tutorial.sword_slot",
+      "keys": [
+        "key.inventory"
+      ]
+    },
+    {
+      "id": "sword_tab",
+      "target": "sword_tab",
+      "text": "beloong.tutorial.sword_tab",
+      "keys": []
+    },
+    {
+      "id": "sword_return",
+      "target": "sword_return",
+      "text": "beloong.tutorial.sword_return",
+      "keys": []
+    },
+    {
+      "id": "sword_expand",
+      "target": "sword_expand",
+      "text": "beloong.tutorial.sword_expand",
+      "keys": []
+    },
+    {
+      "id": "sword_scroll",
+      "target": "sword_scroll",
+      "text": "beloong.tutorial.sword_scroll",
+      "keys": []
+    },
+    {
+      "id": "sword_drag",
+      "target": "sword_drag",
+      "text": "beloong.tutorial.sword_drag",
+      "keys": []
+    },
+    {
+      "id": "sword_close",
+      "target": "sword_close",
+      "text": "beloong.tutorial.sword_close",
+      "keys": []
+    }
+  ],
+  "timeout": 0
+}

@@ -11,6 +11,13 @@
     "botania:falling_star"
   ],
   "entityWhitelist": [
+    "dog:cosmic_worm_ritual",
+    "dog:devourer_head",
+    "dog:devourer_segment",
+    "dog:devourer_tail",
+    "dog:draconic_soul_fragment",
+    "dog:fireball",
+    "dog:laser_volley",
     "botania:mana_burst",
     "drg_flares:drg_flares",
     "fdbosses:block_projectile",
@@ -59,6 +66,13 @@
   "captureRate": 5,
   "tickCulling": true,
   "tickCullingWhitelist": [
+    "dog:cosmic_worm_ritual",
+    "dog:devourer_head",
+    "dog:devourer_segment",
+    "dog:devourer_tail",
+    "dog:draconic_soul_fragment",
+    "dog:fireball",
+    "dog:laser_volley",
     "alexscaves:gum_worm",
     "minecraft:jungle_boat",
     "minecraft:spruce_boat",

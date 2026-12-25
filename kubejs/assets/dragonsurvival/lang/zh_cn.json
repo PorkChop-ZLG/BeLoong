@@ -1,9 +1,10 @@
 {
+  "dragonsurvival.gui.help.passive_active_abilities": "§f■ §c使用鼠标滚轮滚动浏览能力栏。\n§f■ §6主动能力§r§f用于战斗或施加增益效果。\n§f- §9能力强度§r§8会随当前经验等级提升。\n§f- §9经验或魔力§r§8可用于施放法术。\n\n§f■ §a被动能力§r§f可通过消耗经验等级升级，或提供额外增益。\n§f- §9按住Ctrl并左键§r§8可禁用能力。\n§f- §9更多信息§r§8可在CurseForge页面或GithubWiki中查看。",
   "attribute.dragonsurvival.penalty_resistance_time": "诅咒抵抗时间",
   "attribute.dragonsurvival.penalty_resistance_time.desc": "增加诅咒生效前的抵抗时间",
 
   "dragon_penalty.dragonsurvival.item_blacklist": "物品限制",
-  "dragon_penalty.dragonsurvival.item_blacklist.desc": "■龙§d无法使用§7盾牌、鞘翅和三叉戟，因为龙本身的能力与之冲突。这些物品不会被装备上，强行装备会从快捷栏中§c掉落§7，但你仍可以用它们进行合成。",
+  "dragon_penalty.dragonsurvival.item_blacklist.desc": "■龙§d无法使用§7盾牌和鞘翅，因为龙本身的能力与之冲突。这些物品不会被装备上，强行装备会从快捷栏中§c掉落§7，但你仍可以用它们进行合成。",
 
   "dragon_species.dragonsurvival.cave_dragon": "洞穴龙",
   "dragon_species.dragonsurvival.cave_dragon.locked": "§7■§6洞穴龙§7是居住在洞穴和熔岩中的真龙，能够喷吐火焰熔炼矿物。\n\n§2■特性：§7火元素魔法，免疫火焰，爪子如同镐子可挖掘岩石。\n§4■诅咒：§7畏水和畏寒，在水中和寒冷地区会损失生命值。\n\n§3■解锁条件：§7\n1.完成§6新手教程§7。§r",
@@ -27,7 +28,7 @@
   "dragonsurvival.configuration.enable_penalties": "启用诅咒",
   "dragonsurvival.configuration.enable_penalties.tooltip": "启用或禁用诅咒系统",
 
-  "dragonsurvival.gui.altar.help": "§6■欢迎来到龙之生存！§r\n■请选择你想要变成的§6龙的种类§r。每种龙都有各自的特点和玩法。将鼠标移动至左上角图标以了解更多。你可以随时改变龙的种类，但改变会§c丢失成长进度！§r\n\n刚开局，你只能选择新手教程专用龙种。\n等你完成§6新手教程§r后，即可解锁所有§e主龙§r。但是部分物种依旧有额外解锁条件。§r",
+  "dragonsurvival.gui.altar.help": "§6■欢迎来到龙之生存！§r\n■请选择你想要变成的§6龙的种类§r。每种龙都有各自的特点和玩法。将鼠标移动至左上角图标以了解更多。你可以随时改变龙的种类，但改变会§c丢失成长进度！§r\n\n刚开局，你只能选择以太龙。\n等你完成§6新手教程§r后，即可解锁所有§e主龙§r。但是部分物种依旧有额外解锁条件。§r",
   "dragonsurvival.gui.altar.info.human": "§7■§6人类§r§f 是这个世界的建造者、旅行者与梦想家。\n§2■特点：§f§r§7 标准玩法，多样饮食，可使用所有物品。\n§4■诅咒：§r§7 无。",
   "dragonsurvival.gui.datapack.no_penalties": "移除基础龙种的所有诅咒",
   "dragonsurvival.gui.dragon_species_screen.no_penalties": "此种族没有诅咒效果。",
@@ -238,5 +239,8 @@
 	"astral_dragon.advancement.astral/dimensional_explorer": "星际迷航",
 	"astral_dragon.advancement.astral/dimensional_explorer.desc": "以星界龙的身份造访主世界、下界和末地。",
 	"projectile.dragonsurvival.singularity": "奇点",
-	"stat.astral_dragon.same_dimension_teleports": "同一维度传送次数"
+	"stat.astral_dragon.same_dimension_teleports": "同一维度传送次数",
+	"dragonsurvival.description.dragon_hunter_sword": "■§7 猎龙者之剑。挥击虽慢，但力道惊人，足以震慑巨龙。可在猎人宝库中找到。§c \n■ 龙族使用时，会遭受诅咒！",
+	"dragonsurvival.description.hunter_partisan_diamond": "■§7 一种用于远距离击杀敌人的长柄武器。对抗飞行中的巨龙尤为有效。§c \n■ 龙族使用时，会遭受诅咒！",
+	"dragonsurvival.description.hunter_partisan_netherite": "■§7 一种用于远距离击杀敌人的长柄武器。对抗飞行中的巨龙尤为有效。§c \n■ 龙族使用时，会遭受诅咒！"
 }

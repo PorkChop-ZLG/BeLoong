@@ -287,5 +287,7 @@
 	"gui.xaero_wm_display_tracked_players" : "Display Tracked Players",
 	"gui.xaero_wm_reset_config_profile_default" : "Reset Profile Defaults",
 	"gui.xaero_wm_reset_config_profile_default_message" : "Are you sure you want to restore the default values in the config profile?",
-	"gui.xaero_wm_reset_config_profile_default_message2" : "This action cannot be undone! Non-profile options aren't affected."
+	"gui.xaero_wm_reset_config_profile_default_message2" : "This action cannot be undone! Non-profile options aren't affected.",
+	"gui.xaero_wm_max_loaded_regions" : "Max Loaded Regions",
+	"gui.xaero_wm_box_max_loaded_regions" : "The approximate maximum number of 512x512 map regions to keep loaded, including \"branch\" regions rendered at lower (further) zoom levels. Other factors can increase/decrease the actual effective limit. A higher number improves performance but uses more RAM and VRAM which you can run out of."
 }

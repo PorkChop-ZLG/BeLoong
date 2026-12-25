@@ -97,4 +97,23 @@ ServerEvents.recipes(event => {
             }
         }
     )
+    // 乌木小桌 避免与通用小桌的同形配方冲突
+    event.remove({ id: 'ultramarine:small_ebony_table' })
+    event.shaped(Item.of('ultramarine:small_ebony_table', 1), [
+        'ABA',
+        'ACA'
+    ], {
+        A: 'minecraft:stick',
+        B: 'ultramarine:polished_ebony_plank',
+        C: 'ultramarine:wooden_frame'
+    }).id('ultramarine:small_ebony_table')
+    // 大型绿色爬山虎的配方材料写错了（原来是小型红色爬山虎），改为小型绿色爬山虎
+    event.remove({ id: 'ultramarine:large_green_ivy' })
+    event.shaped(Item.of('ultramarine:large_green_ivy', 1), [
+        'I',
+        'I',
+        'I'
+    ], {
+        I: 'ultramarine:small_green_ivy'
+    }).id('ultramarine:large_green_ivy')
 })

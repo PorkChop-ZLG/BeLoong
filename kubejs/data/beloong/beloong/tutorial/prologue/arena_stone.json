@@ -1,0 +1,18 @@
+{
+  "guide": "arena_stone",
+  "mode": "hint",
+  "goal": {
+    "type": "waystone"
+  },
+  "steps": [
+    {
+      "id": "arena_stone",
+      "target": "arena_stone",
+      "text": "beloong.tutorial.arena_stone",
+      "keys": [
+        "key.use"
+      ]
+    }
+  ],
+  "timeout": 0
+}

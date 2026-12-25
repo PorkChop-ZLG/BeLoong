@@ -1,9 +1,10 @@
 {
+  "dragonsurvival.gui.help.passive_active_abilities": "§f■ §6Active skills§r§f are used in combat or to apply buffs.\n§f- §9Skill power§r§8 scales off your current experience level.\n§f- §9Experience or mana§r§8 points are used to cast spells.\n\n§f■ §aPassive skills§r§f are upgraded by spending experience levels or just give bonuses.\n§f- §9Disable§r§8 the skill by ctrl+left click.\n§f- §9More information§r§8 can be found on Curseforge mod page or Github Wiki.",
   "attribute.dragonsurvival.penalty_resistance_time": "Curse Resistance Time",
   "attribute.dragonsurvival.penalty_resistance_time.desc": "Increases the time before the curse effect is applied",
   
   "dragon_penalty.dragonsurvival.item_blacklist": "Item Blacklist",
-  "dragon_penalty.dragonsurvival.item_blacklist.desc": "■ Dragons are §dunable to wield§r§7 or equip shield, elytra and tridents. They won't equip and will §cdrop§r from the hotbar, but you can still craft items with it.",
+  "dragon_penalty.dragonsurvival.item_blacklist.desc": "■ Dragons are §dunable to wield§r§7 or equip shield and elytra. They won't equip and will §cdrop§r from the hotbar, but you can still craft items with it.",
 
   "dragon_species.dragonsurvival.cave_dragon": "Cave Dragon",
   "dragon_species.dragonsurvival.cave_dragon.locked": "§7■ §6Cave Dragons§7 are the spawn of §ffire§7. They have little in common with living creatures. Their skeleton is made of §fnetherite§7, blood is §flava§7, and skin is §frocks§7.\n\n§2■ Features:§7 fire resistance, pickaxe claws, lava magic, faster movement on stone and hot blocks.\n§4■ Curses:§7 water.\n\n§3■ Unlock Conditions: §7\n1. Complete the§6 Beginner Tutorial§7.§r",
@@ -236,5 +237,8 @@
 	"astral_dragon.advancement.astral/dimensional_explorer": "Dimensional Explorer",
 	"astral_dragon.advancement.astral/dimensional_explorer.desc": "Visit the Overworld, The Nether, and The End as an Astral Dragon.",
 	"projectile.dragonsurvival.singularity": "Singularity",
-	"stat.astral_dragon.same_dimension_teleports": "Times Teleported (Same Dimension)"
+	"stat.astral_dragon.same_dimension_teleports": "Times Teleported (Same Dimension)",
+	"dragonsurvival.description.dragon_hunter_sword": "■§7 The sword of the dragon hunters. Slow, but strong. Can be found in the hunters treasury.§c \n■ Dragons are cursed while using this!",
+	"dragonsurvival.description.hunter_partisan_diamond": "■§7 A long shafted weapon designed to take out enemies at a distance. Especially good against flying dragons.§c \n■ Dragons are cursed while using this!",
+	"dragonsurvival.description.hunter_partisan_netherite": "■§7 A long shafted weapon designed to take out enemies at a distance. Especially good against flying dragons.§c \n■ Dragons are cursed while using this!"
 }

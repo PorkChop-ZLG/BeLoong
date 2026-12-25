@@ -1,0 +1,19 @@
+{
+	icon: {
+		id: "kubejs:cave_dragon_heart"
+	}
+	id: "2A58AB7A1E802DCB"
+	loot_size: 1
+	order_index: 6
+	rewards: [
+		{ id: "75AC7E085329DA49", item: { count: 1, id: "kubejs:cave_dragon_heart" } }
+		{ id: "77A7B6B81A30FC0E", item: { count: 1, id: "kubejs:forest_dragon_heart" } }
+		{ id: "7739CACDA6C40084", item: { count: 1, id: "kubejs:sea_dragon_heart" } }
+		{ id: "377E839A9DDE82AA", item: { count: 1, id: "kubejs:tundra_dragon_heart" } }
+		{ id: "1092BD2B92AB97A6", item: { count: 1, id: "kubejs:aether_dragon_heart" } }
+		{ id: "715C2854BF90FF56", item: { count: 1, id: "kubejs:dihuang_loong_heart" } }
+		{ id: "2946F1BE66553465", item: { count: 1, id: "kubejs:crystcursed_dragon_heart" } }
+		{ id: "57E60FF6F55A449B", item: { count: 1, id: "kubejs:astral_dragon_heart" } }
+		{ id: "311DA303D9247ECD", item: { count: 1, id: "kubejs:wing_kirin_heart" } }
+	]
+}

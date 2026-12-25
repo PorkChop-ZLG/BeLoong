@@ -1,0 +1,38 @@
+{
+  "parent": "beloong:beloong/root",
+  "criteria": {
+    "killed": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "irons_spellbooks:fire_boss"
+        }
+      }
+    }
+  },
+  "display": {
+    "title": {
+      "translate": "beloong.advancement.beloong/fire_boss"
+    },
+    "description": {
+      "translate": "beloong.advancement.beloong/fire_boss.desc"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "irons_spellbooks:cinderous_soul_rune"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "requirements": [
+    [
+      "killed"
+    ]
+  ],
+  "rewards": {
+    "experience": 120
+  },
+  "sends_telemetry_event": true
+}

@@ -1,7 +1,8 @@
 #Dark Doppelganger Configuration
 [dark_doppelganger]
-	#Health of the Dark Doppelganger
-	# Default: 600.0
+	#Health of the Dark Doppelganger. It refills at the start of phases 2 and 3, so the full fight is roughly 2.4x this value.
+	#Minecraft caps max health at 1024; above that the boss takes proportionally less damage instead, so the fight still lasts as long as this value.
+	# Default: 1500.0
 	# Range: 1.0 ~ 100000.0
 	health = 10000.0
 	#Attack Damage of the Dark Doppelganger
@@ -45,10 +46,35 @@
 	#minecraft:netherite_helmet
 	#irons_spellbooks:*
 	banned_armor = ["minecraft:netherite_helmet"]
-	#Scales all Iron's Spellbooks spell power attributes copied from the summoner. 1.0 = no change.
-	# Default: 1.0
+	#Scales all Iron's Spellbooks spell power attributes copied from the summoner. 1.0 = exactly your spell power,
+	#1.25 = a quarter stronger than you.
+	# Default: 1.25
 	# Range: 0.0 ~ 100.0
 	doppelgangerSpellPowerMultiplier = 3.0
+	#How much of the copied armor's protection the boss gets: armor, toughness and Protection enchantments.
+	#The boss's own base armor always counts in full. 1.0 = the copies protect it exactly as they protect you,
+	#which with Protection IV netherite means it takes as little as a seventh of the damage. 0 = the copies are only for looks.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	copied_armor_effectiveness = 0.5
+	#If true, the boss will copy the player's offhand item, such as a shield, totem or tipped arrows. If false, its offhand stays empty.
+	copy_player_offhand = true
+	#Damage multiplier for arrows the boss fires when it holds a bow or crossbow. A fully drawn shot at 1.0 deals about as much as a player's fully drawn bow.
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	bow_damage_multiplier = 2.0
+	#Extra health per additional player within 48 blocks when the boss is summoned, as a fraction of base health. 0.5 = +50% per extra player. 0 disables scaling.
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	health_per_extra_player = 0.5
+	#Optional cap on each spell power attribute the boss copies from the summoner (before doppelgangerSpellPowerMultiplier).
+	#Global and school spell power multiply together, so 1.3 allows up to about 1.7x spell damage.
+	#0 = no cap: the boss casts with your full spell power. Set a cap if high spell power builds find it too punishing.
+	# Default: 0.0
+	# Range: 0.0 ~ 100.0
+	max_copied_spell_power = 0.0
+	#Play a short cutscene when the boss is summoned. Players within 48 blocks watch it rise from its portal.
+	introCutscene = false
 
 	[dark_doppelganger.phase1]
 		spells_a = ["irons_spellbooks:guiding_bolt", "irons_spellbooks:blood_needles", "irons_spellbooks:blood_slash"]

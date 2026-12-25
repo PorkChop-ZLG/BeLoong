@@ -1,8 +1,16 @@
-#Template cache budget in MB. 0 = auto (10% of max heap, up to 256).
+#Hard template cache budget in MB. 0 = auto (5% of max heap, clamped to 16..64 MB).
 # Default: 0
 # Range: 0 ~ 65536
 templateCacheBudgetMB = 0
-#Templates used within this many seconds are never evicted.
-# Default: 30
+#Soft idle protection window in seconds; does not block hard budget eviction.
+# Default: 5
 # Range: 0 ~ 3600
 minIdleSeconds = 30
+#Soft budget threshold as a percentage of the hard budget for idle eviction.
+# Default: 75
+# Range: 10 ~ 100
+softBudgetPercent = 75
+#Templates larger than this in MB use a short-lived oversize slot. 0 = disabled.
+# Default: 8
+# Range: 0 ~ 65536
+maxSingleTemplateMB = 8

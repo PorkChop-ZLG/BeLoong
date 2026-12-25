@@ -287,5 +287,7 @@
   "gui.xaero_wm_display_tracked_players": "Hiển Thị Người Chơi Được Theo Dõi",
   "gui.xaero_wm_reset_config_profile_default": "Đặt Lại Mặc Định Hồ Sơ",
   "gui.xaero_wm_reset_config_profile_default_message": "Bạn có chắc muốn khôi phục các giá trị mặc định trong hồ sơ cài đặt không?",
-  "gui.xaero_wm_reset_config_profile_default_message2": "Hành động này không thể hoàn tác! Các tùy chọn ngoài hồ sơ không bị ảnh hưởng."
+  "gui.xaero_wm_reset_config_profile_default_message2": "Hành động này không thể hoàn tác! Các tùy chọn ngoài hồ sơ không bị ảnh hưởng.",
+  "gui.xaero_wm_max_loaded_regions": "Số Vùng Đã Tải Tối Đa",
+  "gui.xaero_wm_box_max_loaded_regions": "Số lượng vùng bản đồ 512x512 tối đa gần đúng được giữ tải, bao gồm cả các vùng \"nhánh\" được kết xuất ở mức thu phóng thấp hơn (xa hơn). Các yếu tố khác có thể làm tăng hoặc giảm giới hạn thực tế. Giá trị cao hơn cải thiện hiệu năng nhưng tốn nhiều RAM và VRAM hơn, có thể dẫn đến hết bộ nhớ."
 }

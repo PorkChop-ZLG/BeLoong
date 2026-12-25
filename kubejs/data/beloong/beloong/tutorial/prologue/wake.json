@@ -1,0 +1,18 @@
+{
+  "guide": "wake",
+  "mode": "guide",
+  "goal": {
+    "type": "treasure_wake"
+  },
+  "steps": [
+    {
+      "id": "wake",
+      "target": "wake",
+      "text": "beloong.tutorial.wake",
+      "keys": [
+        "key.sneak"
+      ]
+    }
+  ],
+  "timeout": 0
+}

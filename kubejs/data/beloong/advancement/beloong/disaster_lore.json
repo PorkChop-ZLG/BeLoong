@@ -1,0 +1,33 @@
+{
+  "parent": "beloong:beloong/disaster",
+  "criteria": {
+    "heard_lore": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "title": {
+      "translate": "beloong.advancement.beloong/disaster_lore"
+    },
+    "description": {
+      "translate": "beloong.advancement.beloong/disaster_lore.desc"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "kubejs:progenitor_dragon_scale"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "requirements": [
+    [
+      "heard_lore"
+    ]
+  ],
+  "rewards": {
+    "experience": 150
+  },
+  "sends_telemetry_event": true
+}

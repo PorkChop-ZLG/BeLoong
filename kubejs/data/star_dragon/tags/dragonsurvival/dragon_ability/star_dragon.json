@@ -12,6 +12,7 @@
     "star_dragon:stellar_breath",
     "star_dragon:starlight",
     "star_dragon:black_hole",
+    "star_dragon:white_hole",
     "star_dragon:gravitational_field",
     "star_dragon:star_spin",
     "star_dragon:starbound_projection",
@@ -21,6 +22,7 @@
     "star_dragon:starlight_nourishment",
     "star_dragon:constellation_passive",
     "star_dragon:meteor_shower",
+    "dragonsurvival:be_star_human",
     "dragonsurvival:become_bigger",
     "dragonsurvival:become_smaller"
   ]

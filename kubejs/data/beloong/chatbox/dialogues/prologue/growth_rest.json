@@ -1,0 +1,58 @@
+{
+  "theme": "beloong:gal/mo",
+  "isScreen": true,
+  "isEsc": false,
+  "isPause": false,
+  "hideGui": true,
+  "isHistoricalSkip": false,
+  "autoPlayTick": 32,
+  "dialogues": {
+    "start": [
+      {
+        "dialogBox": {
+          "text": "beloong.prologue.n18.line01",
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          }
+        },
+        "portrait": [
+          "backdrop",
+          "actor_worried"
+        ],
+        "options": [
+          {
+            "text": "beloong.prologue.n18.line02",
+            "next": ""
+          }
+        ]
+      },
+      {
+        "dialogBox": {
+          "text": "beloong.prologue.n18.line03",
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          }
+        },
+        "portrait": [
+          "backdrop",
+          "actor_gentle"
+        ]
+      },
+      {
+        "dialogBox": {
+          "text": "beloong.prologue.n18.line04",
+          "name": {
+            "translate": "beloong.gal.mo.name",
+            "color": "#ffe1a1"
+          }
+        },
+        "portrait": [
+          "backdrop",
+          "actor_smile"
+        ]
+      }
+    ]
+  }
+}

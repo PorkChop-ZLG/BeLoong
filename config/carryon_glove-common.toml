@@ -1,0 +1,3 @@
+#When true, picking up blocks and entities requires a held or equipped Carry On Glove.
+#When false, Carry On's original pickup controls also work without a glove.
+disableVanillaCarry = true

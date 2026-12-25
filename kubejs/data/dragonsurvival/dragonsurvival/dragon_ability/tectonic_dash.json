@@ -66,11 +66,11 @@
                                 },
                                 "values": [
                                     20.0,
-                                    50.0,
-                                    100.0,
-                                    200.0,
-                                    500.0,
-                                    1000.0
+                                    40.0,
+                                    80.0,
+                                    240.0,
+                                    480.0,
+                                    800.0
                                 ]
                             },
                             "radius": {
@@ -116,20 +116,9 @@
         "activation_type": "dragonsurvival:simple",
         "cast_time": 2,
         "cooldown": {
-            "type": "minecraft:lookup",
-            "fallback": {
-                "type": "minecraft:linear",
-                "base": 60.0,
-                "per_level_above_first": -10.0
-            },
-            "values": [
-                60.0,
-                50.0,
-                40.0,
-                30.0,
-                20.0,
-                10.0
-            ]
+            "type": "minecraft:linear",
+            "base": 80.0,
+            "per_level_above_first": -8.0
         },
         "initial_mana_cost": {
             "type": "minecraft:linear",

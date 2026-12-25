@@ -1,0 +1,889 @@
+{
+  "roles": [
+    {
+      "entity": "beloong:mo",
+      "name": "beloong.dialogue.mo.name",
+      "right": "any",
+      "key": true,
+      "range": 6,
+      "nodes": {
+        "start": {
+          "pages": [
+            "beloong.dialogue.mo.p1"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n21.line01",
+              "story": "beloong:prologue",
+              "stage": "soul_gift",
+              "direct": true,
+              "next": "soul_gift"
+            },
+            {
+              "text": "beloong.prologue.n20.line14",
+              "story": "beloong:prologue",
+              "stage": "golem_trial",
+              "direct": true,
+              "next": "trial_ready",
+              "trial_phase": "ready"
+            },
+            {
+              "text": "beloong.prologue.n20.line01",
+              "story": "beloong:prologue",
+              "stage": "trial_intro",
+              "direct": true,
+              "next": "trial_intro"
+            },
+            {
+              "text": "beloong.prologue.n16.line01",
+              "story": "beloong:prologue",
+              "stage": "dusk",
+              "direct": true,
+              "next": "dusk"
+            },
+            {
+              "text": "beloong.prologue.n20.line16",
+              "story": "beloong:prologue",
+              "stage": "golem_trial",
+              "direct": true,
+              "next": "trial_retry",
+              "trial_phase": "retry"
+            },
+            {
+              "text": "beloong.prologue.n19.line01",
+              "story": "beloong:prologue",
+              "stage": "curse_talk",
+              "direct": true,
+              "next": "curse_talk"
+            },
+            {
+              "text": "beloong.prologue.n16.line06",
+              "story": "beloong:prologue",
+              "stage": "bed_talk",
+              "direct": true,
+              "next": "bed_talk"
+            },
+            {
+              "text": "beloong.prologue.n14.line01",
+              "story": "beloong:prologue",
+              "stage": "arena_hold",
+              "direct": true,
+              "next": "arena_hold"
+            },
+            {
+              "text": "beloong.prologue.n02.line03",
+              "story": "beloong:prologue",
+              "stage": "meet",
+              "direct": true,
+              "next": "meet",
+              "actions": [
+                {
+                  "type": "stop_emote"
+                }
+              ]
+            },
+            {
+              "text": "beloong.prologue.n03.line22",
+              "story": "beloong:prologue",
+              "stage": "teach",
+              "direct": true,
+              "next": "teach",
+              "actions": [
+                {
+                  "type": "stop_emote"
+                }
+              ]
+            },
+            {
+              "text": "beloong.prologue.n05.line03",
+              "story": "beloong:prologue",
+              "stage": "ask",
+              "direct": true,
+              "next": "ask"
+            },
+            {
+              "text": "beloong.prologue.n07.line01",
+              "story": "beloong:prologue",
+              "stage": "newborn",
+              "direct": true,
+              "next": "newborn"
+            },
+            {
+              "text": "beloong.prologue.n08.line01",
+              "story": "beloong:prologue",
+              "stage": "flight_intro",
+              "direct": true,
+              "next": "flight_intro"
+            },
+            {
+              "text": "beloong.prologue.n09.line01",
+              "story": "beloong:prologue",
+              "stage": "diet",
+              "direct": true,
+              "next": "diet"
+            },
+            {
+              "text": "beloong.prologue.n12.line02",
+              "story": "beloong:prologue",
+              "stage": "hold_shield",
+              "direct": true,
+              "next": "hold_shield"
+            },
+            {
+              "text": "beloong.prologue.n13.line06",
+              "story": "beloong:prologue",
+              "stage": "glide_intro",
+              "direct": true,
+              "next": "glide_intro"
+            },
+            {
+              "text": "beloong.npc.retry",
+              "story": "beloong:prologue",
+              "stage": "stone",
+              "when": {
+                "stalled": true
+              },
+              "actions": [
+                {
+                  "type": "retry"
+                }
+              ]
+            },
+            {
+              "text": "beloong.npc.retry",
+              "story": "beloong:prologue",
+              "stage": "walk_throne",
+              "when": {
+                "stalled": true
+              },
+              "actions": [
+                {
+                  "type": "retry"
+                }
+              ]
+            },
+            {
+              "text": "beloong.npc.retry",
+              "story": "beloong:prologue",
+              "stage": "walk_pool",
+              "when": {
+                "stalled": true
+              },
+              "actions": [
+                {
+                  "type": "retry"
+                }
+              ]
+            },
+            {
+              "text": "beloong.npc.retry",
+              "story": "beloong:prologue",
+              "stage": "fly_floor",
+              "when": {
+                "stalled": true
+              },
+              "actions": [
+                {
+                  "type": "retry"
+                }
+              ]
+            },
+            {
+              "text": "beloong.npc.retry",
+              "story": "beloong:prologue",
+              "stage": "walk_treasury",
+              "when": {
+                "stalled": true
+              },
+              "actions": [
+                {
+                  "type": "retry"
+                }
+              ]
+            },
+            {
+              "text": "beloong.npc.retry",
+              "story": "beloong:prologue",
+              "stage": "arena",
+              "when": {
+                "stalled": true
+              },
+              "actions": [
+                {
+                  "type": "retry"
+                }
+              ]
+            }
+          ]
+        },
+        "meet": {
+          "pages": [
+            "beloong.prologue.n02.line03",
+            "beloong.prologue.n02.line04"
+          ],
+          "choices": [
+            {
+              "text": "beloong.gal.mo.name",
+              "automatic": true,
+              "story": "beloong:prologue",
+              "stage": "meet",
+              "result": "follow"
+            }
+          ]
+        },
+        "teach": {
+          "pages": [
+            "beloong.prologue.n03.line22",
+            "beloong.prologue.n03.line23"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n03.line24",
+              "next": "king"
+            }
+          ]
+        },
+        "king": {
+          "pages": [
+            "beloong.prologue.n03.line25"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n03.line26",
+              "next": "mother"
+            }
+          ]
+        },
+        "mother": {
+          "pages": [
+            "beloong.prologue.n03.line27",
+            "beloong.prologue.n03.line28"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n03.line29",
+              "next": "go"
+            },
+            {
+              "text": "beloong.prologue.n03.line30",
+              "next": "go"
+            }
+          ]
+        },
+        "go": {
+          "pages": [
+            "beloong.prologue.n03.line31"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n03.line32",
+              "automatic": false,
+              "story": "beloong:prologue",
+              "stage": "teach",
+              "result": "continue"
+            }
+          ]
+        },
+        "ask": {
+          "pages": [
+            "beloong.prologue.n05.line03"
+          ],
+          "choices": [
+            {
+              "text": "beloong.gal.mo.name",
+              "automatic": true,
+              "next": "island"
+            }
+          ],
+          "speaker": "$player"
+        },
+        "island": {
+          "pages": [
+            "beloong.prologue.n05.line04"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n05.line05",
+              "next": "mountain"
+            }
+          ]
+        },
+        "mountain": {
+          "pages": [
+            "beloong.prologue.n05.line06",
+            "beloong.prologue.n05.line07",
+            "beloong.prologue.n05.line08",
+            "beloong.prologue.n05.line09"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n05.line10",
+              "next": "war"
+            },
+            {
+              "text": "beloong.prologue.n05.line11",
+              "next": "war"
+            }
+          ]
+        },
+        "war": {
+          "pages": [
+            "beloong.prologue.n05.line12",
+            "beloong.prologue.n05.line13"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n05.line14",
+              "next": "follow"
+            }
+          ]
+        },
+        "follow": {
+          "pages": [
+            "beloong.prologue.n05.line15"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n05.line16",
+              "automatic": false,
+              "story": "beloong:prologue",
+              "stage": "ask",
+              "result": "lead"
+            }
+          ]
+        },
+        "newborn": {
+          "pages": [
+            "beloong.prologue.n07.line01"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n07.line02",
+              "next": "newborn_growth"
+            }
+          ]
+        },
+        "newborn_growth": {
+          "pages": [
+            "beloong.prologue.n07.line03",
+            "beloong.prologue.n07.line04",
+            "beloong.prologue.n07.line05"
+          ],
+          "choices": [
+            {
+              "text": "beloong.gal.mo.name",
+              "automatic": true,
+              "story": "beloong:prologue",
+              "stage": "newborn",
+              "result": "meet_after_transform",
+              "next": "flight_intro"
+            }
+          ]
+        },
+        "flight_intro": {
+          "pages": [
+            "beloong.prologue.n08.line01",
+            "beloong.prologue.n08.line02",
+            "beloong.prologue.n08.line03"
+          ],
+          "choices": [
+            {
+              "text": "beloong.gal.mo.name",
+              "automatic": true,
+              "story": "beloong:prologue",
+              "stage": "flight_intro",
+              "result": "learn"
+            }
+          ]
+        },
+        "diet": {
+          "pages": [
+            "beloong.prologue.n09.line01"
+          ],
+          "choices": [
+            {
+              "text": "beloong.gal.mo.name",
+              "automatic": true,
+              "next": "gifts"
+            }
+          ]
+        },
+        "gifts": {
+          "pages": [
+            "beloong.prologue.n09.line02"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n09.line03",
+              "next": "rations"
+            }
+          ],
+          "enter": [
+            {
+              "type": "rations",
+              "once": "food"
+            }
+          ]
+        },
+        "rations": {
+          "pages": [
+            "beloong.prologue.n09.line04",
+            "beloong.prologue.n09.line05",
+            "beloong.prologue.n09.line06",
+            "beloong.prologue.n09.line07"
+          ],
+          "choices": [
+            {
+              "text": "beloong.gal.mo.name",
+              "automatic": true,
+              "story": "beloong:prologue",
+              "stage": "diet",
+              "result": "eat"
+            }
+          ]
+        },
+        "hold_shield": {
+          "pages": [
+            "beloong.prologue.n12.line02"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n12.line03",
+              "next": "claws"
+            },
+            {
+              "text": "beloong.prologue.n12.line04",
+              "next": "claws"
+            }
+          ]
+        },
+        "claws": {
+          "pages": [
+            "beloong.prologue.n12.line05",
+            "beloong.prologue.n12.line06",
+            "beloong.prologue.n12.line07"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n12.line08",
+              "next": "use"
+            }
+          ]
+        },
+        "use": {
+          "pages": [
+            "beloong.prologue.n12.line09",
+            "beloong.prologue.n12.line10"
+          ],
+          "choices": [
+            {
+              "text": "beloong.gal.mo.name",
+              "automatic": true,
+              "story": "beloong:prologue",
+              "stage": "hold_shield",
+              "result": "sell"
+            }
+          ]
+        },
+        "glide_intro": {
+          "pages": [
+            "beloong.prologue.n13.line06",
+            "beloong.prologue.n13.line07",
+            "beloong.prologue.n13.line08"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n13.line09",
+              "next": "show"
+            }
+          ]
+        },
+        "show": {
+          "pages": [
+            "beloong.prologue.n13.line10",
+            "beloong.prologue.n13.line11",
+            "beloong.prologue.n13.line12"
+          ],
+          "choices": [
+            {
+              "text": "beloong.gal.mo.name",
+              "automatic": true,
+              "story": "beloong:prologue",
+              "stage": "glide_intro",
+              "result": "demonstrate"
+            }
+          ]
+        },
+        "arena_hold": {
+          "pages": [
+            "beloong.prologue.n14.line01",
+            "beloong.prologue.n14.line02",
+            "beloong.prologue.n14.line03"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n14.line04",
+              "story": "beloong:prologue",
+              "stage": "arena_hold",
+              "result": "try_breath"
+            }
+          ]
+        },
+        "bed_talk": {
+          "pages": [
+            "beloong.prologue.n16.line06"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n16.line07",
+              "next": "bed_more"
+            },
+            {
+              "text": "beloong.prologue.n16.line08",
+              "next": "bed_more"
+            }
+          ]
+        },
+        "bed_more": {
+          "pages": [
+            "beloong.prologue.n16.line09",
+            "beloong.prologue.n16.line10"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n16.line11",
+              "next": "bed_last"
+            }
+          ]
+        },
+        "bed_last": {
+          "pages": [
+            "beloong.prologue.n16.line12",
+            "beloong.prologue.n16.line13",
+            "beloong.prologue.n16.line14",
+            "beloong.prologue.n16.line15"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n16.line16",
+              "next": "bed_end"
+            }
+          ]
+        },
+        "bed_end": {
+          "pages": [
+            "beloong.prologue.n16.line17"
+          ],
+          "choices": [
+            {
+              "text": "beloong.gal.mo.name",
+              "automatic": true,
+              "story": "beloong:prologue",
+              "stage": "bed_talk",
+              "result": "goodnight"
+            }
+          ]
+        },
+        "curse_talk": {
+          "pages": [
+            "beloong.prologue.n19.line01"
+          ],
+          "choices": [
+            {
+              "text": "beloong.gal.mo.name",
+              "automatic": true,
+              "next": "bloodline"
+            }
+          ],
+          "speaker": "beloong.prologue.you"
+        },
+        "bloodline": {
+          "pages": [
+            "beloong.prologue.n19.line02",
+            "beloong.prologue.n19.line03",
+            "beloong.prologue.n19.line04"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n19.line05",
+              "next": "origins"
+            }
+          ]
+        },
+        "origins": {
+          "pages": [
+            "beloong.prologue.n19.line06",
+            "beloong.prologue.n19.line07",
+            "beloong.prologue.n19.line08"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n19.line09",
+              "next": "curse"
+            },
+            {
+              "text": "beloong.prologue.n19.line10",
+              "next": "curse"
+            }
+          ]
+        },
+        "curse": {
+          "pages": [
+            "beloong.prologue.n19.line11",
+            "beloong.prologue.n19.line12",
+            "beloong.prologue.n19.line13",
+            "beloong.prologue.n19.line14",
+            "beloong.prologue.n19.line15"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n19.line16",
+              "next": "concentrate"
+            },
+            {
+              "text": "beloong.prologue.n19.line17",
+              "next": "concentrate"
+            }
+          ]
+        },
+        "concentrate": {
+          "pages": [
+            "beloong.prologue.n19.line18",
+            "beloong.prologue.n19.line19",
+            "beloong.prologue.n19.line20"
+          ],
+          "choices": [
+            {
+              "text": "beloong.gal.mo.name",
+              "automatic": true,
+              "story": "beloong:prologue",
+              "stage": "curse_talk",
+              "result": "learn_curse"
+            }
+          ]
+        },
+        "trial_retry": {
+          "pages": [
+            "beloong.prologue.n20.line16"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n20.line17",
+              "next": "ask_again"
+            }
+          ]
+        },
+        "ask_again": {
+          "pages": [
+            "beloong.prologue.n20.line18"
+          ],
+          "choices": [
+            {
+              "text": "beloong.gal.mo.name",
+              "automatic": true,
+              "next": "try_again"
+            }
+          ],
+          "speaker": "beloong.prologue.you"
+        },
+        "try_again": {
+          "pages": [
+            "beloong.prologue.n20.line19"
+          ],
+          "choices": [
+            {
+              "text": "beloong.gal.mo.name",
+              "automatic": true,
+              "story": "beloong:prologue",
+              "stage": "golem_trial",
+              "result": "retry_trial",
+              "trial_phase": "retry"
+            }
+          ]
+        },
+        "soul_gift": {
+          "pages": [
+            "beloong.prologue.n21.line01"
+          ],
+          "choices": [
+            {
+              "text": "beloong.gal.mo.name",
+              "automatic": true,
+              "next": "receive_soul"
+            }
+          ]
+        },
+        "receive_soul": {
+          "pages": [
+            "beloong.prologue.n21.line02"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n21.line03",
+              "next": "inheritance"
+            }
+          ],
+          "enter": [
+            {
+              "type": "give_item",
+              "value": "dragonsurvival:dragon_soul",
+              "count": 1,
+              "once": "prologue_empty_soul"
+            }
+          ]
+        },
+        "inheritance": {
+          "pages": [
+            "beloong.prologue.n21.line04",
+            "beloong.prologue.n21.line05",
+            "beloong.prologue.n21.line06"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n21.line07",
+              "story": "beloong:prologue",
+              "stage": "soul_gift",
+              "result": "try_soul"
+            }
+          ]
+        },
+        "dusk": {
+          "reply_first": true,
+          "pages": [],
+          "choices": [
+            {
+              "text": "beloong.prologue.n16.line01",
+              "next": "dusk_tired"
+            },
+            {
+              "text": "beloong.prologue.n16.line02",
+              "next": "dusk_tired"
+            }
+          ]
+        },
+        "dusk_tired": {
+          "pages": [
+            "beloong.prologue.n16.line03",
+            "beloong.prologue.n16.line04"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n16.line05",
+              "story": "beloong:prologue",
+              "stage": "dusk",
+              "result": "rest_after_battle"
+            }
+          ]
+        },
+        "trial_intro": {
+          "reply_first": true,
+          "pages": [],
+          "choices": [
+            {
+              "text": "beloong.prologue.n20.line01",
+              "next": "last_test"
+            }
+          ]
+        },
+        "last_test": {
+          "pages": [
+            "beloong.prologue.n20.line02",
+            "beloong.prologue.n20.line03"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n20.line04",
+              "next": "test_rules"
+            }
+          ]
+        },
+        "test_rules": {
+          "pages": [
+            "beloong.prologue.n20.line05"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n20.line06",
+              "next": "test_golem"
+            }
+          ]
+        },
+        "test_golem": {
+          "pages": [
+            "beloong.prologue.n20.line07"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n20.line08",
+              "next": "test_reason"
+            }
+          ]
+        },
+        "test_reason": {
+          "pages": [
+            "beloong.prologue.n20.line09"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n20.line10",
+              "next": "test_weight"
+            }
+          ]
+        },
+        "test_weight": {
+          "reply_first": true,
+          "pages": [],
+          "choices": [
+            {
+              "text": "beloong.prologue.n20.line11",
+              "next": "test_wings"
+            }
+          ]
+        },
+        "test_wings": {
+          "reply_first": true,
+          "pages": [],
+          "choices": [
+            {
+              "text": "beloong.prologue.n20.line12",
+              "next": "test_walk"
+            }
+          ]
+        },
+        "test_walk": {
+          "pages": [
+            "beloong.prologue.n20.line13",
+            "beloong.prologue.n20.walk"
+          ],
+          "choices": [
+            {
+              "text": "beloong.gal.mo.name",
+              "story": "beloong:prologue",
+              "stage": "trial_intro",
+              "result": "walk_to_trial",
+              "automatic": true
+            }
+          ]
+        },
+        "trial_ready": {
+          "pages": [
+            "beloong.prologue.n20.line14"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n20.line15",
+              "story": "beloong:prologue",
+              "stage": "golem_trial",
+              "result": "ready_trial",
+              "trial_phase": "ready"
+            },
+            {
+              "text": "beloong.prologue.n20.not_ready",
+              "icon": "decline"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
