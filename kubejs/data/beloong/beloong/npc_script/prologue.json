@@ -214,12 +214,8 @@
         {
           "id": "newborn",
           "delay": 20,
-          "hints": [
-            {
-              "chatbox": "beloong:prologue/newborn",
-              "required": true
-            }
-          ],
+          "tutorial": "beloong:prologue/newborn",
+          "result": "meet_after_transform",
           "environment": {
             "time": {
               "start": 0,

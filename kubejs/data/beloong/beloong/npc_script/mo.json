@@ -102,6 +102,13 @@
               "next": "ask"
             },
             {
+              "text": "beloong.prologue.n07.line01",
+              "story": "beloong:prologue",
+              "stage": "newborn",
+              "direct": true,
+              "next": "newborn"
+            },
+            {
               "text": "beloong.prologue.n08.line01",
               "story": "beloong:prologue",
               "stage": "flight_intro",
@@ -342,6 +349,34 @@
               "story": "beloong:prologue",
               "stage": "ask",
               "result": "lead"
+            }
+          ]
+        },
+        "newborn": {
+          "pages": [
+            "beloong.prologue.n07.line01"
+          ],
+          "choices": [
+            {
+              "text": "beloong.prologue.n07.line02",
+              "next": "newborn_growth"
+            }
+          ]
+        },
+        "newborn_growth": {
+          "pages": [
+            "beloong.prologue.n07.line03",
+            "beloong.prologue.n07.line04",
+            "beloong.prologue.n07.line05"
+          ],
+          "choices": [
+            {
+              "text": "beloong.gal.mo.name",
+              "automatic": true,
+              "story": "beloong:prologue",
+              "stage": "newborn",
+              "result": "meet_after_transform",
+              "next": "flight_intro"
             }
           ]
         },

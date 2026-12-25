@@ -1,0 +1,18 @@
+{
+  "guide": "talk_mo",
+  "mode": "guide",
+  "goal": {
+    "type": "talk"
+  },
+  "steps": [
+    {
+      "id": "talk_mo",
+      "target": "talk_mo",
+      "text": "beloong.tutorial.talk_mo",
+      "keys": [
+        "key.beloong.npc.talk"
+      ]
+    }
+  ],
+  "timeout": 0
+}
