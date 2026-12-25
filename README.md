@@ -15,9 +15,6 @@
 - **反馈BUG、提出建议**
   - 使用 GitHub 的 Issues 功能进行反馈。如果你是中国用户，建议使用[这个表格](https://docs.qq.com/sheet/DVXBVYnNDTnNWcGJF?tab=BB08J2)。
 
-- **撰写任务**
-  - 我们会在整合包自带的测试服务器进行实时编写，你可以联系服务器的管理员。**请勿在GitHub上提交。**
-
 - **制作本地化翻译**
   - **任务（FTB Quests）的翻译**：在 `config/ftbquests/quests/lang/` 处提交，以 `zh_cn.snbt`（中文）为基准进行翻译。
   - **对话（Chatbox）的翻译**：在 `kubejs/assets/beloong/lang/` 处提交，以 `zh_cn.json`（中文）为基准进行翻译。
@@ -47,9 +44,6 @@ Here are the detailed ways to contribute:
 
 - **Reporting BUGs and Suggestions**
   - Use GitHub Issues for feedback. If you are a Chinese user, it is recommended to use [this form](https://docs.qq.com/sheet/DVXBVYnNDTnNWcGJF?tab=BB08J2).
-
-- **Writing Quests**
-  - We write quests in real-time on the modpack's built-in test server. You can contact the server administrators. **Do not submit on GitHub.**
 
 - **Creating Localization Translations**
   - **FTB Quests Translations**: Submit in `config/ftbquests/quests/lang/`, using `zh_cn.snbt` (Chinese) as the base for translation.
