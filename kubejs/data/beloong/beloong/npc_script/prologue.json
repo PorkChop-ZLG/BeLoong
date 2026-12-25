@@ -19,9 +19,10 @@
           "history": "beloong:npc/1_0",
           "environment": {
             "time": {
+              "start": 18000,
               "value": 18000,
               "day": 0,
-              "rate": 2
+              "rate": 4
             }
           }
         },
@@ -42,9 +43,10 @@
           ],
           "environment": {
             "time": {
+              "start": 18000,
               "value": 18000,
               "day": 0,
-              "rate": 2
+              "rate": 4
             }
           }
         },
@@ -78,10 +80,10 @@
           ],
           "environment": {
             "time": {
-              "value": 19500,
+              "start": 18000,
+              "value": 20000,
               "day": 0,
-              "rate": 2,
-              "legacy_value": 18000
+              "rate": 4
             }
           }
         },
@@ -91,10 +93,10 @@
           "mirror": "beloong:npc/2_1",
           "environment": {
             "time": {
-              "value": 19500,
+              "start": 18000,
+              "value": 20000,
               "day": 0,
-              "rate": 2,
-              "legacy_value": 18000
+              "rate": 4
             }
           }
         },
@@ -113,10 +115,10 @@
           "mirror": "beloong:npc/3_0",
           "environment": {
             "time": {
-              "value": 19500,
+              "start": 18000,
+              "value": 20000,
               "day": 0,
-              "rate": 2,
-              "legacy_value": 18000
+              "rate": 4
             }
           }
         },
@@ -131,10 +133,10 @@
           ],
           "environment": {
             "time": {
+              "start": 20000,
               "value": 21000,
               "day": 0,
-              "rate": 2,
-              "legacy_value": 18000
+              "rate": 4
             }
           }
         },
@@ -143,10 +145,10 @@
           "result": "lead",
           "environment": {
             "time": {
+              "start": 20000,
               "value": 21000,
               "day": 0,
-              "rate": 2,
-              "legacy_value": 18000
+              "rate": 4
             }
           }
         },
@@ -173,10 +175,10 @@
           ],
           "environment": {
             "time": {
-              "value": 22500,
+              "start": 21000,
+              "value": 23000,
               "day": 0,
-              "rate": 2,
-              "legacy_value": 18000
+              "rate": 4
             }
           }
         },
@@ -190,10 +192,10 @@
           ],
           "environment": {
             "time": {
-              "value": 22500,
+              "start": 23000,
+              "value": 23900,
               "day": 0,
-              "rate": 2,
-              "legacy_value": 18000
+              "rate": 4
             }
           }
         },
@@ -202,10 +204,10 @@
           "tutorial": "beloong:prologue/transform",
           "environment": {
             "time": {
-              "value": 23500,
+              "start": 23000,
+              "value": 23900,
               "day": 0,
-              "rate": 2,
-              "legacy_value": 18000
+              "rate": 4
             }
           }
         },
@@ -220,10 +222,10 @@
           ],
           "environment": {
             "time": {
-              "value": 23500,
-              "day": 0,
-              "rate": 2,
-              "legacy_value": 22500
+              "start": 0,
+              "value": 500,
+              "day": 1,
+              "rate": 4
             }
           }
         },
@@ -232,10 +234,10 @@
           "result": "learn",
           "environment": {
             "time": {
+              "start": 500,
               "value": 1500,
               "day": 1,
-              "rate": 2,
-              "legacy_value": 1000
+              "rate": 4
             }
           }
         },
@@ -244,10 +246,10 @@
           "tutorial": "beloong:prologue/flight",
           "environment": {
             "time": {
+              "start": 500,
               "value": 1500,
               "day": 1,
-              "rate": 2,
-              "legacy_value": 1000
+              "rate": 4
             }
           }
         },
@@ -261,10 +263,10 @@
           ],
           "environment": {
             "time": {
+              "start": 500,
               "value": 1500,
               "day": 1,
-              "rate": 2,
-              "legacy_value": 1000
+              "rate": 4
             }
           }
         },
@@ -282,10 +284,10 @@
           ],
           "environment": {
             "time": {
-              "value": 1500,
+              "start": 1500,
+              "value": 2000,
               "day": 1,
-              "rate": 2,
-              "legacy_value": 1000
+              "rate": 4
             }
           }
         },
@@ -295,10 +297,10 @@
           "tutorial": "beloong:prologue/land",
           "environment": {
             "time": {
-              "value": 4000,
+              "start": 2000,
+              "value": 3000,
               "day": 1,
-              "rate": 2,
-              "legacy_value": 6000
+              "rate": 4
             }
           }
         },
@@ -307,10 +309,10 @@
           "tutorial": "beloong:prologue/food",
           "environment": {
             "time": {
-              "value": 4000,
+              "start": 2000,
+              "value": 3000,
               "day": 1,
-              "rate": 2,
-              "legacy_value": 6000
+              "rate": 4
             }
           }
         },
@@ -324,10 +326,10 @@
           ],
           "environment": {
             "time": {
-              "value": 4000,
+              "start": 2000,
+              "value": 3000,
               "day": 1,
-              "rate": 2,
-              "legacy_value": 6000
+              "rate": 4
             }
           }
         },
@@ -345,10 +347,10 @@
           ],
           "environment": {
             "time": {
+              "start": 3000,
               "value": 4000,
               "day": 1,
-              "rate": 2,
-              "legacy_value": 6000
+              "rate": 4
             }
           }
         },
@@ -366,10 +368,10 @@
           "cutscene_actor": "beloong:white_dragon",
           "environment": {
             "time": {
-              "value": 7000,
+              "start": 4000,
+              "value": 6000,
               "day": 1,
-              "rate": 2,
-              "legacy_value": 6000
+              "rate": 4
             }
           }
         },
@@ -393,10 +395,10 @@
           ],
           "environment": {
             "time": {
+              "start": 6000,
               "value": 7000,
               "day": 1,
-              "rate": 2,
-              "legacy_value": 6000
+              "rate": 4
             }
           }
         },
@@ -413,10 +415,10 @@
           ],
           "environment": {
             "time": {
+              "start": 6000,
               "value": 7000,
               "day": 1,
-              "rate": 2,
-              "legacy_value": 6000
+              "rate": 4
             }
           }
         },
@@ -430,10 +432,10 @@
           ],
           "environment": {
             "time": {
-              "value": 7000,
+              "start": 7000,
+              "value": 8000,
               "day": 1,
-              "rate": 2,
-              "legacy_value": 6000
+              "rate": 4
             }
           }
         },
@@ -447,10 +449,10 @@
           "tutorial": "beloong:prologue/craft_shield",
           "environment": {
             "time": {
-              "value": 7000,
+              "start": 7000,
+              "value": 8000,
               "day": 1,
-              "rate": 2,
-              "legacy_value": 6000
+              "rate": 4
             }
           }
         },
@@ -460,10 +462,10 @@
           "tutorial": "beloong:prologue/hold_shield",
           "environment": {
             "time": {
-              "value": 7000,
+              "start": 8000,
+              "value": 9000,
               "day": 1,
-              "rate": 2,
-              "legacy_value": 6000
+              "rate": 4
             }
           }
         },
@@ -480,10 +482,10 @@
           ],
           "environment": {
             "time": {
-              "value": 7000,
+              "start": 8000,
+              "value": 9000,
               "day": 1,
-              "rate": 2,
-              "legacy_value": 6000
+              "rate": 4
             }
           }
         },
@@ -501,10 +503,10 @@
           ],
           "environment": {
             "time": {
-              "value": 9500,
+              "start": 8000,
+              "value": 9000,
               "day": 1,
-              "rate": 2,
-              "legacy_value": 9000
+              "rate": 4
             }
           }
         },
@@ -513,10 +515,10 @@
           "result": "demonstrate",
           "environment": {
             "time": {
+              "start": 9000,
               "value": 9500,
               "day": 1,
-              "rate": 2,
-              "legacy_value": 9000
+              "rate": 4
             }
           }
         },
@@ -541,10 +543,10 @@
           "tutorial": "beloong:prologue/glide",
           "environment": {
             "time": {
-              "value": 9500,
+              "start": 9500,
+              "value": 10500,
               "day": 1,
-              "rate": 2,
-              "legacy_value": 9000
+              "rate": 4
             }
           },
           "route_after_flight": true
@@ -554,10 +556,10 @@
           "result": "try_breath",
           "environment": {
             "time": {
-              "value": 10500,
+              "start": 10500,
+              "value": 11700,
               "day": 1,
-              "rate": 2,
-              "legacy_value": 10000
+              "rate": 4
             }
           }
         },
@@ -566,10 +568,10 @@
           "tutorial": "beloong:prologue/breath_cast",
           "environment": {
             "time": {
-              "value": 10500,
+              "start": 10500,
+              "value": 11700,
               "day": 1,
-              "rate": 2,
-              "legacy_value": 10000
+              "rate": 4
             }
           }
         },
@@ -583,10 +585,10 @@
           ],
           "environment": {
             "time": {
-              "value": 10500,
+              "start": 11700,
+              "value": 12300,
               "day": 1,
-              "rate": 2,
-              "legacy_value": 10000
+              "rate": 4
             }
           }
         },
@@ -612,10 +614,10 @@
           ],
           "environment": {
             "time": {
-              "value": 10500,
+              "start": 11700,
+              "value": 12300,
               "day": 1,
-              "rate": 2,
-              "legacy_value": 10000
+              "rate": 4
             }
           }
         },
@@ -624,10 +626,10 @@
           "tutorial": "beloong:prologue/pig_drill",
           "environment": {
             "time": {
-              "value": 10500,
+              "start": 11700,
+              "value": 12300,
               "day": 1,
-              "rate": 2,
-              "legacy_value": 10000
+              "rate": 4
             }
           }
         },
@@ -641,9 +643,10 @@
           ],
           "environment": {
             "time": {
-              "value": 11500,
+              "start": 12300,
+              "value": 12800,
               "day": 1,
-              "rate": 2
+              "rate": 4
             }
           }
         },
@@ -652,9 +655,10 @@
           "tutorial": "beloong:prologue/sword_slot",
           "environment": {
             "time": {
-              "value": 11500,
+              "start": 12300,
+              "value": 12800,
               "day": 1,
-              "rate": 2
+              "rate": 4
             }
           }
         },
@@ -668,9 +672,10 @@
           ],
           "environment": {
             "time": {
-              "value": 11500,
+              "start": 12300,
+              "value": 12800,
               "day": 1,
-              "rate": 2
+              "rate": 4
             }
           }
         },
@@ -679,10 +684,10 @@
           "tutorial": "beloong:prologue/creeper_drill",
           "environment": {
             "time": {
-              "value": 12500,
+              "start": 12800,
+              "value": 13500,
               "day": 1,
-              "rate": 2,
-              "legacy_value": 11500
+              "rate": 4
             }
           }
         },
@@ -690,9 +695,10 @@
           "id": "dusk",
           "environment": {
             "time": {
-              "value": 13000,
+              "start": 13500,
+              "value": 13500,
               "day": 1,
-              "rate": 2
+              "rate": 4
             }
           },
           "result": "rest_after_battle"
@@ -703,9 +709,10 @@
           "arrival": true,
           "environment": {
             "time": {
-              "value": 14500,
+              "start": 13500,
+              "value": 15000,
               "day": 1,
-              "rate": 2
+              "rate": 4
             }
           }
         },
@@ -714,9 +721,10 @@
           "result": "goodnight",
           "environment": {
             "time": {
-              "value": 14500,
+              "start": 15000,
+              "value": 15000,
               "day": 1,
-              "rate": 2
+              "rate": 4
             }
           }
         },
@@ -725,9 +733,10 @@
           "tutorial": "beloong:prologue/bed_rest",
           "environment": {
             "time": {
-              "value": 14500,
+              "start": 15000,
+              "value": 15000,
               "day": 1,
-              "rate": 2
+              "rate": 4
             }
           }
         },
@@ -767,9 +776,10 @@
           "tutorial": "beloong:prologue/wake",
           "environment": {
             "time": {
-              "value": 1000,
+              "start": 1000,
+              "value": 1500,
               "day": 2,
-              "rate": 2
+              "rate": 4
             }
           }
         },
@@ -803,9 +813,10 @@
           ],
           "environment": {
             "time": {
-              "value": 1000,
+              "start": 1000,
+              "value": 1500,
               "day": 2,
-              "rate": 2
+              "rate": 4
             }
           }
         },
@@ -819,9 +830,10 @@
           ],
           "environment": {
             "time": {
-              "value": 1000,
+              "start": 1500,
+              "value": 2500,
               "day": 2,
-              "rate": 2
+              "rate": 4
             }
           }
         },
@@ -830,9 +842,10 @@
           "result": "learn_curse",
           "environment": {
             "time": {
-              "value": 1000,
+              "start": 2500,
+              "value": 3500,
               "day": 2,
-              "rate": 2
+              "rate": 4
             }
           }
         },
@@ -848,9 +861,10 @@
           ],
           "environment": {
             "time": {
-              "value": 1000,
+              "start": 2500,
+              "value": 3500,
               "day": 2,
-              "rate": 2
+              "rate": 4
             }
           }
         },
@@ -858,9 +872,10 @@
           "id": "trial_intro",
           "environment": {
             "time": {
-              "value": 1000,
+              "start": 3500,
+              "value": 4500,
               "day": 2,
-              "rate": 2
+              "rate": 4
             }
           },
           "result": "walk_to_trial"
@@ -879,9 +894,10 @@
           ],
           "environment": {
             "time": {
-              "value": 1000,
+              "start": 3500,
+              "value": 4500,
               "day": 2,
-              "rate": 2
+              "rate": 4
             }
           }
         },
@@ -919,9 +935,10 @@
           },
           "environment": {
             "time": {
-              "value": 1000,
+              "start": 4500,
+              "value": 5000,
               "day": 2,
-              "rate": 2
+              "rate": 4
             }
           }
         },
@@ -930,9 +947,10 @@
           "result": "try_soul",
           "environment": {
             "time": {
-              "value": 1000,
+              "start": 5000,
+              "value": 5500,
               "day": 2,
-              "rate": 2
+              "rate": 4
             }
           }
         },
@@ -941,9 +959,10 @@
           "soul_use": true,
           "environment": {
             "time": {
-              "value": 1000,
+              "start": 5000,
+              "value": 5500,
               "day": 2,
-              "rate": 2
+              "rate": 4
             }
           }
         },
@@ -957,9 +976,10 @@
           ],
           "environment": {
             "time": {
-              "value": 1000,
+              "start": 5000,
+              "value": 5500,
               "day": 2,
-              "rate": 2
+              "rate": 4
             }
           }
         },
@@ -974,9 +994,10 @@
           ],
           "environment": {
             "time": {
-              "value": 1000,
+              "start": 5500,
+              "value": 5500,
               "day": 2,
-              "rate": 2
+              "rate": 4
             }
           }
         },
@@ -991,9 +1012,10 @@
           "evacuate": true,
           "environment": {
             "time": {
-              "value": 1000,
+              "start": 5500,
+              "value": 5500,
               "day": 2,
-              "rate": 2
+              "rate": 4
             }
           }
         }

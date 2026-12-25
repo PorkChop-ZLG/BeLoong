@@ -506,10 +506,9 @@
 				xp: 100
 			}]
 			tasks: [{
-				advancement: "beloong:beloong/item_restriction"
-				criterion: ""
-				id: "6AE40029E7A9AC0C"
-				type: "advancement"
+				amount: 10L
+				id: "10F7B3E16046B0A2"
+				type: "viscript_shop:virtual_currency"
 			}]
 			x: 19.0d
 			y: 0.0d

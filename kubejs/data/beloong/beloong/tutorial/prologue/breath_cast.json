@@ -16,6 +16,14 @@
       ]
     },
     {
+      "id": "breath_release",
+      "target": "breath_release",
+      "text": "beloong.tutorial.breath_release",
+      "keys": [
+        "dragonsurvival.keybind.use_ability"
+      ]
+    },
+    {
       "id": "breath_select",
       "target": "breath_select",
       "text": "beloong.tutorial.breath_select",
