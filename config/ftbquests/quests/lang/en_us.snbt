@@ -1495,12 +1495,6 @@
 		"&7Note: 99 charges of rapid-fire magic bolts"
 	]
 	quest.16D854148C76A0E4.title: "Scepter of Twilight"
-	quest.16DF8F0EA133B69A.quest_desc: [
-		"&6Task: Click ✅ to claim the skill reward Air Strike"
-		""
-		"&zAir Strike&r is a secret art of dragonkind: build up momentum through &bhigh-speed gliding&r, then ram into your foes to &cdeal massive damage&r."
-	]
-	quest.16DF8F0EA133B69A.title: "Skill: Air Strike"
 	quest.170C5452183F9D7E.title: "Observe: Fire Lily"
 	quest.171EE432493EC6C1.quest_desc: [
 		"&6Task: Jump into the blasted pit and open the Dark Vault"
@@ -1725,12 +1719,6 @@
 	]
 	quest.19DA784FDC312506.quest_subtitle: "【Forest Dragon Growth Process    Complete】"
 	quest.19DA784FDC312506.title: "&2Forest Dragon Mastery"
-	quest.19E36A004B2CACC1.quest_desc: [
-		"&6Task: Click ✅ to claim the skill reward Dimension Transport"
-		""
-		"&zDimension Transport&r is dragonkind's primary means of traveling between the &aOverworld&r and the &6Loong Palace&r—granted only to dragons who pass the beginner tutorial and earn the Palace's recognition."
-	]
-	quest.19E36A004B2CACC1.title: "Skill: Dimension Transport"
 	quest.1A1F4138D32ADC70.title: "Charm T0"
 	quest.1A60448B701DF708.quest_desc: [
 		"&6Task: Defeat the Starlight Golem and obtain an Oxidized Alloy Furnace"
@@ -6146,8 +6134,6 @@
 	]
 	quest.6BA6E3779F1D4FC3.quest_subtitle: "★★★★"
 	quest.6BA6E3779F1D4FC3.title: "Iron's Spellbooks: First Flamebearer"
-	quest.6BAC6C911CBA18CD.quest_desc: ["Click ✅ to spawn a &aCreeper&r right in the center of the Training Grounds"]
-	quest.6BAC6C911CBA18CD.title: "Spawn Creeper"
 	quest.6BB3E512C48E308C.quest_desc: [
 		" An ambitious tyrant of ice and snow, hiding atop the deceptively beautiful Aurora Palace."
 		" Her face ruined by cruel malice, she locked herself at the palace's summit, guarding the acid rain barrier while awaiting intruders. Now the tyrant has fallen, and the skies have cleared."
@@ -6671,8 +6657,6 @@
 		"&7Note: +1 Attack Reach + Dragonslayer III"
 	]
 	quest.740CB2A2EDC356E7.title: "Netherite Partisan"
-	quest.741C678902C1BC72.quest_desc: ["Click ✅ to spawn a &aPig&r right in the center of the Training Grounds"]
-	quest.741C678902C1BC72.title: "Spawn a Pig"
 	quest.745D36D1D182C0CD.title: "Priest Equipment"
 	quest.747F45AAE1161962.quest_subtitle: "Affordable & Delicious"
 	quest.74A27BFF2A196FC9.quest_desc: [
@@ -7229,14 +7213,12 @@
 	reward.454B2D28BF497396.title: "Spawn 【Coral Golem】"
 	reward.4605D18D17F1BB92.title: "Return to Mortal Form"
 	reward.4611741776C9A599.title: "Power of Intimidation"
-	reward.4B9637D64D06DF32.title: "Acquire Skill: Air Strike"
 	reward.4BCB923F946FBCF3.title: "Spawn 【Amethyst Crab】"
 	reward.4FA5DE6B8C446E46.title: "Rain / Snow"
 	reward.5DA01E41DB6D6A01.title: "Choose a Dragon Egg"
 	reward.615281F2EE1416FE.title: "Unyielding Soul"
 	reward.61DB822EE5166EAB.title: "Eternal Hunt Bounty"
 	reward.6B1DE3C71CC72400.title: "Holy Healing Aura"
-	reward.6BF153A621FBE02F.title: "Acquire Skill: Dimension Transport"
 	reward.6CFE2CB668667884.title: "Enable Keep Inventory"
 	reward.6F1D6D4E8BFC60D7.title: "Radiant Dragon Scale"
 	reward.70DF28F993259115.title: "Vow of Peace"

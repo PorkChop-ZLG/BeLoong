@@ -795,24 +795,23 @@
 			y: 17.0d
 		}
 		{
-			can_repeat: true
+			can_repeat: false
 			icon: {
-				id: "dragonsurvival:elder_dragon_bone"
+				id: "beloong:worry_free_dew"
 			}
 			id: "3E52E801E902AB50"
 			optional: true
 			rewards: [{
-				command: "/dragon-ability refresh @s"
-				id: "49003724D766259F"
-				permission_level: 2
-				team_reward: true
-				type: "command"
+				amount: 100.0d
+				id: "743A69762A0B7D7B"
+				type: "viscript_shop:virtual_currency"
 			}]
 			shape: "diamond"
 			size: 1.5d
 			tasks: [{
-				id: "1E39433E0D79D35D"
-				type: "checkmark"
+				id: "6E9ECDF2044E0ACB"
+				item: { count: 1, id: "beloong:worry_free_dew" }
+				type: "item"
 			}]
 			x: -3.0d
 			y: 0.0d

@@ -379,47 +379,27 @@
 			}
 			icon_scale: 2.0d
 			id: "0BB08B64EC232C64"
-			rewards: [
-				{
-					id: "197987D4ACCB874C"
-					type: "xp"
-					xp: 100
-				}
-				{
-					auto: "enabled"
-					id: "1F7AC35D02CCA7D1"
-					item: {
-						count: 1
-						id: "ds_aether_addon:morning_tea"
-					}
-					type: "item"
-				}
-				{
-					auto: "enabled"
-					id: "7EFFBB65C414C265"
-					item: {
-						count: 1
-						id: "ds_aether_addon:dim_sum"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "197987D4ACCB874C"
+				type: "xp"
+				xp: 100
+			}]
 			tasks: [{
 				dimension: "beloong:loong_palace"
 				icon: {
-					id: "yuushya:monobloc"
+					id: "dragonsurvival:wing_grant"
 				}
 				id: "4BA66E6775C27D92"
 				ignore_dimension: false
 				position: [I;
-					-23
-					197
-					-403
+					-16
+					108
+					-166
 				]
 				size: [I;
-					8
-					8
-					8
+					32
+					20
+					40
 				]
 				type: "location"
 			}]
@@ -440,8 +420,8 @@
 					xp: 100
 				}
 				{
-					count: 3
-					id: "5C7DC3B45C6993B3"
+					count: 8
+					id: "48A9BB7F400AE785"
 					item: {
 						count: 1
 						id: "ds_aether_addon:aether_dragon_treat"
@@ -461,6 +441,82 @@
 		{
 			dependencies: ["7C9883DF832ACA33"]
 			icon: {
+				id: "minecraft:emerald"
+			}
+			icon_scale: 2.0d
+			id: "1A8E4B7C2D9F0101"
+			rewards: [{
+				id: "1A8E4B7C2D9F0102"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				dimension: "beloong:loong_palace"
+				icon: {
+					id: "minecraft:emerald"
+				}
+				id: "1A8E4B7C2D9F0103"
+				ignore_dimension: false
+				position: [I;
+					-16
+					108
+					-102
+				]
+				size: [I;
+					32
+					16
+					30
+				]
+				type: "location"
+			}]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A8E4B7C2D9F0101"]
+			icon: {
+				id: "minecraft:crafting_table"
+			}
+			icon_scale: 1.5d
+			id: "412059FEA6DD0919"
+			rewards: [{
+				id: "27CA4269430DDD69"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "beloong:beloong/dragon_crafting"
+				criterion: ""
+				id: "5DE2B3E211336443"
+				type: "advancement"
+			}]
+			x: 17.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["412059FEA6DD0919"]
+			icon: {
+				id: "block_factorys_bosses:enhanced_shield"
+			}
+			icon_scale: 2.0d
+			id: "4365509DC0D226C7"
+			rewards: [{
+				id: "26A95973F50BC03D"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "beloong:beloong/item_restriction"
+				criterion: ""
+				id: "6AE40029E7A9AC0C"
+				type: "advancement"
+			}]
+			x: 19.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A8E4B7C2D9F0101"]
+			icon: {
 				id: "waystones:waystone"
 			}
 			icon_scale: 2.0d
@@ -472,52 +528,25 @@
 					xp: 100
 				}
 				{
-					count: 12
-					id: "4C1C3D16B301F6FF"
+					id: "66C12ACC818553A8"
 					item: {
 						count: 1
-						id: "minecraft:oak_planks"
-					}
-					type: "item"
-				}
-				{
-					count: 2
-					id: "0DC370D9F955E0D4"
-					item: {
-						count: 1
-						id: "minecraft:iron_ingot"
+						id: "waystones:warp_stone"
 					}
 					type: "item"
 				}
 			]
 			tasks: [{
-				dimension: "beloong:loong_palace"
-				icon: {
-					id: "minecraft:trial_spawner"
-				}
+				advancement: "beloong:beloong/arena_waystone"
+				criterion: ""
 				id: "51FABC051B7D60CD"
-				ignore_dimension: false
-				position: [I;
-					0
-					64
-					148
-				]
-				size: [I;
-					16
-					16
-					16
-				]
-				type: "location"
+				type: "advancement"
 			}]
-			x: 15.0d
+			x: 21.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"58814D5BF5A8BD45"
-				"741C678902C1BC72"
-			]
-			dependency_requirement: "one_completed"
+			dependencies: ["58814D5BF5A8BD45"]
 			icon: {
 				components: {
 					"ftbquests:icon": "dragonsurvival:textures/gui/sprites/abilities/aether/wind_breath_6.png"
@@ -526,63 +555,22 @@
 			}
 			icon_scale: 2.0d
 			id: "619FE6270FADA973"
-			rewards: [
-				{
-					id: "7F30ACC6E67D0AF6"
-					type: "xp"
-					xp: 100
-				}
-				{
-					count: 24
-					id: "153DDD7853B5B0A5"
-					item: {
-						count: 1
-						id: "dragonsurvival:heart_element"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "7F30ACC6E67D0AF6"
+				type: "xp"
+				xp: 100
+			}]
 			tasks: [{
 				advancement: "beloong:beloong/wind_breath"
 				criterion: ""
 				id: "30D9818D59E57163"
 				type: "advancement"
 			}]
-			x: 21.0d
+			x: 23.0d
 			y: 0.0d
 		}
 		{
-			can_repeat: true
-			icon: {
-				id: "minecraft:pig_spawn_egg"
-			}
-			icon_scale: 2.0d
-			id: "741C678902C1BC72"
-			optional: true
-			repeat_cooldown: 30
-			rewards: [{
-				auto: "invisible"
-				command: "/execute in beloong:loong_palace run summon minecraft:pig 0 67 203"
-				id: "43E6E2491B5B595D"
-				permission_level: 2
-				silent: true
-				team_reward: true
-				type: "command"
-			}]
-			shape: "none"
-			tasks: [{
-				id: "361E14CBA1EC32D6"
-				type: "checkmark"
-			}]
-			x: 21.0d
-			y: -2.0d
-		}
-		{
-			dependencies: [
-				"619FE6270FADA973"
-				"6BAC6C911CBA18CD"
-			]
-			dependency_requirement: "one_completed"
+			dependencies: ["619FE6270FADA973"]
 			icon: {
 				components: {
 					"ftbquests:icon": "dragonsurvival:textures/gui/sprites/abilities/iss_ds_integration/iss_jade3_1.png"
@@ -591,91 +579,22 @@
 			}
 			icon_scale: 2.0d
 			id: "18E283E2D5D0D640"
-			rewards: [
-				{
-					id: "5E908A429ACCCB6B"
-					type: "xp"
-					xp: 100
-				}
-				{
-					count: 24
-					id: "7F1200B1A1DF77F1"
-					item: {
-						count: 1
-						id: "dragonsurvival:heart_element"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "5E908A429ACCCB6B"
+				type: "xp"
+				xp: 100
+			}]
 			tasks: [{
 				advancement: "beloong:beloong/wind_sword"
 				criterion: ""
 				id: "422A9CDE65406ECE"
 				type: "advancement"
 			}]
-			x: 23.0d
-			y: 0.0d
-		}
-		{
-			can_repeat: true
-			icon: {
-				id: "minecraft:creeper_spawn_egg"
-			}
-			icon_scale: 2.0d
-			id: "6BAC6C911CBA18CD"
-			optional: true
-			repeat_cooldown: 30
-			rewards: [{
-				auto: "invisible"
-				command: "/execute in beloong:loong_palace run summon minecraft:creeper 0 67 203"
-				id: "5ED8E093FD52E872"
-				permission_level: 2
-				silent: true
-				team_reward: true
-				type: "command"
-			}]
-			shape: "none"
-			tasks: [{
-				id: "506053A97A1DD355"
-				type: "checkmark"
-			}]
-			x: 23.0d
-			y: -2.0d
-		}
-		{
-			dependencies: ["18E283E2D5D0D640"]
-			icon: {
-				id: "dragonsurvival:heart_element"
-			}
-			icon_scale: 2.0d
-			id: "30147ED868E1EB9E"
-			rewards: [
-				{
-					id: "24D3D51EA85B145C"
-					type: "xp"
-					xp: 100
-				}
-				{
-					count: 50
-					id: "4C813FD7ED8D1B1F"
-					item: {
-						count: 1
-						id: "dragonsurvival:gold_dragon_treasure"
-					}
-					type: "item"
-				}
-			]
-			tasks: [{
-				advancement: "beloong:beloong/young_dragon"
-				criterion: ""
-				id: "6FEA1123461FE736"
-				type: "advancement"
-			}]
 			x: 25.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["30147ED868E1EB9E"]
+			dependencies: ["18E283E2D5D0D640"]
 			icon: {
 				id: "dragonsurvival:gold_dragon_treasure"
 			}
@@ -688,10 +607,11 @@
 					xp: 100
 				}
 				{
-					id: "175182F621BE3C7F"
+					count: 32
+					id: "25379946E2882626"
 					item: {
 						count: 1
-						id: "waystones:warp_stone"
+						id: "dragonsurvival:gold_dragon_treasure"
 					}
 					type: "item"
 				}
@@ -708,33 +628,43 @@
 		{
 			dependencies: ["5C68B97AC2696D9D"]
 			icon: {
+				id: "dragonsurvival:heart_element"
+			}
+			icon_scale: 2.0d
+			id: "30147ED868E1EB9E"
+			rewards: [{
+				id: "24D3D51EA85B145C"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "beloong:beloong/young_dragon"
+				criterion: ""
+				id: "6FEA1123461FE736"
+				type: "advancement"
+			}]
+			x: 29.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["30147ED868E1EB9E"]
+			icon: {
 				id: "iss_magicfromtheeast:yin_yang_core"
 			}
 			icon_scale: 2.0d
 			id: "60304C9009AEC933"
-			rewards: [
-				{
-					id: "3996466DD380BD35"
-					type: "xp"
-					xp: 100
-				}
-				{
-					count: 3
-					id: "0D35383526404A86"
-					item: {
-						count: 1
-						id: "minecraft:ominous_bottle"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "3996466DD380BD35"
+				type: "xp"
+				xp: 100
+			}]
 			tasks: [{
 				advancement: "beloong:beloong/dragon_curse"
 				criterion: ""
 				id: "3BBFB63FFAAC0055"
 				type: "advancement"
 			}]
-			x: 29.0d
+			x: 31.0d
 			y: 0.0d
 		}
 		{
@@ -755,35 +685,17 @@
 				id: "326F6675C9F79C9C"
 				type: "advancement"
 			}]
-			x: 31.0d
+			x: 33.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["3D74C6BF68CB4A92"]
 			id: "294DCB1F2F69927E"
-			rewards: [
-				{
-					id: "54A79AF36AFAE56B"
-					type: "xp"
-					xp: 100
-				}
-				{
-					id: "109D3E0DE41A923B"
-					item: {
-						components: {
-							"minecraft:enchantments": {
-								levels: {
-									"soulbound:soulbound": 1
-								}
-							}
-							"minecraft:repair_cost": 1
-						}
-						count: 1
-						id: "beloong:eternal_porkchop"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "54A79AF36AFAE56B"
+				type: "xp"
+				xp: 100
+			}]
 			shape: "diamond"
 			size: 1.5d
 			tasks: [{
@@ -792,80 +704,8 @@
 				id: "66BB6E186378FE94"
 				type: "advancement"
 			}]
-			x: 33.0d
+			x: 35.0d
 			y: 0.0d
-		}
-		{
-			can_repeat: true
-			dependencies: ["3D74C6BF68CB4A92"]
-			icon: {
-				components: {
-					"ftbquests:icon": "beloong:textures/gui/sprites/abilities/air_strike_4.png"
-				}
-				id: "ftbquests:custom_icon"
-			}
-			icon_scale: 2.0d
-			id: "16DF8F0EA133B69A"
-			optional: true
-			repeat_cooldown: 300
-			rewards: [{
-				auto: "enabled"
-				command: "/dragon-ability add @s beloong:air_strike"
-				icon: {
-					components: {
-						"ftbquests:icon": "beloong:textures/gui/sprites/abilities/air_strike_4.png"
-					}
-					id: "ftbquests:custom_icon"
-				}
-				id: "4B9637D64D06DF32"
-				permission_level: 2
-				silent: true
-				team_reward: true
-				type: "command"
-			}]
-			shape: "none"
-			tasks: [{
-				id: "07C610D03044B4C0"
-				type: "checkmark"
-			}]
-			x: 31.0d
-			y: 2.0d
-		}
-		{
-			can_repeat: true
-			dependencies: ["294DCB1F2F69927E"]
-			icon: {
-				components: {
-					"ftbquests:icon": "beloong:textures/gui/sprites/abilities/tp_loong_palace_1.png"
-				}
-				id: "ftbquests:custom_icon"
-			}
-			icon_scale: 2.0d
-			id: "19E36A004B2CACC1"
-			optional: true
-			repeat_cooldown: 300
-			rewards: [{
-				auto: "enabled"
-				command: "/dragon-ability add @s beloong:tp_loong_palace"
-				icon: {
-					components: {
-						"ftbquests:icon": "beloong:textures/gui/sprites/abilities/tp_loong_palace_1.png"
-					}
-					id: "ftbquests:custom_icon"
-				}
-				id: "6BF153A621FBE02F"
-				permission_level: 2
-				silent: true
-				team_reward: true
-				type: "command"
-			}]
-			shape: "none"
-			tasks: [{
-				id: "2681E99F42E8BE25"
-				type: "checkmark"
-			}]
-			x: 33.0d
-			y: 2.0d
 		}
 		{
 			dependencies: [
@@ -896,6 +736,22 @@
 					}
 					type: "item"
 				}
+				{
+					id: "109D3E0DE41A923B"
+					item: {
+						components: {
+							"minecraft:enchantments": {
+								levels: {
+									"soulbound:soulbound": 1
+								}
+							}
+							"minecraft:repair_cost": 1
+						}
+						count: 1
+						id: "beloong:eternal_porkchop"
+					}
+					type: "item"
+				}
 			]
 			shape: "none"
 			size: 2.0d
@@ -905,7 +761,7 @@
 				id: "49B6734E8003AC8C"
 				type: "advancement"
 			}]
-			x: 36.0d
+			x: 38.0d
 			y: 0.0d
 		}
 		{
@@ -926,68 +782,6 @@
 			}]
 			x: -28.0d
 			y: -5.0d
-		}
-		{
-			dependencies: ["58814D5BF5A8BD45"]
-			icon: {
-				id: "minecraft:crafting_table"
-			}
-			id: "412059FEA6DD0919"
-			rewards: [
-				{
-					id: "27CA4269430DDD69"
-					type: "xp"
-					xp: 100
-				}
-				{
-					count: 32
-					id: "19374515E3E65712"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-			]
-			tasks: [{
-				advancement: "beloong:beloong/dragon_crafting"
-				criterion: ""
-				id: "5DE2B3E211336443"
-				type: "advancement"
-			}]
-			x: 17.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["412059FEA6DD0919"]
-			icon: {
-				id: "block_factorys_bosses:enhanced_shield"
-			}
-			id: "4365509DC0D226C7"
-			rewards: [
-				{
-					id: "26A95973F50BC03D"
-					type: "xp"
-					xp: 100
-				}
-				{
-					count: 32
-					id: "4935F27B21B9B08C"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-			]
-			tasks: [{
-				consume_items: true
-				id: "6AE40029E7A9AC0C"
-				item: { count: 1, id: "minecraft:shield" }
-				type: "item"
-			}]
-			x: 19.0d
-			y: 0.0d
 		}
 	]
 }

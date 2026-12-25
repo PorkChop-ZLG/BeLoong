@@ -1495,12 +1495,6 @@
 		"&7Ghi chú: 99 lượt nạp, bắn liên thanh đạn ma thuật"
 	]
 	quest.16D854148C76A0E4.title: "Quyền Trượng Hoàng Hôn"
-	quest.16DF8F0EA133B69A.quest_desc: [
-		"&6Nhiệm vụ: Nhấn ✅ để nhận thưởng kỹ năng Long Kích Trường Không"
-		""
-		"&zLong Kích Trường Không&r là bí kỹ thất truyền của Long tộc: tích tụ động năng bằng cách &blượn tốc độ cao&r rồi lao thẳng vào kẻ địch, &cgây sát thương khổng lồ&r."
-	]
-	quest.16DF8F0EA133B69A.title: "Kỹ Năng: Long Kích Trường Không"
 	quest.170C5452183F9D7E.title: "Quan Sát: Bách Hợp Lửa"
 	quest.171EE432493EC6C1.quest_desc: [
 		"&6Nhiệm vụ: Nhảy xuống hố vừa nổ tung và mở Hòm Báu Vật Ám Ảnh"
@@ -1725,12 +1719,6 @@
 	]
 	quest.19DA784FDC312506.quest_subtitle: "【Con Đường Trưởng Thành Long Rừng    Hoàn Kết】"
 	quest.19DA784FDC312506.title: "&2Hoàn Thành Long Rừng"
-	quest.19E36A004B2CACC1.quest_desc: [
-		"&6Nhiệm vụ: Nhấn ✅ để nhận thưởng kỹ năng Dịch Chuyển Long Cung"
-		""
-		"&zDịch Chuyển Long Cung&r là phương thức chính giúp Long tộc đi lại giữa &aThế Giới Chính&r và &6Long Cung&r; chỉ những con rồng vượt qua hướng dẫn tân thủ và được Long Cung công nhận mới sở hữu."
-	]
-	quest.19E36A004B2CACC1.title: "Kỹ Năng: Dịch Chuyển Long Cung"
 	quest.1A1F4138D32ADC70.title: "Bùa Hộ Mệnh T0"
 	quest.1A60448B701DF708.quest_desc: [
 		"&6Nhiệm vụ: Đánh bại Golem Tinh Quang, nhận Lò Hợp Kim Bị Oxy Hóa"
@@ -6146,8 +6134,6 @@
 	]
 	quest.6BA6E3779F1D4FC3.quest_subtitle: "★★★★"
 	quest.6BA6E3779F1D4FC3.title: "Iron's Spellbooks: Kẻ Mang Lửa Đầu Tiên"
-	quest.6BAC6C911CBA18CD.quest_desc: ["Bấm ✅ để triệu hồi một con &aCreeper&r ngay chính giữa Diễn Võ Trường"]
-	quest.6BAC6C911CBA18CD.title: "Triệu Hồi Creeper"
 	quest.6BB3E512C48E308C.quest_desc: [
 		" Một bạo chúa băng tuyết đầy tham vọng, ẩn mình trên Cung Điện Cực Quang tưởng chừng mỹ lệ."
 		" Gương mặt ả đã bị sự tàn độc hủy hoại; ả tự giam mình trên đỉnh cung điện, canh giữ kết giới mưa axit và chờ đợi kẻ xâm nhập. Giờ đây bạo chúa đã sụp đổ, bầu trời cũng trở lại trong xanh."
@@ -6671,8 +6657,6 @@
 		"&7Ghi chú: +1 Tầm tấn công + Đồ Long III"
 	]
 	quest.740CB2A2EDC356E7.title: "Thương Lưỡi Netherite"
-	quest.741C678902C1BC72.quest_desc: ["Nhấn ✅ để triệu hồi một con &aHeo&r ngay chính giữa Diễn Võ Trường"]
-	quest.741C678902C1BC72.title: "Triệu hồi một con heo"
 	quest.745D36D1D182C0CD.title: "Trang Bị Thầy Tế"
 	quest.747F45AAE1161962.quest_subtitle: "Bình dân mà ngon miệng"
 	quest.74A27BFF2A196FC9.quest_desc: [
@@ -7229,14 +7213,12 @@
 	reward.454B2D28BF497396.title: "Triệu Hồi 【Golem San Hô】"
 	reward.4605D18D17F1BB92.title: "Hóa Phàm Vi Nhân"
 	reward.4611741776C9A599.title: "Uy Áp Chi Lực"
-	reward.4B9637D64D06DF32.title: "Nhận Kỹ Năng: Long Kích Trường Không"
 	reward.4BCB923F946FBCF3.title: "Triệu Hồi 【Cua Khổng Lồ Thạch Anh Tím】"
 	reward.4FA5DE6B8C446E46.title: "Mưa / Tuyết"
 	reward.5DA01E41DB6D6A01.title: "Tự Chọn Trứng Rồng"
 	reward.615281F2EE1416FE.title: "Bất Khuất Chi Hồn"
 	reward.61DB822EE5166EAB.title: "Truy Nã Vĩnh Viễn"
 	reward.6B1DE3C71CC72400.title: "Thánh Liệu Linh Quang"
-	reward.6BF153A621FBE02F.title: "Nhận Kỹ Năng: Dịch Chuyển Long Cung"
 	reward.6CFE2CB668667884.title: "Bật Giữ Đồ Khi Chết"
 	reward.6F1D6D4E8BFC60D7.title: "Thánh Diệu Long Lân"
 	reward.70DF28F993259115.title: "Thệ Ước Hòa Bình"

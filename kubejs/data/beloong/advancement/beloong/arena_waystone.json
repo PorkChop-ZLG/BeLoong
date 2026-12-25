@@ -1,0 +1,91 @@
+{
+  "parent": "beloong:beloong/root",
+  "criteria": {
+    "default_block_use": {
+      "trigger": "minecraft:default_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "waystones:waystone"
+              },
+              "dimension": "beloong:loong_palace",
+              "position": {
+                "x": {
+                  "min": -2,
+                  "max": 2
+                },
+                "y": {
+                  "min": 63,
+                  "max": 67
+                },
+                "z": {
+                  "min": 148,
+                  "max": 152
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "any_block_use": {
+      "trigger": "minecraft:any_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "waystones:waystone"
+              },
+              "dimension": "beloong:loong_palace",
+              "position": {
+                "x": {
+                  "min": -2,
+                  "max": 2
+                },
+                "y": {
+                  "min": 63,
+                  "max": 67
+                },
+                "z": {
+                  "min": 148,
+                  "max": 152
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "title": {
+      "translate": "beloong.advancement.beloong/arena_waystone"
+    },
+    "description": {
+      "translate": "beloong.advancement.beloong/arena_waystone.desc"
+    },
+    "frame": "task",
+    "icon": {
+      "count": 1,
+      "id": "waystones:waystone"
+    },
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "requirements": [
+    [
+      "default_block_use",
+      "any_block_use"
+    ]
+  ],
+  "rewards": {
+    "experience": 50
+  },
+  "sends_telemetry_event": true
+}
