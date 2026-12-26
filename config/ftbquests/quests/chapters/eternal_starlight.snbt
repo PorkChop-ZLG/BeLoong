@@ -332,6 +332,14 @@
 					type: "xp_levels"
 					xp_levels: 5
 				}
+				{
+					id: "037B02D9EFCC809B"
+					item: {
+						count: 1
+						id: "eternal_starlight:shattered_sword"
+					}
+					type: "item"
+				}
 			]
 			shape: "rsquare"
 			size: 2.0d
@@ -425,6 +433,14 @@
 					id: "3341B86A8E0100C5"
 					type: "xp_levels"
 					xp_levels: 5
+				}
+				{
+					id: "328495A04E6819D2"
+					item: {
+						count: 1
+						id: "eternal_starlight:aurora_deer_antler"
+					}
+					type: "item"
 				}
 			]
 			shape: "rsquare"

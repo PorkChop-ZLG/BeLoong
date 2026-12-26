@@ -639,7 +639,11 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["18E283E2D5D0D640"]
+			dependencies: [
+				"18E283E2D5D0D640"
+				"58814D5BF5A8BD45"
+			]
+			dependency_requirement: "one_completed"
 			icon: {
 				id: "dragonsurvival:gold_dragon_treasure"
 			}
@@ -734,7 +738,11 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["3D74C6BF68CB4A92"]
+			dependencies: [
+				"3D74C6BF68CB4A92"
+				"60304C9009AEC933"
+			]
+			dependency_requirement: "one_completed"
 			id: "294DCB1F2F69927E"
 			rewards: [{
 				id: "54A79AF36AFAE56B"

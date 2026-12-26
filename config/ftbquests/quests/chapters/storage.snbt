@@ -25,9 +25,8 @@
 			shape: "none"
 			size: 3.0d
 			tasks: [{
-				id: "731BFF3C8BBBF857"
-				item: { count: 1, id: "beyonddimensions:net_creater" }
-				type: "item"
+				id: "7B15FA89815BDF96"
+				type: "checkmark"
 			}]
 			x: 0.0d
 			y: 0.0d

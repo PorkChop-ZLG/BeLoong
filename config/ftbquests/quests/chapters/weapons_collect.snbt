@@ -1938,26 +1938,6 @@
 		}
 		{
 			icon: {
-				id: "eternal_starlight:doomeden_rapier"
-			}
-			id: "4BA14F42317AC465"
-			rewards: [{
-				id: "0D16A7F0429F48CD"
-				type: "xp"
-				xp: 500
-			}]
-			shape: "rsquare"
-			size: 1.05d
-			tasks: [{
-				id: "4C328D78CC94E047"
-				item: { count: 1, id: "eternal_starlight:doomeden_rapier" }
-				type: "item"
-			}]
-			x: 3.55d
-			y: 14.0d
-		}
-		{
-			icon: {
 				id: "eternal_starlight:starlit_diamond_sword"
 			}
 			id: "2B84CD22810F4D6F"
@@ -1973,7 +1953,7 @@
 				item: { count: 1, id: "eternal_starlight:starlit_diamond_sword" }
 				type: "item"
 			}]
-			x: 4.9d
+			x: 3.55d
 			y: 14.0d
 		}
 		{
@@ -1993,7 +1973,7 @@
 				item: { count: 1, id: "eternal_starlight:unrealium_sword" }
 				type: "item"
 			}]
-			x: 6.25d
+			x: 4.9d
 			y: 14.0d
 		}
 		{
@@ -2013,7 +1993,7 @@
 				item: { count: 1, id: "eternal_starlight:glistering_greatsword" }
 				type: "item"
 			}]
-			x: 7.6d
+			x: 6.25d
 			y: 14.0d
 		}
 		{
@@ -2033,27 +2013,7 @@
 				item: { count: 1, id: "eternal_starlight:crystal_greatsword" }
 				type: "item"
 			}]
-			x: 8.95d
-			y: 14.0d
-		}
-		{
-			icon: {
-				id: "eternal_starlight:bonemore"
-			}
-			id: "1B31B4F1CEA8176F"
-			rewards: [{
-				id: "7152F188780E84B6"
-				type: "xp"
-				xp: 500
-			}]
-			shape: "rsquare"
-			size: 1.05d
-			tasks: [{
-				id: "51F7521D4E677486"
-				item: { count: 1, id: "eternal_starlight:bonemore" }
-				type: "item"
-			}]
-			x: 10.3d
+			x: 7.6d
 			y: 14.0d
 		}
 		{
@@ -2073,7 +2033,7 @@
 				item: { count: 1, id: "eternal_starlight:golem_steel_greatsword" }
 				type: "item"
 			}]
-			x: 11.65d
+			x: 8.95d
 			y: 14.0d
 		}
 		{
@@ -2093,27 +2053,7 @@
 				item: { count: 1, id: "eternal_starlight:moonring_greatsword" }
 				type: "item"
 			}]
-			x: 13.0d
-			y: 14.0d
-		}
-		{
-			icon: {
-				id: "eternal_starlight:flesh_grinder"
-			}
-			id: "4F4C296C8F53982D"
-			rewards: [{
-				id: "032B73517FADFDD4"
-				type: "xp"
-				xp: 500
-			}]
-			shape: "rsquare"
-			size: 1.05d
-			tasks: [{
-				id: "407A2B160897148C"
-				item: { count: 1, id: "eternal_starlight:flesh_grinder" }
-				type: "item"
-			}]
-			x: 14.35d
+			x: 10.3d
 			y: 14.0d
 		}
 		{
@@ -2518,26 +2458,6 @@
 		}
 		{
 			icon: {
-				id: "eternal_starlight:bow_of_blood"
-			}
-			id: "53E5B698B9F77F9F"
-			rewards: [{
-				id: "5FC8404D03B7A01C"
-				type: "xp"
-				xp: 500
-			}]
-			shape: "diamond"
-			size: 1.05d
-			tasks: [{
-				id: "7C8DE049B335C1A0"
-				item: { count: 1, id: "eternal_starlight:bow_of_blood" }
-				type: "item"
-			}]
-			x: 2.2d
-			y: 18.05d
-		}
-		{
-			icon: {
 				id: "eternal_starlight:glistering_bow"
 			}
 			id: "6293523A41905D68"
@@ -2553,7 +2473,7 @@
 				item: { count: 1, id: "eternal_starlight:glistering_bow" }
 				type: "item"
 			}]
-			x: 3.55d
+			x: 2.2d
 			y: 18.05d
 		}
 		{
@@ -2573,7 +2493,7 @@
 				item: { count: 1, id: "eternal_starlight:flowglaze_bow" }
 				type: "item"
 			}]
-			x: 4.9d
+			x: 3.55d
 			y: 18.05d
 		}
 		{
@@ -2593,7 +2513,7 @@
 				item: { count: 1, id: "eternal_starlight:starfall_longbow" }
 				type: "item"
 			}]
-			x: 6.25d
+			x: 4.9d
 			y: 18.05d
 		}
 		{
@@ -2613,7 +2533,7 @@
 				item: { count: 1, id: "eternal_starlight:moonring_bow" }
 				type: "item"
 			}]
-			x: 7.6d
+			x: 6.25d
 			y: 18.05d
 		}
 		{
@@ -2633,7 +2553,7 @@
 				item: { count: 1, id: "eternal_starlight:starfire_crossbow" }
 				type: "item"
 			}]
-			x: 8.95d
+			x: 7.6d
 			y: 18.05d
 		}
 		{
@@ -2653,7 +2573,7 @@
 				item: { count: 1, id: "eternal_starlight:crystal_crossbow" }
 				type: "item"
 			}]
-			x: 10.3d
+			x: 8.95d
 			y: 18.05d
 		}
 		{
@@ -2673,7 +2593,7 @@
 				item: { count: 1, id: "eternal_starlight:mechanical_crossbow" }
 				type: "item"
 			}]
-			x: 11.65d
+			x: 10.3d
 			y: 18.05d
 		}
 		{
@@ -2693,7 +2613,7 @@
 				item: { count: 1, id: "eternal_starlight:unrealium_crossbow" }
 				type: "item"
 			}]
-			x: 13.0d
+			x: 11.65d
 			y: 18.05d
 		}
 		{
@@ -2713,7 +2633,7 @@
 				item: { count: 1, id: "eternal_starlight:wilted_crossbow" }
 				type: "item"
 			}]
-			x: 14.35d
+			x: 13.0d
 			y: 18.05d
 		}
 		{
@@ -2733,7 +2653,7 @@
 				item: { count: 1, id: "eternal_starlight:seeds_launcher" }
 				type: "item"
 			}]
-			x: 15.7d
+			x: 14.35d
 			y: 18.05d
 		}
 		{
@@ -2750,15 +2670,12 @@
 				"7AF882F64D0E8325"
 				"5087424A23E96C98"
 				"6D3E917A3B79DA4A"
-				"4BA14F42317AC465"
 				"2B84CD22810F4D6F"
 				"0E9411D8CDA39788"
 				"2430133255BD1D96"
 				"3E350A2902911BBD"
-				"1B31B4F1CEA8176F"
 				"6D8CB904F97211C3"
 				"1CEFD75B1558EC9F"
-				"4F4C296C8F53982D"
 				"42B8F829043DA3EC"
 				"5BF1BFD383AB3530"
 				"2D92B50B19FC8A92"
@@ -2779,7 +2696,6 @@
 				"76AB33709E0D01B7"
 				"42C607186FCC2711"
 				"0B65FDCC593355B4"
-				"53E5B698B9F77F9F"
 				"6293523A41905D68"
 				"197926F681387EB2"
 				"3E1351C83D28AF72"
@@ -2933,26 +2849,6 @@
 		}
 		{
 			icon: {
-				id: "legendary_monsters:sharp_battle_axe"
-			}
-			id: "0E5410084EFB6BB6"
-			rewards: [{
-				id: "14B1B332650F50EF"
-				type: "xp"
-				xp: 750
-			}]
-			shape: "rsquare"
-			size: 1.05d
-			tasks: [{
-				id: "7B6AC6CDC50BB6DD"
-				item: { count: 1, id: "legendary_monsters:sharp_battle_axe" }
-				type: "item"
-			}]
-			x: 8.95d
-			y: 20.4d
-		}
-		{
-			icon: {
 				id: "legendary_monsters:somber_key"
 			}
 			id: "4B885395885CB54B"
@@ -2968,7 +2864,7 @@
 				item: { count: 1, id: "legendary_monsters:somber_key" }
 				type: "item"
 			}]
-			x: 10.3d
+			x: 8.95d
 			y: 20.4d
 		}
 		{
@@ -2988,7 +2884,7 @@
 				item: { count: 1, id: "legendary_monsters:enderitium_sword" }
 				type: "item"
 			}]
-			x: 11.65d
+			x: 10.3d
 			y: 20.4d
 		}
 		{
@@ -3008,7 +2904,7 @@
 				item: { count: 1, id: "legendary_monsters:chorus_blade" }
 				type: "item"
 			}]
-			x: 13.0d
+			x: 11.65d
 			y: 20.4d
 		}
 		{
@@ -3028,7 +2924,7 @@
 				item: { count: 1, id: "legendary_monsters:dinosaur_bone_club" }
 				type: "item"
 			}]
-			x: 14.35d
+			x: 13.0d
 			y: 20.4d
 		}
 		{
@@ -3298,7 +3194,6 @@
 				"61B66CF1A7F020E7"
 				"756E014DBA9C8D40"
 				"3EE51700E91FF5DB"
-				"0E5410084EFB6BB6"
 				"4B885395885CB54B"
 				"490035FF61AF1671"
 				"37CEAA04DAD818FD"

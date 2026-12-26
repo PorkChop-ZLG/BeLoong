@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    " G ",
+    " i "
+  ],
+  "key": {
+    "G": {
+      "item": "transmog:void_fragment"
+    },
+    "i": {
+      "item": "legendary_monsters:withered_bone"
+    }
+  },
+  "result": {
+    "id": "legendary_monsters:void_sword",
+    "count": 1
+  }
+}
