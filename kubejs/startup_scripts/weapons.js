@@ -147,11 +147,7 @@ addWeapon('iss_magicfromtheeast:jade_guandao',        15.5, 0.22, 0.28)
 addWeapon('iss_magicfromtheeast:spirit_crusher',      22,   0.25, 0.32)
 addWeapon('iss_magicfromtheeast:repeating_crossbow',  null, 0.22, 0.28)
 
-// 冰火传说：龙钢三剑 + 龙钢三斧（工具斧不入图鉴）+ 龙骨长弓（T2 远程毕业）
-;['fire', 'ice', 'lightning'].forEach(el => {
-  addWeapon(`iceandfire:dragonsteel_${el}_sword`,     16,   0.26, 0.20)
-  addWeapon(`iceandfire:dragonsteel_${el}_axe`,       19.5, 0.26, 0.20)
-})
+// 冰火传说：龙骨长弓（T2 远程毕业；龙钢三剑/三斧已随 1.4 龙钢锻炉配方移至第四章）
 addWeapon('iceandfire:dragonbone_bow',                null, 0.26, 0.20)
 
 // ==================== 第三章 · 成年（标准剑 18–24 / 重兵 26–33 / 远程 18–28） ====================
@@ -176,7 +172,7 @@ addWeapon('twilightforest:ice_bow',                   null, 0.34, 0.36)
 addWeapon('twilightforest:triple_bow',                null, 0.38, 0.30)
 addWeapon('twilightforest:twilight_scepter',          null, 0.34, 0.42)
 
-// ==================== 第四章 · 远古（标准剑 28–40 / 重兵 42–50 / 远程 30–48） ====================
+// ==================== 第四章 · 远古（标准剑 28–42 / 重兵 42–50 / 远程 30–48） ====================
 
 // 剑与巨剑
 addWeapon('eternal_starlight:rage_of_stars',             28,  0.45, 0.50)
@@ -197,6 +193,12 @@ addWeapon('eternal_starlight:bonemore',                  46,  0.58, 0.46)
 addWeapon('eternal_starlight:golem_steel_greatsword',    48,  0.60, 0.48)
 addWeapon('eternal_starlight:moonring_greatsword',       50,  0.62, 0.62)
 addWeapon('eternal_starlight:flesh_grinder',             36,  0.58, 0.46)
+
+// 冰火传说：龙钢三剑 + 龙钢三斧（由第四章永恒星光锭锻造；标准剑终极毕业，工具斧不入图鉴）
+;['fire', 'ice', 'lightning'].forEach(el => {
+  addWeapon(`iceandfire:dragonsteel_${el}_sword`,        42,  0.62, 0.50)
+  addWeapon(`iceandfire:dragonsteel_${el}_axe`,          50,  0.62, 0.50)
+})
 
 // 战镰、战锤、长枪、弯镰、鞭与回旋镖
 addWeapon('eternal_starlight:thermal_springstone_scythe', 36, 0.50, 0.40)

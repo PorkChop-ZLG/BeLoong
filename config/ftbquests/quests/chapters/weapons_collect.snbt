@@ -723,8 +723,8 @@
 				item: { count: 1, id: "iceandfire:dragonsteel_fire_sword" }
 				type: "item"
 			}]
-			x: 7.6d
-			y: 3.9d
+			x: 11.65d
+			y: 14.0d
 		}
 		{
 			icon: {
@@ -743,8 +743,8 @@
 				item: { count: 1, id: "iceandfire:dragonsteel_ice_sword" }
 				type: "item"
 			}]
-			x: 8.95d
-			y: 3.9d
+			x: 13.0d
+			y: 14.0d
 		}
 		{
 			icon: {
@@ -763,8 +763,8 @@
 				item: { count: 1, id: "iceandfire:dragonsteel_lightning_sword" }
 				type: "item"
 			}]
-			x: 10.3d
-			y: 3.9d
+			x: 14.35d
+			y: 14.0d
 		}
 		{
 			icon: {
@@ -783,7 +783,7 @@
 				item: { count: 1, id: "irons_spellbooks:autoloader_crossbow" }
 				type: "item"
 			}]
-			x: 11.65d
+			x: 7.6d
 			y: 3.9d
 		}
 		{
@@ -803,7 +803,7 @@
 				item: { count: 1, id: "iss_magicfromtheeast:repeating_crossbow" }
 				type: "item"
 			}]
-			x: 13.0d
+			x: 8.95d
 			y: 3.9d
 		}
 		{
@@ -823,7 +823,7 @@
 				item: { count: 1, id: "iceandfire:dragonbone_bow" }
 				type: "item"
 			}]
-			x: 14.35d
+			x: 10.3d
 			y: 3.9d
 		}
 		{
@@ -1289,9 +1289,6 @@
 				"7273B90D037AC100"
 				"740CB2A2EDC356E7"
 				"0F25E0A69F285EA4"
-				"71C45CF2A1C17729"
-				"781438406D2B6676"
-				"44F1308EF1D4EBDD"
 				"142FE957DB9F94E4"
 				"233F9851A6DFDECB"
 				"6398A8FBB0B82DF5"
@@ -2706,6 +2703,9 @@
 				"731F17AFF8AC8094"
 				"17E89AA040086391"
 				"7E397ED1CCA12A35"
+				"71C45CF2A1C17729"
+				"781438406D2B6676"
+				"44F1308EF1D4EBDD"
 			]
 			icon: {
 				id: "beloong:fire_essence"

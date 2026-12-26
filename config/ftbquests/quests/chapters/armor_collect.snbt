@@ -1288,7 +1288,7 @@
 					type: "item"
 				}
 			]
-			x: 2.28d
+			x: 3.0d
 			y: 6.5d
 		}
 		{
@@ -1333,7 +1333,7 @@
 					type: "item"
 				}
 			]
-			x: 3.73d
+			x: 4.45d
 			y: 6.5d
 		}
 		{
@@ -1378,7 +1378,7 @@
 					type: "item"
 				}
 			]
-			x: 5.18d
+			x: 5.9d
 			y: 6.5d
 		}
 		{
@@ -1423,7 +1423,7 @@
 					type: "item"
 				}
 			]
-			x: 6.63d
+			x: 7.35d
 			y: 6.5d
 		}
 		{
@@ -1468,7 +1468,7 @@
 					type: "item"
 				}
 			]
-			x: 8.08d
+			x: 8.8d
 			y: 6.5d
 		}
 		{
@@ -1513,7 +1513,7 @@
 					type: "item"
 				}
 			]
-			x: 9.53d
+			x: 10.25d
 			y: 6.5d
 		}
 		{
@@ -1558,7 +1558,7 @@
 					type: "item"
 				}
 			]
-			x: 10.98d
+			x: 11.7d
 			y: 6.5d
 		}
 		{
@@ -1595,7 +1595,7 @@
 					type: "item"
 				}
 			]
-			x: 12.43d
+			x: 13.15d
 			y: 6.5d
 		}
 		{
@@ -1632,7 +1632,7 @@
 					type: "item"
 				}
 			]
-			x: 13.88d
+			x: 14.6d
 			y: 6.5d
 		}
 		{
@@ -1685,8 +1685,8 @@
 					type: "advancement"
 				}
 			]
-			x: 15.32d
-			y: 6.5d
+			x: 14.23d
+			y: 15.0d
 		}
 		{
 			icon: {
@@ -1738,8 +1738,8 @@
 					type: "advancement"
 				}
 			]
-			x: 3.73d
-			y: 7.9d
+			x: 15.58d
+			y: 15.0d
 		}
 		{
 			icon: {
@@ -1766,7 +1766,7 @@
 				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:tarnished_helmet" }
 				type: "item"
 			}]
-			x: 5.18d
+			x: 4.48d
 			y: 7.9d
 		}
 		{
@@ -1786,7 +1786,7 @@
 				item: { count: 1, id: "iss_magicfromtheeast:jiangshi_hat" }
 				type: "item"
 			}]
-			x: 6.62d
+			x: 5.93d
 			y: 7.9d
 		}
 		{
@@ -1806,7 +1806,7 @@
 				item: { count: 1, id: "irons_spellbooks:speed_boots" }
 				type: "item"
 			}]
-			x: 8.07d
+			x: 7.38d
 			y: 7.9d
 		}
 		{
@@ -1826,7 +1826,7 @@
 				item: { count: 1, id: "iss_magicfromtheeast:mist_boots" }
 				type: "item"
 			}]
-			x: 9.53d
+			x: 8.83d
 			y: 7.9d
 		}
 		{
@@ -1854,7 +1854,7 @@
 				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:infernal_sorcerer_chestplate" }
 				type: "item"
 			}]
-			x: 10.98d
+			x: 10.28d
 			y: 7.9d
 		}
 		{
@@ -1882,7 +1882,7 @@
 				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "iss_magicfromtheeast:elemental_commander_chestplate" }
 				type: "item"
 			}]
-			x: 12.43d
+			x: 11.73d
 			y: 7.9d
 		}
 		{
@@ -1910,7 +1910,7 @@
 				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:paladin_chestplate" }
 				type: "item"
 			}]
-			x: 13.88d
+			x: 13.18d
 			y: 7.9d
 		}
 		{
@@ -1934,8 +1934,6 @@
 				"763C943EC03400AC"
 				"2A0324F515C00724"
 				"2E648B7F7D0EBFA3"
-				"554F698D8066FC21"
-				"325F7C9E6E59902F"
 				"41659CEAC45EAEF8"
 				"6AE9901AED84FB0F"
 				"5A398B56B9279D6C"
@@ -2351,7 +2349,7 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
+			x: 2.08d
 			y: 15.0d
 		}
 		{
@@ -2388,7 +2386,7 @@
 					type: "item"
 				}
 			]
-			x: 4.45d
+			x: 3.43d
 			y: 15.0d
 		}
 		{
@@ -2425,7 +2423,7 @@
 					type: "item"
 				}
 			]
-			x: 5.9d
+			x: 4.78d
 			y: 15.0d
 		}
 		{
@@ -2462,7 +2460,7 @@
 					type: "item"
 				}
 			]
-			x: 7.35d
+			x: 6.13d
 			y: 15.0d
 		}
 		{
@@ -2499,7 +2497,7 @@
 					type: "item"
 				}
 			]
-			x: 8.8d
+			x: 7.48d
 			y: 15.0d
 		}
 		{
@@ -2536,7 +2534,7 @@
 					type: "item"
 				}
 			]
-			x: 10.25d
+			x: 8.83d
 			y: 15.0d
 		}
 		{
@@ -2563,7 +2561,7 @@
 					type: "item"
 				}
 			]
-			x: 11.7d
+			x: 10.18d
 			y: 15.0d
 		}
 		{
@@ -2590,7 +2588,7 @@
 					type: "item"
 				}
 			]
-			x: 13.15d
+			x: 11.53d
 			y: 15.0d
 		}
 		{
@@ -2617,7 +2615,7 @@
 					type: "item"
 				}
 			]
-			x: 14.6d
+			x: 12.88d
 			y: 15.0d
 		}
 		{
@@ -2631,6 +2629,8 @@
 				"069F01D2E0730AAE"
 				"307164D35BA0431D"
 				"29CFDD2D43590A9E"
+				"554F698D8066FC21"
+				"325F7C9E6E59902F"
 			]
 			icon: {
 				id: "beloong:fire_essence"

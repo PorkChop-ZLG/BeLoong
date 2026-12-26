@@ -133,7 +133,7 @@ addSet('mowziesmobs:geomancer', [4, 6, 5, 3], [0, 1, 1, 0], [2, 4, 4, 2], ['bead
 addPiece('mowziesmobs:wrought_helmet', 0, 4, 1, 4)
 addPiece('mowziesmobs:sol_visage',     0, 5, 2, 5)
 
-// ==================== 第二章 · 青年（20–28 甲 / 4–10 韧 / +20–+28 血） ====================
+// ==================== 第二章 · 青年（20–26 甲 / 4–8 韧 / +20–+26 血） ====================
 
 // 铁魔法本体
 addSet('irons_spellbooks:wandering_magician', [4, 7, 6, 3], [1, 1, 1, 1], [4, 7, 6, 3])
@@ -173,15 +173,6 @@ addSet('dragonsurvival:light_dragon', [5, 9, 8, 4], [2, 3, 2, 1], [5, 9, 8, 4], 
 addSet('dragonsurvival:dark_dragon', [5, 9, 8, 4], [2, 3, 2, 1], [5, 9, 8, 4], SLOT_SUFFIX_STD,
   (i, id) => [{ attr: 'dragonsurvival:mana_regeneration', id: `kubejs:${id.split(':')[1]}_mana_regeneration`, amount: DARK_REGEN[i], op: 'add_value' }])
 
-// 冰火传说：龙钢人甲 + 龙形专属最强龙铠
-addColorSets('iceandfire', c => `dragonsteel_${c}`,
-  ['fire', 'ice', 'lightning'],
-  [5, 10, 8, 4], [2, 3, 3, 2], [5, 9, 8, 4])
-
-addColorSets('iceandfire', c => `dragonarmor_dragon_steel_${c}`,
-  ['fire', 'ice', 'lightning'],
-  [6, 10, 8, 4], [2, 3, 3, 2], [6, 10, 8, 4], SLOT_SUFFIX_DRAGON)
-
 // ==================== 第三章 · 成年（28–36 甲 / 10–16 韧 / +40–+52 血） ====================
 
 addSet('twilightforest:ironwood',    [6, 10, 8, 4],  [2, 3, 3, 2], [8, 14, 12, 6])
@@ -195,7 +186,7 @@ addPiece('twilightforest:naga_leggings',      2, 9,  3, 13)
 addPiece('twilightforest:phantom_helmet',     0, 8,  3, 10)
 addPiece('twilightforest:phantom_chestplate', 1, 13, 5, 18)
 
-// ==================== 第四章 · 远古（38–46 甲 / 16–24 韧 / +110–+150 血） ====================
+// ==================== 第四章 · 远古（38–50 甲 / 16–24 韧 / +110–+160 血） ====================
 
 addSet('eternal_starlight:deepsilver',          [8, 13, 11, 6], [3, 6, 5, 2], [22, 39, 33, 16])
 addSet('eternal_starlight:aethersent',          [8, 14, 12, 6], [4, 6, 5, 3], [24, 42, 36, 18], ['hood', 'cape', 'bottoms', 'boots'])
@@ -209,6 +200,15 @@ addPiece('eternal_starlight:amaramber_mask',        0, 8,  3, 22)
 addPiece('eternal_starlight:amaramber_chestplate',  1, 14, 6, 38)
 addPiece('eternal_starlight:alchemist_mask',        0, 8,  3, 22)
 addPiece('eternal_starlight:alchemist_robe',        1, 14, 6, 38)
+
+// 冰火传说：龙钢人甲 + 龙形专属最强龙铠（由第四章永恒星光锭锻造，回归 1.4 时期 50 甲 / 24 韧高定位并补齐 T4 生命加成）
+addColorSets('iceandfire', c => `dragonsteel_${c}`,
+  ['fire', 'ice', 'lightning'],
+  [10, 16, 14, 8], [5, 8, 7, 4], [30, 53, 45, 22])
+
+addColorSets('iceandfire', c => `dragonarmor_dragon_steel_${c}`,
+  ['fire', 'ice', 'lightning'],
+  [10, 13, 18, 9], [5, 7, 8, 4], [32, 42, 58, 28], SLOT_SUFFIX_DRAGON)
 
 // ==================== 第五章 · 太古（52–58 甲 / 28–34 韧 / +250–+300 血） ====================
 
