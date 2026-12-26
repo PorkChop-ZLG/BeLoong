@@ -415,7 +415,7 @@
 	#Recommended: view-distance 12+.
 	#NEVER / LOG_ONLY / OPERATORS / EVERYONE.
 	#Allowed Values: NEVER, LOG_ONLY, OPERATORS, EVERYONE
-	lowViewDistanceNotice = "EVERYONE"
+	lowViewDistanceNotice = "NEVER"
 	#Mention it when this config still has pre-1.1.0 balance defaults.
 	#Existing config files never receive new defaults, so a balance pass
 	#only reaches fresh installs. Run '/dog config defaults' to take them;

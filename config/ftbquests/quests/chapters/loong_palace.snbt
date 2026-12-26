@@ -379,11 +379,31 @@
 			}
 			icon_scale: 2.0d
 			id: "0BB08B64EC232C64"
-			rewards: [{
-				id: "197987D4ACCB874C"
-				type: "xp"
-				xp: 100
-			}]
+			rewards: [
+				{
+					id: "197987D4ACCB874C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "47087D9613CE4815"
+					item: {
+						count: 1
+						id: "ds_aether_addon:dim_sum"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "2419BBE0CE48E24B"
+					item: {
+						count: 1
+						id: "ds_aether_addon:morning_tea"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				dimension: "beloong:loong_palace"
 				icon: {
@@ -445,11 +465,30 @@
 			}
 			icon_scale: 2.0d
 			id: "1A8E4B7C2D9F0101"
-			rewards: [{
-				id: "1A8E4B7C2D9F0102"
-				type: "xp"
-				xp: 100
-			}]
+			rewards: [
+				{
+					id: "1A8E4B7C2D9F0102"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 6
+					id: "6B433D37E0CAD48B"
+					item: {
+						count: 1
+						id: "minecraft:oak_planks"
+					}
+					type: "item"
+				}
+				{
+					id: "3FBE76164DDEF3A1"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				dimension: "beloong:loong_palace"
 				icon: {
@@ -500,11 +539,18 @@
 			}
 			icon_scale: 2.0d
 			id: "4365509DC0D226C7"
-			rewards: [{
-				id: "26A95973F50BC03D"
-				type: "xp"
-				xp: 100
-			}]
+			rewards: [
+				{
+					id: "26A95973F50BC03D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					amount: 10.0d
+					id: "3931E3364F42E8CF"
+					type: "viscript_shop:virtual_currency"
+				}
+			]
 			tasks: [{
 				amount: 10L
 				id: "10F7B3E16046B0A2"
