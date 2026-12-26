@@ -6763,7 +6763,7 @@
 	quest.77B80117D16BB2C8.quest_desc: [
 		"&6Task: Read about the dragon's traits, then click the ✅ in the top-left corner"
 		""
-		"&6■ Star Dragon&7 is a true dragon born amidst &eStardust&7; its scales shimmer with &eStarlight&7 and the magic of &eStarcores&7 flows through its veins.\\n\\n&2■ Traits: &7Spatial magic, permanent Night Vision, Twelve Zodiac passives, and dazzling ability visuals.\\n&4■ Curse: &7Loses health when deprived of starlight. Starlight is abundant outdoors, at night, and in clear weather; dim underground, during daytime, and in thunderstorms.\\n\\n&3■ Unlock Requirements: &7\\n1. Complete the &6Beginner Tutorial&7.&r"
+		"&6■ Star Dragon&7 is a true dragon born amidst &eStardust&7; its scales shimmer with &eStarlight&7 and the magic of &eStarcores&7 flows through its veins.\\n\\n&2■ Traits: &7Spatial magic, permanent Night Vision, Twelve Zodiac passives, dazzling ability visuals, and &dthe ability to transform into a Dragon Maiden&7.\\n&4■ Curse: &7Loses health when deprived of starlight. Starlight is abundant outdoors, at night, and in clear weather; dim underground, during daytime, and in thunderstorms.\\n\\n&3■ Unlock Requirements: &7\\n1. Complete the &6Beginner Tutorial&7.&r"
 	]
 	quest.77B80117D16BB2C8.quest_subtitle: "Click to learn about Star Dragons"
 	quest.77B80117D16BB2C8.title: "Star Dragon"
