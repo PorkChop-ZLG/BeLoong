@@ -1,0 +1,5 @@
+{
+  "key.categories.healthbars": "血條顯示",
+  "key.toggle_health_bars": "開關血條顯示",
+  "key.toggle_health_bars.message": "渲染血條顯示：%s"
+}

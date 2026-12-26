@@ -14,4 +14,12 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'regions_unexplored:yellow_dye_from_tall_yellow_bioshroom' })
     // 未至之地的竹板配方与原版重复（未至之地已把自家竹子加进 #minecraft:bamboo_blocks），删除
     event.remove({ id: 'regions_unexplored:bamboo_planks' })
+    // 黑石簇改用磨制黑石按钮合成，避免与原版磨制黑石（2x2黑石）配方冲突
+    event.remove({ id: 'regions_unexplored:blackstone_cluster' })
+    event.shaped(Item.of('regions_unexplored:blackstone_cluster', 2), [
+        'AA',
+        'AA'
+    ], {
+        A: 'minecraft:polished_blackstone_button'
+    }).id('regions_unexplored:blackstone_cluster')
 })

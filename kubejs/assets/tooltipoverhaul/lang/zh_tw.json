@@ -1,0 +1,11 @@
+{
+  "tooltipoverhaul.common_rarity": "常見",
+  "tooltipoverhaul.uncommon_rarity": "少見",
+  "tooltipoverhaul.rare_rarity": "稀有",
+  "tooltipoverhaul.epic_rarity": "史詩",
+  "tooltipoverhaul.binds.category": "提示框革新",
+  "tooltipoverhaul.binds.compare_bind": "開關裝備比較",
+  "tooltipoverhaul.equipped_badge_text": "已裝備",
+  "tooltipoverhaul.reload_resources.success": "§a[提示框革新] 成功重載 custom_frames.json 檔案！",
+  "tooltipoverhaul.reload_resources.fail": "§c[提示框革新] 重載資源失敗！"
+}

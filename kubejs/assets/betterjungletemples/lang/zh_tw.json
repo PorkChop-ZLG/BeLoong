@@ -1,0 +1,13 @@
+{
+  "Use /locate structure betterjungletemples:jungle_temple instead!": "請使用 /locate structure betterjungletemples:jungle_temple 定位！",
+  "text.autoconfig.betterjungletemples-fabric-1_21.title": "YUNG的叢林神廟優化",
+  "text.autoconfig.betterjungletemples-fabric-1_21.option.betterJungleTemples": "YUNG的叢林神廟優化",
+  "text.autoconfig.betterjungletemples-fabric-1_21.option.betterJungleTemples.general": "通用",
+  "text.autoconfig.betterjungletemples-fabric-1_21.option.betterJungleTemples.general.@Tooltip": "通用設定",
+  "text.autoconfig.betterjungletemples-fabric-1_21.option.betterJungleTemples.compat": "模組相容性",
+  "text.autoconfig.betterjungletemples-fabric-1_21.option.betterJungleTemples.compat.@Tooltip": "模組相容性設定",
+  "text.autoconfig.betterjungletemples-fabric-1_21.option.betterJungleTemples.general.disableVanillaJungleTemples": "禁用原版叢林神廟",
+  "text.autoconfig.betterjungletemples-fabric-1_21.option.betterJungleTemples.general.disableVanillaJungleTemples.@Tooltip": "是否禁用原版叢林神廟",
+  "text.autoconfig.betterjungletemples-fabric-1_21.option.betterJungleTemples.compat.pickYourPoisonEnabled": "啟用Pick Your Poison相容",
+  "text.autoconfig.betterjungletemples-fabric-1_21.option.betterJungleTemples.compat.pickYourPoisonEnabled.@Tooltip": "是否在更好的叢林神廟中生成PYP毒鏢"
+}

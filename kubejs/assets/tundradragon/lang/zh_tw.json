@@ -1,0 +1,23 @@
+{
+  "item.tundradragon.freezerburned_steak": "冰焦牛排",
+  "item.tundradragon.tundra_dragon_treat": "苔原龍的佳餚",
+  "item.tundradragon.tundra_dragon_treat.description_0": "§7■臨時獲得無限法力值。",
+  "effect.tundradragon.supercooling": "過冷",
+  "item.tundradragon.infused_ice_crystal": "灌注冰晶",
+  "item.tundradragon.chilled_porkchop": "冰鮮豬排",
+  "item.tundradragon.freezerburned_mutton": "冰焦羊肉",
+  "item.tundradragon.chilled_chicken": "冰鮮雞肉",
+  "item.tundradragon.chilled_mutton": "冰鮮羊肉",
+  "effect.tundradragon.frostbite": "霜凍",
+  "item.tundradragon.popsicle": "藍冰冰棒",
+  "item.tundradragon.popsicle.description_0": "§7■移除凋零與中毒效果，並提供吸收與生命恢復。由緻密藍冰灌注龍骨製成，並藉助烈焰粉的巧妙應用使其軟化可食。",
+  "effect.tundradragon.freeze_immunity": "凍結免疫",
+  "item.tundradragon.freezerburned_chicken": "冰焦雞肉",
+  "item.tundradragon.chilled_rabbit": "冰鮮兔肉",
+  "item.tundradragon.freezerburned_rabbit": "冰焦兔肉",
+  "item.tundradragon.chilled_steak": "冰鮮牛排",
+  "item.tundradragon.snowy_stew.description_0": "§7■提供生命恢復效果。由肉類與細雪在可食用的冰碗中隨意混合而成。",
+  "item.tundradragon.freezerburned_porkchop": "冰焦豬排",
+  "item.tundradragon.snowy_stew": "雪燉菜",
+  "item.tundradragon.infused_ice_crystal.description_0": "§7■使你打個寒顫，然後強化你的冰晶骨頭，讓你在一段時間內能抵禦高溫與衝擊。"
+}

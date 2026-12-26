@@ -1,0 +1,10 @@
+{
+  "dragon_species.dragonsurvival.wing_kirin.locked": "§7■§6翼麒麟§7乃是生於九天之上的瑞獸，本身並不是龍。它身覆金鱗，腳踏祥雲，身形流風，鶴翼垂天。其棲雲霓之間，沐太清之炁；御罡風為駕，遨遊八極之表。\n\n§2■特性：§7攻擊勢大力沉，神通大開大合，天賦高強，後天可塑。\n§4■詛咒：§7偏安一隅，在主世界以外的維度會陷入虛弱。\n\n§3■解鎖條件：§7\n1.完成§6新手教學§7。\n2.獲得§5鞘翅§7。§r",
+  "dragon_stage.wing_kirin.kirin_adult": "成年麒麟",
+  "dragon_stage.wing_kirin.kirin_ancient": "壯年麒麟",
+  "dragon_stage.wing_kirin.kirin_archean": "太古麒麟",
+  "dragon_stage.wing_kirin.kirin_newborn": "幼年麒麟",
+  "dragon_stage.wing_kirin.kirin_progenitor": "始祖麒麟",
+  "dragon_stage.wing_kirin.kirin_young": "青年麒麟",
+  "dragonsurvival.advancement.wing_kirin/be_old.desc": "身為翼麒麟成長至始祖麒麟階段。"
+}

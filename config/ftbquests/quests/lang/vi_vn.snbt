@@ -904,14 +904,6 @@
 	]
 	quest.0DD185730F003AC4.quest_subtitle: "Tùy Tâm Sở Dục"
 	quest.0DD185730F003AC4.title: "Enchanting Infuser nâng cao"
-	quest.0E5410084EFB6BB6.quest_desc: [
-		"&8━━━━━━━━━━━━━━"
-		"&c【Bậc V · Thái Cổ】 &7· &fQuái Vật Huyền Thoại"
-		"&eChỉ số tấn công: &f59 ST / 1.0 TĐ"
-		"&aKỹ năng Rồng (Tay chính): &f+70% &8| &dHỗ trợ (Tay phụ): &f+56%"
-		"&7Ghi chú: Chiến phủ hạng nặng"
-	]
-	quest.0E5410084EFB6BB6.title: "Rìu Chiến Sắc"
 	quest.0E868A9BC10629CB.quest_desc: [
 		"&8━━━━━━━━━━━━━━"
 		"&a【Bậc I · Ấu Niên】 &7· &fIce and Fire"
@@ -1313,13 +1305,13 @@
 		"&d&lChương 4 · Chuẩn Phòng Thủ Giai Đoạn Viễn Cổ"
 		"&8━━━━━━━━━━━━━━"
 		"&7▪ Máu cơ bản của Rồng: &f100 → 300 &7(Độ bền giáp bẩm sinh 6)"
-		"&7▪ Giáp khuyến nghị: &b38 – 46 &7｜ Độ bền giáp: &316 – 24"
-		"&7▪ Máu cộng thêm cả bộ: &a+110 – +150"
+		"&7▪ Giáp khuyến nghị: &b38 – 50 &7｜ Độ bền giáp: &316 – 24"
+		"&7▪ Máu cộng thêm cả bộ: &a+110 – +160"
 		"&8━━━━━━━━━━━━━━"
-		"&7Mod góp mặt: &fVĩnh Hằng Tinh Quang"
+		"&7Mod góp mặt: &fVĩnh Hằng Tinh Quang, Long Thép Ice and Fire"
 		"&eThưởng hoàn thành: &dMa Nguyên Nguyên Tố tự chọn × 1 (Chọn 1 trong 10)"
 	]
-	quest.13E5A50735B00037.quest_subtitle: "Trưởng thành 150→200 · Giáp 38–46 · Máu +110~+150"
+	quest.13E5A50735B00037.quest_subtitle: "Trưởng thành 150→200 · Giáp 38–50 · Máu +110~+160"
 	quest.13E5A50735B00037.title: "&d&lChương 4 · Long Giáp Viễn Cổ"
 	quest.13F417E2FB58EB86.title: "Quan Sát: Hoa Tuyến Nữ"
 	quest.1420594CE21D4239.quest_desc: [
@@ -1780,14 +1772,6 @@
 	]
 	quest.1B240FEAC3D29C3B.quest_subtitle: "Hướng dẫn ấp trứng"
 	quest.1B240FEAC3D29C3B.title: "Trứng Rồng"
-	quest.1B31B4F1CEA8176F.quest_desc: [
-		"&8━━━━━━━━━━━━━━"
-		"&9【Bậc IV · Viễn Cổ】 &7· &fVĩnh Hằng Tinh Quang"
-		"&eChỉ số tấn công: &f46 ST / 1.2 TĐ"
-		"&aKỹ năng Rồng (Tay chính): &f+58% &8| &dHỗ trợ (Tay phụ): &f+46%"
-		"&7Ghi chú: 1.2 Trọng kiếm +0.5 tầm đánh"
-	]
-	quest.1B31B4F1CEA8176F.title: "Kiếm Bản Rộng Ma Cốt"
 	quest.1B336B03AEFB2C85.title: "Lần Đầu Vào Địa Ngục"
 	quest.1B49BF139BC95806.title: "Trang Sức T3"
 	quest.1B5966A6D00F42D9.title: "Thắt Lưng T0"
@@ -2430,7 +2414,7 @@
 	quest.29CFDD2D43590A9E.quest_subtitle: "22 Giáp · 9 Bền · +60 Máu"
 	quest.29CFDD2D43590A9E.title: "Bộ Giả Kim Sư (2 Món)"
 	quest.29DB2FD885C09B8A.quest_desc: [
-		"&d&lChúc mừng bạn đã sưu tầm toàn bộ giáp Vĩnh Hằng Tinh Quang Chương IV!"
+		"&d&lChúc mừng bạn đã sưu tầm toàn bộ giáp Viễn Cổ Chương IV!"
 		"&8━━━━━━━━━━━━━━"
 		"&7Báu vật của chiều không gian Tinh Quang nay đều quy về tay bạn,"
 		"&7hãy chọn một trong mười loại &dMa Nguyên Nguyên Tố Tự Nhiên &7để chuẩn bị tiến quân vào Đất Kinh Sợ Ice and Fire."
@@ -2909,14 +2893,14 @@
 	quest.32499F89EEAA2C31.title: "Bàn Chép Dị Thú Ký"
 	quest.325F7C9E6E59902F.quest_desc: [
 		"&8━━━━━━━━━━━━━━"
-		"&c【Bậc II · Thanh Niên】 &7· &fIce & Fire × Dragon Survival"
-		"&b🛡 Giáp: &f28 (6/10/8/4)"
-		"&3❖ Độ bền giáp: &f10 (2/3/3/2)"
-		"&c❤ Máu cộng thêm: &a+28 (6/10/8/4)"
+		"&d【Bậc IV · Viễn Cổ】 &7· &fIce & Fire × Dragon Survival"
+		"&b🛡 Giáp: &f50 (10/13/18/9)"
+		"&3❖ Độ bền giáp: &f24 (5/7/8/4)"
+		"&c❤ Máu cộng thêm: &a+160 (32/42/58/28)"
 		"&8━━━━━━━━━━━━━━"
-		"&7✦ Bộ giáp tốt nghiệp đỉnh cao dạng rồng Chương 2! Gom đủ 4 món thuộc hệ Viêm / Sương / Lôi bất kỳ là hoàn thành."
+		"&7✦ Bộ giáp tốt nghiệp đỉnh cao dạng rồng Chương 4! Quay về chuẩn 50 Giáp thời kỳ 1.4, gom đủ 4 món thuộc hệ Viêm / Sương / Lôi bất kỳ là hoàn thành."
 	]
-	quest.325F7C9E6E59902F.quest_subtitle: "28 Giáp · 10 Bền · +28 Máu"
+	quest.325F7C9E6E59902F.quest_subtitle: "50 Giáp · 24 Bền · +160 Máu"
 	quest.325F7C9E6E59902F.title: "&6Long Khải Mạnh Nhất (Riêng Dạng Rồng)"
 	quest.32A33343B7743B85.quest_desc: [
 		"&8━━━━━━━━━━━━━━"
@@ -3183,7 +3167,7 @@
 	quest.3740B682626B9742.quest_desc: [
 		"&c&lChúc mừng đã thu thập đủ toàn bộ giáp Thanh Niên Chương 2!"
 		"&8━━━━━━━━━━━━━━"
-		"&7Dù là pháp bào ma thuật hay long thép lò rèn, tất cả đều đã vào kho vũ khí của bạn,"
+		"&7Dù là pháp bào ma thuật hay Long Giáp Quang Ám, tất cả đều đã vào kho vũ khí của bạn,"
 		"&7hãy nhận lấy &dLong Tâm Mong Manh &7này và chuẩn bị đặt chân vào Rừng Chạng Vạng huyền bí."
 	]
 	quest.3740B682626B9742.quest_subtitle: "Phần thưởng: Long Tâm Mong Manh × 1"
@@ -3466,7 +3450,7 @@
 	quest.3B98F572566A40AF.quest_desc: [
 		"&8━━━━━━━━━━━━━━"
 		"&c【Chương 5 · Giai Đoạn Thái Cổ】"
-		"&7Mod bao gồm: &fQuái Vật Huyền Thoại (20 vũ khí cận chiến + 3 trọng pháo tầm xa)"
+		"&7Mod bao gồm: &fQuái Vật Huyền Thoại (19 vũ khí cận chiến + 3 trọng pháo tầm xa)"
 		"&7Kiếm chuẩn: &e46 – 60 &8| &7Vũ khí nặng: &e58 – 76 &8| &7Tầm xa: &b48 – 78"
 		"&7Kỹ năng Rồng (Tay chính): &a+66% – +82% &8| &7Pháp cường (Tay phụ): &d+52% – +78%"
 	]
@@ -3939,10 +3923,10 @@
 	quest.44DBC43AEBA8B676.title: "&aTốt Nghiệp Trang Sức Tay"
 	quest.44F1308EF1D4EBDD.quest_desc: [
 		"&8━━━━━━━━━━━━━━"
-		"&b【Bậc II · Thanh Niên】 &7· &fIce and Fire"
-		"&eChỉ số tấn công: &f16 ST / 1.6 TĐ"
-		"&aKỹ năng Rồng (Tay chính): &f+26% &8| &dHỗ trợ (Tay phụ): &f+20%"
-		"&7Ghi chú: Kiếm vật lý chuẩn tốt nghiệp T2"
+		"&9【Bậc IV · Viễn Cổ】 &7· &fIce and Fire"
+		"&eChỉ số tấn công: &f42 ST / 1.6 TĐ"
+		"&aKỹ năng Rồng (Tay chính): &f+62% &8| &dHỗ trợ (Tay phụ): &f+50%"
+		"&7Ghi chú: Rèn từ Thỏi Thiên Tứ (Aethersent), kiếm vật lý chuẩn tốt nghiệp tối thượng T4"
 	]
 	quest.44F1308EF1D4EBDD.title: "Kiếm Thép Lôi Long"
 	quest.4529A560C855CDA8.quest_desc: [
@@ -4287,14 +4271,6 @@
 	]
 	quest.4B9C19DD3E2679C1.quest_subtitle: "Nghi là họ hàng của Ender Golem"
 	quest.4B9C19DD3E2679C1.title: "Golem Giá Lạnh"
-	quest.4BA14F42317AC465.quest_desc: [
-		"&8━━━━━━━━━━━━━━"
-		"&9【Bậc IV · Viễn Cổ】 &7· &fVĩnh Hằng Tinh Quang"
-		"&eChỉ số tấn công: &f31 ST / 2.2 TĐ"
-		"&aKỹ năng Rồng (Tay chính): &f+56% &8| &dHỗ trợ (Tay phụ): &f+45%"
-		"&7Ghi chú: 2.2 Kiếm nhọn tốc đánh cực nhanh"
-	]
-	quest.4BA14F42317AC465.title: "Kiếm Nhọn Ma Quật"
 	quest.4BB0569B14DAA54C.quest_desc: [
 		"&6Nhiệm vụ: Tiêu diệt Hiệp Sĩ Thợ Săn để giải trừ phong ấn ma pháp"
 		""
@@ -4474,14 +4450,6 @@
 		"&6Dùng để quản lý cấp độ quyền hạn và gỡ bỏ thành viên."
 	]
 	quest.4F428214195427D6.quest_subtitle: "Túy Thiên Địa"
-	quest.4F4C296C8F53982D.quest_desc: [
-		"&8━━━━━━━━━━━━━━"
-		"&9【Bậc IV · Viễn Cổ】 &7· &fVĩnh Hằng Tinh Quang"
-		"&eChỉ số tấn công: &f36 ST / 2.0 TĐ"
-		"&aKỹ năng Rồng (Tay chính): &f+58% &8| &dHỗ trợ (Tay phụ): &f+46%"
-		"&7Ghi chú: Chiến phủ tốc độ cao 2.0 độc quyền từ ma quật"
-	]
-	quest.4F4C296C8F53982D.title: "Máy Xay Thịt"
 	quest.4F4CF4B4B87D15EB.quest_desc: [
 		"&8━━━━━━━━━━━━━━"
 		"&a【Bậc I · Ấu Niên】 &7· &fIce and Fire"
@@ -4804,14 +4772,6 @@
 	quest.53B131469820D741.quest_subtitle: "Trong 『Hóa Long』 cũng chơi được mô phỏng quản lý sao?"
 	quest.53B131469820D741.title: "&eQuán Ăn Đêm Dạ Tước"
 	quest.53B94779D8D89F9D.quest_desc: ["&6Nhiệm vụ: Thu thập Mũ Chống Nổ"]
-	quest.53E5B698B9F77F9F.quest_desc: [
-		"&8━━━━━━━━━━━━━━"
-		"&9【Bậc IV · Viễn Cổ】 &7· &fVĩnh Hằng Tinh Quang"
-		"&eChỉ số tấn công: &fHệ số tầm xa 5.0× (~30–40)"
-		"&aKỹ năng Rồng (Tay chính): &f+50% &8| &dHỗ trợ (Tay phụ): &f+42%"
-		"&7Ghi chú: Cây cung Tinh Quang nhập môn Bậc 4"
-	]
-	quest.53E5B698B9F77F9F.title: "Cung Huyết Ti"
 	quest.5409A055F5C34999.quest_desc: [
 		"&6Đề xuất thuê máy chủ chơi mạng &r- &b&lStar Carefree"
 		""
@@ -4857,15 +4817,15 @@
 	quest.54D1810722DCCC0C.title: "Piglin"
 	quest.554F698D8066FC21.quest_desc: [
 		"&8━━━━━━━━━━━━━━"
-		"&c【Bậc II · Thanh Niên】 &7· &fIce and Fire"
-		"&b🛡 Giáp: &f27 (5/10/8/4)"
-		"&3❖ Độ bền giáp: &f10 (2/3/3/2)"
-		"&c❤ Máu cộng thêm: &a+26 (5/9/8/4)"
+		"&d【Bậc IV · Viễn Cổ】 &7· &fIce and Fire"
+		"&b🛡 Giáp: &f48 (10/16/14/8)"
+		"&3❖ Độ bền giáp: &f24 (5/8/7/4)"
+		"&c❤ Máu cộng thêm: &a+150 (30/53/45/22)"
 		"&8━━━━━━━━━━━━━━"
-		"&7✦ Bộ giáp người đỉnh cao Chương 2! Ghép đủ 4 món bất kỳ thuộc ba hệ Hỏa/Băng/Lôi đều tính; giữ nguyên giảm sát thương Hơi Thở Rồng."
+		"&7✦ Bộ giáp người đỉnh cao Chương 4! Rèn từ ba loại thỏi Tinh Quang, ghép đủ 4 món bất kỳ thuộc hệ Hỏa/Băng/Lôi đều tính; giữ nguyên giảm sát thương Hơi Thở Rồng."
 	]
-	quest.554F698D8066FC21.quest_subtitle: "27 Giáp · 10 Bền · +26 Máu"
-	quest.554F698D8066FC21.title: "&cGiáp Người Long Thép (Hỏa/Băng/Lôi)"
+	quest.554F698D8066FC21.quest_subtitle: "48 Giáp · 24 Bền · +150 Máu"
+	quest.554F698D8066FC21.title: "&dGiáp Người Long Thép (Hỏa/Băng/Lôi)"
 	quest.55C69AD6F42A1ADA.quest_subtitle: "Kem Bạc Hà"
 	quest.561497395CA5BFAC.quest_desc: [
 		"&6Nhiệm vụ: Thu thập Phôi Lôi Long Thép"
@@ -4938,7 +4898,7 @@
 	quest.56CD03186ED90684.quest_subtitle: "Hiệu ứng hạt làm lag tung máy"
 	quest.56CD03186ED90684.title: "Khổng Lồ Um Tùm"
 	quest.56D39B0355051A01.quest_desc: [
-		"&7Thu thập toàn bộ vũ khí Vĩnh Hằng Tinh Quang &9Chương 4 (Giai đoạn Viễn Cổ)&7,"
+		"&7Thu thập toàn bộ vũ khí Vĩnh Hằng Tinh Quang và Long Thép &9Chương 4 (Giai đoạn Viễn Cổ)&7,"
 		"&7là có thể tự chọn nhận &6Ma Nguyên Nguyên Tố &7cùng phần thưởng kinh nghiệm!"
 	]
 	quest.56D39B0355051A01.title: "&9&l【Đủ Bộ Bậc IV】Bậc Thầy Quân Giới Tinh Quang"
@@ -5644,13 +5604,13 @@
 		"&c&lChương 2 · Chuẩn Phòng Thủ Giai Đoạn Thanh Niên"
 		"&8━━━━━━━━━━━━━━"
 		"&7▪ Máu cơ bản của Rồng: &f25 → 50 &7(Độ bền giáp bẩm sinh 2)"
-		"&7▪ Giáp khuyến nghị: &b20 – 28 &7｜ Độ bền giáp: &34 – 10"
-		"&7▪ Máu cộng thêm cả bộ: &a+20 – +28"
+		"&7▪ Giáp khuyến nghị: &b20 – 26 &7｜ Độ bền giáp: &34 – 8"
+		"&7▪ Máu cộng thêm cả bộ: &a+20 – +26"
 		"&8━━━━━━━━━━━━━━"
-		"&7Mod góp mặt: &fDragon Survival (Long Giáp Quang Ám), Iron's Spellbooks & bản mở rộng, Long Thép Ice and Fire"
+		"&7Mod góp mặt: &fDragon Survival (Long Giáp Quang Ám), Iron's Spellbooks & bản mở rộng"
 		"&eThưởng sưu tầm đủ: &fLong Tâm Mong Manh × 1"
 	]
-	quest.63056873A9A02C03.quest_subtitle: "Trưởng thành 50→100 · Giáp 20–28 · Máu +20~+28"
+	quest.63056873A9A02C03.quest_subtitle: "Trưởng thành 50→100 · Giáp 20–26 · Máu +20~+26"
 	quest.63056873A9A02C03.title: "&c&lChương 2 · Long Giáp Thanh Niên"
 	quest.631EAD310B77371D.quest_desc: ["&9La Bàn Cấu Trúc: &b【When Dungeons Arise】Tháp Gai Nhọn&r"]
 	quest.631EAD310B77371D.title: "Thử Thách: Tháp Gai Nhọn"
@@ -5773,12 +5733,12 @@
 	quest.6554AEBEC55A3210.quest_desc: [
 		"&8━━━━━━━━━━━━━━"
 		"&9【Chương 4 · Giai Đoạn Viễn Cổ】"
-		"&7Mod góp mặt: &fVĩnh Hằng Tinh Quang (Toàn bộ cận chiến + Cung nỏ + Tầm xa đặc biệt)"
-		"&7Kiếm tiêu chuẩn: &e28 – 40 &8| &7Vũ khí hạng nặng: &e42 – 50 &8| &7Tầm xa: &b30 – 48"
+		"&7Mod góp mặt: &fVĩnh Hằng Tinh Quang, Ice and Fire (Kiếm Long Thép tam hệ)"
+		"&7Kiếm tiêu chuẩn: &e28 – 42 &8| &7Vũ khí hạng nặng: &e42 – 50 &8| &7Tầm xa: &b30 – 48"
 		"&7Kỹ năng Rồng (Tay chính): &a+45% – +62% &8| &7Pháp cường (Tay phụ): &d+36% – +62%"
-		"&8Gồm 5 hàng sắp xếp theo Kiếm / Đại Kiếm / Lưỡi Hái, Búa & Giáo / Liềm Cong & Roi / Cung Nỏ."
+		"&8Gồm 5 hàng sắp xếp theo Kiếm / Đại Kiếm + Long Thép / Lưỡi Hái, Búa & Giáo / Liềm Cong & Roi / Cung Nỏ."
 	]
-	quest.6554AEBEC55A3210.quest_subtitle: "Kiếm chuẩn 28–40 · Tầm xa 30–48"
+	quest.6554AEBEC55A3210.quest_subtitle: "Kiếm chuẩn 28–42 · Tầm xa 30–48"
 	quest.6554AEBEC55A3210.title: "&9&lBậc IV · Vũ Khí Viễn Cổ"
 	quest.656624CCF2D42406.quest_desc: [
 		"&8━━━━━━━━━━━━━━"
@@ -6396,10 +6356,10 @@
 	quest.71BFA3CE3156E064.title: "Đăng Quang Thủy Vương Tọa"
 	quest.71C45CF2A1C17729.quest_desc: [
 		"&8━━━━━━━━━━━━━━"
-		"&b【Bậc II · Thanh Niên】 &7· &fIce and Fire"
-		"&eChỉ số tấn công: &f16 ST / 1.6 TĐ"
-		"&aKỹ năng Rồng (Tay chính): &f+26% &8| &dHỗ trợ (Tay phụ): &f+20%"
-		"&7Ghi chú: Kiếm vật lý chuẩn tốt nghiệp Bậc II"
+		"&9【Bậc IV · Viễn Cổ】 &7· &fIce and Fire"
+		"&eChỉ số tấn công: &f42 ST / 1.6 TĐ"
+		"&aKỹ năng Rồng (Tay chính): &f+62% &8| &dHỗ trợ (Tay phụ): &f+50%"
+		"&7Ghi chú: Rèn từ Thỏi Đá Suối Nhiệt, kiếm vật lý chuẩn tốt nghiệp tối thượng T4"
 	]
 	quest.71C45CF2A1C17729.title: "Kiếm Long Viêm Cương"
 	quest.71CF19C22829724C.quest_desc: [
@@ -6476,7 +6436,7 @@
 	quest.72D59E0966DD23DF.quest_desc: [
 		"&8━━━━━━━━━━━━━━"
 		"&b【Chương 2 · Giai Đoạn Thanh Niên】"
-		"&7Bao gồm mod: &fDragon Survival, Iron's Spellbooks, Ma Đạo Từ Đông, Long Cương Ice and Fire"
+		"&7Bao gồm mod: &fDragon Survival, Iron's Spellbooks, Ma Đạo Từ Đông, Cung Xương Rồng Ice and Fire"
 		"&7Kiếm chuẩn: &e12 – 16 &8| &7Vũ khí nặng: &e18 – 22 &8| &7Tầm xa: &b13 – 18"
 		"&7Kỹ năng Rồng (Tay chính): &a+16% – +26% &8| &7Pháp cường (Tay phụ): &d+12% – +32%"
 		"&8Binh khí từ Iron's Spellbooks và Ma Đạo Từ Đông tăng mạnh Pháp cường tay phụ, cực hợp lối chơi ma võ song tu."
@@ -6809,10 +6769,10 @@
 	quest.77B80117D16BB2C8.title: "Rồng Sao"
 	quest.781438406D2B6676.quest_desc: [
 		"&8━━━━━━━━━━━━━━"
-		"&b【Bậc II · Thanh Niên】 &7· &fIce and Fire"
-		"&eChỉ số tấn công: &f16 ST / 1.6 TĐ"
-		"&aKỹ năng Rồng (Tay chính): &f+26% &8| &dHỗ trợ (Tay phụ): &f+20%"
-		"&7Ghi chú: Kiếm vật lý chuẩn tốt nghiệp Bậc II"
+		"&9【Bậc IV · Viễn Cổ】 &7· &fIce and Fire"
+		"&eChỉ số tấn công: &f42 ST / 1.6 TĐ"
+		"&aKỹ năng Rồng (Tay chính): &f+62% &8| &dHỗ trợ (Tay phụ): &f+50%"
+		"&7Ghi chú: Rèn từ Thỏi Vĩnh Đông Thạch, kiếm vật lý chuẩn tốt nghiệp tối thượng T4"
 	]
 	quest.781438406D2B6676.title: "Kiếm Long Sương Cương"
 	quest.78411669AF1FD737.quest_subtitle: "Nộp 11 loại xô cá"
@@ -6871,7 +6831,7 @@
 	quest.7A433E059D697521.title: "Coral Spear"
 	quest.7A9D8CB5ED4A6B1C.title: "Trang Sức Chân Bậc II"
 	quest.7AB503D1D36B29D9.quest_subtitle: "Nước ép vị rượu?"
-	quest.7AC2C9F419309308.title: "Bộ Giáp Vĩnh Đống Thạch"
+	quest.7AC2C9F419309308.title: "Bộ Giáp Vĩnh Đông Thạch"
 	quest.7AC9CC444540D2F2.quest_desc: ["{ \"text\": \"【Nhấn để chuyển tới hướng dẫn Boss】\", \"underlined\": true, \"color\": green, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0088F3221CD99A3D\" } }"]
 	quest.7AC9CC444540D2F2.quest_subtitle: "Không làm lại sớm là tụt hậu khỏi phiên bản mất"
 	quest.7AC9CC444540D2F2.title: "Ender Guardian"
@@ -7170,7 +7130,7 @@
 	task.1773EF3ECE95F4EF.title: "Hãy Nhấn Vào Đây Trước"
 	task.17EF46DD55279368.title: "Bồi Thường Xóa Save"
 	task.18E01757FBF8D898.title: "Đã Đọc, Nhấn Vào Đây"
-	task.1A8E4B7C2D9F0103.title: "Đến gần Bạch Long (Kho Báu Tầng 2)"
+	task.1A8E4B7C2D9F0103.title: "Đến gần Bạch Long (0,113,-80)"
 	task.1E363374A3CE0706.title: "Quần Vỏ Côn Trùng Bất Kỳ"
 	task.1E9B78B3EE52D159.title: "Quần Hộ Vệ Thủy Triều (Màu Bất Kỳ)"
 	task.1FB3F76A10BC84DB.title: "Xem Mốc Chuẩn Chương 1"
@@ -7183,6 +7143,7 @@
 	task.2795504CF21E0901.title: "Đã Đọc, Nhấn Vào Đây"
 	task.27E2791AADBD9D2C.title: "Xem Mốc Chuẩn Chương 4"
 	task.282650F194DD966F.title: "Tìm Hiểu Quy Tắc Cẩm Nang Giáp"
+	task.2AA24FF5535652FC.title: "Đến Hóa Long Trì (-2,78,-270)"
 	task.2C395BF3A4646581.title: "Long Khải Long Thép Bất Kỳ · Đuôi"
 	task.2CD7813CFF0DBE42.title: "Nhận Thưởng Sưu Tầm Chương 6"
 	task.315D40FFD1F8D734.title: "Mũ Vỏ Côn Trùng Bất Kỳ"
@@ -7199,7 +7160,7 @@
 	task.47EF0A9E75AD7C31.title: "Đến Cung Điện Shiraz"
 	task.48D06F60D6501811.title: "Làng Pixie"
 	task.4A4BC3B6DD8F67AA.title: "Long Khải Long Thép Bất Kỳ · Thân"
-	task.4BA66E6775C27D92.title: "Bay lên tầng hai Long Cung"
+	task.4BA66E6775C27D92.title: "Bay lên tầng hai Long Cung (0,112,-149)"
 	task.4DD3DC302875CF23.title: "Đã Đọc, Nhấn Vào Đây"
 	task.4DF0E9A3AEBF3F96.title: "Long Khải Long Thép Bất Kỳ · Đầu"
 	task.4E0BC517E000E1AA.title: "Nhận Thưởng Sưu Tầm Chương 2"

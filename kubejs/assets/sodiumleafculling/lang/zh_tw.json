@@ -1,0 +1,8 @@
+{
+  "sodiumleafculling.options.leaf_culling.name": "樹葉剔除模式",
+  "sodiumleafculling.options.leaf_culling.tooltip": "啟用後，將剔除被其他樹葉遮擋的樹葉以提高效能。空心模式會更激進的剔除，實心模式將對被遮擋樹葉啟用快速實體方塊渲染。",
+  "options.leaf_culling.none": "關閉",
+  "options.leaf_culling.hollow": "空心模式",
+  "options.leaf_culling.solid": "實心模式",
+  "options.leaf_culling.solid_aggressive": "激進實心模式"
+}

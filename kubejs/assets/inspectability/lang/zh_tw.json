@@ -1,0 +1,8 @@
+{
+  "category.inspectability": "檢視",
+  "key.inspectability.openiteminspector": "打開物品檢視器",
+  "tooltip.inspectability.move": "點擊並拖動以移動。",
+  "tooltip.inspectability.reposition": "右鍵點擊以重新定位。",
+  "tooltip.inspectability.rotate": "左鍵點擊以旋轉。",
+  "tooltip.inspectability.zoom": "滾動滑鼠滾輪以縮放。"
+}

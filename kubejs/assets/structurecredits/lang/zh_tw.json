@@ -1,0 +1,14 @@
+{
+  "text.structurecredits.message": "§a歡迎來到 %1$s §7- §e來自 %2$s",
+  "text.structurecredits.message_dimensional_dungeon": "§a歡迎來到 %1$s §7- §e來自 %2$s",
+  "text.structurecredits.message_no_creator": "§a歡迎來到 %1$s",
+  "text.structurecredits.message_no_creator_dimensional_dungeon": "§a歡迎來到 %1$s",
+  "category.structurecredits.keys": "結構標題",
+  "key.structurecredits.deactivate_key": "禁用結構資訊",
+  "text.structurecredits.deactivated": "§7結構資訊已被禁用。",
+  "text.structurecredits.activated": "§7結構資訊已被啟用。",
+  "key.structurecredits.show_again_key": "再次顯示結構資訊",
+  "key.structurecredits.dont_show_key": "不再顯示此結構",
+  "text.structurecredits.dont_show": "§7此結構將不會顯示任何資訊。",
+  "text.structurecredits.already_dont_show": "§7此結構已設定為不顯示資訊。"
+}

@@ -904,14 +904,6 @@
 	]
 	quest.0DD185730F003AC4.quest_subtitle: "Enchant at Will"
 	quest.0DD185730F003AC4.title: "Advanced Enchanting Infuser"
-	quest.0E5410084EFB6BB6.quest_desc: [
-		"&8━━━━━━━━━━━━━━"
-		"&c【Tier V · Archean】 &7· &fLegendary Monsters"
-		"&eAttack Profile: &f59 DMG / 1.0 Spd"
-		"&aMain-Hand Dragon Skill: &f+70% &8| &dOff-Hand Bonus: &f+56%"
-		"&7Note: Heavy battle axe"
-	]
-	quest.0E5410084EFB6BB6.title: "Sharp Battle Axe"
 	quest.0E868A9BC10629CB.quest_desc: [
 		"&8━━━━━━━━━━━━━━"
 		"&a【Tier I · Newborn】 &7· &fIce and Fire"
@@ -1313,13 +1305,13 @@
 		"&d&lChapter 4 · Ancient Stage Defense Baseline"
 		"&8━━━━━━━━━━━━━━"
 		"&7▪ Base Dragon Health: &f100 → 300 &7(Innate Armor Toughness 6)"
-		"&7▪ Recommended Armor: &b38 – 46 &7｜ Armor Toughness: &316 – 24"
-		"&7▪ Full-Set Bonus Health: &a+110 – +150"
+		"&7▪ Recommended Armor: &b38 – 50 &7｜ Armor Toughness: &316 – 24"
+		"&7▪ Full-Set Bonus Health: &a+110 – +160"
 		"&8━━━━━━━━━━━━━━"
-		"&7Featured Mods: &fEternal Starlight"
+		"&7Featured Mods: &fEternal Starlight, Ice & Fire Dragonsteel"
 		"&eCompletion Reward: &dElemental Magic Source Choice × 1 (Pick 1 of 10)"
 	]
-	quest.13E5A50735B00037.quest_subtitle: "Growth 150→200 · Armor 38–46 · Health +110~+150"
+	quest.13E5A50735B00037.quest_subtitle: "Growth 150→200 · Armor 38–50 · Health +110~+160"
 	quest.13E5A50735B00037.title: "&d&lChapter 4 · Ancient Dragon Armor"
 	quest.13F417E2FB58EB86.title: "Observe: Hyacinth Flowers"
 	quest.1420594CE21D4239.quest_desc: [
@@ -1780,14 +1772,6 @@
 	]
 	quest.1B240FEAC3D29C3B.quest_subtitle: "Egg Hatching Guide"
 	quest.1B240FEAC3D29C3B.title: "Dragon Egg"
-	quest.1B31B4F1CEA8176F.quest_desc: [
-		"&8━━━━━━━━━━━━━━"
-		"&9【Tier IV · Ancient】 &7· &fEternal Starlight"
-		"&eAttack Profile: &f46 DMG / 1.2 Spd"
-		"&aMain-Hand Dragon Skill: &f+58% &8| &dOff-Hand Bonus: &f+46%"
-		"&7Note: 1.2 Heavy Greatsword +0.5 Reach"
-	]
-	quest.1B31B4F1CEA8176F.title: "Bonemore"
 	quest.1B336B03AEFB2C85.title: "First Steps into The Nether"
 	quest.1B49BF139BC95806.title: "Accessory T3"
 	quest.1B5966A6D00F42D9.title: "Belt T0"
@@ -2430,7 +2414,7 @@
 	quest.29CFDD2D43590A9E.quest_subtitle: "22 Armor · 9 Tough · +60 HP"
 	quest.29CFDD2D43590A9E.title: "Alchemist Set (2-Piece)"
 	quest.29DB2FD885C09B8A.quest_desc: [
-		"&d&lCongratulations on collecting all Chapter IV Eternal Starlight armor!"
+		"&d&lCongratulations on collecting all Chapter IV Ancient armor!"
 		"&8━━━━━━━━━━━━━━"
 		"&7The treasures of the Starlight dimension are all yours."
 		"&7Choose any one of the ten &dNatural Elemental Sources of Magic &7to prepare for the Ice & Fire Dreadland."
@@ -2909,14 +2893,14 @@
 	quest.32499F89EEAA2C31.title: "Bestiary Lectern"
 	quest.325F7C9E6E59902F.quest_desc: [
 		"&8━━━━━━━━━━━━━━"
-		"&c【Tier II · Young】 &7· &fIce & Fire × Dragon Survival"
-		"&b🛡 Armor: &f28 (6/10/8/4)"
-		"&3❖ Armor Toughness: &f10 (2/3/3/2)"
-		"&c❤ Bonus Health: &a+28 (6/10/8/4)"
+		"&d【Tier IV · Ancient】 &7· &fIce & Fire × Dragon Survival"
+		"&b🛡 Armor: &f50 (10/13/18/9)"
+		"&3❖ Armor Toughness: &f24 (5/7/8/4)"
+		"&c❤ Bonus Health: &a+160 (32/42/58/28)"
 		"&8━━━━━━━━━━━━━━"
-		"&7✦ Chapter 2 pinnacle endgame armor for dragon form! Complete any 4-piece set of Fire, Ice, or Lightning."
+		"&7✦ Chapter 4 pinnacle endgame armor for dragon form! Restored to the v1.4 50-Armor standard; complete any 4-piece set of Fire, Ice, or Lightning."
 	]
-	quest.325F7C9E6E59902F.quest_subtitle: "28 Armor · 10 Toughness · +28 HP"
+	quest.325F7C9E6E59902F.quest_subtitle: "50 Armor · 24 Toughness · +160 HP"
 	quest.325F7C9E6E59902F.title: "&6Ultimate Dragon Armor (Dragon Form Only)"
 	quest.32A33343B7743B85.quest_desc: [
 		"&8━━━━━━━━━━━━━━"
@@ -3183,7 +3167,7 @@
 	quest.3740B682626B9742.quest_desc: [
 		"&c&lCongratulations on collecting all Chapter 2 Young-tier armor sets!"
 		"&8━━━━━━━━━━━━━━"
-		"&7From arcane robes to forged dragonsteel, all now grace your armory."
+		"&7From arcane robes to Light & Dark Dragon Armor, all now grace your armory."
 		"&7Take this &dWeak Dragon Heart &7and prepare to step into the mysterious Twilight Forest."
 	]
 	quest.3740B682626B9742.quest_subtitle: "Reward: Weak Dragon Heart × 1"
@@ -3466,7 +3450,7 @@
 	quest.3B98F572566A40AF.quest_desc: [
 		"&8━━━━━━━━━━━━━━"
 		"&c【Chapter 5 · Archean Stage】"
-		"&7Included Mods: &fLegendary Monsters (20 melee + 3 ranged heavy cannons)"
+		"&7Included Mods: &fLegendary Monsters (19 melee + 3 ranged heavy cannons)"
 		"&7Standard Swords: &e46 – 60 &8| &7Heavy: &e58 – 76 &8| &7Ranged: &b48 – 78"
 		"&7Main-Hand Dragon Skill: &a+66% – +82% &8| &7Off-Hand Spell Power: &d+52% – +78%"
 	]
@@ -3670,7 +3654,7 @@
 		"&6&lLegendary Collector · Hundred-Forged Dragon Armor!"
 		"&8━━━━━━━━━━━━━━━━"
 		"&7You have collected &eall six chapters of main-story armor&7 from Newborn to Progenitor."
-		"&7From Ice & Fire Dragonsteel and Twilight Fiery to Starlight Aethersent and Cataclysm Ignitium,"
+		"&7From Ice & Fire Dragonsteel and Twilight Fiery to Starlight Unrealium and Cataclysm Ignitium,"
 		"&7every set bears witness to your glorious ascent to the pinnacle of dragonkind!"
 		"&8━━━━━━━━━━━━━━━━"
 		"&eUltimate Reward: &6Progenitor Dragon Heart &7+ &dElemental Magic Source of Choice &7+ &bExclusive Dragon Heart of Choice &7+ 5000 XP"
@@ -3939,10 +3923,10 @@
 	quest.44DBC43AEBA8B676.title: "&aHand Curios Mastered"
 	quest.44F1308EF1D4EBDD.quest_desc: [
 		"&8━━━━━━━━━━━━━━"
-		"&b【Tier II · Young】 &7· &fIce and Fire"
-		"&eAttack Profile: &f16 DMG / 1.6 Spd"
-		"&aMain-Hand Dragon Skill: &f+26% &8| &dOff-Hand Bonus: &f+20%"
-		"&7Note: T2 standard physical sword BiS"
+		"&9【Tier IV · Ancient】 &7· &fIce and Fire"
+		"&eAttack Profile: &f42 DMG / 1.6 Spd"
+		"&aMain-Hand Dragon Skill: &f+62% &8| &dOff-Hand Bonus: &f+50%"
+		"&7Note: Forged from Aethersent Ingot; T4 ultimate standard physical sword BiS"
 	]
 	quest.44F1308EF1D4EBDD.title: "Lightning Dragonsteel Sword"
 	quest.4529A560C855CDA8.quest_desc: [
@@ -4287,14 +4271,6 @@
 	]
 	quest.4B9C19DD3E2679C1.quest_subtitle: "Suspected relative of the Ender Golem"
 	quest.4B9C19DD3E2679C1.title: "Frostbitten Golem"
-	quest.4BA14F42317AC465.quest_desc: [
-		"&8━━━━━━━━━━━━━━"
-		"&9【Tier IV · Ancient】 &7· &fEternal Starlight"
-		"&eAttack Profile: &f31 DMG / 2.2 Spd"
-		"&aMain-Hand Dragon Skill: &f+56% &8| &dOff-Hand Bonus: &f+45%"
-		"&7Note: 2.2 ultra-fast rapier"
-	]
-	quest.4BA14F42317AC465.title: "Doomeden Rapier"
 	quest.4BB0569B14DAA54C.quest_desc: [
 		"&6Task: Slay a Hunter Knight to lift the magic seal"
 		""
@@ -4474,14 +4450,6 @@
 		"&6Used to manage member permission levels and remove members."
 	]
 	quest.4F428214195427D6.quest_subtitle: "Intoxicating Heaven and Earth"
-	quest.4F4C296C8F53982D.quest_desc: [
-		"&8━━━━━━━━━━━━━━"
-		"&9【Tier IV · Ancient】 &7· &fEternal Starlight"
-		"&eAttack Profile: &f36 DMG / 2.0 Spd"
-		"&aMain-Hand Dragon Skill: &f+58% &8| &dOff-Hand Bonus: &f+46%"
-		"&7Note: Exclusive high-speed 2.0 battleaxe from the Starlight dungeons"
-	]
-	quest.4F4C296C8F53982D.title: "Flesh Grinder"
 	quest.4F4CF4B4B87D15EB.quest_desc: [
 		"&8━━━━━━━━━━━━━━"
 		"&a【Tier I · Newborn】 &7· &fIce and Fire"
@@ -4804,14 +4772,6 @@
 	quest.53B131469820D741.quest_subtitle: "Restaurant sim in 『BeLoong』?!"
 	quest.53B131469820D741.title: "&eTouhou Mystia's Izakaya"
 	quest.53B94779D8D89F9D.quest_desc: ["&6Task: Obtain a Blastproof Helmet"]
-	quest.53E5B698B9F77F9F.quest_desc: [
-		"&8━━━━━━━━━━━━━━"
-		"&9【Tier IV · Ancient】 &7· &fEternal Starlight"
-		"&eAttack Profile: &f5.0× Ranged Mult (~30–40)"
-		"&aMain-Hand Dragon Skill: &f+50% &8| &dOff-Hand Bonus: &f+42%"
-		"&7Note: Entry-level Tier 4 Starlight bow"
-	]
-	quest.53E5B698B9F77F9F.title: "Bow of Blood"
 	quest.5409A055F5C34999.quest_desc: [
 		"&6Recommended Server Hosting &r- &b&lStar Carefree"
 		""
@@ -4857,15 +4817,15 @@
 	quest.54D1810722DCCC0C.title: "Piglin"
 	quest.554F698D8066FC21.quest_desc: [
 		"&8━━━━━━━━━━━━━━"
-		"&c【Tier II · Young】 &7· &fIce and Fire"
-		"&b🛡 Armor: &f27 (5/10/8/4)"
-		"&3❖ Armor Toughness: &f10 (2/3/3/2)"
-		"&c❤ Bonus Health: &a+26 (5/9/8/4)"
+		"&d【Tier IV · Ancient】 &7· &fIce and Fire"
+		"&b🛡 Armor: &f48 (10/16/14/8)"
+		"&3❖ Armor Toughness: &f24 (5/8/7/4)"
+		"&c❤ Bonus Health: &a+150 (30/53/45/22)"
 		"&8━━━━━━━━━━━━━━"
-		"&7✦ Endgame Chapter 2 human armor! Any 4-piece combination of Fire/Ice/Lightning counts; retains Dragon's Breath damage reduction."
+		"&7✦ Endgame Chapter 4 human armor! Forged from the three Starlight ingots; any 4-piece combination of Fire/Ice/Lightning counts; retains Dragon's Breath damage reduction."
 	]
-	quest.554F698D8066FC21.quest_subtitle: "27 Armor · 10 Toughness · +26 HP"
-	quest.554F698D8066FC21.title: "&cDragonsteel Human Armor (Fire/Ice/Lightning)"
+	quest.554F698D8066FC21.quest_subtitle: "48 Armor · 24 Toughness · +150 HP"
+	quest.554F698D8066FC21.title: "&dDragonsteel Human Armor (Fire/Ice/Lightning)"
 	quest.55C69AD6F42A1ADA.quest_subtitle: "Mint Cream"
 	quest.561497395CA5BFAC.quest_desc: [
 		"&6Task: Obtain a Lightning Dragonsteel Ingot"
@@ -4938,7 +4898,7 @@
 	quest.56CD03186ED90684.quest_subtitle: "Particle lag incoming"
 	quest.56CD03186ED90684.title: "Overgrown Colossus"
 	quest.56D39B0355051A01.quest_desc: [
-		"&7Collect all &9Chapter 4 (Ancient Stage)&7 Eternal Starlight weapons"
+		"&7Collect all &9Chapter 4 (Ancient Stage)&7 Eternal Starlight and Dragonsteel weapons"
 		"&7to choose an &6Elemental Source &7and claim XP rewards!"
 	]
 	quest.56D39B0355051A01.title: "&9&l【Tier IV Complete】Starlight Arsenal Master"
@@ -5644,13 +5604,13 @@
 		"&c&lChapter 2 · Young Stage Defense Baseline"
 		"&8━━━━━━━━━━━━━━"
 		"&7▪ Base Dragon Health: &f25 → 50 &7(Innate Armor Toughness 2)"
-		"&7▪ Recommended Armor: &b20 – 28 &7｜ Armor Toughness: &34 – 10"
-		"&7▪ Full-Set Bonus Health: &a+20 – +28"
+		"&7▪ Recommended Armor: &b20 – 26 &7｜ Armor Toughness: &34 – 8"
+		"&7▪ Full-Set Bonus Health: &a+20 – +26"
 		"&8━━━━━━━━━━━━━━"
-		"&7Featured Mods: &fDragon Survival (Light & Dark Dragon Armor), Iron's Spellbooks & Addons, Ice & Fire Dragonsteel"
+		"&7Featured Mods: &fDragon Survival (Light & Dark Dragon Armor), Iron's Spellbooks & Addons"
 		"&eCompletion Reward: &fWeak Dragon Heart × 1"
 	]
-	quest.63056873A9A02C03.quest_subtitle: "Growth 50→100 · Armor 20–28 · HP +20~+28"
+	quest.63056873A9A02C03.quest_subtitle: "Growth 50→100 · Armor 20–26 · HP +20~+26"
 	quest.63056873A9A02C03.title: "&c&lChapter 2 · Young Dragon Armor"
 	quest.631EAD310B77371D.quest_desc: ["&9Explorer's Compass: &b【When Dungeons Arise】Thornborn Towers&r"]
 	quest.631EAD310B77371D.title: "Challenge: Thornborn Towers"
@@ -5773,12 +5733,12 @@
 	quest.6554AEBEC55A3210.quest_desc: [
 		"&8━━━━━━━━━━━━━━"
 		"&9【Chapter 4 · Ancient Stage】"
-		"&7Included Mods: &fEternal Starlight (Full Melee + Bows/Crossbows + Special Ranged)"
-		"&7Standard Swords: &e28 – 40 &8| &7Heavy Weapons: &e42 – 50 &8| &7Ranged: &b30 – 48"
+		"&7Included Mods: &fEternal Starlight, Ice and Fire (Tri-Element Dragonsteel Swords)"
+		"&7Standard Swords: &e28 – 42 &8| &7Heavy Weapons: &e42 – 50 &8| &7Ranged: &b30 – 48"
 		"&7Main-Hand Dragon Skill: &a+45% – +62% &8| &7Off-Hand Spell Power: &d+36% – +62%"
-		"&8Arranged in 5 rows by Swords / Greatswords / Scythes, Hammers & Spears / Sickles & Whips / Bows & Crossbows."
+		"&8Arranged in 5 rows by Swords / Greatswords + Dragonsteel / Scythes, Hammers & Spears / Sickles & Whips / Bows & Crossbows."
 	]
-	quest.6554AEBEC55A3210.quest_subtitle: "Standard Swords 28–40 · Ranged 30–48"
+	quest.6554AEBEC55A3210.quest_subtitle: "Standard Swords 28–42 · Ranged 30–48"
 	quest.6554AEBEC55A3210.title: "&9&lTier IV · Ancient Weapons"
 	quest.656624CCF2D42406.quest_desc: [
 		"&8━━━━━━━━━━━━━━"
@@ -6396,10 +6356,10 @@
 	quest.71BFA3CE3156E064.title: "Crowned on the Throne of Water"
 	quest.71C45CF2A1C17729.quest_desc: [
 		"&8━━━━━━━━━━━━━━"
-		"&b【Tier II · Young】 &7· &fIce and Fire"
-		"&eAttack Profile: &f16 DMG / 1.6 Spd"
-		"&aMain-Hand Dragon Skill: &f+26% &8| &dOff-Hand Bonus: &f+20%"
-		"&7Note: T2 endgame standard physical sword"
+		"&9【Tier IV · Ancient】 &7· &fIce and Fire"
+		"&eAttack Profile: &f42 DMG / 1.6 Spd"
+		"&aMain-Hand Dragon Skill: &f+62% &8| &dOff-Hand Bonus: &f+50%"
+		"&7Note: Forged from Thermal Springstone Ingot; T4 ultimate standard physical sword BiS"
 	]
 	quest.71C45CF2A1C17729.title: "Fire Dragonsteel Sword"
 	quest.71CF19C22829724C.quest_desc: [
@@ -6476,7 +6436,7 @@
 	quest.72D59E0966DD23DF.quest_desc: [
 		"&8━━━━━━━━━━━━━━"
 		"&b【Chapter 2 · Young Stage】"
-		"&7Included Mods: &fDragon Survival, Iron's Spellbooks, Magic From The East, Ice & Fire Dragonsteel"
+		"&7Included Mods: &fDragon Survival, Iron's Spellbooks, Magic From The East, Ice & Fire Dragon Bone Bow"
 		"&7Standard Swords: &e12 – 16 &8| &7Heavy Weapons: &e18 – 22 &8| &7Ranged: &b13 – 18"
 		"&7Main-Hand Dragon Skill: &a+16% – +26% &8| &7Off-Hand Spell Power: &d+12% – +32%"
 		"&8Weapons from Iron's Spellbooks and Magic From The East boost Off-Hand Spell Power—ideal for spellblades."
@@ -6809,10 +6769,10 @@
 	quest.77B80117D16BB2C8.title: "Star Dragon"
 	quest.781438406D2B6676.quest_desc: [
 		"&8━━━━━━━━━━━━━━"
-		"&b【Tier II · Young】 &7· &fIce and Fire"
-		"&eAttack Profile: &f16 DMG / 1.6 Spd"
-		"&aMain-Hand Dragon Skill: &f+26% &8| &dOff-Hand Bonus: &f+20%"
-		"&7Note: T2 endgame standard physical sword"
+		"&9【Tier IV · Ancient】 &7· &fIce and Fire"
+		"&eAttack Profile: &f42 DMG / 1.6 Spd"
+		"&aMain-Hand Dragon Skill: &f+62% &8| &dOff-Hand Bonus: &f+50%"
+		"&7Note: Forged from Glacite Ingot; T4 ultimate standard physical sword BiS"
 	]
 	quest.781438406D2B6676.title: "Ice Dragonsteel Sword"
 	quest.78411669AF1FD737.quest_subtitle: "Submit 11 types of Bucketed Fish"
@@ -7170,7 +7130,7 @@
 	task.1773EF3ECE95F4EF.title: "Click Me First"
 	task.17EF46DD55279368.title: "Save Wipe Compensation"
 	task.18E01757FBF8D898.title: "Click After Reading"
-	task.1A8E4B7C2D9F0103.title: "Arrive near White Dragon (2F Treasury)"
+	task.1A8E4B7C2D9F0103.title: "Arrive near White Dragon (0,113,-80)"
 	task.1E363374A3CE0706.title: "Any Chitin Leggings"
 	task.1E9B78B3EE52D159.title: "Any Color Tide Guardian Leggings"
 	task.1FB3F76A10BC84DB.title: "View Chapter 1 Baseline"
@@ -7183,6 +7143,7 @@
 	task.2795504CF21E0901.title: "Click After Reading"
 	task.27E2791AADBD9D2C.title: "View Chapter 4 Baseline"
 	task.282650F194DD966F.title: "Learn Armor Compendium Rules"
+	task.2AA24FF5535652FC.title: "Arrive at Dragon Pool (-2,78,-270)"
 	task.2C395BF3A4646581.title: "Any Dragonsteel Dragon Armor (Tail)"
 	task.2CD7813CFF0DBE42.title: "Claim Chapter 6 Collection Reward"
 	task.315D40FFD1F8D734.title: "Any Chitin Helmet"
@@ -7199,7 +7160,7 @@
 	task.47EF0A9E75AD7C31.title: "Reach the Shiraz Palace"
 	task.48D06F60D6501811.title: "Pixie Village"
 	task.4A4BC3B6DD8F67AA.title: "Any Dragonsteel Dragon Armor (Body)"
-	task.4BA66E6775C27D92.title: "Fly to the 2nd Floor of Loong Palace"
+	task.4BA66E6775C27D92.title: "Fly to the 2nd Floor of Loong Palace (0,112,-149)"
 	task.4DD3DC302875CF23.title: "Click After Reading"
 	task.4DF0E9A3AEBF3F96.title: "Any Dragonsteel Dragon Armor (Head)"
 	task.4E0BC517E000E1AA.title: "Claim Chapter 2 Collection Reward"

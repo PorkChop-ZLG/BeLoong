@@ -1,0 +1,21 @@
+{
+  "item.raidsenhanced.player_blimp": "飛艇",
+  "item.raidsenhanced.zapper_staff": "電擊法杖",
+  "item.raidsenhanced.blimp_parts": "飛艇零件",
+  "item.raidsenhanced.handcannon": "手炮",
+  "itemGroup.raidsenhanced": "襲擊增強",
+  "raidsenhanced.mount": "再次與飛艇互動以下艇。",
+  "entity.raidsenhanced.zapper": "電擊者",
+  "entity.raidsenhanced.golem_of_last_resort": "終極傀儡",
+  "entity.raidsenhanced.raid_blimp": "襲擊者飛艇",
+  "entity.raidsenhanced.player_blimp": "飛艇",
+  "entity.raidsenhanced.raid_drill": "襲擊者鑽探機",
+  "item.raidsenhanced.zapper_spawn_egg": "電擊者生怪蛋",
+  "item.raidsenhanced.golem_of_last_resort_spawn_egg": "終極傀儡生怪蛋",
+  "item.raidsenhanced.raid_blimp_spawn_egg": "襲擊者飛艇生怪蛋",
+  "item.raidsenhanced.raid_drill_spawn_egg": "襲擊者鑽探機生怪蛋",
+  "raidsenhanced.item_description.player_blimp": "放置在地面以召喚你自己的飛艇",
+  "raidsenhanced.item_description.handcannon": "使用以發射強力炸彈",
+  "raidsenhanced.item_description.zapper_staff": "使用以釋放球狀閃電。若看向地面時使用，則在使用者周圍召喚閃電。",
+  "raidsenhanced.item_description.blimp_parts": "與任意船合成以將其改裝為飛艇"
+}

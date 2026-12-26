@@ -1,0 +1,6 @@
+{
+  "Use /locate structure betteroceanmonuments:ocean_monument instead!": "請使用 /locate structure betteroceanmonuments:ocean_monument 定位！",
+  "text.autoconfig.betteroceanmonuments-fabric-1_21.title": "YUNG的海底神殿優化",
+  "text.autoconfig.betteroceanmonuments-fabric-1_21.option.general.disableVanillaMonuments": "禁用原版海底神殿",
+  "text.autoconfig.betteroceanmonuments-fabric-1_21.option.general.disableVanillaMonuments.@Tooltip": "是否禁用原版海底神殿"
+}

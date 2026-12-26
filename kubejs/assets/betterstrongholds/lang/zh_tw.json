@@ -1,0 +1,13 @@
+{
+  "betterstrongholds.commands.locate.stronghold": "請使用 /locate structure betterstrongholds:stronghold 定位！",
+  "Use /locate structure betterstrongholds:stronghold instead!": "請使用 /locate structure betterstrongholds:stronghold 定位！",
+  "text.autoconfig.betterstrongholds-fabric-1_21.title": "YUNG的要塞優化",
+  "text.autoconfig.betterstrongholds-fabric-1_21.option.betterStrongholds": "YUNG的要塞優化",
+  "text.autoconfig.betterstrongholds-fabric-1_21.option.betterStrongholds.general": "通用設定",
+  "text.autoconfig.betterstrongholds-fabric-1_21.option.betterStrongholds.general.@Tooltip": "通用設定選項",
+  "text.autoconfig.betterstrongholds-fabric-1_21.option.betterStrongholds.general.enableStructureRuin": "啟用結構損毀效果",
+  "text.autoconfig.betterstrongholds-fabric-1_21.option.betterStrongholds.general.enableStructureRuin.@Tooltip[0]": "允許要塞被小型蜿蜒洞穴部分破壞",
+  "text.autoconfig.betterstrongholds-fabric-1_21.option.betterStrongholds.general.enableStructureRuin.@Tooltip[1]": "注意：大型洞穴不會對要塞結構造成影響",
+  "text.autoconfig.betterstrongholds-fabric-1_21.option.betterStrongholds.general.filledPortalFrameChance": "傳送門框架填充機率",
+  "text.autoconfig.betterstrongholds-fabric-1_21.option.betterStrongholds.general.filledPortalFrameChance.@Tooltip": "每個終界傳送門框架已鑲嵌終界之眼的生成機率"
+}

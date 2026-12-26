@@ -1,0 +1,6 @@
+{
+  "gui.lionfishapi.optifine.message": "OptiFine與各種模組之間存在嚴重相容性問題！",
+  "gui.lionfishapi.optifine.xenonsuggestions": "建議改用優化模組Xenon",
+  "gui.lionfishapi.optifine.oculussuggestions": "建議改用著色器模組Oculus",
+  "gui.lionfishapi.optifine.title": "請停止使用OptiFine！"
+}
