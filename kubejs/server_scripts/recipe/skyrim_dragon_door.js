@@ -3,7 +3,7 @@ ServerEvents.recipes(event => {
     event.shapeless(
         Item.of('dragonsurvival:skyrim_dragon_door', 1),
         [
-            '#minecraft:head_armor',
+            'minecraft:diamond_helmet',
             '#dragonsurvival:wooden_dragon_doors'
         ]
     )

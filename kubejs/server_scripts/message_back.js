@@ -6,8 +6,4 @@ PlayerEvents.respawned(event => {
     .color("red")
   // 发送消息提示
   player.tell(message)
-  // 给予 10s 抗性提升5
-  player.potionEffects.add("minecraft:resistance", 200, 5)
-  // 给予 10s 抗火
-  player.potionEffects.add("minecraft:fire_resistance", 200, 0)
 })
