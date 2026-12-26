@@ -447,7 +447,7 @@
         "transition_length": 5
       }
     },
-    "cast_time": 15,
+    "cast_time": 1,
     "continuous_mana_cost": {
       "type": "ticking",
       "amount": 0.02
