@@ -46,45 +46,34 @@
               "soft_cap_ticks": 600,
               "half_time_ticks": 80,
               "damage": {
-                "type": "minecraft:lookup",
-                "fallback": {
+                "type": "minecraft:fraction",
+                "numerator": {
                   "type": "minecraft:linear",
-                  "base": 450.0,
-                  "per_level_above_first": 525.0
+                  "base": 3600,
+                  "per_level_above_first": 2700
                 },
-                "values": [
-                  450,
-                  900,
-                  1500
-                ]
+                "denominator": {
+                  "type": "minecraft:clamped",
+                  "value": {
+                    "type": "minecraft:linear",
+                    "base": 8,
+                    "per_level_above_first": -1
+                  },
+                  "min": 6,
+                  "max": 9
+                }
               },
               "damage_type": "star_dragon:supernova",
               "radius": {
-                "type": "minecraft:lookup",
-                "fallback": {
-                  "type": "minecraft:linear",
-                  "base": 60.0,
-                  "per_level_above_first": 20.0
-                },
-                "values": [
-                  60,
-                  80,
-                  100
-                ]
+                "type": "minecraft:linear",
+                "base": 60,
+                "per_level_above_first": 20
               },
               "blindness_duration": 200,
               "heal_percentage": {
-                "type": "minecraft:lookup",
-                "fallback": {
-                  "type": "minecraft:linear",
-                  "base": 30.0,
-                  "per_level_above_first": 5.0
-                },
-                "values": [
-                  30,
-                  35,
-                  40
-                ]
+                "type": "minecraft:linear",
+                "base": 30,
+                "per_level_above_first": 5
               }
             }
           ],

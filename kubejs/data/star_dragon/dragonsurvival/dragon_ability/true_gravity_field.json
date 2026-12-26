@@ -43,32 +43,35 @@
               "effect_type": "star_dragon:true_gravity_field",
               "type": "Attract",
               "radius": {
-                "type": "minecraft:lookup",
-                "fallback": {
+                "type": "minecraft:fraction",
+                "numerator": {
                   "type": "minecraft:linear",
-                  "base": 10.0,
-                  "per_level_above_first": 20.0
+                  "base": 60,
+                  "per_level_above_first": 40
                 },
-                "values": [
-                  20,
-                  25,
-                  28,
-                  30
-                ]
+                "denominator": {
+                  "type": "minecraft:linear",
+                  "base": 3,
+                  "per_level_above_first": 1
+                }
               },
               "launch_power": {
-                "type": "minecraft:lookup",
-                "fallback": {
+                "type": "minecraft:fraction",
+                "numerator": {
                   "type": "minecraft:linear",
-                  "base": 4.0,
-                  "per_level_above_first": 4.0
+                  "base": 78,
+                  "per_level_above_first": 6
                 },
-                "values": [
-                  6.0,
-                  7.0,
-                  7.5,
-                  8.0
-                ]
+                "denominator": {
+                  "type": "minecraft:clamped",
+                  "value": {
+                    "type": "minecraft:linear",
+                    "base": 13,
+                    "per_level_above_first": -1
+                  },
+                  "min": 12,
+                  "max": 13
+                }
               }
             }
           ],
