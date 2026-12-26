@@ -100,8 +100,8 @@
       "attribute": "dragonsurvival:mana",
       "operation": "add_value",
       "amount": {
-        "precise_base": 0.0,
-        "precise_amount": 0.0125
+        "precise_base": 11.0,
+        "precise_amount": 0.1
       }
     },
     {

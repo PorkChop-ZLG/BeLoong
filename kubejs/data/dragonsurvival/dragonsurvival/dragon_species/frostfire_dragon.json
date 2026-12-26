@@ -1,9 +1,9 @@
 {
 	"abilities": "#dragonsurvival:frostfire_dragon",
 	"mana_handling": {
-		"mana_per_level": 0.2,
+		"mana_per_level": 0,
 		"mana_xp_conversion": 0,
-		"max_mana_from_levels": 20
+		"max_mana_from_levels": 0
 	},
 	"misc_resources": {
 		"ability_bar": "dragonsurvival:textures/gui/custom/casting_bars/cave/cast_bar.png",

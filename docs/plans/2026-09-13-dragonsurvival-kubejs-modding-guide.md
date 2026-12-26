@@ -216,7 +216,7 @@ return (float) Math.min(manaHandling.maxManaFromLevels(),
 ```
 
 `mana_per_level` 乘的是 **`player.experienceLevel`（原版经验等级）**，不是龙成长等级、也不是能力等级。
-所以化龙统一的 `{0.2, 0, 20}` 真实含义是：**每 1 个原版经验等级 +0.2 最大魔力，最多 +20（即经验等级 100 封顶），并关闭 XP↔魔力互转**。
+化龙当前将三个字段均设为 0，关闭经验等级对魔力上限的加成和经验代替魔力施法。
 
 `unlock_condition` 就是原版 `LootItemCondition.DIRECT_CODEC`；DS 额外注册 3 个 `ENTITY_SUB_PREDICATE_TYPE`：
 `dragonsurvival:dragon_predicate` / `dragonsurvival:entity_check_predicate` / `dragonsurvival:custom_predicates`。
@@ -333,7 +333,7 @@ event.dataPackRegistry(REGISTRY, DIRECT_CODEC, DIRECT_CODEC);
 ```diff
  {
  	"abilities": "#dragonsurvival:frostfire_dragon",
-+	"mana_handling": { "mana_per_level": 0.2, "mana_xp_conversion": 0, "max_mana_from_levels": 20 },
++	"mana_handling": { "mana_per_level": 0, "mana_xp_conversion": 0, "max_mana_from_levels": 0 },
  	"misc_resources": { ...原样保留... },
  	"penalties": "#dragonsurvival:frostfire_dragon",
 +	"unlockable_behavior": {
