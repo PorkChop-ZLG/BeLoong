@@ -128,7 +128,7 @@
 	"dragon_ability.dragonsurvival.wind_breath": "Wind Breath",
 	"dragon_ability.dragonsurvival.wind_breath.desc": "■ The Aether Dragon exhales a gentle breeze, as if breathing clouds and mist.\n\n■ The wind can §2clear weeds§7 and also §2grant speed§7 to allies.§r\n\n■ Its §2damage is low§7, but it §2does not consume mana§7.§r",
   "dragon_ability.dragonsurvival.progenitor_power": "Progenitor Power",
-  "dragon_ability.dragonsurvival.progenitor_power.desc": "■ Can only be obtained through the item §dProgenitor Dragon Power§r, and can only be unlocked at the Progenitor Dragon stage.\n\n■ Provides a massive attribute boost. For every §25 growth points§r, §210% attributes§r are increased. Upon reaching maximum growth, §2attributes are doubled§r!§r",
+  "dragon_ability.dragonsurvival.progenitor_power.desc": "■ Requires the §dProgenitor Dragon Power§r item and the Progenitor stage.\n\n■ Starting at §2255§r growth, gain a level every §25§r points. Each level increases §210§r attributes, including dragon ability damage, by §210%§r, up to §2100%§r. Breath range is unchanged.",
   "dragon_ability.dragonsurvival.progenitor_shroud": "Progenitor Shroud",
   "dragon_ability.dragonsurvival.progenitor_shroud.desc": "■ Can only be obtained through the item §dProgenitor Dragon Power§r, and can only be unlocked at the Progenitor Dragon stage.\n\n■ When your health drops below §230% §r, you will be protected by Yinglong, §cbecoming immune to all damage!",
   

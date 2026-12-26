@@ -1,0 +1,271 @@
+{
+  "actions": [
+    {
+      "target_selection": {
+        "applied_effects": {
+          "entity_effect": [
+            {
+              "amount": {
+                "type": "minecraft:linear",
+                "base": 1.0,
+                "per_level_above_first": 1.0
+              },
+              "damage_type": "ds_night_striker_addon:plasma_damage",
+              "effect_type": "dragonsurvival:damage"
+            },
+            {
+              "effect_type": "dragonsurvival:ignite",
+              "ignite_ticks": {
+                "type": "minecraft:linear",
+                "base": 20.0,
+                "per_level_above_first": 20.0
+              }
+            }
+          ],
+          "target_conditions": {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "dragonsurvival:entity_check_predicate",
+                "check_for": "living_entity"
+              }
+            }
+          },
+          "targeting_mode": "non_allies"
+        },
+        "range_multiplier": 1.5,
+        "target_type": "dragonsurvival:dragon_breath"
+      },
+      "trigger_rate": 7.0
+    },
+    {
+      "target_selection": {
+        "applied_effects": {
+          "block_effect": [
+            {
+              "effect_type": "dragonsurvival:fire",
+              "ignite_probability": 0.01
+            },
+            {
+              "effect_type": "dragonsurvival:block_break",
+              "probability": 1.0,
+              "valid_blocks": {
+                "type": "minecraft:matching_blocks",
+                "blocks": [
+                  "minecraft:snow",
+                  "minecraft:short_grass"
+                ]
+              }
+            },
+            {
+              "effect_type": "dragonsurvival:block_break",
+              "probability": {
+                "type": "minecraft:linear",
+                "base": 0.05,
+                "per_level_above_first": 0.05
+              },
+              "valid_blocks": {
+                "type": "minecraft:matching_blocks",
+                "blocks": [
+                  "minecraft:snow_block",
+                  "minecraft:powder_snow"
+                ]
+              }
+            }
+          ]
+        },
+        "range_multiplier": 0.3,
+        "target_type": "dragonsurvival:dragon_breath"
+      }
+    },
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:self",
+        "applied_effects": {
+          "targeting_mode": "all",
+          "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_10"},
+          "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "ds_night_striker_addon:night_striker_plasma_particle_3", "duration": 20.0, "swirls": true}, "secondary_particle": {"type": "ds_night_striker_addon:night_striker_plasma_particle_4", "duration": 30.0, "swirls": true}, "speed_per_growth": 0.4512744, "spread": 0.01}]
+        }
+      }
+    },
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:self",
+        "applied_effects": {
+          "targeting_mode": "all",
+          "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_14"},
+          "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "ds_night_striker_addon:night_striker_plasma_particle_3", "duration": 20.0, "swirls": true}, "secondary_particle": {"type": "ds_night_striker_addon:night_striker_plasma_particle_4", "duration": 30.0, "swirls": true}, "speed_per_growth": 0.3185466, "spread": 0.01}]
+        }
+      }
+    },
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:self",
+        "applied_effects": {
+          "targeting_mode": "all",
+          "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_20"},
+          "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "ds_night_striker_addon:night_striker_plasma_particle_3", "duration": 20.0, "swirls": true}, "secondary_particle": {"type": "ds_night_striker_addon:night_striker_plasma_particle_4", "duration": 30.0, "swirls": true}, "speed_per_growth": 0.2166117, "spread": 0.01}]
+        }
+      }
+    },
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:self",
+        "applied_effects": {
+          "targeting_mode": "all",
+          "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_30"},
+          "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "ds_night_striker_addon:night_striker_plasma_particle_3", "duration": 20.0, "swirls": true}, "secondary_particle": {"type": "ds_night_striker_addon:night_striker_plasma_particle_4", "duration": 30.0, "swirls": true}, "speed_per_growth": 0.1547226, "spread": 0.01}]
+        }
+      }
+    },
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:self",
+        "applied_effects": {
+          "targeting_mode": "all",
+          "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_40"},
+          "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "ds_night_striker_addon:night_striker_plasma_particle_3", "duration": 20.0, "swirls": true}, "secondary_particle": {"type": "ds_night_striker_addon:night_striker_plasma_particle_4", "duration": 30.0, "swirls": true}, "speed_per_growth": 0.1203398, "spread": 0.01}]
+        }
+      }
+    },
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:self",
+        "applied_effects": {
+          "targeting_mode": "all",
+          "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_50"},
+          "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "ds_night_striker_addon:night_striker_plasma_particle_3", "duration": 20.0, "swirls": true}, "secondary_particle": {"type": "ds_night_striker_addon:night_striker_plasma_particle_4", "duration": 30.0, "swirls": true}, "speed_per_growth": 0.0992804, "spread": 0.01}]
+        }
+      }
+    },
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:self",
+        "applied_effects": {
+          "targeting_mode": "all",
+          "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_70"},
+          "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "ds_night_striker_addon:night_striker_plasma_particle_3", "duration": 20.0, "swirls": true}, "secondary_particle": {"type": "ds_night_striker_addon:night_striker_plasma_particle_4", "duration": 30.0, "swirls": true}, "speed_per_growth": 0.0879985, "spread": 0.01}]
+        }
+      }
+    },
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:self",
+        "applied_effects": {
+          "targeting_mode": "all",
+          "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_90"},
+          "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "ds_night_striker_addon:night_striker_plasma_particle_3", "duration": 20.0, "swirls": true}, "secondary_particle": {"type": "ds_night_striker_addon:night_striker_plasma_particle_4", "duration": 30.0, "swirls": true}, "speed_per_growth": 0.0767166, "spread": 0.01}]
+        }
+      }
+    },
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:self",
+        "applied_effects": {
+          "targeting_mode": "all",
+          "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_150"},
+          "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "ds_night_striker_addon:night_striker_plasma_particle_3", "duration": 20.0, "swirls": true}, "secondary_particle": {"type": "ds_night_striker_addon:night_striker_plasma_particle_4", "duration": 30.0, "swirls": true}, "speed_per_growth": 0.0664397, "spread": 0.01}]
+        }
+      }
+    },
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:self",
+        "applied_effects": {
+          "targeting_mode": "all",
+          "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_207"},
+          "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "ds_night_striker_addon:night_striker_plasma_particle_3", "duration": 20.0, "swirls": true}, "secondary_particle": {"type": "ds_night_striker_addon:night_striker_plasma_particle_4", "duration": 30.0, "swirls": true}, "speed_per_growth": 0.0591457, "spread": 0.01}]
+        }
+      }
+    },
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:self",
+        "applied_effects": {
+          "targeting_mode": "all",
+          "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_263"},
+          "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "ds_night_striker_addon:night_striker_plasma_particle_3", "duration": 20.0, "swirls": true}, "secondary_particle": {"type": "ds_night_striker_addon:night_striker_plasma_particle_4", "duration": 30.0, "swirls": true}, "speed_per_growth": 0.0559746, "spread": 0.01}]
+        }
+      }
+    },
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:self",
+        "applied_effects": {
+          "targeting_mode": "all",
+          "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_282"},
+          "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "ds_night_striker_addon:night_striker_plasma_particle_3", "duration": 20.0, "swirls": true}, "secondary_particle": {"type": "ds_night_striker_addon:night_striker_plasma_particle_4", "duration": 30.0, "swirls": true}, "speed_per_growth": 0.0541529, "spread": 0.01}]
+        }
+      }
+    }
+  ],
+  "activation": {
+    "activation_type": "dragonsurvival:channeled",
+    "animations": {
+      "looping": {
+        "animation_key": "breath",
+        "layer": "BREATH",
+        "locks_neck": false,
+        "locks_tail": false,
+        "transition_length": 5
+      },
+      "start_and_charging": {
+        "animation_key": "spell_charge",
+        "layer": "BREATH",
+        "locks_neck": false,
+        "locks_tail": false,
+        "transition_length": 5
+      }
+    },
+    "cast_time": 20.0,
+    "continuous_mana_cost": {
+      "type": "ticking",
+      "amount": 0.025
+    },
+    "cooldown": 40.0,
+    "sound": {
+      "end": "dragonsurvival:storm_breath_end",
+      "looping": "dragonsurvival:storm_breath_loop",
+      "start": "dragonsurvival:storm_breath_start"
+    }
+  },
+  "icon": {
+    "texture_entries": [
+      {
+        "from_level": 0,
+        "texture_resource": "dragonsurvival:abilities/night_striker/night_striker_plazma_breath_0"
+      },
+      {
+        "from_level": 1,
+        "texture_resource": "dragonsurvival:abilities/night_striker/night_striker_plazma_breath"
+      },
+      {
+        "from_level": 2,
+        "texture_resource": "dragonsurvival:abilities/night_striker/night_striker_plazma_breath"
+      },
+      {
+        "from_level": 3,
+        "texture_resource": "dragonsurvival:abilities/night_striker/night_striker_plazma_breath"
+      },
+      {
+        "from_level": 4,
+        "texture_resource": "dragonsurvival:abilities/night_striker/night_striker_plazma_breath"
+      }
+    ]
+  },
+  "upgrade": {
+    "growth_requirement": {
+      "type": "minecraft:lookup",
+      "fallback": 60,
+      "values": [
+        25.0,
+        35.0,
+        45.0,
+        60.0
+      ]
+    },
+    "maximum_level": 4,
+    "upgrade_type": "dragonsurvival:dragon_growth"
+  }
+}

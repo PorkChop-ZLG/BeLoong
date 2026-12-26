@@ -74,15 +74,6 @@
                         "base": 0.1,
                         "per_level_above_first": 0.1
                       },
-                      "attribute": "dragonsurvival:dragon_breath_range",
-                      "operation": "add_multiplied_base"
-                    },
-                    {
-                      "amount": {
-                        "type": "minecraft:linear",
-                        "base": 0.1,
-                        "per_level_above_first": 0.1
-                      },
                       "attribute": "irons_spellbooks:max_mana",
                       "operation": "add_multiplied_base"
                     },

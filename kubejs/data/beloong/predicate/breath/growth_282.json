@@ -1,0 +1,14 @@
+{
+  "condition": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "type_specific": {
+      "type": "dragonsurvival:dragon_predicate",
+      "stage_specific": {
+        "growth": {
+          "min": 282
+        }
+      }
+    }
+  }
+}

@@ -51,27 +51,133 @@
     },
     {
       "target_selection": {
+        "target_type": "dragonsurvival:self",
         "applied_effects": {
-          "entity_effect": [
-            {
-              "effect_type": "dragonsurvival:breath_particles",
-              "main_particle": {
-                "type": "dragonsurvival:sun",
-                "duration": 37,
-                "swirls": true
-              },
-              "secondary_particle": {
-                "type": "dragonsurvival:large_sun",
-                "duration": 37,
-                "swirls": false
-              },
-              "speed_per_growth": 0.0083,
-              "spread": 0.02
-            }
-          ],
-          "targeting_mode": "all"
-        },
-        "target_type": "dragonsurvival:self"
+          "targeting_mode": "all",
+          "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_10"},
+          "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "dragonsurvival:sun", "duration": 37, "swirls": true}, "secondary_particle": {"type": "dragonsurvival:large_sun", "duration": 37, "swirls": false}, "speed_per_growth": 0.0313708, "spread": 0.02}]
+        }
+      },
+      "trigger_rate": 1
+    },
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:self",
+        "applied_effects": {
+          "targeting_mode": "all",
+          "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_14"},
+          "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "dragonsurvival:sun", "duration": 37, "swirls": true}, "secondary_particle": {"type": "dragonsurvival:large_sun", "duration": 37, "swirls": false}, "speed_per_growth": 0.0221441, "spread": 0.02}]
+        }
+      },
+      "trigger_rate": 1
+    },
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:self",
+        "applied_effects": {
+          "targeting_mode": "all",
+          "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_20"},
+          "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "dragonsurvival:sun", "duration": 37, "swirls": true}, "secondary_particle": {"type": "dragonsurvival:large_sun", "duration": 37, "swirls": false}, "speed_per_growth": 0.015058, "spread": 0.02}]
+        }
+      },
+      "trigger_rate": 1
+    },
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:self",
+        "applied_effects": {
+          "targeting_mode": "all",
+          "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_30"},
+          "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "dragonsurvival:sun", "duration": 37, "swirls": true}, "secondary_particle": {"type": "dragonsurvival:large_sun", "duration": 37, "swirls": false}, "speed_per_growth": 0.0107557, "spread": 0.02}]
+        }
+      },
+      "trigger_rate": 1
+    },
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:self",
+        "applied_effects": {
+          "targeting_mode": "all",
+          "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_40"},
+          "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "dragonsurvival:sun", "duration": 37, "swirls": true}, "secondary_particle": {"type": "dragonsurvival:large_sun", "duration": 37, "swirls": false}, "speed_per_growth": 0.0083656, "spread": 0.02}]
+        }
+      },
+      "trigger_rate": 1
+    },
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:self",
+        "applied_effects": {
+          "targeting_mode": "all",
+          "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_50"},
+          "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "dragonsurvival:sun", "duration": 37, "swirls": true}, "secondary_particle": {"type": "dragonsurvival:large_sun", "duration": 37, "swirls": false}, "speed_per_growth": 0.0069016, "spread": 0.02}]
+        }
+      },
+      "trigger_rate": 1
+    },
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:self",
+        "applied_effects": {
+          "targeting_mode": "all",
+          "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_70"},
+          "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "dragonsurvival:sun", "duration": 37, "swirls": true}, "secondary_particle": {"type": "dragonsurvival:large_sun", "duration": 37, "swirls": false}, "speed_per_growth": 0.0061173, "spread": 0.02}]
+        }
+      },
+      "trigger_rate": 1
+    },
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:self",
+        "applied_effects": {
+          "targeting_mode": "all",
+          "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_90"},
+          "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "dragonsurvival:sun", "duration": 37, "swirls": true}, "secondary_particle": {"type": "dragonsurvival:large_sun", "duration": 37, "swirls": false}, "speed_per_growth": 0.005333, "spread": 0.02}]
+        }
+      },
+      "trigger_rate": 1
+    },
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:self",
+        "applied_effects": {
+          "targeting_mode": "all",
+          "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_150"},
+          "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "dragonsurvival:sun", "duration": 37, "swirls": true}, "secondary_particle": {"type": "dragonsurvival:large_sun", "duration": 37, "swirls": false}, "speed_per_growth": 0.0046186, "spread": 0.02}]
+        }
+      },
+      "trigger_rate": 1
+    },
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:self",
+        "applied_effects": {
+          "targeting_mode": "all",
+          "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_207"},
+          "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "dragonsurvival:sun", "duration": 37, "swirls": true}, "secondary_particle": {"type": "dragonsurvival:large_sun", "duration": 37, "swirls": false}, "speed_per_growth": 0.0041116, "spread": 0.02}]
+        }
+      },
+      "trigger_rate": 1
+    },
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:self",
+        "applied_effects": {
+          "targeting_mode": "all",
+          "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_263"},
+          "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "dragonsurvival:sun", "duration": 37, "swirls": true}, "secondary_particle": {"type": "dragonsurvival:large_sun", "duration": 37, "swirls": false}, "speed_per_growth": 0.0038911, "spread": 0.02}]
+        }
+      },
+      "trigger_rate": 1
+    },
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:self",
+        "applied_effects": {
+          "targeting_mode": "all",
+          "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_282"},
+          "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "dragonsurvival:sun", "duration": 37, "swirls": true}, "secondary_particle": {"type": "dragonsurvival:large_sun", "duration": 37, "swirls": false}, "speed_per_growth": 0.0037645, "spread": 0.02}]
+        }
       },
       "trigger_rate": 1
     },
