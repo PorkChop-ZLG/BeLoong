@@ -1,42 +1,75 @@
 {
   "prompt": "beloong.opening.continue",
-  "promptAt": 10500,
+  "promptAt": 15500,
   "captions": [
     {
       "key": "beloong.opening.cry",
       "start": 600,
-      "fadeIn": 200,
-      "end": 2800,
-      "fadeOut": 420,
+      "fadeIn": 150,
+      "end": 1800,
+      "fadeOut": 180,
       "row": 0,
-      "scale": 1.3
+      "scale": 1
+    },
+    {
+      "key": "beloong.opening.cry",
+      "start": 2000,
+      "fadeIn": 120,
+      "end": 3200,
+      "fadeOut": 150,
+      "row": 0,
+      "scale": 1.5
+    },
+    {
+      "key": "beloong.opening.cry",
+      "start": 3400,
+      "fadeIn": 90,
+      "end": 5400,
+      "fadeOut": 95,
+      "row": 0,
+      "scale": 2
     },
     {
       "key": "beloong.opening.dream",
-      "start": 3200,
-      "fadeIn": 800,
-      "end": 0,
-      "fadeOut": 0,
-      "row": -1,
+      "start": 6000,
+      "fadeIn": 420,
+      "end": 9000,
+      "fadeOut": 320,
+      "row": 0,
       "scale": 1
     },
     {
       "key": "beloong.opening.nightmare",
-      "start": 3200,
-      "fadeIn": 800,
-      "end": 0,
-      "fadeOut": 0,
+      "start": 9300,
+      "fadeIn": 450,
+      "end": 12000,
+      "fadeOut": 340,
       "row": 0,
       "scale": 1
     },
     {
       "key": "beloong.opening.echo",
-      "start": 7000,
-      "fadeIn": 1050,
+      "start": 12300,
+      "fadeIn": 680,
       "end": 0,
       "fadeOut": 0,
-      "row": 2,
+      "row": 0,
       "scale": 1
     }
+  ],
+  "sounds": [
+    {"id": "beloong:opening.wind", "start": 0, "volume": 1, "pitch": 1, "end": 5400, "fadeIn": 250, "fadeOut": 200},
+    {"id": "beloong:opening.heartbeat", "start": 600, "volume": 0.416, "pitch": 0.92},
+    {"id": "beloong:opening.wings", "start": 1620, "volume": 0.116, "pitch": 0.88},
+    {"id": "beloong:opening.heartbeat", "start": 2000, "volume": 0.612, "pitch": 1},
+    {"id": "beloong:opening.rumble", "start": 2180, "volume": 0.25, "pitch": 0.84, "end": 5400, "fadeIn": 0, "fadeOut": 420},
+    {"id": "beloong:opening.heartbeat", "start": 3400, "volume": 0.854, "pitch": 1.05},
+    {"id": "beloong:opening.inhale", "start": 5970, "volume": 0.746, "pitch": 0.94},
+    {"id": "beloong:opening.heartbeat", "start": 6220, "volume": 0.346, "pitch": 1.07},
+    {"id": "beloong:opening.heartbeat", "start": 7320, "volume": 0.2710, "pitch": 1.01},
+    {"id": "beloong:opening.heartbeat", "start": 8550, "volume": 0.2190, "pitch": 0.98},
+    {"id": "beloong:opening.heartbeat", "start": 9930, "volume": 0.1430, "pitch": 0.94},
+    {"id": "beloong:opening.heartbeat", "start": 11450, "volume": 0.0864, "pitch": 0.93},
+    {"id": "beloong:opening.echo", "start": 12360, "volume": 0.5, "pitch": 0.96, "end": 16360, "fadeIn": 570, "fadeOut": 840}
   ]
 }

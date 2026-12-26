@@ -1,0 +1,8 @@
+{
+  "opening.wind": { "sounds": [{ "name": "minecraft:ambient/nether/soulsand_valley/wind4", "preload": true }] },
+  "opening.heartbeat": { "sounds": [{ "name": "minecraft:mob/warden/heartbeat_1", "preload": true }] },
+  "opening.wings": { "sounds": [{ "name": "iceandfire:mobs/dragon/flight_0", "preload": true }] },
+  "opening.rumble": { "sounds": [{ "name": "mowziesmobs:effects/geomancy/rumble_1", "preload": true }] },
+  "opening.inhale": { "sounds": [{ "name": "mowziesmobs:entity/umvuthana/inhale", "preload": true }] },
+  "opening.echo": { "sounds": [{ "name": "iceandfire:mobs/dragon/ice/adult_die_0", "preload": true }] }
+}
