@@ -870,6 +870,17 @@
 					}
 					type: "item"
 				}
+				{
+					id: "035FF33BB5454732"
+					item: {
+						components: {
+							"beloong:essence_skill": "beloong:execute"
+						}
+						count: 1
+						id: "beloong:dark_essence"
+					}
+					type: "item"
+				}
 			]
 			shape: "octagon"
 			size: 3.0d

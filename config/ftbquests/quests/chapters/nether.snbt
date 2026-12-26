@@ -1316,6 +1316,17 @@
 					}
 					type: "item"
 				}
+				{
+					id: "3F1EE53CB1F11010"
+					item: {
+						components: {
+							"beloong:essence_skill": "beloong:air_strike"
+						}
+						count: 1
+						id: "beloong:metal_essence"
+					}
+					type: "item"
+				}
 			]
 			shape: "square"
 			size: 3.5d
@@ -1914,6 +1925,17 @@
 					item: {
 						count: 1
 						id: "dragonsurvival:weak_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "2FA38A6D2D72FE38"
+					item: {
+						components: {
+							"beloong:essence_skill": "beloong:life_heal"
+						}
+						count: 1
+						id: "beloong:wood_essence"
 					}
 					type: "item"
 				}

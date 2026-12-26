@@ -913,6 +913,17 @@
 					}
 					type: "item"
 				}
+				{
+					id: "31B92C2BD7E9E8DA"
+					item: {
+						components: {
+							"beloong:essence_skill": "beloong:tp_loong_palace"
+						}
+						count: 1
+						id: "beloong:light_essence"
+					}
+					type: "item"
+				}
 			]
 			shape: "square"
 			size: 2.35d
