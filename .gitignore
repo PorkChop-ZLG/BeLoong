@@ -11,6 +11,7 @@ crash-reports/
 CustomSkinLoader/
 data/
 datapacks/
+!/config/paxi/datapacks/
 debug/
 defaultconfigs/
 downloads/
