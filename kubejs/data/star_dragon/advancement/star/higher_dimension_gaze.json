@@ -12,7 +12,7 @@
       "trigger": "dragonsurvival:upgrade_ability",
       "conditions": {
         "ability": "star_dragon:true_gravity_field",
-        "level": 6
+        "level": 4
       }
     },
     "master_sun_protection": {
@@ -33,7 +33,7 @@
       "trigger": "dragonsurvival:upgrade_ability",
       "conditions": {
         "ability": "star_dragon:star_laser",
-        "level": 6
+        "level": 3
       }
     },
     "master_glowing": {
@@ -68,7 +68,7 @@
       "trigger": "dragonsurvival:upgrade_ability",
       "conditions": {
         "ability": "star_dragon:black_hole",
-        "level": 6
+        "level": 5
       }
     },
     "master_gravitational_field": {
@@ -89,7 +89,7 @@
       "trigger": "dragonsurvival:upgrade_ability",
       "conditions": {
         "ability": "star_dragon:supernova_explosion",
-        "level": 6
+        "level": 3
       }
     },
     "master_control_time": {
@@ -145,7 +145,7 @@
       "trigger": "dragonsurvival:upgrade_ability",
       "conditions": {
         "ability": "star_dragon:meteor_shower",
-        "level": 6
+        "level": 2
       }
     },
     "master_astral_view": {
@@ -166,7 +166,7 @@
       "trigger": "dragonsurvival:upgrade_ability",
       "conditions": {
         "ability": "star_dragon:white_hole",
-        "level": 6
+        "level": 4
       }
     },
     "reach_level_300": {
