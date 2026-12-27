@@ -480,7 +480,7 @@
 		#Multiplies health of Posessed Paladin.
 		# Default: 1.0
 		# Range: 0.0 ~ 1000.0
-		"Posessed Paladin Health Multiplier" = 56.0
+		"Posessed Paladin Health Multiplier" = 24.0
 		#Damage Cap
 		# Default: 21.0
 		# Range: 0.0 ~ 1000.0

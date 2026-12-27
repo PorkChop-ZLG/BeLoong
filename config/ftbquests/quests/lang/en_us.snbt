@@ -1728,9 +1728,9 @@
 	quest.1AA55A95262C406C.title: "Exchange: Ark of the Cosmos"
 	quest.1ACB04A36A9C62B9.quest_desc: [
 		"&l&d「Possessed Paladin」 &7[Chapter 5 · Act 2]"
-		"&6Health: &a9520"
+		"&6Health: &a9600"
 		"&6Attack: &c72~88 &7(Heavy Slash 193 / Burst 358)"
-		"&6Armor: &715 &8| &6Damage Cap: &eNone"
+		"&6Armor: &712 &7(Toughness 3) &8| &6Damage Cap: &eNone"
 		""
 		"&l&dSpawn"
 		"&9Explorer's Compass: &bCollapsed Kingdom&r"
