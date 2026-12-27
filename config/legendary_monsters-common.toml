@@ -280,7 +280,7 @@
 		#Cloud Golem can Charge once more after missing when he is low on HP
 		"Allow Cloud Golem Charge once More" = true
 		#Enables/Disables Cloud Golem Invulnerability Time (this boss is not getting schredded in 0.5seconds by frame - ignore weapons)
-		"Allow Cloud Golem Invulnerability Time" = true
+		"Allow Cloud Golem Invulnerability Time" = false
 
 	["Mob Settings"."General Settings"]
 		#allow Camera Shake
@@ -488,7 +488,7 @@
 		#Enables/Disables Projectile Immunity for Posessed Paladin
 		"Allow Posessed Paladin Projectile Immunity" = false
 		#Allow Possesed Paladin Invulnerability Time
-		"Allow Possesed Paladin Invulnerability Time" = true
+		"Allow Possesed Paladin Invulnerability Time" = false
 
 	["Mob Settings"."Beheaded Knight Settings"]
 		#Multiplies damage dealt by Beheaded Knight
@@ -686,7 +686,7 @@
 		# Range: 0.0 ~ 1000.0
 		DamageCap = 1000.0
 		#ON/OFF Obliterator I Frame protection
-		"The Obliterator Invulnerability Time" = true
+		"The Obliterator Invulnerability Time" = false
 		#Increases/Decreases Anti Cheese(Airborne Variation) distance which makes the Boss invulnerable when player has a high ground, default is -4 below the boss and 4 above. chaning the value will change both '-' and '+' values.
 		# Default: 3
 		# Range: 0 ~ 1000
