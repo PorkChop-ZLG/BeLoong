@@ -66,26 +66,6 @@
 		{
 			dependencies: ["038BE99D4FE3442D"]
 			icon: {
-				id: "minecraft:writable_book"
-			}
-			id: "563FC8788BBCE015"
-			optional: true
-			rewards: [{
-				id: "0E17BEA5A629B326"
-				type: "xp"
-				xp: 100
-			}]
-			size: 2.0d
-			tasks: [{
-				id: "0CF5B238719A3503"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: -2.0d
-		}
-		{
-			dependencies: ["038BE99D4FE3442D"]
-			icon: {
 				id: "minecraft:elytra"
 			}
 			id: "77457906D3353B69"
@@ -181,7 +161,7 @@
 				type: "checkmark"
 			}]
 			x: 0.0d
-			y: 5.25d
+			y: -2.0d
 		}
 	]
 }

@@ -1,0 +1,18 @@
+#预先排除不可落脚的面，保留原有随机序列、顺序和寻路判定。
+leapCandidates = true
+#在一次跳跃选点内复用相邻方块状态。
+leapBlockWindow = true
+#仅在同一轮落点筛选中共用步行路径类型，不复用路径或碰撞结果。
+leapPathTypes = true
+#通过服务端实体索引查找山魈首领。
+elokosaLeader = true
+#通过服务端实体索引查找乌姆塔纳随从的首领。
+umvuthanaLeader = true
+#已驯服动物跳过无效的威胁搜索。
+tamedAvoidance = true
+#同一动物的躲避目标共享一次附近威胁筛查。
+animalAvoidance = true
+#村民的躲避目标共享一次附近威胁筛查。
+villagerAvoidance = true
+#在单次路径捷径检查内复用方块路径类型。
+shortcutPathTypes = true

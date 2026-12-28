@@ -1,0 +1,8 @@
+#变形层完全透明时跳过模型重绘。
+skipTransparentTransform = true
+#手心月相层略过完全透明的骨骼，替换贴图时恢复原绘制。
+skipTransparentPawBones = true
+#手心月相层跳过整棵透明的骨骼分支，保留动态关节和矩阵跟踪。
+skipTransparentPawBranches = true
+#省略零权重的移动动画，保留手臂可见性变化。
+skipZeroWeightMotion = true
