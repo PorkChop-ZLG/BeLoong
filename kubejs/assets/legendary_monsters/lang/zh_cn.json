@@ -440,8 +440,8 @@
 
   "item.legendary_monsters.chorus_cannon2": "§7对敌人施加紫颂侵染效果",
 
-  "item.legendary_monsters.spiky_shield1": "§6特殊能力: §7 格挡时反弹伤害给敌人",
-  "item.legendary_monsters.spiky_shield2": "§7750%概率赋予敌人[流血]效果",
+  "item.legendary_monsters.spiky_shield1": "§6特殊能力: §7成功格挡近战攻击时",
+  "item.legendary_monsters.spiky_shield2": "§7有50%概率对攻击者造成反伤",
   "item.legendary_monsters.spiky_shield3": "§2[伤害: 5 + 敌人攻击伤害的25%] ",
   "item.legendary_monsters.spiky_shield4": "§6[格挡时触发]",
 
@@ -645,7 +645,7 @@
 
   "item.legendary_monsters.annihilator_helmet1" : "注视末影人时不会激怒它们，按'C'键可瞬间传送至你视线所及位置（15格范围内）",
 
-  "item.legendary_monsters.annihilator_chestplate1" : "当生命值低于一半时，湮灭之力会在你身上爆炸，并使你获得3秒无敌状态",
+  "item.legendary_monsters.annihilator_chestplate1" : "生命值降至一半或更低时，湮灭之力在你周围爆发，使你无敌 4 秒。",
 
   "item.legendary_monsters.bottled_lightning" : "瓶装闪电",
 

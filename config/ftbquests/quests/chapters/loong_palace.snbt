@@ -584,7 +584,7 @@
 			tasks: [{
 				advancement: "beloong:beloong/arena_waystone"
 				criterion: ""
-				id: "51FABC051B7D60CD"
+				id: "506EB3E8CA73346C"
 				type: "advancement"
 			}]
 			x: 21.0d
@@ -830,7 +830,7 @@
 				advancement: "beloong:beloong/skip_beginner_tutorial"
 				criterion: ""
 				disable_toast: true
-				id: "51C247484A3AF4FF"
+				id: "4E23EC50BA513A1B"
 				type: "advancement"
 			}]
 			x: -28.0d

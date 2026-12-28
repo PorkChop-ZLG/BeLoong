@@ -645,7 +645,7 @@
 
   "item.legendary_monsters.annihilator_helmet1" : "You don't aggro endermen when you look at them, Press 'C' key to instantly teleport to position you are looking at (in 15 block range)",
 
-  "item.legendary_monsters.annihilator_chestplate1" : "When you are at half a health or lower an Annihilation Supernova explodes at your position, and you become invulnerable for 3 seconds.",
+  "item.legendary_monsters.annihilator_chestplate1" : "At half health or less, an Annihilation Supernova erupts around you and makes you invulnerable for 4 seconds.",
 
   "item.legendary_monsters.bottled_lightning" : "Bottled Lightning",
 

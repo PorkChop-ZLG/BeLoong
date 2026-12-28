@@ -180,7 +180,7 @@
 			size: 4.16666667d
 			tasks: [{
 				consume_items: false
-				id: "6D58EB64DC477CFC"
+				id: "43FE467E6FADBB85"
 				item: { count: 1, id: "kubejs:progenitor_dragon_power" }
 				type: "item"
 			}]

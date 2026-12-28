@@ -38,7 +38,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "67AD4BAC0014BBD4"
+				id: "6E01DF8C1AB0EC1B"
 				item: { count: 1, id: "beloong:ender_dragon_trophy" }
 				type: "item"
 			}]
@@ -75,7 +75,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "5335D7A3215B7B46"
+				id: "0F83F3367AE48DA7"
 				item: { count: 1, id: "beloong:wither_trophy" }
 				type: "item"
 			}]
@@ -112,7 +112,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "42234F46F5FBC54E"
+				id: "217823AEBD28C8DE"
 				item: { count: 1, id: "beloong:warden_trophy" }
 				type: "item"
 			}]
@@ -136,7 +136,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "030ED0A90BC35D30"
+				id: "13F3EA90AA5036C8"
 				item: { count: 1, id: "twilightforest:naga_trophy" }
 				type: "item"
 			}]
@@ -160,7 +160,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "55DD2C8F4B8DE41C"
+				id: "27EE5C33CD2DA21D"
 				item: { count: 1, id: "twilightforest:lich_trophy" }
 				type: "item"
 			}]
@@ -184,7 +184,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "3F0F02E065EF6AC3"
+				id: "4643A909607E3FD6"
 				item: { count: 1, id: "twilightforest:minoshroom_trophy" }
 				type: "item"
 			}]
@@ -208,7 +208,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "371E183245FE12FB"
+				id: "66D69CDA967B3BB3"
 				item: { count: 1, id: "twilightforest:hydra_trophy" }
 				type: "item"
 			}]
@@ -232,7 +232,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "22163A93579A1E17"
+				id: "592ADCFAF66CC7F0"
 				item: { count: 1, id: "twilightforest:knight_phantom_trophy" }
 				type: "item"
 			}]
@@ -256,7 +256,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "0F6994C3F6EDA743"
+				id: "654C0E28ED4A2E51"
 				item: { count: 1, id: "twilightforest:ur_ghast_trophy" }
 				type: "item"
 			}]
@@ -280,7 +280,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "0B54C96BE6DDD2FA"
+				id: "2A1C8A35AB445C11"
 				item: { count: 1, id: "twilightforest:alpha_yeti_trophy" }
 				type: "item"
 			}]
@@ -304,7 +304,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "56393F6F352AFCF7"
+				id: "61411C5563C73797"
 				item: { count: 1, id: "twilightforest:snow_queen_trophy" }
 				type: "item"
 			}]
@@ -349,7 +349,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "07DDF0C1B4EDEED6"
+				id: "65DD3D3FA28FC3E6"
 				item: { count: 1, id: "beloong:the_gatekeeper_trophy" }
 				type: "item"
 			}]
@@ -394,7 +394,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "64157E141E34634B"
+				id: "29953478EF1CB0DD"
 				item: { count: 1, id: "beloong:lunar_monstrosity_trophy" }
 				type: "item"
 			}]
@@ -439,7 +439,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "4D06B000AA7C7637"
+				id: "17A8731A300FD195"
 				item: { count: 1, id: "beloong:starlight_golem_trophy" }
 				type: "item"
 			}]
@@ -475,7 +475,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "76A855EAE782CDBC"
+				id: "63328D213F10D26F"
 				item: { count: 1, id: "beloong:netherite_monstrosity_trophy" }
 				type: "item"
 			}]
@@ -511,7 +511,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "2D2785566053B822"
+				id: "1D096EEE3E810AE0"
 				item: { count: 1, id: "beloong:ender_guardian_trophy" }
 				type: "item"
 			}]
@@ -547,7 +547,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "5B9136755E201ACE"
+				id: "6937DF9B5B6E778A"
 				item: { count: 1, id: "beloong:ignis_trophy" }
 				type: "item"
 			}]
@@ -583,7 +583,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "6AFD81A1B1CDD198"
+				id: "136919A5E4383B28"
 				item: { count: 1, id: "beloong:the_harbinger_trophy" }
 				type: "item"
 			}]
@@ -619,7 +619,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "27B99C2D7AD0DA4C"
+				id: "75899C12873AEF06"
 				item: { count: 1, id: "beloong:the_leviathan_trophy" }
 				type: "item"
 			}]
@@ -655,7 +655,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "6A723BE2E0EFE799"
+				id: "27C414F64AE95D11"
 				item: { count: 1, id: "beloong:ancient_remnant_trophy" }
 				type: "item"
 			}]
@@ -691,7 +691,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "7A6367E1E15BFC62"
+				id: "1B1A7B4A41621199"
 				item: { count: 1, id: "beloong:maledictus_trophy" }
 				type: "item"
 			}]
@@ -728,7 +728,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "1E6392A3FA3CBF30"
+				id: "14E6FF43CB91B316"
 				item: { count: 1, id: "beloong:gauntlet_trophy" }
 				type: "item"
 			}]
@@ -765,7 +765,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "7979FDBF1371F076"
+				id: "3C83AED9A5E81859"
 				item: { count: 1, id: "beloong:obsidilith_trophy" }
 				type: "item"
 			}]
@@ -802,7 +802,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "74D85E72CC6BD6D4"
+				id: "3997B1D29E98FB41"
 				item: { count: 1, id: "beloong:night_lich_trophy" }
 				type: "item"
 			}]
@@ -839,7 +839,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "1847184F9A86629F"
+				id: "41909562B6DEF290"
 				item: { count: 1, id: "beloong:void_blossom_trophy" }
 				type: "item"
 			}]
@@ -907,7 +907,7 @@
 			size: 2.0d
 			tasks: [{
 				consume_items: true
-				id: "72C6340EC12C515D"
+				id: "2E4099E4F91F38F4"
 				item: { count: 1, id: "beloong:dead_king_trophy" }
 				type: "item"
 			}]
@@ -946,7 +946,7 @@
 			size: 2.0d
 			tasks: [{
 				consume_items: true
-				id: "5D95D959B837AFC3"
+				id: "4D94AE0ECA51DCAC"
 				item: { count: 1, id: "beloong:fire_boss_trophy" }
 				type: "item"
 			}]
@@ -985,7 +985,7 @@
 			size: 2.0d
 			tasks: [{
 				consume_items: true
-				id: "14A05E95F1121AAA"
+				id: "07E77A6DE828A2B3"
 				item: { count: 1, id: "beloong:dark_doppelganger_trophy" }
 				type: "item"
 			}]
@@ -1021,7 +1021,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "3D0224BE5AE7DF82"
+				id: "6AAC42C9D772A7E3"
 				item: { count: 1, id: "beloong:scylla_trophy" }
 				type: "item"
 			}]
@@ -1247,7 +1247,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "4226C26F54206A83"
+				id: "0A998991BA587C05"
 				item: { count: 1, id: "beloong:ferrous_wroughtnaut_trophy" }
 				type: "item"
 			}]
@@ -1284,7 +1284,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "74190067177C0076"
+				id: "7E17AD815DD94821"
 				item: { count: 1, id: "beloong:frostmaw_trophy" }
 				type: "item"
 			}]
@@ -1321,7 +1321,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "6AB287182DF96F2B"
+				id: "556AB0D0CB5771AE"
 				item: { count: 1, id: "beloong:sculptor_trophy" }
 				type: "item"
 			}]
@@ -1358,7 +1358,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "1879399A2819B0EE"
+				id: "70AB75CAE631AA5A"
 				item: { count: 1, id: "beloong:umvuthi_trophy" }
 				type: "item"
 			}]
@@ -1787,7 +1787,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "60D2865F071D89A5"
+				id: "66F37CE4A4C0339E"
 				item: { count: 1, id: "beloong:cloud_golem_trophy" }
 				type: "item"
 			}]
@@ -1815,7 +1815,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "222A434DE3E652E0"
+				id: "3A2FED1ED0376851"
 				item: { count: 1, id: "beloong:posessed_paladin_trophy" }
 				type: "item"
 			}]
@@ -1843,7 +1843,7 @@
 			]
 			tasks: [{
 				consume_items: true
-				id: "42D9D7611F714D10"
+				id: "7AF597DCF1B11B97"
 				item: { count: 1, id: "beloong:the_obliterator_trophy" }
 				type: "item"
 			}]
