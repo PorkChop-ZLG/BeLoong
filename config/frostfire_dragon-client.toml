@@ -1,3 +1,15 @@
 #Frostfire Crystal Aegis HUD display mode.
 #Allowed Values: COMPACT, OVERLAY
 display_mode = "COMPACT"
+#Target filter used by Twin Crystals.
+#Allowed Values: ALL, HOSTILE, FROSTFIRE
+target_filter = "ALL"
+#Target priority used by Twin Crystals.
+#Allowed Values: NEAREST, LOWEST_HEALTH, FROSTFIRE_FIRST
+target_priority = "NEAREST"
+#Target filter used by Frostfire Weapon.
+#Allowed Values: ALL, HOSTILE, FROSTFIRE
+weapon_target_filter = "ALL"
+#Target priority used by Frostfire Weapon.
+#Allowed Values: NEAREST, LOWEST_HEALTH, FROSTFIRE_FIRST
+weapon_target_priority = "NEAREST"
