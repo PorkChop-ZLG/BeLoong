@@ -1,0 +1,17 @@
+{
+  "moogs_structures.config.title": "Moog 的結構設定",
+  "moogs_structures.config.reload_notice": "返回標題畫面並重新進入世界後，變更將對新生成的區塊生效。",
+  "moogs_structures.config.category.replace_vanilla": "替換原版結構",
+  "moogs_structures.config.category.structures": "結構清單",
+  "moogs_structures.config.universal_frequency": "全域生成頻率",
+  "moogs_structures.config.universal_frequency.tooltip": "控制此處所有結構的常見程度。2x 表示生成數量大約加倍。",
+  "moogs_structures.config.all_of_mod": "全部 %s",
+  "moogs_structures.config.mod_frequency.tooltip": "控制此模組結構的常見程度。",
+  "moogs_structures.config.preview": "預覽",
+  "moogs_structures.config.preview.unavailable": "此模組暫無預覽。",
+  "moogs_structures.config.enabled": "已啟用",
+  "moogs_structures.config.disabled": "已停用",
+  "moogs_structures.config.turned_off_by": "%s：已被 %s 關閉",
+  "moogs_structures.cloth_required.title": "Moog 的結構前置庫",
+  "moogs_structures.cloth_required.message": "Moog 的結構前置庫設定介面需要 Cloth Config API。請安裝後再於遊戲內設定。"
+}

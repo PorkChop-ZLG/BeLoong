@@ -1,0 +1,17 @@
+{
+  "moogs_structures.config.title": "Cấu Hình Moog's Structures",
+  "moogs_structures.config.reload_notice": "Thay đổi sẽ áp dụng cho các chunk mới sau khi bạn thoát về màn hình chính và vào lại thế giới.",
+  "moogs_structures.config.category.replace_vanilla": "Thay Thế Công Trình Nguyên Bản",
+  "moogs_structures.config.category.structures": "Công Trình",
+  "moogs_structures.config.universal_frequency": "Tần suất toàn cục",
+  "moogs_structures.config.universal_frequency.tooltip": "Độ phổ biến của mọi công trình tại đây. 2x nghĩa là nhiều gấp khoảng hai lần.",
+  "moogs_structures.config.all_of_mod": "Tất cả %s",
+  "moogs_structures.config.mod_frequency.tooltip": "Độ phổ biến của các công trình thuộc mod này.",
+  "moogs_structures.config.preview": "Xem trước",
+  "moogs_structures.config.preview.unavailable": "Mod này chưa có ảnh xem trước.",
+  "moogs_structures.config.enabled": "Đã bật",
+  "moogs_structures.config.disabled": "Đã tắt",
+  "moogs_structures.config.turned_off_by": "%s: đã bị tắt bởi %s",
+  "moogs_structures.cloth_required.title": "Moog's Structure Lib",
+  "moogs_structures.cloth_required.message": "Màn hình cấu hình của Moog's Structure Lib yêu cầu Cloth Config API. Hãy cài đặt để cấu hình trong trò chơi."
+}

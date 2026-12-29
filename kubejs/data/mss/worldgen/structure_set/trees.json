@@ -2,9 +2,10 @@
   "structures": [],
   "placement": {
     "type": "moogs_structures:advanced_random_spread",
-    "salt": 663654858,
-    "spacing": 186,
-    "separation": 82,
+    "frequency": 0.6,
+    "salt": 731846205,
+    "spacing": 58,
+    "separation": 29,
     "min_distance_from_world_origin": 250
   }
 }
