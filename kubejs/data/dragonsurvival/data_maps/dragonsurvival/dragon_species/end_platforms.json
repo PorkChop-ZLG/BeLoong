@@ -26,74 +26,74 @@
     },
     "dragonsurvival:tundra_dragon": {
       "spawn_position": [
-        -200,
+        -141,
         50,
-        0
+        -141
       ],
       "structure": "dragonsurvival:end_spawn_platforms/tundra_end_spawn_platform"
     },
     "dragonsurvival:tundra_dragon_human": {
       "spawn_position": [
-        -200,
+        -141,
         50,
-        0
+        -141
       ],
       "structure": "dragonsurvival:end_spawn_platforms/tundra_end_spawn_platform"
     },
     "dragonsurvival:aether_dragon": {
       "spawn_position": [
-        150,
+        141,
         50,
-        150
+        141
       ],
       "structure": "dragonsurvival:end_spawn_platforms/aether_end_spawn_platform"
     },
     "dragonsurvival:aether_dragon_human": {
       "spawn_position": [
-        150,
+        141,
         50,
-        150
+        141
       ],
       "structure": "dragonsurvival:end_spawn_platforms/aether_end_spawn_platform"
     },
 
     "dragonsurvival:astral_dragon": {
       "spawn_position": [
-        -150,
+        -226,
         50,
-        -150
+        226
       ],
       "structure": "dragonsurvival:end_spawn_platforms/astral_end_spawn_platform"
     },
     "#dragonsurvival:crystcursed_dragon": {
       "spawn_position": [
-        -150,
+        -200,
         50,
-        150
+        0
       ],
       "structure": "dragonsurvival:end_spawn_platforms/crystcursed_end_spawn_platform"
     },
     "dragonsurvival:frostfire_dragon": {
       "spawn_position": [
-        0,
+        -226,
         50,
-        200
+        -226
       ],
-      "structure": "dragonsurvival:end_spawn_platforms/cave_end_spawn_platform"
+      "structure": "frostfire_dragon:end_spawn_platforms/frostfire_dragon_end_spawn_point"
     },
     "star_dragon:star_dragon": {
       "spawn_position": [
-        -200,
+        -141,
         50,
-        200
+        141
       ],
       "structure": "star_dragon:end_spawn_platforms/star_end_spawn_platform"
     },
     "dragonsurvival:wing_kirin": {
       "spawn_position": [
-        0,
+        226,
         200,
-        200
+        226
       ],
       "structure": "wing_kirin:end_spawn_platforms/end_spawn_platform"
     },
@@ -107,25 +107,25 @@
 		},
 		"dragonsurvival:annihilator_type_a": {
 			"spawn_position": [
-				-200,
+				-320,
 				50,
 				0
 			],
-			"structure": "dragonsurvival:end_spawn_platforms/cave_end_spawn_platform"
+			"structure": "beloong:end_spawn_platforms/annihilator_type_a_end_spawn_platform"
 		},
 		"dragonsurvival:night_striker": {
 			"spawn_position": [
-				200,
+				226,
 				50,
-				-200
+				-226
 			],
-			"structure": "dragonsurvival:end_spawn_platforms/cave_end_spawn_platform"
+			"structure": "beloong:end_spawn_platforms/night_striker_end_spawn_platform"
 		},
     "dragonsurvival:star_dragon_human": {
       "spawn_position": [
-        -200,
+        -141,
         50,
-        200
+        141
       ],
       "structure": "star_dragon:end_spawn_platforms/star_end_spawn_platform"
     }
