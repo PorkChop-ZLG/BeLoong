@@ -1,0 +1,242 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "name": "guaranteed",
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "artifacts:artifact_rarity_adjusted_chance",
+          "default_probability": 1.0
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/antidote_vessel",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/chorus_totem",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/feral_claws",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/fire_gauntlet",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/flame_pendant",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/flippers",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/kitty_slippers",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/lucky_scarf",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/obsidian_skull",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/pocket_piston",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/shock_pendant",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/vampiric_glove",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/villager_hat",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/withered_bracelet",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/bunny_hoppers",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/charm_of_shrinking",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/crystal_heart",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/power_glove",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/running_shoes",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/everlasting_beef",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/night_vision_goggles",
+          "weight": 5
+        }
+      ]
+    },
+    {
+      "name": "bonus",
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "artifacts:artifact_rarity_adjusted_chance",
+          "default_probability": 0.5
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/antidote_vessel",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/chorus_totem",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/feral_claws",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/fire_gauntlet",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/flame_pendant",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/flippers",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/kitty_slippers",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/lucky_scarf",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/obsidian_skull",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/pocket_piston",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/shock_pendant",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/vampiric_glove",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/villager_hat",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/withered_bracelet",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/bunny_hoppers",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/charm_of_shrinking",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/crystal_heart",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/power_glove",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/running_shoes",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/everlasting_beef",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/night_vision_goggles",
+          "weight": 5
+        }
+      ]
+    }
+  ],
+  "random_sequence": "beloong:inject/artifacts_mss_vault_ominous"
+}

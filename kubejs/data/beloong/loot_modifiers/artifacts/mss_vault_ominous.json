@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "mss:arena/vault_ominous"
+    }
+  ],
+  "table": "beloong:inject/artifacts_mss_vault_ominous"
+}

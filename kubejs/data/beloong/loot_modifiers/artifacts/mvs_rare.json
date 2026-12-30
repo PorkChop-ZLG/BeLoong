@@ -1,0 +1,55 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mvs:cartographer_tower"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mvs:cartographer_tower_books"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mvs:cathedral_rare"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mvs:crystal"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mvs:floating_islands"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mvs:houses_rare"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mvs:jungle_tower"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mvs:large_floating_island/geode_cache"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mvs:ocean_tower/treasure"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mvs:rare"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mvs:red_tower/treasure"
+        }
+      ]
+    }
+  ],
+  "table": "beloong:inject/artifacts_mvs_rare"
+}

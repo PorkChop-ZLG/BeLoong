@@ -1,0 +1,23 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mss:arena"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mss:arena/vault"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mss:castle_tower_top"
+        }
+      ]
+    }
+  ],
+  "table": "beloong:inject/artifacts_mss_vault"
+}

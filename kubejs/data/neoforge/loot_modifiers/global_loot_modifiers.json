@@ -29,6 +29,12 @@
     "beloong:trophies/umvuthi",
     "beloong:trophies/cloud_golem",
     "beloong:trophies/posessed_paladin",
-    "beloong:trophies/the_obliterator"
+    "beloong:trophies/the_obliterator",
+    "beloong:artifacts/mvs_common",
+    "beloong:artifacts/mvs_rare",
+    "beloong:artifacts/mss_common",
+    "beloong:artifacts/mss_rare",
+    "beloong:artifacts/mss_vault",
+    "beloong:artifacts/mss_vault_ominous"
   ]
 }

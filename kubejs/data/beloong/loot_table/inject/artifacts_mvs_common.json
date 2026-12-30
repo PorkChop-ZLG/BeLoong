@@ -1,0 +1,214 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "name": "main",
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "artifacts:artifact_rarity_adjusted_chance",
+          "default_probability": 0.08
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/anglers_hat",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/charm_of_sinking",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/cowboy_hat",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/drinking_hat",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/helium_flamingo",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/onion_ring",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/rooted_boots",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/scarf_of_invisibility",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/snorkel",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/strider_shoes",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/superstitious_hat",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/umbrella",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/warp_drive",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/whoopee_cushion",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/aqua_dashers",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/cloud_in_a_bottle",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/cross_necklace",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/digging_claws",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/golden_hook",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/panic_necklace",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/pickaxe_heater",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/snowshoes",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/steadfast_spikes",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/thorn_pendant",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/universal_attractor",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/antidote_vessel",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/chorus_totem",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/feral_claws",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/fire_gauntlet",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/flame_pendant",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/flippers",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/kitty_slippers",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/lucky_scarf",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/obsidian_skull",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/pocket_piston",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/shock_pendant",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/vampiric_glove",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/villager_hat",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "artifacts:items/withered_bracelet",
+          "weight": 3
+        }
+      ]
+    }
+  ],
+  "random_sequence": "beloong:inject/artifacts_mvs_common"
+}

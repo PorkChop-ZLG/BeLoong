@@ -1,0 +1,47 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mss:abandoned"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mss:arena_amethyst_cove"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mss:arena_dungeon_chest"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mss:arena_mossy_hallway_chest"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mss:general"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mss:houses_common"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mss:houses_uncommon"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mss:sparse"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mss:stash"
+        }
+      ]
+    }
+  ],
+  "table": "beloong:inject/artifacts_mss_common"
+}

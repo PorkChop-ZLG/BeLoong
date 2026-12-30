@@ -1,0 +1,23 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mss:crystal"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mss:houses_rare"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mss:rare"
+        }
+      ]
+    }
+  ],
+  "table": "beloong:inject/artifacts_mss_rare"
+}
