@@ -1990,6 +1990,14 @@
 					}
 					type: "item"
 				}
+				{
+					advancement: "beloong:beloong/chapter_5_complete"
+					auto: "invisible"
+					criterion: ""
+					id: "546F5360625EE1F5"
+					team_reward: false
+					type: "advancement"
+				}
 			]
 			shape: "octagon"
 			size: 3.0d

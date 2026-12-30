@@ -1,0 +1,30 @@
+{
+  "parent": "beloong:beloong/chapter_2_complete",
+  "criteria": {
+    "chapter_3_complete": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "beloong.advancement.beloong/chapter_3_complete.desc"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "count": 1,
+      "id": "twilightforest:hollow_oak_sapling"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "beloong.advancement.beloong/chapter_3_complete"
+    }
+  },
+  "requirements": [
+    [
+      "chapter_3_complete"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

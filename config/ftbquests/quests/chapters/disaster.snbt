@@ -1039,6 +1039,14 @@
 					}
 					type: "item"
 				}
+				{
+					advancement: "beloong:beloong/chapter_6_complete"
+					auto: "invisible"
+					criterion: ""
+					id: "4FD5BA97F1753788"
+					team_reward: false
+					type: "advancement"
+				}
 			]
 			shape: "none"
 			size: 7.66666667d

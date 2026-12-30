@@ -1,0 +1,30 @@
+{
+  "parent": "beloong:beloong/root",
+  "criteria": {
+    "chapter_1_complete": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "beloong.advancement.beloong/chapter_1_complete.desc"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "count": 1,
+      "id": "dragonsurvival:elder_dragon_bone"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "beloong.advancement.beloong/chapter_1_complete"
+    }
+  },
+  "requirements": [
+    [
+      "chapter_1_complete"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

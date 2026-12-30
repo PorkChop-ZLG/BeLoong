@@ -1,0 +1,47 @@
+{
+  "rules": [
+    {
+      "flag": "beloong_prologue_complete",
+      "advancements": [
+        "beloong:beloong/finish_beginner_tutorial",
+        "beloong:beloong/skip_beginner_tutorial"
+      ]
+    },
+    {
+      "flag": "beloong_chapter_1_complete",
+      "advancements": [
+        "beloong:beloong/chapter_1_complete"
+      ]
+    },
+    {
+      "flag": "beloong_chapter_2_complete",
+      "advancements": [
+        "beloong:beloong/chapter_2_complete"
+      ]
+    },
+    {
+      "flag": "beloong_chapter_3_complete",
+      "advancements": [
+        "beloong:beloong/chapter_3_complete"
+      ]
+    },
+    {
+      "flag": "beloong_chapter_4_complete",
+      "advancements": [
+        "beloong:beloong/chapter_4_complete"
+      ]
+    },
+    {
+      "flag": "beloong_chapter_5_complete",
+      "advancements": [
+        "beloong:beloong/chapter_5_complete"
+      ]
+    },
+    {
+      "flag": "beloong_chapter_6_complete",
+      "advancements": [
+        "beloong:beloong/chapter_6_complete"
+      ]
+    }
+  ]
+}

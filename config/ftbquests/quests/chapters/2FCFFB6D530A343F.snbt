@@ -889,6 +889,14 @@
 					}
 					type: "item"
 				}
+				{
+					advancement: "beloong:beloong/chapter_3_complete"
+					auto: "invisible"
+					criterion: ""
+					id: "185C3B216F6D08EF"
+					team_reward: false
+					type: "advancement"
+				}
 			]
 			shape: "octagon"
 			size: 3.0d

@@ -2716,6 +2716,14 @@
 					}
 					type: "item"
 				}
+				{
+					advancement: "beloong:beloong/chapter_1_complete"
+					auto: "invisible"
+					criterion: ""
+					id: "2E5CFF3D9A725732"
+					team_reward: false
+					type: "advancement"
+				}
 			]
 			shape: "octagon"
 			size: 3.0d

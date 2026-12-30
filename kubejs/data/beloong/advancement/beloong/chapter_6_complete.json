@@ -1,0 +1,30 @@
+{
+  "parent": "beloong:beloong/chapter_5_complete",
+  "criteria": {
+    "chapter_6_complete": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "beloong.advancement.beloong/chapter_6_complete.desc"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "count": 1,
+      "id": "beloong:dawn_light"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "beloong.advancement.beloong/chapter_6_complete"
+    }
+  },
+  "requirements": [
+    [
+      "chapter_6_complete"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

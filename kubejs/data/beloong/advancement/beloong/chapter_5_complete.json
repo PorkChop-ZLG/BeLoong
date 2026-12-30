@@ -1,0 +1,30 @@
+{
+  "parent": "beloong:beloong/chapter_4_complete",
+  "criteria": {
+    "chapter_5_complete": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "beloong.advancement.beloong/chapter_5_complete.desc"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "count": 1,
+      "id": "iceandfire:dread_queen_sword"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "beloong.advancement.beloong/chapter_5_complete"
+    }
+  },
+  "requirements": [
+    [
+      "chapter_5_complete"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

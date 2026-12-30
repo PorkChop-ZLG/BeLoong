@@ -1,0 +1,30 @@
+{
+  "parent": "beloong:beloong/chapter_3_complete",
+  "criteria": {
+    "chapter_4_complete": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "beloong.advancement.beloong/chapter_4_complete.desc"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "count": 1,
+      "id": "eternal_starlight:starlight_flower"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "beloong.advancement.beloong/chapter_4_complete"
+    }
+  },
+  "requirements": [
+    [
+      "chapter_4_complete"
+    ]
+  ],
+  "sends_telemetry_event": false
+}
