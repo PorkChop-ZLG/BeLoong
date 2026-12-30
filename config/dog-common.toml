@@ -173,7 +173,7 @@
 	#Separate from armorPierce, because Protection is a separate reduction step.
 	# Default: 0.0
 	# Range: 0.0 ~ 20.0
-	enchantmentPierce = 4.0
+	enchantmentPierce = 0.0
 	#Seconds his attacks seal your healing for, shown as Devoured Vitality. 0 is off.
 	# Default: 0
 	# Range: 0 ~ 600
@@ -220,7 +220,7 @@
 	#Damage from anything with no player behind it is unaffected.
 	# Default: 1.0
 	# Range: 0.0 ~ 100.0
-	playerDamageMultiplier = 0.75
+	playerDamageMultiplier = 0.55
 	#Multiplies his outgoing damage in phase 2, covering the bite, body
 	#contact, fireballs and lasers. 1.0 means phase 2 deals the same
 	#damage as phase 1.
@@ -236,7 +236,7 @@
 	#the attack damage attribute when he spawns.
 	# Default: 10.0
 	# Range: 0.0 ~ 10000.0
-	biteDamage = 500.0
+	biteDamage = 600.0
 	#Whether touching him deals damage at all, covering both the head
 	#bite and body contact. Turning this off makes the fight friendlier to
 	#melee builds, since the body is about 335 blocks long and passes
@@ -257,14 +257,14 @@
 	#hit, so changes apply immediately.
 	# Default: 8.0
 	# Range: 0.0 ~ 10000.0
-	segmentContactDamage = 200.0
+	segmentContactDamage = 160.0
 	#Fraction of damage dealt to a body segment that is passed on to his
 	#health. 1.0 makes the body as vulnerable as the head; lower values
 	#make hitting the head more effective. A single hit overlapping several
 	#segments still counts once, so this only scales damage.
 	# Default: 0.9
 	# Range: 0.0 ~ 1.0
-	segmentDamageToHeadRatio = 0.7
+	segmentDamageToHeadRatio = 0.5
 	#Whether one melee swing damages him only once when it overlaps
 	#several body segments, which is easy to do up close and with sweeping
 	#weapons. true counts a swing as a single hit. false lets every
@@ -279,7 +279,7 @@
 	#merges a swing; set both for no throttling at all.
 	# Default: 2
 	# Range: 0 ~ 100
-	bossHitCooldownTicks = 2
+	bossHitCooldownTicks = 6
 	#Whether vanilla status effects such as poison, wither and slowness
 	#are blocked from applying to him. Modded effects are not covered,
 	#because weapon mods often build their mechanics on their own effects.
@@ -293,11 +293,11 @@
 	#immediately.
 	# Default: 12.0
 	# Range: 0.0 ~ 10000.0
-	laserDamage = 280.0
+	laserDamage = 320.0
 	#Damage dealt by a fireball hit, which also sets the target on fire.
 	# Default: 7.0
 	# Range: 0.0 ~ 10000.0
-	fireballDamage = 160.0
+	fireballDamage = 480.0
 	#Fireballs become available once his health is below this fraction of
 	#his maximum. Calamity uses 0.75.
 	# Default: 0.75
@@ -322,7 +322,7 @@
 	#4 per second. Vanilla fire is 1 per second.
 	# Default: 2.0
 	# Range: 0.0 ~ 100.0
-	cosmicFlameDamage = 40.0
+	cosmicFlameDamage = 80.0
 	#Ticks between Cosmic Flame damage ticks. 20 is once per second.
 	# Default: 10
 	# Range: 1 ~ 100

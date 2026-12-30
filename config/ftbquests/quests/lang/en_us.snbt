@@ -2842,9 +2842,10 @@
 	quest.30A160D65B76F8A1.quest_desc: [
 		"&6Defeat the Devourer of Dragons to earn the advancement 「The Devourer Falls」."
 		""
-		"&eRecommended: Progenitor Dragon at 300 growth, Ignitium Set, and full Protection IV.&r Set up your respawn point and return route beforehand. 2 deaths allowed in solo; death count is shared in multiplayer."
+		"&eRecommended: Progenitor Dragon at 300 growth, maxed Progenitor Power, Ignitium Set, and full Protection IV.&r Set up your respawn point and return route beforehand. 2 deaths allowed in solo; death count is shared in multiplayer."
 		""
-		"&cFocus attacks on the head.&r The body only transfers 70% of damage. While afflicted by Devoured Vitality, natural regeneration halts and healing is halved."
+		"&cFocus attacks on the head.&r The body only transfers 50% of damage. While afflicted by Devoured Vitality, natural regeneration halts and healing is halved."
+		"&cContact and laser hits pierce armor and shields.&r Protection still works. Dodge sideways when it locks on."
 		""
 		"&d65% &r— dives into a rift and bursts back out with 18 fireballs; strafe laterally in advance."
 		"&c30% &r— enters enrage. Watch out for four newly appearing heavy beams and pass through the gaps before the telegraph finishes."

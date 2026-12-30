@@ -23,8 +23,9 @@
     "fdbosses:malkuth_side_rocks",
     "fdbosses:malkuth_slashes",
     "fdbosses:malkuth_tsars_wrath",
-    "fdbosses:sinned_too_much"
-
+    "fdbosses:sinned_too_much",
+    "dog:devour",
+    "dog:laser"
   ],
   "replace": false
 }

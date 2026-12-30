@@ -2842,9 +2842,10 @@
 	quest.30A160D65B76F8A1.quest_desc: [
 		"&6Đánh bại Thần Long Thôn Phệ Giả để nhận thành tựu 「Túc Địch Ngã Xuống」."
 		""
-		"&eKhuyến nghị: Long Thủy Tổ độ trưởng thành 300, Bộ Ignitium và cả bộ Bảo Vệ IV.&r Chuẩn bị trước điểm hồi sinh và đường quay lại chiến trường. Chơi đơn được chết tối đa 2 lần, chơi mạng dùng chung số lượt chết."
+		"&eKhuyến nghị: Long Thủy Tổ độ trưởng thành 300, Thủy Tổ Chi Lực tối đa, Bộ Ignitium và cả bộ Bảo Vệ IV.&r Chuẩn bị trước điểm hồi sinh và đường quay lại chiến trường. Chơi đơn được chết tối đa 2 lần, chơi mạng dùng chung số lượt chết."
 		""
-		"&cƯu tiên tấn công vào đầu.&r Phần thân chỉ truyền 70% sát thương. Khi dính Thôn Phệ Sinh Mệnh, hồi máu tự nhiên bị tạm dừng và hiệu quả hồi phục giảm một nửa."
+		"&cƯu tiên tấn công vào đầu.&r Phần thân chỉ truyền 50% sát thương. Khi dính Thôn Phệ Sinh Mệnh, hồi máu tự nhiên bị tạm dừng và hiệu quả hồi phục giảm một nửa."
+		"&cVa chạm và tia laser xuyên giáp và khiên.&r Bảo Vệ vẫn có tác dụng. Hãy né sang bên khi bị khóa mục tiêu."
 		""
 		"&d65% &r— chui vào khe nứt rồi lao ra kèm 18 quả cầu lửa, hãy chủ động bay né sang ngang trước."
 		"&c30% &r— bước vào trạng thái cuồng bạo. Chú ý bốn chùm tia hạng nặng mới xuất hiện, lách qua khe hở trước khi kết thúc cảnh báo."

@@ -442,6 +442,11 @@
 					item: { count: 1, id: "artifacts:onion_ring" }
 					type: "item"
 				}
+				{
+					id: "0C73548BD6E0470C"
+					item: { count: 1, id: "carryon_glove:carryon_glove" }
+					type: "item"
+				}
 			]
 			x: 6.0d
 			y: 6.5d
