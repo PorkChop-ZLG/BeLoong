@@ -1,0 +1,38 @@
+{
+  "parent": "ds_night_striker_addon:dragon_food",
+  "criteria": {
+    "craft_honeysalmon_treat": {
+      "conditions": {
+        "items": [
+          {
+            "items": "ds_night_striker_addon:honeysalmon_treat_item"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "ds_night_striker_addon.advancement.striker_treat.desc"
+    },
+    "icon": {
+      "count": 3,
+      "id": "ds_night_striker_addon:honeysalmon_treat_item"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "ds_night_striker_addon.advancement.striker_treat"
+    }
+  },
+  "requirements": [
+    [
+      "craft_honeysalmon_treat"
+    ]
+  ],
+  "rewards": {
+    "experience": 30
+  },
+  "sends_telemetry_event": true
+}

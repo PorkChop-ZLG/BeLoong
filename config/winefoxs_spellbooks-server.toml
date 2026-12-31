@@ -20,11 +20,11 @@ spellBattleWalkSpeed = 1.0
 # Default: 10
 # Range: 1 ~ 600
 maxComboDelayTick = 10
-#Pick attack spells to kill the current target as fast as possible, using damage each maid learns
-#from her own casts; lets a maid save mana for a stronger spell instead of always spamming the cheapest one.
+#Pick attack spells to kill the current target as fast as possible, using damage each maid learns 
+#from her own casts; lets a maid save mana for a stronger spell instead of always spamming the cheapest one. 
 #Disable to restore the old uniform-random pick (Default: true)
 spellPlanningEnabled = true
-#Maids drink potions from a Vixen's Flight in their backpack during spell battle:
+#Maids drink potions from a Vixen's Flight in their backpack during spell battle: 
 #healing below 60% health, other buffs when missing or about to expire (Default: true)
 drinkPotionInSpellBattle = true
 #Show spell names in spell battle (Default: true)
@@ -97,7 +97,7 @@ airForceMinAttackRange = 5.0
 	removedSummonSpells = []
 	#Spell ids removed from 'maid_should_recast_spells', including ones tagged by datapacks. Applied after the extra list.
 	removedMaidShouldRecastSpells = []
-	#Extra attack spell damage priors (spell id => estimated level-1 total damage). Maids learn spell damage
+	#Extra attack spell damage priors (spell id => estimated level-1 total damage). Maids learn spell damage 
 	#from their own casts; this only replaces the starting guess for spells they cannot learn well. Empty by default.
 	extra_spell_value = {}
 

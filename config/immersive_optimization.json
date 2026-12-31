@@ -54,6 +54,11 @@
     "iceandfire:lightning_dragon_charge": false,
     "beloong": false
   },
+  "blockEntities": {
+    "the_bumblezone:potion_candle": false,
+    "the_bumblezone:essence_block": false,
+    "*": true
+  },
   "cullProjectiles": false,
   "version": 2,
   "name": "immersive_optimization"
