@@ -22,3 +22,12 @@ disableMalkuthHellscapeSkybox = false
 	#在 Health Bars 的左上角血条上绘制斩杀线区段（需安装 Health Bars）
 	#Draw the execute threshold zone on the Health Bars GUI bar (requires Health Bars)
 	enabled = true
+
+[breath_particles]
+	#每次吐息的基础粒子数量上限。ORIGINAL 保留服务端下发的数量，距离缩减单独控制。
+	#Base particle cap per emission. ORIGINAL keeps the server count before distance scaling.
+	#Allowed Values: ORIGINAL, HIGH, MEDIUM, LOW, MINIMAL
+	quality = "MEDIUM"
+	#根据镜头到吐息路径的距离减少其他玩家的粒子，不影响自己的吐息。
+	#Reduce other players' particles by camera distance to the breath path.
+	distanceScaling = true

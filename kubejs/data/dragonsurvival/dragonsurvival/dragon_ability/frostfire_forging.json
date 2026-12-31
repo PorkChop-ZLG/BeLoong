@@ -189,7 +189,7 @@
           "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "frostfire_dragon:aegis_particle"}, "secondary_particle": {"type": "frostfire_dragon:aegis_particle"}, "speed_per_growth": 0.006644, "spread": 0.04}]
         }
       },
-      "trigger_rate": 1.0
+      "trigger_rate": 2.0
     },
     {
       "target_selection": {
@@ -200,7 +200,7 @@
           "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "frostfire_dragon:aegis_particle"}, "secondary_particle": {"type": "frostfire_dragon:aegis_particle"}, "speed_per_growth": 0.0059146, "spread": 0.04}]
         }
       },
-      "trigger_rate": 1.0
+      "trigger_rate": 2.0
     },
     {
       "target_selection": {
@@ -211,7 +211,7 @@
           "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "frostfire_dragon:aegis_particle"}, "secondary_particle": {"type": "frostfire_dragon:aegis_particle"}, "speed_per_growth": 0.0055975, "spread": 0.04}]
         }
       },
-      "trigger_rate": 1.0
+      "trigger_rate": 2.0
     },
     {
       "target_selection": {
@@ -222,7 +222,7 @@
           "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "frostfire_dragon:aegis_particle"}, "secondary_particle": {"type": "frostfire_dragon:aegis_particle"}, "speed_per_growth": 0.0054153, "spread": 0.04}]
         }
       },
-      "trigger_rate": 1.0
+      "trigger_rate": 2.0
     }
   ],
   "activation": {

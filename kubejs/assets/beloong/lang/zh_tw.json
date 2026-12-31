@@ -1,4 +1,10 @@
 {
+  "beloong.configuration.breath_particles": "吐息粒子",
+  "beloong.configuration.breath_particles.tooltip": "調整本機吐息特效，不影響技能傷害和射程。",
+  "beloong.configuration.breathQuality": "吐息粒子畫質",
+  "beloong.configuration.breathQuality.tooltip": "每次發射的基礎數量上限。ORIGINAL 沿用伺服器數量，HIGH、MEDIUM、LOW、MINIMAL 分別為 60、40、24、12。距離縮減單獨生效。",
+  "beloong.configuration.breathDistanceScaling": "依距離減少粒子",
+  "beloong.configuration.breathDistanceScaling.tooltip": "其他玩家的吐息路徑離鏡頭越遠，顯示的粒子越少。",
   "tag.block.beloong.treasure.copper_blocks": "銅塊類",
   "tag.block.beloong.treasure.starcore_blocks": "星核塊類",
   "tag.block.beloong.treasure.golem_steel_blocks": "傀儡鋼塊類",

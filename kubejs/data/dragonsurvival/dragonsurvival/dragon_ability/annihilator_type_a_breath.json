@@ -119,7 +119,8 @@
           "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_150"},
           "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "annihilator_type_a:annihilator_type_a_fire", "duration": 37.0, "swirls": false}, "secondary_particle": {"type": "annihilator_type_a:annihilator_type_a_large_fire", "duration": 37.0, "swirls": false}, "speed_per_growth": 0.006644, "spread": 0.04}]
         }
-      }
+      },
+      "trigger_rate": 2
     },
     {
       "target_selection": {
@@ -129,7 +130,8 @@
           "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_207"},
           "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "annihilator_type_a:annihilator_type_a_fire", "duration": 37.0, "swirls": false}, "secondary_particle": {"type": "annihilator_type_a:annihilator_type_a_large_fire", "duration": 37.0, "swirls": false}, "speed_per_growth": 0.0059146, "spread": 0.04}]
         }
-      }
+      },
+      "trigger_rate": 2
     },
     {
       "target_selection": {
@@ -139,7 +141,8 @@
           "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_263"},
           "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "annihilator_type_a:annihilator_type_a_fire", "duration": 37.0, "swirls": false}, "secondary_particle": {"type": "annihilator_type_a:annihilator_type_a_large_fire", "duration": 37.0, "swirls": false}, "speed_per_growth": 0.0055975, "spread": 0.04}]
         }
-      }
+      },
+      "trigger_rate": 2
     },
     {
       "target_selection": {
@@ -149,7 +152,8 @@
           "target_conditions": {"condition": "minecraft:reference", "name": "beloong:breath/growth_282"},
           "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "annihilator_type_a:annihilator_type_a_fire", "duration": 37.0, "swirls": false}, "secondary_particle": {"type": "annihilator_type_a:annihilator_type_a_large_fire", "duration": 37.0, "swirls": false}, "speed_per_growth": 0.0054153, "spread": 0.04}]
         }
-      }
+      },
+      "trigger_rate": 2
     }
   ],
   "activation": {

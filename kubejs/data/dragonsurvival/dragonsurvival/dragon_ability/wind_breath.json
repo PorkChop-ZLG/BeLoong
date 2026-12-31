@@ -213,7 +213,7 @@
           "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "dragonsurvival:lightning", "duration": 20.0, "swirls": true}, "secondary_particle": {"type": "minecraft:white_smoke"}, "speed_per_growth": 0.016795, "spread": 0.03}]
         }
       },
-      "trigger_rate": 1.0
+      "trigger_rate": 2.0
     },
     {
       "target_selection": {
@@ -224,7 +224,7 @@
           "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "dragonsurvival:lightning", "duration": 20.0, "swirls": true}, "secondary_particle": {"type": "minecraft:white_smoke"}, "speed_per_growth": 0.0155486, "spread": 0.03}]
         }
       },
-      "trigger_rate": 1.0
+      "trigger_rate": 2.0
     },
     {
       "target_selection": {
@@ -235,7 +235,7 @@
           "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "dragonsurvival:lightning", "duration": 20.0, "swirls": true}, "secondary_particle": {"type": "minecraft:white_smoke"}, "speed_per_growth": 0.014444, "spread": 0.03}]
         }
       },
-      "trigger_rate": 1.0
+      "trigger_rate": 2.0
     },
     {
       "target_selection": {
@@ -246,7 +246,7 @@
           "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "dragonsurvival:lightning", "duration": 20.0, "swirls": true}, "secondary_particle": {"type": "minecraft:white_smoke"}, "speed_per_growth": 0.01312, "spread": 0.03}]
         }
       },
-      "trigger_rate": 1.0
+      "trigger_rate": 2.0
     },
     {
       "trigger_rate": 1.0,

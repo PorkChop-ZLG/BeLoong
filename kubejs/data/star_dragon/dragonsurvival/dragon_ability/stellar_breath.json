@@ -435,7 +435,7 @@
           "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "star_dragon:stellar_breath_spark", "hot_color": [0.62, 0.52, 1.0], "mid_color": [0.32, 0.22, 0.85], "size": 0.08, "lifetime": 14}, "secondary_particle": {"type": "star_dragon:stellar_breath_core", "cold_color": [0.14, 0.1, 0.52], "mid_color": [0.32, 0.22, 0.85], "hot_color": [0.52, 0.42, 1.0], "size": 0.16, "lifetime": 30, "link_chance": 0.1}, "speed_per_growth": 0.005132, "spread": 0.06}]
         }
       },
-      "trigger_rate": 1
+      "trigger_rate": 2
     },
     {
       "target_selection": {
@@ -446,7 +446,7 @@
           "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "star_dragon:stellar_breath_spark", "hot_color": [0.62, 0.52, 1.0], "mid_color": [0.32, 0.22, 0.85], "size": 0.08, "lifetime": 14}, "secondary_particle": {"type": "star_dragon:stellar_breath_core", "cold_color": [0.14, 0.1, 0.52], "mid_color": [0.32, 0.22, 0.85], "hot_color": [0.52, 0.42, 1.0], "size": 0.16, "lifetime": 30, "link_chance": 0.1}, "speed_per_growth": 0.0047511, "spread": 0.06}]
         }
       },
-      "trigger_rate": 1
+      "trigger_rate": 2
     },
     {
       "target_selection": {
@@ -457,7 +457,7 @@
           "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "star_dragon:stellar_breath_spark", "hot_color": [0.62, 0.52, 1.0], "mid_color": [0.32, 0.22, 0.85], "size": 0.08, "lifetime": 14}, "secondary_particle": {"type": "star_dragon:stellar_breath_core", "cold_color": [0.14, 0.1, 0.52], "mid_color": [0.32, 0.22, 0.85], "hot_color": [0.52, 0.42, 1.0], "size": 0.16, "lifetime": 30, "link_chance": 0.1}, "speed_per_growth": 0.0044136, "spread": 0.06}]
         }
       },
-      "trigger_rate": 1
+      "trigger_rate": 2
     },
     {
       "target_selection": {
@@ -468,7 +468,7 @@
           "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "star_dragon:stellar_breath_spark", "hot_color": [0.62, 0.52, 1.0], "mid_color": [0.32, 0.22, 0.85], "size": 0.08, "lifetime": 14}, "secondary_particle": {"type": "star_dragon:stellar_breath_core", "cold_color": [0.14, 0.1, 0.52], "mid_color": [0.32, 0.22, 0.85], "hot_color": [0.52, 0.42, 1.0], "size": 0.16, "lifetime": 30, "link_chance": 0.1}, "speed_per_growth": 0.004009, "spread": 0.06}]
         }
       },
-      "trigger_rate": 1
+      "trigger_rate": 2
     },
     {
       "target_selection": {
@@ -567,7 +567,7 @@
           "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "star_dragon:stellar_breath_dust", "mid_color": [0.32, 0.22, 0.85], "size": 0.0625, "lifetime": 24, "alpha": 0.7}, "secondary_particle": {"type": "star_dragon:stellar_breath_dust", "mid_color": [0.32, 0.22, 0.85], "size": 0.0625, "lifetime": 24, "alpha": 0.7}, "speed_per_growth": 0.0044341, "spread": 0.06}]
         }
       },
-      "trigger_rate": 2
+      "trigger_rate": 4
     },
     {
       "target_selection": {
@@ -578,7 +578,7 @@
           "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "star_dragon:stellar_breath_dust", "mid_color": [0.32, 0.22, 0.85], "size": 0.0625, "lifetime": 24, "alpha": 0.7}, "secondary_particle": {"type": "star_dragon:stellar_breath_dust", "mid_color": [0.32, 0.22, 0.85], "size": 0.0625, "lifetime": 24, "alpha": 0.7}, "speed_per_growth": 0.004105, "spread": 0.06}]
         }
       },
-      "trigger_rate": 2
+      "trigger_rate": 4
     },
     {
       "target_selection": {
@@ -589,7 +589,7 @@
           "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "star_dragon:stellar_breath_dust", "mid_color": [0.32, 0.22, 0.85], "size": 0.0625, "lifetime": 24, "alpha": 0.7}, "secondary_particle": {"type": "star_dragon:stellar_breath_dust", "mid_color": [0.32, 0.22, 0.85], "size": 0.0625, "lifetime": 24, "alpha": 0.7}, "speed_per_growth": 0.0038134, "spread": 0.06}]
         }
       },
-      "trigger_rate": 2
+      "trigger_rate": 4
     },
     {
       "target_selection": {
@@ -600,7 +600,7 @@
           "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "star_dragon:stellar_breath_dust", "mid_color": [0.32, 0.22, 0.85], "size": 0.0625, "lifetime": 24, "alpha": 0.7}, "secondary_particle": {"type": "star_dragon:stellar_breath_dust", "mid_color": [0.32, 0.22, 0.85], "size": 0.0625, "lifetime": 24, "alpha": 0.7}, "speed_per_growth": 0.0034638, "spread": 0.06}]
         }
       },
-      "trigger_rate": 2
+      "trigger_rate": 4
     }
   ],
   "activation": {

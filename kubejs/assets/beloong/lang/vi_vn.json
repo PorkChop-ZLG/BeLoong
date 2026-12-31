@@ -1,4 +1,10 @@
 {
+  "beloong.configuration.breath_particles": "Hạt hiệu ứng hơi thở",
+  "beloong.configuration.breath_particles.tooltip": "Điều chỉnh hiệu ứng hơi thở trên máy của bạn mà không ảnh hưởng đến sát thương hay tầm đánh.",
+  "beloong.configuration.breathQuality": "Chất lượng hạt hơi thở",
+  "beloong.configuration.breathQuality.tooltip": "Số hạt cơ bản mỗi lần phun trước khi giảm theo khoảng cách. ORIGINAL giữ nguyên số lượng từ máy chủ. HIGH, MEDIUM, LOW và MINIMAL lần lượt giới hạn ở 60, 40, 24 và 12.",
+  "beloong.configuration.breathDistanceScaling": "Giảm hạt theo khoảng cách",
+  "beloong.configuration.breathDistanceScaling.tooltip": "Giảm số hạt khi luồng hơi thở của người chơi khác ở xa góc nhìn của bạn.",
   "tag.block.beloong.treasure.copper_blocks": "Khối đồng",
   "tag.block.beloong.treasure.starcore_blocks": "Khối lõi sao",
   "tag.block.beloong.treasure.golem_steel_blocks": "Khối thép Golem",

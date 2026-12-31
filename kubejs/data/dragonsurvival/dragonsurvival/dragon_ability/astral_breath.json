@@ -146,7 +146,7 @@
           "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "dragonsurvival:sun", "duration": 37, "swirls": true}, "secondary_particle": {"type": "dragonsurvival:large_sun", "duration": 37, "swirls": false}, "speed_per_growth": 0.0046186, "spread": 0.02}]
         }
       },
-      "trigger_rate": 1
+      "trigger_rate": 2
     },
     {
       "target_selection": {
@@ -157,7 +157,7 @@
           "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "dragonsurvival:sun", "duration": 37, "swirls": true}, "secondary_particle": {"type": "dragonsurvival:large_sun", "duration": 37, "swirls": false}, "speed_per_growth": 0.0041116, "spread": 0.02}]
         }
       },
-      "trigger_rate": 1
+      "trigger_rate": 2
     },
     {
       "target_selection": {
@@ -168,7 +168,7 @@
           "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "dragonsurvival:sun", "duration": 37, "swirls": true}, "secondary_particle": {"type": "dragonsurvival:large_sun", "duration": 37, "swirls": false}, "speed_per_growth": 0.0038911, "spread": 0.02}]
         }
       },
-      "trigger_rate": 1
+      "trigger_rate": 2
     },
     {
       "target_selection": {
@@ -179,7 +179,7 @@
           "entity_effect": [{"effect_type": "dragonsurvival:breath_particles", "main_particle": {"type": "dragonsurvival:sun", "duration": 37, "swirls": true}, "secondary_particle": {"type": "dragonsurvival:large_sun", "duration": 37, "swirls": false}, "speed_per_growth": 0.0037645, "spread": 0.02}]
         }
       },
-      "trigger_rate": 1
+      "trigger_rate": 2
     },
     {
       "trigger_rate": 1.0,
