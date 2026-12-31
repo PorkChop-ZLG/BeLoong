@@ -14,6 +14,5 @@
 		{ id: "715C2854BF90FF56", item: { count: 1, id: "kubejs:dihuang_loong_heart" } }
 		{ id: "2946F1BE66553465", item: { count: 1, id: "kubejs:crystcursed_dragon_heart" } }
 		{ id: "57E60FF6F55A449B", item: { count: 1, id: "kubejs:astral_dragon_heart" } }
-		{ id: "311DA303D9247ECD", item: { count: 1, id: "kubejs:wing_kirin_heart" } }
 	]
 }

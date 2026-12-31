@@ -159,16 +159,7 @@
 					xp: 600
 				}
 				{
-					count: 10
 					id: "12F4EB73493349F6"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
-				}
-				{
-					id: "67FE4DE044886422"
 					item: {
 						count: 1
 						id: "kubejs:progenitor_dragon_heart"
@@ -205,14 +196,6 @@
 					xp_levels: 6
 				}
 				{
-					id: "5E54CC897E10C9AA"
-					item: {
-						count: 1
-						id: "kubejs:progenitor_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "79E839D020BFCEF0"
 					item: {
 						count: 1
@@ -225,6 +208,14 @@
 					item: {
 						count: 1
 						id: "cataclysm:lava_power_cell"
+					}
+					type: "item"
+				}
+				{
+					id: "5E54CC897E10C9AA"
+					item: {
+						count: 1
+						id: "kubejs:progenitor_dragon_heart"
 					}
 					type: "item"
 				}
@@ -258,18 +249,18 @@
 					xp_levels: 6
 				}
 				{
-					id: "277D8BE13E6ACC5C"
-					item: {
-						count: 1
-						id: "kubejs:progenitor_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "74C21B0C3867C6F8"
 					item: {
 						count: 1
 						id: "cataclysm:enderite_block"
+					}
+					type: "item"
+				}
+				{
+					id: "277D8BE13E6ACC5C"
+					item: {
+						count: 1
+						id: "kubejs:progenitor_dragon_heart"
 					}
 					type: "item"
 				}
@@ -303,15 +294,6 @@
 					xp_levels: 6
 				}
 				{
-					count: 2
-					id: "5E2418779E0CAC9F"
-					item: {
-						count: 1
-						id: "kubejs:progenitor_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "5064523E91EA10BA"
 					item: {
 						count: 1
@@ -324,6 +306,15 @@
 					item: {
 						count: 1
 						id: "twilightforest:coronation_carpet"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5E2418779E0CAC9F"
+					item: {
+						count: 1
+						id: "kubejs:progenitor_dragon_heart"
 					}
 					type: "item"
 				}
@@ -357,15 +348,6 @@
 					xp_levels: 6
 				}
 				{
-					count: 2
-					id: "590DEB4336B03ABE"
-					item: {
-						count: 1
-						id: "kubejs:progenitor_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "571306B3562FED85"
 					item: {
 						count: 1
@@ -378,6 +360,15 @@
 					item: {
 						count: 1
 						id: "cataclysm:remnant_skull"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "590DEB4336B03ABE"
+					item: {
+						count: 1
+						id: "kubejs:progenitor_dragon_heart"
 					}
 					type: "item"
 				}
@@ -411,15 +402,6 @@
 					xp_levels: 6
 				}
 				{
-					count: 3
-					id: "7CFE231730B353F0"
-					item: {
-						count: 1
-						id: "kubejs:progenitor_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "3394AB3F66178A26"
 					item: {
 						count: 1
@@ -440,6 +422,15 @@
 					item: {
 						count: 1
 						id: "dragonsurvival:amethyst_dragon_altar"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "7CFE231730B353F0"
+					item: {
+						count: 1
+						id: "kubejs:progenitor_dragon_heart"
 					}
 					type: "item"
 				}
@@ -473,15 +464,6 @@
 					xp_levels: 6
 				}
 				{
-					count: 3
-					id: "311FAEB937C7784A"
-					item: {
-						count: 1
-						id: "kubejs:progenitor_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "4BEDE20978866FD1"
 					item: {
 						count: 1
@@ -494,6 +476,15 @@
 					item: {
 						count: 1
 						id: "cataclysm:essence_of_the_storm"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "311FAEB937C7784A"
+					item: {
+						count: 1
+						id: "kubejs:progenitor_dragon_heart"
 					}
 					type: "item"
 				}
@@ -527,19 +518,19 @@
 					xp_levels: 6
 				}
 				{
-					count: 4
-					id: "0BE056C2EC64F58B"
-					item: {
-						count: 1
-						id: "kubejs:progenitor_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "2EF6E6CB418BAF0A"
 					item: {
 						count: 1
 						id: "cataclysm:ignitium_block"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "0BE056C2EC64F58B"
+					item: {
+						count: 1
+						id: "kubejs:progenitor_dragon_heart"
 					}
 					type: "item"
 				}
@@ -573,19 +564,19 @@
 					xp_levels: 6
 				}
 				{
-					count: 4
-					id: "504D869DA00B9B0F"
-					item: {
-						count: 1
-						id: "kubejs:progenitor_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "10FBAFDEDB9D1A79"
 					item: {
 						count: 1
 						id: "cataclysm:cursium_block"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "504D869DA00B9B0F"
+					item: {
+						count: 1
+						id: "kubejs:progenitor_dragon_heart"
 					}
 					type: "item"
 				}
@@ -627,19 +618,18 @@
 					xp: 6000
 				}
 				{
-					count: 10
-					id: "6CEABDDF3D45B0F2"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "3BED390BCDB0FF83"
 					item: {
 						count: 1
 						id: "cataclysm:amethyst_crab_meat"
+					}
+					type: "item"
+				}
+				{
+					id: "6CEABDDF3D45B0F2"
+					item: {
+						count: 1
+						id: "kubejs:progenitor_dragon_heart"
 					}
 					type: "item"
 				}
@@ -698,11 +688,10 @@
 					type: "item"
 				}
 				{
-					count: 10
 					id: "5DC751B42D4310FF"
 					item: {
 						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
+						id: "kubejs:progenitor_dragon_heart"
 					}
 					type: "item"
 				}
@@ -735,15 +724,6 @@
 					xp_levels: 7
 				}
 				{
-					count: 5
-					id: "7952E5D8CF988836"
-					item: {
-						count: 1
-						id: "kubejs:progenitor_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "71254525D01D0D3B"
 					item: {
 						count: 1
@@ -756,6 +736,15 @@
 					item: {
 						count: 1
 						id: "fdbosses:phase_sphere"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "7952E5D8CF988836"
+					item: {
+						count: 1
+						id: "kubejs:progenitor_dragon_heart"
 					}
 					type: "item"
 				}
@@ -789,15 +778,6 @@
 					xp_levels: 7
 				}
 				{
-					count: 5
-					id: "60F29A777D542ABD"
-					item: {
-						count: 1
-						id: "kubejs:progenitor_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "2FC282892C46A332"
 					item: {
 						count: 1
@@ -816,6 +796,15 @@
 						}
 						count: 1
 						id: "fdbosses:malkuth_fist"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "60F29A777D542ABD"
+					item: {
+						count: 1
+						id: "kubejs:progenitor_dragon_heart"
 					}
 					type: "item"
 				}
@@ -849,15 +838,6 @@
 					xp_levels: 7
 				}
 				{
-					count: 5
-					id: "2AF99B9EE8B571C2"
-					item: {
-						count: 1
-						id: "kubejs:progenitor_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "4BDAC5D5E644A1D9"
 					item: {
 						count: 1
@@ -870,6 +850,15 @@
 					item: {
 						count: 1
 						id: "fdbosses:divine_gear"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "2AF99B9EE8B571C2"
+					item: {
+						count: 1
+						id: "kubejs:progenitor_dragon_heart"
 					}
 					type: "item"
 				}
@@ -1028,15 +1017,6 @@
 						id: "zenith:zenith"
 					}
 					team_reward: false
-					type: "item"
-				}
-				{
-					count: 10
-					id: "7D5DDF03EAADF21B"
-					item: {
-						count: 1
-						id: "kubejs:progenitor_dragon_heart"
-					}
 					type: "item"
 				}
 				{

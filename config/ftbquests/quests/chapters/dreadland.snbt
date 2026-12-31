@@ -386,13 +386,10 @@
 					xp: 500
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "1847EF75F00C4490"
-					item: {
-						count: 1
-						id: "beloong:ice_essence"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			shape: "square"
@@ -503,13 +500,10 @@
 					type: "item"
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "160236D118E47BBF"
-					item: {
-						count: 1
-						id: "beloong:metal_essence"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
@@ -542,13 +536,10 @@
 					xp_levels: 5
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "50E5252478A71EA3"
-					item: {
-						count: 1
-						id: "beloong:metal_essence"
-					}
-					type: "item"
+					table_id: 3051377288529587659L
+					type: "choice"
 				}
 			]
 			size: 1.5d
@@ -615,13 +606,10 @@
 					xp_levels: 5
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "544E8AB360C304A3"
-					item: {
-						count: 1
-						id: "beloong:earth_essence"
-					}
-					type: "item"
+					table_id: 3051377288529587659L
+					type: "choice"
 				}
 			]
 			size: 1.5d
@@ -655,13 +643,10 @@
 					type: "item"
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "3E593ADFFCE5AFBC"
-					item: {
-						count: 1
-						id: "beloong:earth_essence"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
@@ -743,13 +728,10 @@
 					xp_levels: 5
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "7EC8641F49C0DD16"
-					item: {
-						count: 1
-						id: "beloong:wood_essence"
-					}
-					type: "item"
+					table_id: 3051377288529587659L
+					type: "choice"
 				}
 			]
 			size: 1.5d
@@ -783,13 +765,10 @@
 					xp_levels: 5
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "21469041E645DFE3"
-					item: {
-						count: 1
-						id: "beloong:ice_essence"
-					}
-					type: "item"
+					table_id: 3051377288529587659L
+					type: "choice"
 				}
 			]
 			size: 1.5d
@@ -823,13 +802,10 @@
 					type: "item"
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "2F216BD2EA5805B7"
-					item: {
-						count: 1
-						id: "beloong:thunder_essence"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
@@ -862,13 +838,10 @@
 					type: "item"
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "71CFEB74D2E7EF80"
-					item: {
-						count: 1
-						id: "beloong:water_essence"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
@@ -901,22 +874,10 @@
 					xp_levels: 5
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "1DE6CADFF9336862"
-					item: {
-						count: 1
-						id: "beloong:wind_essence"
-					}
-					type: "item"
-				}
-				{
-					count: 10
-					id: "3653392C552CD688"
-					item: {
-						count: 1
-						id: "beloong:thunder_essence"
-					}
-					type: "item"
+					table_id: 6044014016132982940L
+					type: "choice"
 				}
 			]
 			shape: "diamond"
@@ -1045,13 +1006,10 @@
 					type: "item"
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "4029338BD274C837"
-					item: {
-						count: 1
-						id: "beloong:water_essence"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
@@ -1081,13 +1039,10 @@
 					type: "item"
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "0D6A32D7A6D4C76E"
-					item: {
-						count: 1
-						id: "beloong:fire_essence"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
@@ -1120,13 +1075,10 @@
 					xp_levels: 5
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "430F17277ADA6DA6"
-					item: {
-						count: 1
-						id: "beloong:fire_essence"
-					}
-					type: "item"
+					table_id: 3051377288529587659L
+					type: "choice"
 				}
 			]
 			size: 1.5d
@@ -1157,13 +1109,10 @@
 					type: "item"
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "1B1F05A964D87A43"
-					item: {
-						count: 1
-						id: "beloong:metal_essence"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
@@ -1196,13 +1145,10 @@
 					xp_levels: 5
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "0C677AB82D49BB89"
-					item: {
-						count: 1
-						id: "beloong:fire_essence"
-					}
-					type: "item"
+					table_id: 3051377288529587659L
+					type: "choice"
 				}
 			]
 			size: 1.5d
@@ -1233,13 +1179,10 @@
 					type: "item"
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "6348ED639C426DD2"
-					item: {
-						count: 1
-						id: "beloong:wood_essence"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
@@ -1272,13 +1215,10 @@
 					xp_levels: 5
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "5E0596FCE85E8F6A"
-					item: {
-						count: 1
-						id: "beloong:water_essence"
-					}
-					type: "item"
+					table_id: 3051377288529587659L
+					type: "choice"
 				}
 			]
 			size: 1.5d
@@ -1309,13 +1249,10 @@
 					type: "item"
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "24B0BBA55A7B659F"
-					item: {
-						count: 1
-						id: "beloong:wind_essence"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
@@ -1348,22 +1285,10 @@
 					type: "item"
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "1A70749CB04CE6DE"
-					item: {
-						count: 1
-						id: "beloong:dark_essence"
-					}
-					type: "item"
-				}
-				{
-					count: 10
-					id: "757199AB37CBCF0D"
-					item: {
-						count: 1
-						id: "beloong:light_essence"
-					}
-					type: "item"
+					table_id: 6614041666093027258L
+					type: "choice"
 				}
 			]
 			shape: "diamond"
@@ -1395,13 +1320,10 @@
 					type: "item"
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "69B5D940B34F377C"
-					item: {
-						count: 1
-						id: "beloong:wood_essence"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
@@ -1434,13 +1356,10 @@
 					xp_levels: 5
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "377358F746C751C7"
-					item: {
-						count: 1
-						id: "beloong:dark_essence"
-					}
-					type: "item"
+					table_id: 3051377288529587659L
+					type: "choice"
 				}
 			]
 			size: 1.5d
@@ -1471,13 +1390,10 @@
 					type: "item"
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "1CDBDC0C187FBFF5"
-					item: {
-						count: 1
-						id: "beloong:earth_essence"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
@@ -1510,13 +1426,10 @@
 					xp_levels: 5
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "75482F9289187285"
-					item: {
-						count: 1
-						id: "beloong:thunder_essence"
-					}
-					type: "item"
+					table_id: 3051377288529587659L
+					type: "choice"
 				}
 			]
 			size: 1.5d
@@ -1547,13 +1460,10 @@
 					type: "item"
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "5ABA789222B0E1D9"
-					item: {
-						count: 1
-						id: "beloong:water_essence"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
@@ -1586,49 +1496,10 @@
 					xp_levels: 5
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "0B3D7909FA791FA0"
-					item: {
-						count: 1
-						id: "beloong:metal_essence"
-					}
-					type: "item"
-				}
-				{
-					count: 10
-					id: "3A14EFCF9D4C7490"
-					item: {
-						count: 1
-						id: "beloong:wood_essence"
-					}
-					type: "item"
-				}
-				{
-					count: 10
-					id: "53AADFC9331D3DD6"
-					item: {
-						count: 1
-						id: "beloong:water_essence"
-					}
-					type: "item"
-				}
-				{
-					count: 10
-					id: "6C6DC4BC05798D0D"
-					item: {
-						count: 1
-						id: "beloong:fire_essence"
-					}
-					type: "item"
-				}
-				{
-					count: 10
-					id: "4E5AAF27BFF93E55"
-					item: {
-						count: 1
-						id: "beloong:earth_essence"
-					}
-					type: "item"
+					table_id: 6614041666093027258L
+					type: "choice"
 				}
 			]
 			shape: "diamond"
@@ -1672,13 +1543,10 @@
 					type: "item"
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "190FA8619D6949B8"
-					item: {
-						count: 1
-						id: "beloong:metal_essence"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
@@ -1946,57 +1814,18 @@
 					xp_levels: 50
 				}
 				{
-					count: 10
-					id: "15C4975A691178C6"
-					item: {
-						count: 1
-						id: "beloong:wind_essence"
-					}
-					type: "item"
-				}
-				{
-					count: 10
-					id: "40351ADCF2BA106D"
-					item: {
-						count: 1
-						id: "beloong:thunder_essence"
-					}
-					type: "item"
-				}
-				{
-					count: 10
-					id: "6E84130637E57EB4"
-					item: {
-						count: 1
-						id: "beloong:ice_essence"
-					}
-					type: "item"
-				}
-				{
-					count: 10
-					id: "4F8E20249FA0CEE6"
-					item: {
-						count: 1
-						id: "beloong:light_essence"
-					}
-					type: "item"
-				}
-				{
-					count: 10
-					id: "2ECB3D77A231B906"
-					item: {
-						count: 1
-						id: "beloong:dark_essence"
-					}
-					type: "item"
-				}
-				{
 					advancement: "beloong:beloong/chapter_5_complete"
 					auto: "invisible"
 					criterion: ""
 					id: "546F5360625EE1F5"
 					team_reward: false
 					type: "advancement"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "15C4975A691178C6"
+					table_id: 6614041666093027258L
+					type: "choice"
 				}
 			]
 			shape: "octagon"
@@ -2030,13 +1859,10 @@
 					type: "item"
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "703C96CBB6295ED7"
-					item: {
-						count: 1
-						id: "beloong:fire_essence"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
@@ -2068,13 +1894,10 @@
 					type: "item"
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "1F9C1F6A55DCB349"
-					item: {
-						count: 1
-						id: "beloong:ice_essence"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
@@ -2106,13 +1929,10 @@
 					type: "item"
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "0A1515115D3955F4"
-					item: {
-						count: 1
-						id: "beloong:dark_essence"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
@@ -2144,13 +1964,10 @@
 					type: "item"
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "58CB623BB1F4978F"
-					item: {
-						count: 1
-						id: "beloong:thunder_essence"
-					}
-					type: "item"
+					table_id: 8070764012153153743L
+					type: "choice"
 				}
 			]
 			tasks: [{
@@ -2183,13 +2000,10 @@
 					type: "item"
 				}
 				{
-					count: 5
+					exclude_from_claim_all: true
 					id: "707708AAEF0C6E47"
-					item: {
-						count: 1
-						id: "beloong:wind_essence"
-					}
-					type: "item"
+					table_id: 3051377288529587659L
+					type: "choice"
 				}
 			]
 			tasks: [{
@@ -2227,13 +2041,10 @@
 					xp_levels: 5
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "722A21C7F8D385A5"
-					item: {
-						count: 1
-						id: "beloong:wind_essence"
-					}
-					type: "item"
+					table_id: 3051377288529587659L
+					type: "choice"
 				}
 			]
 			size: 1.5d
@@ -2332,13 +2143,10 @@
 					type: "item"
 				}
 				{
-					count: 10
+					exclude_from_claim_all: true
 					id: "1C4B2183411FBFF9"
-					item: {
-						count: 1
-						id: "beloong:earth_essence"
-					}
-					type: "item"
+					table_id: 3051377288529587659L
+					type: "choice"
 				}
 			]
 			size: 1.5d

@@ -157,11 +157,22 @@
 				id: "eternal_starlight:book"
 			}
 			id: "7082701EBE593912"
-			rewards: [{
-				id: "1A606EFE37DD47F8"
-				type: "xp"
-				xp: 100
-			}]
+			rewards: [
+				{
+					id: "1A606EFE37DD47F8"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "427C42402369FE25"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+			]
 			shape: "hexagon"
 			size: 3.0d
 			tasks: [{
@@ -206,11 +217,22 @@
 		{
 			dependencies: ["7082701EBE593912"]
 			id: "10001CCE328F12E9"
-			rewards: [{
-				id: "7C6AC00BAA405913"
-				type: "xp"
-				xp: 100
-			}]
+			rewards: [
+				{
+					id: "7C6AC00BAA405913"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "1222EAA2F8167100"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+			]
 			size: 1.5d
 			tasks: [{
 				id: "6560085A02557B33"
@@ -237,6 +259,15 @@
 					}
 					type: "item"
 				}
+				{
+					count: 2
+					id: "14023050857B1632"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
 			]
 			shape: "rsquare"
 			size: 2.0d
@@ -252,11 +283,22 @@
 		{
 			dependencies: ["07A93BC3CEA3D3D0"]
 			id: "04B8B892879F71C5"
-			rewards: [{
-				id: "4344892D7595245D"
-				type: "xp"
-				xp: 100
-			}]
+			rewards: [
+				{
+					id: "4344892D7595245D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "46DDF9895BB84947"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				advancement: "eternal_starlight:obtain_glacite_shard"
 				criterion: ""
@@ -319,15 +361,6 @@
 			id: "02EE21851AD77A5F"
 			rewards: [
 				{
-					count: 3
-					id: "631761408E1BEC0A"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "70D0B5EBE524EF8D"
 					type: "xp_levels"
 					xp_levels: 5
@@ -339,6 +372,12 @@
 						id: "eternal_starlight:shattered_sword"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "631761408E1BEC0A"
+					table_id: 3304187139092483609L
+					type: "choice"
 				}
 			]
 			shape: "rsquare"
@@ -358,11 +397,22 @@
 		{
 			dependencies: ["04B8B892879F71C5"]
 			id: "075C03D1410623B3"
-			rewards: [{
-				id: "52E6DC4EE1313D71"
-				type: "xp"
-				xp: 100
-			}]
+			rewards: [
+				{
+					id: "52E6DC4EE1313D71"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "1665DF8847C1D0B1"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				icon: {
 					id: "eternal_starlight:golem_steel_pillar"
@@ -377,11 +427,22 @@
 		{
 			dependencies: ["07A93BC3CEA3D3D0"]
 			id: "4747C01F2F089EA3"
-			rewards: [{
-				id: "5A95BCDCF5279690"
-				type: "xp"
-				xp: 100
-			}]
+			rewards: [
+				{
+					id: "5A95BCDCF5279690"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "2510158DD25CF0F2"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				advancement: "eternal_starlight:obtain_thermal_springstone"
 				criterion: ""
@@ -397,11 +458,22 @@
 		{
 			dependencies: ["4747C01F2F089EA3"]
 			id: "3E5F53B92682C2E2"
-			rewards: [{
-				id: "08229D2839F050D1"
-				type: "xp"
-				xp: 100
-			}]
+			rewards: [
+				{
+					id: "08229D2839F050D1"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "1905C46D7C8B47B7"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				icon: {
 					id: "eternal_starlight:withered_starlight_flower"
@@ -421,15 +493,6 @@
 			id: "6EA867B07E184273"
 			rewards: [
 				{
-					count: 3
-					id: "058B35D3E0324B10"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "3341B86A8E0100C5"
 					type: "xp_levels"
 					xp_levels: 5
@@ -441,6 +504,12 @@
 						id: "eternal_starlight:aurora_deer_antler"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "058B35D3E0324B10"
+					table_id: 3304187139092483609L
+					type: "choice"
 				}
 			]
 			shape: "rsquare"
@@ -499,11 +568,22 @@
 		{
 			dependencies: ["1A60448B701DF708"]
 			id: "1011C97DAE40FD1B"
-			rewards: [{
-				id: "6BB3A52A1D287EA4"
-				type: "xp"
-				xp: 300
-			}]
+			rewards: [
+				{
+					id: "6BB3A52A1D287EA4"
+					type: "xp"
+					xp: 300
+				}
+				{
+					count: 2
+					id: "5AC80E41C610F063"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+			]
 			size: 1.0d
 			tasks: [{
 				advancement: "eternal_starlight:witness_meteor_shower"
@@ -591,15 +671,6 @@
 					xp_levels: 10
 				}
 				{
-					count: 10
-					id: "0A59C56BD62FC0C3"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "52D69DFB9D0D19B3"
 					item: {
 						count: 1
@@ -614,6 +685,12 @@
 					id: "3E926FCDD7270E22"
 					team_reward: false
 					type: "advancement"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0A59C56BD62FC0C3"
+					table_id: 2566419710801956667L
+					type: "choice"
 				}
 			]
 			shape: "octagon"
@@ -787,11 +864,22 @@
 				id: "eternal_starlight:eternal_ice"
 			}
 			id: "44B85B8C33C3E538"
-			rewards: [{
-				id: "4EAF6ACD4C3ECB38"
-				type: "xp"
-				xp: 500
-			}]
+			rewards: [
+				{
+					id: "4EAF6ACD4C3ECB38"
+					type: "xp"
+					xp: 500
+				}
+				{
+					count: 2
+					id: "1C124DAC39A86E0E"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "44B4C17C07DE6D47"
 				structure: "block_factorys_bosses:yeti_hideout"
@@ -806,11 +894,22 @@
 				id: "eternal_starlight:twilight_sandstone"
 			}
 			id: "0FB3F40215AD09FA"
-			rewards: [{
-				id: "689DDE8DB4404A9B"
-				type: "xp"
-				xp: 500
-			}]
+			rewards: [
+				{
+					id: "689DDE8DB4404A9B"
+					type: "xp"
+					xp: 500
+				}
+				{
+					count: 2
+					id: "4398321B9A233BFC"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "4811438DBDF8D44D"
 				structure: "block_factorys_bosses:sandworm_nest"
@@ -824,18 +923,15 @@
 			id: "2C81337448F9655F"
 			rewards: [
 				{
-					count: 5
-					id: "66AA457499613843"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "5F99676EE9130D2C"
 					type: "xp_levels"
 					xp_levels: 5
+				}
+				{
+					exclude_from_claim_all: true
+					id: "66AA457499613843"
+					table_id: 5777983964765342853L
+					type: "choice"
 				}
 			]
 			shape: "rsquare"
@@ -854,18 +950,15 @@
 			id: "0ADC425FA160CAD0"
 			rewards: [
 				{
-					count: 5
-					id: "0C951927FBA4BC14"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "566FE6B66A499B81"
 					type: "xp_levels"
 					xp_levels: 5
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0C951927FBA4BC14"
+					table_id: 5777983964765342853L
+					type: "choice"
 				}
 			]
 			shape: "rsquare"
@@ -891,11 +984,22 @@
 			}
 			icon_scale: 2.0d
 			id: "4EA1E667EEB78818"
-			rewards: [{
-				id: "6A3D685A0B3FF60F"
-				type: "xp"
-				xp: 1000
-			}]
+			rewards: [
+				{
+					id: "6A3D685A0B3FF60F"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					count: 2
+					id: "150802ED994A0049"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "6CEB8BE0955132B7"
@@ -910,18 +1014,15 @@
 			id: "228FFCAF5D84CE5C"
 			rewards: [
 				{
-					count: 5
-					id: "53CED26DF420D0A1"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "71D7444C634ECA38"
 					type: "xp_levels"
 					xp_levels: 5
+				}
+				{
+					exclude_from_claim_all: true
+					id: "53CED26DF420D0A1"
+					table_id: 5777983964765342853L
+					type: "choice"
 				}
 			]
 			shape: "rsquare"
@@ -953,6 +1054,15 @@
 					item: {
 						count: 1
 						id: "eternal_starlight:alloy_furnace"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2D75C0FD6A4DE508"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
 					}
 					type: "item"
 				}

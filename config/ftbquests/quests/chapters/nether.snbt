@@ -758,7 +758,6 @@
 					type: "item"
 				}
 				{
-					count: 6
 					id: "791AD6A2BC80444C"
 					item: {
 						count: 1
@@ -797,7 +796,6 @@
 					type: "item"
 				}
 				{
-					count: 6
 					id: "7F847F9161A59AFB"
 					item: {
 						count: 1
@@ -834,7 +832,6 @@
 					type: "item"
 				}
 				{
-					count: 6
 					id: "23EC3403249E75B4"
 					item: {
 						count: 1
@@ -871,7 +868,6 @@
 					type: "item"
 				}
 				{
-					count: 6
 					id: "243A485A56A363CB"
 					item: {
 						count: 1
@@ -917,7 +913,6 @@
 					xp_levels: 2
 				}
 				{
-					count: 2
 					id: "37789CFA567568A0"
 					item: {
 						count: 1
@@ -963,7 +958,6 @@
 					type: "item"
 				}
 				{
-					count: 6
 					id: "270A413513472BF3"
 					item: {
 						count: 1
@@ -1004,7 +998,6 @@
 					type: "item"
 				}
 				{
-					count: 6
 					id: "0EDFAB4CADCBAEEC"
 					item: {
 						count: 1
@@ -1059,7 +1052,7 @@
 					xp_levels: 2
 				}
 				{
-					count: 3
+					count: 2
 					id: "44AB32F25B4CD3B4"
 					item: {
 						count: 1
@@ -1097,7 +1090,6 @@
 					type: "item"
 				}
 				{
-					count: 6
 					id: "749C5E5DC6382CB7"
 					item: {
 						count: 1
@@ -1135,7 +1127,6 @@
 					type: "item"
 				}
 				{
-					count: 6
 					id: "7A36547E556DEF07"
 					item: {
 						count: 1
@@ -1175,7 +1166,7 @@
 					xp_levels: 2
 				}
 				{
-					count: 4
+					count: 2
 					id: "44F881430DA82B8E"
 					item: {
 						count: 1
@@ -1220,7 +1211,6 @@
 					type: "item"
 				}
 				{
-					count: 6
 					id: "131A63D0C3B89C0D"
 					item: {
 						count: 1
@@ -1269,7 +1259,6 @@
 					type: "item"
 				}
 				{
-					count: 6
 					id: "2B8629D9999BF4E2"
 					item: {
 						count: 1
@@ -1308,15 +1297,6 @@
 					xp: 2000
 				}
 				{
-					count: 5
-					id: "3700E838021D3C92"
-					item: {
-						count: 1
-						id: "dragonsurvival:weak_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "3F1EE53CB1F11010"
 					item: {
 						components: {
@@ -1324,6 +1304,15 @@
 						}
 						count: 1
 						id: "beloong:metal_essence"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3700E838021D3C92"
+					item: {
+						count: 1
+						id: "dragonsurvival:weak_dragon_heart"
 					}
 					type: "item"
 				}
@@ -1360,7 +1349,7 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "18E57D3E3E86A70C"
 					item: {
 						count: 1
@@ -1401,7 +1390,7 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "547ED1A07D38E27A"
 					item: {
 						count: 1
@@ -1446,7 +1435,7 @@
 					type: "item"
 				}
 				{
-					count: 6
+					count: 2
 					id: "1D9EDD02CB8EABF1"
 					item: {
 						count: 1
@@ -1484,7 +1473,7 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "25154A4DEDE8E565"
 					item: {
 						count: 1
@@ -1529,7 +1518,7 @@
 					type: "item"
 				}
 				{
-					count: 7
+					count: 2
 					id: "1426FF6AA0C10AB6"
 					item: {
 						count: 1
@@ -1571,7 +1560,7 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "4FD56DC7F3C07527"
 					item: {
 						count: 1
@@ -1631,7 +1620,7 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "1870E90644375E75"
 					item: {
 						count: 1
@@ -1672,7 +1661,7 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "6E17713DDCE3D605"
 					item: {
 						count: 1
@@ -1716,7 +1705,7 @@
 					xp_levels: 2
 				}
 				{
-					count: 9
+					count: 3
 					id: "4183D699720656EF"
 					item: {
 						count: 1
@@ -1746,7 +1735,7 @@
 					xp: 200
 				}
 				{
-					count: 8
+					count: 2
 					id: "72B87AB1FCC2B274"
 					item: {
 						count: 1
@@ -1773,7 +1762,7 @@
 					xp: 200
 				}
 				{
-					count: 8
+					count: 2
 					id: "5FD562A8B4DCCB32"
 					item: {
 						count: 1
@@ -1816,7 +1805,7 @@
 					xp_levels: 2
 				}
 				{
-					count: 10
+					count: 4
 					id: "2E865EC517E09567"
 					item: {
 						count: 1
@@ -1876,7 +1865,7 @@
 					xp: 200
 				}
 				{
-					count: 8
+					count: 2
 					id: "475E8434ED26EC6D"
 					item: {
 						count: 1
@@ -1920,15 +1909,6 @@
 					xp_levels: 20
 				}
 				{
-					count: 10
-					id: "314BE140EBBF5E95"
-					item: {
-						count: 1
-						id: "dragonsurvival:weak_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "2FA38A6D2D72FE38"
 					item: {
 						components: {
@@ -1946,6 +1926,15 @@
 					id: "4BD0D9C2E8AD3C6B"
 					team_reward: false
 					type: "advancement"
+				}
+				{
+					count: 4
+					id: "314BE140EBBF5E95"
+					item: {
+						count: 1
+						id: "dragonsurvival:weak_dragon_heart"
+					}
+					type: "item"
 				}
 			]
 			shape: "octagon"

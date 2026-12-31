@@ -793,13 +793,13 @@
                     {
                       "type": "give_item",
                       "value": "dragonsurvival:elder_dragon_bone",
-                      "count": 64,
+                      "count": 32,
                       "once": "breakfast_elder_dragon_bone"
                     },
                     {
                       "type": "give_item",
                       "value": "dragonsurvival:heart_element",
-                      "count": 50,
+                      "count": 32,
                       "once": "breakfast_heart_element"
                     }
                   ]

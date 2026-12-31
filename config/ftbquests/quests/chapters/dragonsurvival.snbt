@@ -906,14 +906,6 @@
 					type: "item"
 				}
 				{
-					id: "3172FAF269D69F7A"
-					item: {
-						count: 1
-						id: "dragonsurvival:heart_element"
-					}
-					type: "item"
-				}
-				{
 					id: "31B92C2BD7E9E8DA"
 					item: {
 						components: {
@@ -921,6 +913,14 @@
 						}
 						count: 1
 						id: "beloong:light_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "3172FAF269D69F7A"
+					item: {
+						count: 1
+						id: "dragonsurvival:heart_element"
 					}
 					type: "item"
 				}
@@ -970,7 +970,6 @@
 					xp: 100
 				}
 				{
-					count: 5
 					id: "54A7D8083CDC1754"
 					item: {
 						count: 1
@@ -999,15 +998,6 @@
 					xp: 100
 				}
 				{
-					count: 5
-					id: "2D1901D4466C9098"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					id: "2A74704691744C18"
 					item: {
 						components: {
@@ -1022,6 +1012,14 @@
 						}
 						count: 1
 						id: "minecraft:wooden_sword"
+					}
+					type: "item"
+				}
+				{
+					id: "2D1901D4466C9098"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -1065,18 +1063,18 @@
 					type: "item"
 				}
 				{
-					count: 10
+					id: "156B29865C3EE0E0"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
 					id: "592FD87252245C88"
 					item: {
 						count: 1
 						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
-				}
-				{
-					id: "156B29865C3EE0E0"
-					type: "xp"
-					xp: 100
 				}
 			]
 			size: 1.5d
@@ -1099,19 +1097,18 @@
 					xp: 100
 				}
 				{
-					count: 5
-					id: "38B8595E80890164"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					id: "6C28D89CD0077BEB"
 					item: {
 						count: 1
 						id: "teleportwaypoint:pocket_waypoint"
+					}
+					type: "item"
+				}
+				{
+					id: "38B8595E80890164"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -1143,15 +1140,6 @@
 					xp: 100
 				}
 				{
-					count: 5
-					id: "3C9661B5A1F72868"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					count: 3
 					id: "732C0909222BBAB1"
 					item: {
@@ -1166,6 +1154,14 @@
 					item: {
 						count: 1
 						id: "minecraft:trial_key"
+					}
+					type: "item"
+				}
+				{
+					id: "3C9661B5A1F72868"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -1194,15 +1190,6 @@
 					xp: 100
 				}
 				{
-					count: 5
-					id: "4009DCCA6E1CBF5C"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					id: "6B20172012AE5141"
 					item: {
 						components: {
@@ -1217,6 +1204,14 @@
 						}
 						count: 1
 						id: "minecraft:wooden_pickaxe"
+					}
+					type: "item"
+				}
+				{
+					id: "4009DCCA6E1CBF5C"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -1240,20 +1235,19 @@
 					xp: 100
 				}
 				{
-					count: 5
-					id: "4CE059F43BFC20DF"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					count: 8
 					id: "5C7E5E407C267A8F"
 					item: {
 						count: 1
 						id: "minecraft:ominous_trial_key"
+					}
+					type: "item"
+				}
+				{
+					id: "4CE059F43BFC20DF"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -1289,6 +1283,11 @@
 					type: "item"
 				}
 				{
+					id: "0CBD177734B48B9F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
 					count: 2
 					id: "530C789105E808A1"
 					item: {
@@ -1296,11 +1295,6 @@
 						id: "dragonsurvival:heart_element"
 					}
 					type: "item"
-				}
-				{
-					id: "0CBD177734B48B9F"
-					type: "xp_levels"
-					xp_levels: 1
 				}
 			]
 			size: 1.5d
@@ -1320,15 +1314,6 @@
 					id: "358B617EE4D40516"
 					type: "xp"
 					xp: 100
-				}
-				{
-					count: 5
-					id: "62755F1079C8C3D7"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
 				}
 				{
 					id: "059840268F5A8335"
@@ -1351,6 +1336,14 @@
 					}
 					type: "item"
 				}
+				{
+					id: "62755F1079C8C3D7"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
+					}
+					type: "item"
+				}
 			]
 			tasks: [{
 				id: "17AA318BC9DA8109"
@@ -1370,15 +1363,6 @@
 					xp: 100
 				}
 				{
-					count: 5
-					id: "2F574B66455902EA"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					id: "6E8717852E53CF59"
 					item: {
 						components: {
@@ -1388,6 +1372,14 @@
 						}
 						count: 1
 						id: "minecraft:potion"
+					}
+					type: "item"
+				}
+				{
+					id: "2F574B66455902EA"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -1424,7 +1416,7 @@
 					xp_levels: 1
 				}
 				{
-					count: 3
+					count: 2
 					id: "33C0DF3258AB75A0"
 					item: {
 						count: 1
@@ -1454,19 +1446,18 @@
 					xp: 100
 				}
 				{
-					count: 5
-					id: "493E817A87199BFF"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					id: "7B87E40DCAA64A0B"
 					item: {
 						count: 1
 						id: "mowziesmobs:captured_grottol"
+					}
+					type: "item"
+				}
+				{
+					id: "493E817A87199BFF"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -1498,15 +1489,6 @@
 					xp: 100
 				}
 				{
-					count: 5
-					id: "7911FCF69C3F0434"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					id: "357327A02E7A3E63"
 					item: {
 						components: {
@@ -1516,6 +1498,14 @@
 						}
 						count: 1
 						id: "minecraft:potion"
+					}
+					type: "item"
+				}
+				{
+					id: "7911FCF69C3F0434"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -1552,7 +1542,7 @@
 					xp_levels: 1
 				}
 				{
-					count: 4
+					count: 3
 					id: "744FBB63EB9F6128"
 					item: {
 						count: 1
@@ -1591,19 +1581,18 @@
 					xp: 100
 				}
 				{
-					count: 5
-					id: "3EB3DAF3A353AEBA"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					id: "7F17A7D799EFC132"
 					item: {
 						count: 1
 						id: "mowziesmobs:glowing_jelly"
+					}
+					type: "item"
+				}
+				{
+					id: "3EB3DAF3A353AEBA"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -1639,19 +1628,18 @@
 					xp: 100
 				}
 				{
-					count: 5
-					id: "18E1B1BA6957787F"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					id: "4AA69944AC506FF5"
 					item: {
 						count: 1
 						id: "mowziesmobs:umvuthana_mask_faith"
+					}
+					type: "item"
+				}
+				{
+					id: "18E1B1BA6957787F"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -1675,20 +1663,19 @@
 					xp: 100
 				}
 				{
-					count: 5
-					id: "475B2CB587F36828"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					count: 16
 					id: "44B4084926AFB063"
 					item: {
 						count: 1
 						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "475B2CB587F36828"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -1712,19 +1699,18 @@
 					xp: 100
 				}
 				{
-					count: 5
-					id: "6A68DCE79D225B55"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					id: "76F4A0408C41EC77"
 					item: {
 						count: 1
 						id: "mowziesmobs:naga_fang"
+					}
+					type: "item"
+				}
+				{
+					id: "6A68DCE79D225B55"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -1760,7 +1746,7 @@
 					xp_levels: 1
 				}
 				{
-					count: 5
+					count: 3
 					id: "3488F2C6B6357A78"
 					item: {
 						count: 1
@@ -1793,19 +1779,18 @@
 					xp: 100
 				}
 				{
-					count: 5
-					id: "7668D21504122451"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					id: "76CB1CF20DC8DFC4"
 					item: {
 						count: 1
 						id: "mowziesmobs:gong"
+					}
+					type: "item"
+				}
+				{
+					id: "7668D21504122451"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -1837,15 +1822,6 @@
 					xp: 100
 				}
 				{
-					count: 10
-					id: "50D6D0A3CFE2F7A0"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					id: "094AD344DD897AA2"
 					item: {
 						components: {
@@ -1855,6 +1831,15 @@
 						}
 						count: 1
 						id: "minecraft:potion"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "50D6D0A3CFE2F7A0"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -1883,20 +1868,19 @@
 					xp: 100
 				}
 				{
-					count: 5
-					id: "76DB0089769BBDBE"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					count: 8
 					id: "33D932D69729BA94"
 					item: {
 						count: 1
 						id: "mowziesmobs:bluff_rod"
+					}
+					type: "item"
+				}
+				{
+					id: "76DB0089769BBDBE"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -1936,7 +1920,7 @@
 					xp_levels: 1
 				}
 				{
-					count: 6
+					count: 3
 					id: "0F2D1DEF548E9353"
 					item: {
 						count: 1
@@ -1979,20 +1963,19 @@
 					xp: 100
 				}
 				{
-					count: 5
-					id: "4F57A0143B263FE1"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					count: 6
 					id: "70D66FDD67320282"
 					item: {
 						count: 1
 						id: "irons_spellbooks:mithril_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "4F57A0143B263FE1"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -2014,15 +1997,6 @@
 					id: "70FBB60FDB37F5F2"
 					type: "xp"
 					xp: 100
-				}
-				{
-					count: 5
-					id: "352F7610FD391150"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
 				}
 				{
 					id: "0D43E60C263E5BE9"
@@ -2054,6 +2028,14 @@
 					}
 					type: "item"
 				}
+				{
+					id: "352F7610FD391150"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
+					}
+					type: "item"
+				}
 			]
 			tasks: [{
 				entity: "minecraft:zombie"
@@ -2075,15 +2057,6 @@
 					id: "06E55BCED709AD7F"
 					type: "xp"
 					xp: 100
-				}
-				{
-					count: 5
-					id: "4DF8D151B3C6E7E9"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
 				}
 				{
 					id: "282B2D8D949C8EFC"
@@ -2115,6 +2088,14 @@
 					}
 					type: "item"
 				}
+				{
+					id: "4DF8D151B3C6E7E9"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
+					}
+					type: "item"
+				}
 			]
 			tasks: [{
 				entity: "irons_spellbooks:cursed_armor_stand"
@@ -2142,19 +2123,18 @@
 					xp: 100
 				}
 				{
-					count: 5
-					id: "284DAE77197887C9"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					id: "7ACB5A88C2EF459E"
 					item: {
 						count: 1
 						id: "irons_spellbooks:dead_king_phylactery"
+					}
+					type: "item"
+				}
+				{
+					id: "284DAE77197887C9"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -2189,7 +2169,7 @@
 					xp_levels: 1
 				}
 				{
-					count: 7
+					count: 4
 					id: "79531F0F0AD1A512"
 					item: {
 						count: 1
@@ -2219,19 +2199,18 @@
 					xp: 100
 				}
 				{
-					count: 5
-					id: "3DDCE4ED14267E56"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					id: "09F30FFA26B5C220"
 					item: {
 						count: 1
 						id: "irons_spellbooks:bone_key"
+					}
+					type: "item"
+				}
+				{
+					id: "3DDCE4ED14267E56"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -2264,19 +2243,19 @@
 					xp: 100
 				}
 				{
-					count: 10
-					id: "6F05EF2FF038FDCF"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					id: "7E7C8D514D32F3EC"
 					item: {
 						count: 1
 						id: "raidsenhanced:player_blimp"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6F05EF2FF038FDCF"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -2372,19 +2351,18 @@
 					xp: 100
 				}
 				{
-					count: 5
-					id: "7442D702F7E4B139"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					id: "03DCC53049B8F1A3"
 					item: {
 						count: 1
 						id: "dragonsurvival:spearman_promotion"
+					}
+					type: "item"
+				}
+				{
+					id: "7442D702F7E4B139"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -2413,19 +2391,18 @@
 				}
 				{
 					count: 5
-					id: "417A0834355F2762"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
-					count: 5
 					id: "54EA9CB66B57398D"
 					item: {
 						count: 1
 						id: "dragonsurvival:star_bone"
+					}
+					type: "item"
+				}
+				{
+					id: "417A0834355F2762"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -2449,19 +2426,18 @@
 					xp: 100
 				}
 				{
-					count: 5
-					id: "022E1D3205011D31"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					id: "005F853E2612ED34"
 					item: {
 						count: 1
 						id: "raidsenhanced:zapper_staff"
+					}
+					type: "item"
+				}
+				{
+					id: "022E1D3205011D31"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -2485,19 +2461,18 @@
 					xp: 100
 				}
 				{
-					count: 5
-					id: "25DB2383BD9E1FAA"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					id: "7F61A48977F341D4"
 					item: {
 						count: 1
 						id: "raidsenhanced:handcannon"
+					}
+					type: "item"
+				}
+				{
+					id: "25DB2383BD9E1FAA"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -2534,7 +2509,7 @@
 					xp_levels: 1
 				}
 				{
-					count: 8
+					count: 4
 					id: "7BD030F2445116A5"
 					item: {
 						count: 1
@@ -2563,19 +2538,18 @@
 					xp: 100
 				}
 				{
-					count: 5
-					id: "6495D25D5508CD6F"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					id: "444AA3CFD9781D70"
 					item: {
 						count: 1
 						id: "dragonsurvival:light_key"
+					}
+					type: "item"
+				}
+				{
+					id: "6495D25D5508CD6F"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -2603,19 +2577,19 @@
 					xp_levels: 1
 				}
 				{
-					count: 9
-					id: "53F1ECFFF4F53179"
-					item: {
-						count: 1
-						id: "dragonsurvival:heart_element"
-					}
-					type: "item"
-				}
-				{
 					id: "79F79849774728BE"
 					item: {
 						count: 1
 						id: "irons_spellbooks:bone_key"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "53F1ECFFF4F53179"
+					item: {
+						count: 1
+						id: "dragonsurvival:heart_element"
 					}
 					type: "item"
 				}
@@ -2692,15 +2666,6 @@
 					xp_levels: 10
 				}
 				{
-					count: 10
-					id: "224878CB0E582F30"
-					item: {
-						count: 1
-						id: "dragonsurvival:heart_element"
-					}
-					type: "item"
-				}
-				{
 					id: "775CC9FBAEE1558B"
 					item: {
 						count: 1
@@ -2724,6 +2689,15 @@
 					team_reward: false
 					type: "advancement"
 				}
+				{
+					count: 5
+					id: "224878CB0E582F30"
+					item: {
+						count: 1
+						id: "dragonsurvival:heart_element"
+					}
+					type: "item"
+				}
 			]
 			shape: "octagon"
 			size: 3.0d
@@ -2744,19 +2718,18 @@
 					xp: 100
 				}
 				{
-					count: 5
-					id: "4BCD4448F7B49A3D"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					id: "1B144277D411A629"
 					item: {
 						count: 1
 						id: "minecraft:flint_and_steel"
+					}
+					type: "item"
+				}
+				{
+					id: "4BCD4448F7B49A3D"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -2815,19 +2788,18 @@
 					xp: 100
 				}
 				{
-					count: 5
-					id: "455C1E370A84DFFA"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					id: "2563EF9446D2B889"
 					item: {
 						count: 1
 						id: "dragonsurvival:golden_knight_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "455C1E370A84DFFA"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}
@@ -2859,15 +2831,6 @@
 					xp: 100
 				}
 				{
-					count: 10
-					id: "2D3EA71A80CB055E"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_bone"
-					}
-					type: "item"
-				}
-				{
 					id: "75EE79D027AB954A"
 					item: {
 						components: {
@@ -2877,6 +2840,15 @@
 						}
 						count: 1
 						id: "minecraft:potion"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2D3EA71A80CB055E"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_bone"
 					}
 					type: "item"
 				}

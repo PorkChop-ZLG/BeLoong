@@ -304,11 +304,22 @@
 	quests: [
 		{
 			id: "3AF8293458FE7927"
-			rewards: [{
-				id: "1E86706772F63C2C"
-				type: "xp"
-				xp: 100
-			}]
+			rewards: [
+				{
+					id: "1E86706772F63C2C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "7E718C9F2D948085"
+					item: {
+						count: 1
+						id: "dragonsurvival:weak_dragon_heart"
+					}
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 2.0d
 			tasks: [{
@@ -342,6 +353,11 @@
 			id: "21F9F82D260D81BD"
 			rewards: [
 				{
+					id: "186214D0DF6654BA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
 					count: 3
 					id: "03B5451CE5D67198"
 					item: {
@@ -349,11 +365,6 @@
 						id: "dragonsurvival:weak_dragon_heart"
 					}
 					type: "item"
-				}
-				{
-					id: "186214D0DF6654BA"
-					type: "xp_levels"
-					xp_levels: 5
 				}
 			]
 			tasks: [{
@@ -398,6 +409,11 @@
 			id: "5003D0EDCDBEB34E"
 			rewards: [
 				{
+					id: "004184EBFAAE22C1"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
 					count: 3
 					id: "526D4E224CBD8F76"
 					item: {
@@ -405,11 +421,6 @@
 						id: "dragonsurvival:weak_dragon_heart"
 					}
 					type: "item"
-				}
-				{
-					id: "004184EBFAAE22C1"
-					type: "xp_levels"
-					xp_levels: 5
 				}
 			]
 			tasks: [{
@@ -464,14 +475,6 @@
 			id: "59638405BD4083B3"
 			rewards: [
 				{
-					id: "4000B5BDBA36157C"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					id: "1D7950AD406CB44C"
 					type: "xp_levels"
 					xp_levels: 3
@@ -481,6 +484,15 @@
 					item: {
 						count: 1
 						id: "twilightforest:gold_minotaur_axe"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4000B5BDBA36157C"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
 					}
 					type: "item"
 				}
@@ -502,17 +514,18 @@
 			id: "5A3133909B9A3A68"
 			rewards: [
 				{
+					id: "4DDB721CED6F740B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 2
 					id: "389E438F6465F21B"
 					item: {
 						count: 1
 						id: "dragonsurvival:elder_dragon_heart"
 					}
 					type: "item"
-				}
-				{
-					id: "4DDB721CED6F740B"
-					type: "xp_levels"
-					xp_levels: 3
 				}
 			]
 			tasks: [{
@@ -547,11 +560,21 @@
 		{
 			dependencies: ["5003D0EDCDBEB34E"]
 			id: "06BED8FFC050C39A"
-			rewards: [{
-				id: "64D1F2A4E4B63DF8"
-				type: "xp"
-				xp: 100
-			}]
+			rewards: [
+				{
+					id: "64D1F2A4E4B63DF8"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4366EAFC36D76A15"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				advancement: "twilightforest:progress_trophy_pedestal"
 				criterion: ""
@@ -566,17 +589,18 @@
 			id: "434D3A47067493D8"
 			rewards: [
 				{
+					id: "7AF304701D3DD08C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 2
 					id: "7D14E05653FB2B45"
 					item: {
 						count: 1
 						id: "dragonsurvival:elder_dragon_heart"
 					}
 					type: "item"
-				}
-				{
-					id: "7AF304701D3DD08C"
-					type: "xp_levels"
-					xp_levels: 3
 				}
 			]
 			tasks: [{
@@ -596,18 +620,18 @@
 			id: "6BB3E512C48E308C"
 			rewards: [
 				{
-					count: 3
+					id: "1DA5298B31A0976D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 5
 					id: "18205E2709863AA6"
 					item: {
 						count: 1
 						id: "dragonsurvival:elder_dragon_heart"
 					}
 					type: "item"
-				}
-				{
-					id: "1DA5298B31A0976D"
-					type: "xp_levels"
-					xp_levels: 5
 				}
 			]
 			tasks: [{
@@ -627,18 +651,18 @@
 			id: "15433E12926E99B9"
 			rewards: [
 				{
-					count: 3
+					id: "1D268EB2E6BAF0C4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 5
 					id: "53603232C5A26294"
 					item: {
 						count: 1
 						id: "dragonsurvival:elder_dragon_heart"
 					}
 					type: "item"
-				}
-				{
-					id: "1D268EB2E6BAF0C4"
-					type: "xp_levels"
-					xp_levels: 5
 				}
 			]
 			tasks: [{
@@ -655,18 +679,18 @@
 			id: "0BA8CFEBEE17A488"
 			rewards: [
 				{
-					count: 3
+					id: "6185282106562B1B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 5
 					id: "59FD1585AA90BFC1"
 					item: {
 						count: 1
 						id: "dragonsurvival:elder_dragon_heart"
 					}
 					type: "item"
-				}
-				{
-					id: "6185282106562B1B"
-					type: "xp_levels"
-					xp_levels: 5
 				}
 			]
 			tasks: [{
@@ -685,11 +709,22 @@
 				"0BA8CFEBEE17A488"
 			]
 			id: "4B0B81F46A5AA9B1"
-			rewards: [{
-				id: "73872091BD1C149D"
-				type: "xp_levels"
-				xp_levels: 3
-			}]
+			rewards: [
+				{
+					id: "73872091BD1C149D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 2
+					id: "7B0066ADFD1F086C"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "6CFE32360CD3BA32"
 				item: { count: 1, id: "twilightforest:lamp_of_cinders" }
@@ -853,15 +888,6 @@
 					xp_levels: 10
 				}
 				{
-					count: 10
-					id: "6218C3F3CE85E079"
-					item: {
-						count: 1
-						id: "dragonsurvival:elder_dragon_heart"
-					}
-					type: "item"
-				}
-				{
 					count: 16
 					id: "2CD1027973B3D073"
 					item: {
@@ -896,6 +922,15 @@
 					id: "185C3B216F6D08EF"
 					team_reward: false
 					type: "advancement"
+				}
+				{
+					count: 9
+					id: "6218C3F3CE85E079"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
 				}
 			]
 			shape: "octagon"

@@ -1,0 +1,90 @@
+{
+	icon: {
+		id: "beloong:fire_essence"
+	}
+	id: "2DDAD4B259058E19"
+	loot_size: 1
+	order_index: 7
+	rewards: [
+		{
+			count: 2
+			id: "1BE6ED170FE0F2B9"
+			item: {
+				count: 1
+				id: "beloong:fire_essence"
+			}
+		}
+		{
+			count: 2
+			id: "6D3BE5581C37339D"
+			item: {
+				count: 1
+				id: "beloong:water_essence"
+			}
+		}
+		{
+			count: 2
+			id: "4464A769378189F1"
+			item: {
+				count: 1
+				id: "beloong:wood_essence"
+			}
+		}
+		{
+			count: 2
+			id: "45A44A27957B21CA"
+			item: {
+				count: 1
+				id: "beloong:ice_essence"
+			}
+		}
+		{
+			count: 2
+			id: "536538A837628122"
+			item: {
+				count: 1
+				id: "beloong:wind_essence"
+			}
+		}
+		{
+			count: 2
+			id: "1ED1F343E770334C"
+			item: {
+				count: 1
+				id: "beloong:earth_essence"
+			}
+		}
+		{
+			count: 2
+			id: "6C013657825F8E10"
+			item: {
+				count: 1
+				id: "beloong:metal_essence"
+			}
+		}
+		{
+			count: 2
+			id: "6406BD94904ED9D1"
+			item: {
+				count: 1
+				id: "beloong:thunder_essence"
+			}
+		}
+		{
+			count: 2
+			id: "76510B69B57794E4"
+			item: {
+				count: 1
+				id: "beloong:light_essence"
+			}
+		}
+		{
+			count: 2
+			id: "66100F0672D94F6F"
+			item: {
+				count: 1
+				id: "beloong:dark_essence"
+			}
+		}
+	]
+}
