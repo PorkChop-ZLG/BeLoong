@@ -26,6 +26,10 @@
       "required": false
     },
     {
+      "id": "irons_spellbooks:scapegoat",
+      "required": false
+    },
+    {
       "id": "irons_spellbooks:charge",
       "required": false
     },
@@ -38,7 +42,11 @@
       "required": false
     },
     {
-      "id": "iss_magicfromtheeast:bagua_array_circle",
+      "id": "winefoxs_spellbooks:foxshade_ambush",
+      "required": false
+    },
+    {
+      "id": "winefoxs_spellbooks:crescent_mantle",
       "required": false
     }
   ]

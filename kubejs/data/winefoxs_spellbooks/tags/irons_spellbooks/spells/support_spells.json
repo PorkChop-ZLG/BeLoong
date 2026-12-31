@@ -2,6 +2,10 @@
   "replace": true,
   "values": [
     {
+      "id": "irons_spellbooks:counterspell",
+      "required": false
+    },
+    {
       "id": "irons_spellbooks:greater_heal",
       "required": false
     },
@@ -15,6 +19,10 @@
     },
     {
       "id": "irons_spellbooks:gluttony",
+      "required": false
+    },
+    {
+      "id": "winefoxs_spellbooks:decant_the_bind",
       "required": false
     }
   ]

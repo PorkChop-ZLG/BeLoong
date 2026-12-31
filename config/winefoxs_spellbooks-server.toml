@@ -20,8 +20,13 @@ spellBattleWalkSpeed = 1.0
 # Default: 10
 # Range: 1 ~ 600
 maxComboDelayTick = 10
-#Maids below 60% health drink a healing potion without consuming an item (Default: false)
-drinkPotionInSpellBattle = false
+#Pick attack spells to kill the current target as fast as possible, using damage each maid learns
+#from her own casts; lets a maid save mana for a stronger spell instead of always spamming the cheapest one.
+#Disable to restore the old uniform-random pick (Default: true)
+spellPlanningEnabled = true
+#Maids drink potions from a Vixen's Flight in their backpack during spell battle:
+#healing below 60% health, other buffs when missing or about to expire (Default: true)
+drinkPotionInSpellBattle = true
 #Show spell names in spell battle (Default: true)
 showChatBubblesInSpellBattle = true
 #Allow maids to use melee weapons during spell attacks (Default: true)
@@ -74,6 +79,27 @@ airForceMinAttackRange = 5.0
 	extra_spell_casting_range = {}
 	#Extra spell caused effects (spell id => effect id). Default values are loaded from datapack.
 	extra_spell_caused_effects = {}
+	#Spell ids removed from 'attack_spells', including ones tagged by datapacks. Applied after the extra list.
+	removedAttackSpells = []
+	#Spell ids removed from 'defense_spells', including ones tagged by datapacks. Applied after the extra list.
+	removedDefenseSpells = []
+	#Spell ids removed from 'movement_spells', including ones tagged by datapacks. Applied after the extra list.
+	removedMovementSpells = []
+	#Spell ids removed from 'support_spells', including ones tagged by datapacks. Applied after the extra list.
+	removedSupportSpells = []
+	#Spell ids removed from 'positive_effect_spells', including ones tagged by datapacks. Applied after the extra list.
+	removedPositiveEffectSpells = []
+	#Spell ids removed from 'negative_effect_spells', including ones tagged by datapacks. Applied after the extra list.
+	removedNegativeEffectSpells = []
+	#Spell ids removed from 'support_effect_spells', including ones tagged by datapacks. Applied after the extra list.
+	removedSupportEffectSpells = []
+	#Spell ids removed from 'summon_spells', including ones tagged by datapacks. Applied after the extra list.
+	removedSummonSpells = []
+	#Spell ids removed from 'maid_should_recast_spells', including ones tagged by datapacks. Applied after the extra list.
+	removedMaidShouldRecastSpells = []
+	#Extra attack spell damage priors (spell id => estimated level-1 total damage). Maids learn spell damage
+	#from their own casts; this only replaces the starting guess for spells they cannot learn well. Empty by default.
+	extra_spell_value = {}
 
 [vulpine_gift]
 	#Enable max-favorability maid morning gift on player wakeup (Default: true)
@@ -99,3 +125,9 @@ airForceMinAttackRange = 5.0
 	#the goal short-circuits in dimensions with no summoned maid, but set to false to remove it
 	#entirely. (Default: true)
 	creeperAvoidSummonedMaid = true
+
+[tlm_spell]
+	#Only takes effect when Touhou Little Maid: Spell is installed. When true, maids casting Iron's spells
+	#spend and regenerate mana. When false, mana is neither spent nor required. In both cases cooldowns
+	#follow Touhou Little Maid: Spell, including its cooldown multiplier and baubles. (Default: true)
+	tlmSpellMana = true

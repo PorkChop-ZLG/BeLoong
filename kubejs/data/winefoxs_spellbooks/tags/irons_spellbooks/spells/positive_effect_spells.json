@@ -16,6 +16,10 @@
     {
       "id": "irons_spellbooks:frostbite",
       "required": false
+    },
+    {
+      "id": "winefoxs_spellbooks:mana_transfer",
+      "required": false
     }
   ]
 }

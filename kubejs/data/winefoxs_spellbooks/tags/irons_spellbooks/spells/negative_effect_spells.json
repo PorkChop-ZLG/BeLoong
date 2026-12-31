@@ -2,6 +2,14 @@
   "replace": true,
   "values": [
     {
+      "id": "irons_spellbooks:arcane_shackle",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:gravity_fissure",
+      "required": false
+    },
+    {
       "id": "irons_spellbooks:slow",
       "required": false
     },
@@ -23,6 +31,14 @@
     },
     {
       "id": "irons_spellbooks:root",
+      "required": false
+    },
+    {
+      "id": "winefoxs_spellbooks:crescent_brand",
+      "required": false
+    },
+    {
+      "id": "winefoxs_spellbooks:tipsy_mist",
       "required": false
     }
   ]

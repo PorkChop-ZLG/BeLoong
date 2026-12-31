@@ -1,0 +1,2 @@
+#Show a floating mana bar beside your own spellcasting maids; it fades out once their mana is full (Default: true)
+showMaidManaBar = true
