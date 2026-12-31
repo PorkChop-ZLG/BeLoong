@@ -1,0 +1,15 @@
+{
+  "name": "beloong:burning_arena/v1/p_2_4_2",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "beloong:burning_arena/v1/p_2_4_2",
+        "projection": "rigid",
+        "processors": "minecraft:empty"
+      }
+    }
+  ]
+}
